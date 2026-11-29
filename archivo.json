@@ -1,5 +1,563 @@
 [
  {
+  "id": "soja-record",
+  "fecha": "2026-11-19",
+  "medio": "La Nación",
+  "url": "https://www.lanacion.com.py/negocios/2026/10/15/paraguay-alcanzaria-record-de-exportacion-de-soja-en-2026/",
+  "mas": [
+   [
+    "ABC Color",
+    "https://www.abc.com.py/negocios/2026/10/23/camino-al-record-de-exportaciones-de-cada-us-100-nuevos-exportados-us-63-los-trajo-la-soja-us-5-el-cobre-y-us-3-las-barcazas/",
+    "2026-10-23"
+   ],
+   [
+    "La Nación",
+    "https://www.lanacion.com.py/negocios/2026/11/14/capeco-reporta-record-absoluto-de-exportaciones-de-soja-en-grano-y-derivados/",
+    "2026-11-14"
+   ],
+   [
+    "ABC Color",
+    "https://www.abc.com.py/negocios/abc-campo/2026/11/19/soja-paraguay-se-encamina-a-un-record-de-produccion-en-la-campana-202526/",
+    "2026-11-19"
+   ]
+  ],
+  "titulo": "Récord histórico de soja: 8,3 millones de toneladas exportadas a octubre",
+  "unidad": "global",
+  "tema": "4.1",
+  "kc": "interdependencia",
+  "resumen": "Según Capeco, hasta octubre se exportaron 8,3 millones de toneladas de soja en grano, 2,1 millones más que un año antes, y se superó el récord de la zafra 2023/24 (7,9 millones). La cosecha 2025/26 llegaría a 12,6 millones de toneladas, también récord, y el complejo sojero ya generó US$ 6.624 millones. El 19 de noviembre, Capeco confirmó a ABC Color la estimación de una cosecha récord de 12,6 millones de toneladas (la anterior marca fue 11,07 millones en 2023/24); además se exportaron 595.298 toneladas de aceite (+10,4 %) y 31.172 de biodiésel, y Argentina compró el 85 % del grano.",
+  "contexto": "El complejo sojero (grano, aceite, harina y biodiésel) casi duplicó sus ingresos: US$ 6.624 millones a octubre frente a US$ 3.330 millones en el mismo periodo del año anterior. Según ABC Color, de cada US$ 100 nuevos exportados en 2026, US$ 63 los aportó la soja, y Argentina compra el 86 % de los envíos de grano. También crece la industrialización local: se exportaron 595.298 toneladas de aceite y 2.090.840 de harina (pellets). Depender tanto de un producto primario expone al país a los precios internacionales y al clima.",
+  "datos": [
+   [
+    "8,3 M t",
+    "Soja en grano exportada a octubre (récord)"
+   ],
+   [
+    "US$ 3.316 M",
+    "Ingresos por soja en grano a octubre (US$ 2.275 M un año antes)"
+   ],
+   [
+    "US$ 6.624 M",
+    "Complejo sojero a octubre (US$ 3.330 M un año antes)"
+   ],
+   [
+    "12,6 M t",
+    "Cosecha 2025/26, récord según Capeco"
+   ],
+   [
+    "2.090.840 t",
+    "Harina (pellets) exportada a octubre"
+   ],
+   [
+    "86 %",
+    "Envíos de grano con destino a Argentina (a septiembre)"
+   ],
+   [
+    "595.298 t",
+    "Aceite de soja exportado a octubre (+10,4 %)"
+   ],
+   [
+    "11,07 M t",
+    "Cosecha récord anterior (2023/24)"
+   ]
+  ],
+  "clave": [
+   "8,3 M t",
+   "soja exportada a octubre, récord"
+  ],
+  "fig": {
+   "k": "exportaciones"
+  },
+  "cap": "El precio mundial Pₘ supera al precio interno: los productores ofrecen Q₂, el mercado local compra Q₁ y la diferencia se exporta.",
+  "pasos": [
+   "Gran cosecha y buen precio internacional",
+   "Los productores venden más al exterior",
+   "Entran más dólares al país",
+   "Crecen las exportaciones netas y la DA",
+   "El guaraní tiende a apreciarse"
+  ],
+  "conceptos": [
+   [
+    "Ventaja comparativa",
+    "Producir algo con menor costo de oportunidad que otros países."
+   ],
+   [
+    "Producto primario",
+    "Bien sin elaborar, como granos, carne o minerales."
+   ],
+   [
+    "Divisas",
+    "Monedas extranjeras que entran al país, sobre todo por exportaciones."
+   ],
+   [
+    "Concentración de exportaciones",
+    "Depender de pocos productos o pocos compradores."
+   ]
+  ],
+  "diagramas": [
+   "exportaciones",
+   "tipo-cambio",
+   "da-oa-da"
+  ],
+  "rel": [],
+  "pregunta": {
+   "q": "El 86 % de la soja va a Argentina. ¿Qué riesgo implica?",
+   "opts": [
+    "Si Argentina compra menos, caen mucho las exportaciones paraguayas",
+    "Ninguno: concentrar siempre es más eficiente",
+    "Sube el desempleo en Argentina",
+    "Baja el precio de la carne en Paraguay"
+   ],
+   "ok": 0,
+   "fb": "Concentrar ventas en un solo comprador hace al país vulnerable a lo que pase en ese mercado: es parte del concepto de interdependencia."
+  },
+  "evaluacion": {
+   "ganan": [
+    [
+     "Productores y exportadores de soja",
+     "Venden más a buen precio."
+    ],
+    [
+     "Transporte, puertos y Estado",
+     "Más actividad y recaudación."
+    ]
+   ],
+   "pierden": [
+    [
+     "Otros exportadores",
+     "El ingreso de dólares aprecia el guaraní y les quita competitividad."
+    ]
+   ],
+   "corto": "Más divisas, crecimiento y apoyo al guaraní en plena crisis de Ueno.",
+   "largo": "Depender de un producto primario y de un comprador (Argentina, 86 %) expone al país a los precios, al clima y a las decisiones del vecino.",
+   "supuestos": [
+    "Que se mantengan los precios internacionales y el buen clima."
+   ],
+   "conclusion": "El récord impulsa el crecimiento, pero diversificar productos y mercados reduciría el riesgo."
+  },
+  "sector": [
+   "agro",
+   "comercio"
+  ]
+ },
+ {
+  "id": "maiz-exportaciones",
+  "fecha": "2026-11-20",
+  "medio": "Última Hora",
+  "url": "https://www.ultimahora.com/exportacion-de-maiz-zafra-cae-37-por-mayor-demanda-interna",
+  "titulo": "Se exporta 37 % menos maíz porque se usa más dentro del país",
+  "unidad": "micro",
+  "tema": "2.1",
+  "kc": "eleccion",
+  "sector": [
+   "agro",
+   "industria"
+  ],
+  "mundo": [
+   "brasil"
+  ],
+  "resumen": "Según Capeco, de junio a octubre Paraguay exportó 1.446.906 toneladas de maíz de la zafra 2026, frente a 2.305.251 un año antes: 858.345 toneladas menos (−37 %). Entre enero y octubre se embarcaron 2,1 millones de toneladas, que generaron US$ 368 millones frente a US$ 468 millones del mismo periodo de 2025. Brasil compra el 70 % y Uruguay el 20 %.",
+  "contexto": "La caída no se explica por una mala cosecha, sino por una mayor demanda interna: según Capeco, cada vez más maíz se queda en el país para fabricar etanol y para alimentar cerdos y aves. Es una demanda derivada: el maíz se compra porque crecen los mercados del biocombustible y de la carne. Si sube la demanda interna, sube el precio local y queda menos para exportar. Capeco señala además márgenes ajustados y demoras en el Puente de la Amistad. El cambio agrega valor dentro del país, pero reduce los dólares que entran por este grano.",
+  "datos": [
+   [
+    "1.446.906 t",
+    "Maíz zafra exportado de junio a octubre de 2026"
+   ],
+   [
+    "−37 %",
+    "Caída frente a la zafra 2025 (2.305.251 t)"
+   ],
+   [
+    "2,1 M t",
+    "Maíz exportado de enero a octubre"
+   ],
+   [
+    "US$ 368 M",
+    "Divisas por maíz a octubre (US$ 468 M en 2025)"
+   ],
+   [
+    "70 %",
+    "Parte de los envíos que compra Brasil"
+   ],
+   [
+    "20 %",
+    "Parte que compra Uruguay"
+   ],
+   [
+    "68",
+    "Empresas que exportaron maíz zafra"
+   ]
+  ],
+  "clave": [
+   "−37 %",
+   "menos maíz exportado"
+  ],
+  "fig": {
+   "k": "mercado",
+   "mueve": "D",
+   "dir": 1
+  },
+  "cap": "En el mercado interno del maíz, más demanda de las plantas de etanol y de la ganadería mueve D₁ a D₂: sube el precio y queda menos maíz para exportar.",
+  "pasos": [
+   "Crecen las plantas de etanol y la producción de cerdos y aves",
+   "Aumenta la demanda interna de maíz (demanda derivada)",
+   "La curva de demanda se desplaza a la derecha y sube el precio local",
+   "Vender en el país conviene más: queda menos saldo exportable",
+   "Las exportaciones de maíz caen 37 % y entran menos dólares"
+  ],
+  "conceptos": [
+   [
+    "Demanda derivada",
+    "Demanda de un insumo que depende de la demanda del bien que se produce con él."
+   ],
+   [
+    "Desplazamiento de la demanda",
+    "Cambio de toda la curva por un factor distinto del precio, como nuevos usos del producto."
+   ],
+   [
+    "Saldo exportable",
+    "Lo que queda de la producción después de cubrir el consumo interno."
+   ],
+   [
+    "Valor agregado",
+    "Valor que se suma al transformar una materia prima en un producto más elaborado."
+   ]
+  ],
+  "diagramas": [
+   "oferta-demanda",
+   "exportaciones"
+  ],
+  "rel": [
+   "soja-record",
+   "pollo-exportaciones"
+  ],
+  "pregunta": {
+   "q": "Las plantas de etanol compran más maíz. ¿Qué pasa en el mercado interno del maíz?",
+   "opts": [
+    "La demanda se desplaza a la derecha: sube el precio y la cantidad",
+    "La oferta se desplaza a la izquierda: baja la cantidad",
+    "La demanda se desplaza a la izquierda: baja el precio",
+    "Nada, porque el precio lo fija Brasil"
+   ],
+   "ok": 0,
+   "fb": "Un nuevo uso del maíz aumenta su demanda a cada precio: la curva D se mueve a la derecha, sube el precio y se vende más en el país, así que queda menos para exportar."
+  },
+  "evaluacion": {
+   "ganan": [
+    [
+     "Productores de etanol, cerdos y aves",
+     "Tienen maíz local cerca, sin costos de exportar."
+    ],
+    [
+     "Productores de maíz",
+     "Tienen más compradores dentro del país."
+    ]
+   ],
+   "pierden": [
+    [
+     "Exportadoras de granos",
+     "Embarcan menos maíz y facturan menos."
+    ],
+    [
+     "Ingreso de divisas",
+     "Entran US$ 100 millones menos por maíz que en 2025."
+    ]
+   ],
+   "corto": "Menos exportaciones de maíz, pero más producción de etanol y carnes en el país.",
+   "largo": "Si se exportan productos elaborados (carne, etanol) en lugar de grano, el país puede ganar más valor agregado y diversificar sus exportaciones.",
+   "supuestos": [
+    "Que la caída se deba a la demanda interna, como dice Capeco, y no solo a los precios o a las demoras en el puente"
+   ],
+   "conclusion": "Exportar menos grano no es necesariamente malo: si el maíz se transforma en etanol y carne, se crea más valor dentro del país, aunque por ahora entran menos dólares."
+  }
+ },
+ {
+  "id": "caja-fiscal-octubre",
+  "fecha": "2026-11-20",
+  "medio": "ABC Color",
+  "url": "https://www.abc.com.py/economia/2026/11/18/agujero-de-la-caja-fiscal-sigue-creciendo-y-llego-a-us-333-millones-en-diez-meses/",
+  "opinion": false,
+  "titulo": "La Caja Fiscal pierde US$ 1,1 millones por día: su déficit llega a US$ 333 millones",
+  "unidad": "macro",
+  "tema": "3.6",
+  "kc": "sostenibilidad",
+  "inst": [
+   "mef"
+  ],
+  "resumen": "Según el último informe del MEF citado por ABC Color, de enero a octubre la Caja Fiscal (jubilaciones del sector público) recibió G. 3,28 billones en aportes y pagó G. 5,34 billones: un déficit de G. 2,063 billones, unos US$ 333 millones, que se cubre con impuestos. Militares, policías y docentes son los sectores con más déficit. Además, la Caja tenía unos US$ 40 millones en certificados de depósito en Ueno. El 20 de noviembre, ABC Color informó que los depósitos del Fondo de Seguridad Social en el BCP (sobre todo de la Caja Fiscal) bajaron de G. 3,06 billones en febrero de 2025 a G. 566.050 millones en octubre de 2026: una caída de 81,5 %, y de 27,7 % frente a octubre de 2025.",
+  "contexto": "Un sistema de reparto paga las jubilaciones de hoy con los aportes de los trabajadores activos; si los aportes no alcanzan, el Tesoro cubre la diferencia. La Ley 7633 buscaba reducir el déficit 60 %, pero los cambios hechos en el Congreso bajaron su efecto a menos de 40 %, según ABC. El saldo rojo ocupa una parte importante del Presupuesto y compite con otros gastos, como salud o educación: es un costo de oportunidad. La crisis de Ueno agrega un riesgo: la Caja intenta recuperar unos US$ 60 millones con intereses. ABC aclara que esa caída no prueba por sí sola una pérdida patrimonial, pero sí muestra que el sistema tiene menos liquidez para pagar.",
+  "datos": [
+   [
+    "US$ 333 M",
+    "Déficit de la Caja Fiscal de enero a octubre (G. 2,063 billones)"
+   ],
+   [
+    "G. 3,28 bill.",
+    "Aportes recibidos en diez meses"
+   ],
+   [
+    "G. 5,34 bill.",
+    "Pagos de jubilaciones y pensiones en diez meses"
+   ],
+   [
+    "US$ 1,1 M",
+    "Déficit por día"
+   ],
+   [
+    "243.820",
+    "Funcionarios que aportan"
+   ],
+   [
+    "74.881",
+    "Jubilados (más 12.459 pensionados)"
+   ],
+   [
+    "US$ 40 M",
+    "Inversión de la Caja en CDA de Ueno (unos US$ 60 M con intereses)"
+   ],
+   [
+    "−81,5 %",
+    "Caída de los depósitos del Fondo de Seguridad Social en el BCP, feb. 2025–oct. 2026 (G. 566.050 M)"
+   ]
+  ],
+  "clave": [
+   "US$ 333 M",
+   "déficit de la Caja Fiscal en diez meses"
+  ],
+  "fig": {
+   "k": "barras",
+   "u": "billones de G.",
+   "rows": [
+    [
+     "Aportes",
+     3.28,
+     0
+    ],
+    [
+     "Pagos",
+     5.34,
+     1
+    ],
+    [
+     "Déficit",
+     2.063,
+     0
+    ]
+   ]
+  },
+  "cap": "De enero a octubre de 2026, la Caja Fiscal recibió G. 3,28 billones y pagó G. 5,34 billones; la diferencia la cubre el Tesoro (MEF, vía ABC Color).",
+  "pasos": [
+   "Hay muchos jubilados frente a los aportantes y beneficios generosos en algunos sectores",
+   "Los aportes no alcanzan para pagar las jubilaciones",
+   "El Tesoro cubre la diferencia con impuestos",
+   "Sube el déficit fiscal y queda menos para otros gastos",
+   "La reforma de 2025 se suavizó y el déficit casi no baja"
+  ],
+  "conceptos": [
+   [
+    "Sistema de reparto",
+    "Las jubilaciones se pagan con los aportes de los trabajadores activos."
+   ],
+   [
+    "Costo de oportunidad",
+    "Lo que se deja de financiar (salud, educación) por cubrir el déficit de la Caja."
+   ],
+   [
+    "Pasivo contingente",
+    "Obligación futura del Estado que puede crecer, como las jubilaciones."
+   ],
+   [
+    "Equidad intergeneracional",
+    "Reparto justo de costos y beneficios entre generaciones."
+   ]
+  ],
+  "diagramas": [
+   "politica-fiscal"
+  ],
+  "rel": [
+   "deficit-octubre",
+   "ips-ueno",
+   "pgn-suspendido"
+  ],
+  "pregunta": {
+   "q": "¿Por qué el déficit de la Caja Fiscal tiene un costo de oportunidad para la sociedad?",
+   "opts": [
+    "Porque los impuestos que lo cubren no pueden usarse en salud, educación u obras",
+    "Porque aumenta las exportaciones",
+    "Porque baja la tasa de interés",
+    "Porque reduce el número de jubilados"
+   ],
+   "ok": 0,
+   "fb": "Los recursos son escasos: lo que el Tesoro pone para cubrir la Caja es dinero que no se gasta en otros fines."
+  },
+  "evaluacion": {
+   "ganan": [
+    [
+     "Jubilados del sector público",
+     "Cobran sus haberes aunque los aportes no alcancen."
+    ],
+    [
+     "Funcionarios activos de sectores deficitarios",
+     "La reforma se suavizó y sus condiciones cambiaron menos de lo previsto."
+    ]
+   ],
+   "pierden": [
+    [
+     "Contribuyentes",
+     "Pagan con sus impuestos unos US$ 1,1 millones por día."
+    ],
+    [
+     "Usuarios de servicios públicos",
+     "Hay menos recursos para salud, educación u obras."
+    ],
+    [
+     "Trabajadores jóvenes",
+     "Heredarán un sistema con más deuda si no se corrige."
+    ]
+   ],
+   "corto": "El déficit seguirá sumando unos US$ 30 millones por mes y la Caja buscará recuperar sus fondos de Ueno.",
+   "largo": "Sin una reforma más fuerte, el envejecimiento hará crecer el déficit y presionará la deuda pública.",
+   "supuestos": [
+    "Que no haya una nueva reforma en el corto plazo",
+    "Que la Caja recupere solo una parte de lo invertido en Ueno",
+    "Que los aportes crezcan al ritmo de los salarios públicos"
+   ],
+   "conclusion": "La reforma de la Caja Fiscal tuvo poco efecto porque se suavizó en el Congreso. Proteger a los jubilados es legítimo, pero el costo para los contribuyentes y para otros servicios públicos es alto y creciente."
+  },
+  "mas": [
+   [
+    "ABC Color",
+    "https://www.abc.com.py/economia/2026/11/20/recursos-de-la-caja-fiscal-en-el-bcp-se-redujeron-815-desde-febrero-de-2025/",
+    "2026-11-20"
+   ]
+  ]
+ },
+ {
+  "id": "faena-bovina-octubre",
+  "fecha": "2026-11-21",
+  "medio": "Última Hora",
+  "url": "https://www.ultimahora.com/faena-bovina-cae-20-al-decimo-mes-del-ano-aunque-hubo-repunte-en-octubre",
+  "titulo": "La faena de vacunos cae 20 % en el año y los frigoríficos usan menos de la mitad de su capacidad",
+  "unidad": "micro",
+  "tema": "2.3",
+  "kc": "escasez",
+  "sector": [
+   "agro",
+   "industria"
+  ],
+  "resumen": "Según la Asociación Paraguaya de Productores y Exportadores de Carne (APPEC), citada por Última Hora, entre enero y octubre los frigoríficos de exportación faenaron 1.514.248 cabezas, 20 % menos que en el mismo periodo de 2025 (387.551 animales menos). En octubre hubo un repunte: 150.551 cabezas, 22 % más que en septiembre, y el uso de la capacidad instalada subió de 36 % a 41 %.",
+  "contexto": "La industria de la carne depende de cuántos animales listos para faena hay en el campo. Si el stock de ganado baja, los frigoríficos reciben menos vacunos y quedan con plantas a medio usar: en diez meses usaron en promedio solo el 45 % de su capacidad. La APPEC pide condiciones para invertir en ganadería y retener vientres (vacas que paren terneros), lo que muestra que la oferta de ganado tarda años en recuperarse. Este dato se cruza con la denuncia de la Conacom sobre el poder de compra de los frigoríficos: un frigorífico (Minerva) concentra el 40 % de la faena acumulada.",
+  "datos": [
+   [
+    "1.514.248",
+    "Cabezas faenadas en enero-octubre de 2026 (−20 %)"
+   ],
+   [
+    "387.551",
+    "Animales menos que en enero-octubre de 2025"
+   ],
+   [
+    "150.551",
+    "Cabezas faenadas en octubre (+22 % frente a septiembre)"
+   ],
+   [
+    "41 %",
+    "Uso de la capacidad instalada en octubre (36 % en septiembre)"
+   ],
+   [
+    "45 %",
+    "Uso promedio de la capacidad en enero-octubre"
+   ],
+   [
+    "40 %",
+    "Parte de la faena acumulada en Minerva"
+   ]
+  ],
+  "clave": [
+   "−20 %",
+   "de vacunos faenados en enero-octubre"
+  ],
+  "fig": {
+   "k": "mercado",
+   "mueve": "O",
+   "dir": -1
+  },
+  "cap": "Mercado del ganado para faena: con menos animales disponibles, la oferta (O) se desplaza a la izquierda; se faena menos y el precio del ganado tiende a subir.",
+  "pasos": [
+   "El stock de ganado en el campo es menor",
+   "Llegan menos animales a los frigoríficos: la oferta de ganado baja",
+   "Se faena 20 % menos y las plantas usan menos de la mitad de su capacidad",
+   "El costo fijo de cada planta se reparte entre menos kilos de carne",
+   "Para recuperar la oferta hay que retener vientres, algo que tarda años"
+  ],
+  "conceptos": [
+   [
+    "Determinantes de la oferta",
+    "Factores distintos del precio que mueven la curva de oferta, como la cantidad de animales disponibles."
+   ],
+   [
+    "Capacidad instalada",
+    "Producción máxima que una planta puede hacer; si se usa poco, hay capacidad ociosa."
+   ],
+   [
+    "Oferta inelástica a corto plazo",
+    "La producción de ganado no puede aumentar rápido aunque suba el precio, porque criar un animal lleva años."
+   ]
+  ],
+  "diagramas": [
+   "oferta-demanda"
+  ],
+  "rel": [
+   "conacom-frigorificos",
+   "frigorifico-concepcion-bonos",
+   "pollo-exportaciones"
+  ],
+  "pregunta": {
+   "q": "¿Por qué la oferta de ganado no puede recuperarse rápido aunque los frigoríficos tengan capacidad libre?",
+   "opts": [
+    "Porque criar un animal lleva años: la oferta es inelástica a corto plazo",
+    "Porque los frigoríficos no quieren comprar más",
+    "Porque la demanda mundial de carne desapareció",
+    "Porque el BCP subió la tasa de interés"
+   ],
+   "ok": 0,
+   "fb": "La cantidad de ganado depende de decisiones tomadas años antes (retener vientres, criar terneros). Por eso la oferta responde poco al precio en el corto plazo."
+  },
+  "evaluacion": {
+   "ganan": [
+    [
+     "Ganaderos con animales listos",
+     "Con menos oferta, los frigoríficos compiten más por cada animal."
+    ],
+    [
+     "Cooperativas que faenan",
+     "Chortitzer y Fernheim mantienen el 10 % de la faena cada una."
+    ]
+   ],
+   "pierden": [
+    [
+     "Frigoríficos",
+     "Usan menos de la mitad de sus plantas y reparten sus costos fijos entre menos producción."
+    ],
+    [
+     "Trabajadores de la industria",
+     "Menos faena puede significar menos turnos y menos empleo."
+    ],
+    [
+     "Exportaciones",
+     "Hay menos carne para vender afuera."
+    ]
+   ],
+   "corto": "El repunte de octubre alivia, pero el año cierra con mucha menos faena que 2025.",
+   "largo": "Si se retienen vientres y se invierte en ganadería, la oferta puede recuperarse en unos años; si no, la industria seguirá con capacidad ociosa.",
+   "supuestos": [
+    "Que la caída se deba sobre todo a menos stock de ganado y no a problemas de demanda externa",
+    "Que los datos de la ARP reflejen toda la faena de exportación"
+   ],
+   "conclusion": "La caída de la faena es un problema de oferta que no se resuelve en meses: la industria tiene capacidad, pero le faltan animales, y recuperarlos requiere inversión y tiempo."
+  }
+ },
+ {
   "id": "ips-ueno",
   "fecha": "2026-11-13",
   "medio": "ABC Color",

@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-28",
+ "actualizado": "2026-11-29",
  "indicadores": [
   {
    "n": "Tasa del BCP",
@@ -380,6 +380,553 @@
   ]
  },
  "noticias": [
+  {
+   "id": "letras-tesoro-600m",
+   "fecha": "2026-11-28",
+   "medio": "Última Hora",
+   "url": "https://www.ultimahora.com/menor-ingreso-fiscal-y-caso-ueno-obligan-al-gobierno-a-buscar-mas-de-usd-600-millones-en-nuevas-deudas",
+   "mas": [
+    [
+     "5Días",
+     "https://5dias.com.py/article/gobierno-recurre-a-nuevas-fuentes-de-financiamiento-para-cubrir-ms-de-us-600-millones",
+     "2026-11-28"
+    ],
+    [
+     "La Nación",
+     "https://www.lanacion.com.py/negocios/2026/11/28/gremios-insisten-en-mantener-responsabilidad-fiscal-y-piden-mayor-eficiencia-en-el-gasto/",
+     "2026-11-28"
+    ]
+   ],
+   "titulo": "Recauda menos de lo previsto: el Gobierno pide emitir letras del Tesoro por G. 3,1 billones",
+   "unidad": "macro",
+   "tema": "3.6",
+   "kc": "intervencion",
+   "inst": [
+    "mef"
+   ],
+   "resumen": "El 25 de noviembre, el MEF presentó al Congreso un proyecto para emitir letras del Tesoro por hasta G. 3,1 billones (unos US$ 489,7 millones a G. 6.330), que se pagarían dentro de los 12 meses siguientes. Con un préstamo de US$ 150 millones del Banco Mundial, la nueva deuda pasa los US$ 600 millones, según Última Hora. La causa: al 20 de noviembre, los ingresos tributarios crecieron solo 1,3 % frente a 2025, cuando el Presupuesto 2026 suponía 8 %.",
+   "contexto": "Cuando el Estado recauda menos de lo que planeó pero mantiene el gasto, el déficit crece y hay que financiarlo con deuda. Según el MEF, la recaudación sufrió por la apreciación del guaraní (13,9 % acumulada a octubre), que reduce en guaraníes los impuestos de importación, por la caída de hasta 15 % de los ingresos de las binacionales y por la crisis de Ueno. Las letras son deuda de corto plazo: ayudan a pagar a proveedores y a las constructoras a fin de año, pero hay que renovarlas o pagarlas en 2027. La Asociación Rural del Paraguay rechazó el nuevo endeudamiento y, junto con el Foro Multisectorial, pide bajar el déficit de 3,9 % a 2,9 % del PIB, según La Nación. Con el riesgo país en alza, cada nueva emisión puede costar una tasa de interés más alta.",
+   "datos": [
+    [
+     "G. 3,1 billones",
+     "Letras del Tesoro que pide emitir el MEF (unos US$ 489,7 millones)"
+    ],
+    [
+     "US$ 150 M",
+     "Préstamo del Banco Mundial, parte del pago de US$ 300 millones a constructoras"
+    ],
+    [
+     "1,3 %",
+     "Crecimiento nominal de los ingresos tributarios al 20 de noviembre (se esperaba 8 %)"
+    ],
+    [
+     "G. 38,28 billones",
+     "Ingresos tributarios de la Administración Central al 20 de noviembre"
+    ],
+    [
+     "13,9 %",
+     "Apreciación acumulada del guaraní a octubre, según el MEF"
+    ],
+    [
+     "US$ 454 M",
+     "Préstamos que esperan aprobación del Congreso (CAF y BID)"
+    ]
+   ],
+   "clave": [
+    "US$ 600 M",
+    "de deuda nueva para cerrar 2026"
+   ],
+   "fig": {
+    "k": "barras",
+    "u": "% de crecimiento de la recaudación tributaria 2026",
+    "rows": [
+     [
+      "Previsto en el Presupuesto",
+      8
+     ],
+     [
+      "Real al 20 de noviembre",
+      1.3,
+      1
+     ]
+    ]
+   },
+   "cap": "Crecimiento de los ingresos tributarios en 2026: lo previsto en el Presupuesto (8 %) frente a lo recaudado al 20 de noviembre (1,3 %), según el MEF vía Última Hora. La diferencia se cubre con deuda.",
+   "pasos": [
+    "El guaraní se aprecia y la crisis de Ueno frena la actividad",
+    "La recaudación crece 1,3 % en vez de 8 %",
+    "El gasto comprometido (proveedores, constructoras) se mantiene",
+    "El déficit crece y el MEF pide letras del Tesoro y préstamos",
+    "Más deuda: más intereses futuros y menos margen fiscal"
+   ],
+   "conceptos": [
+    [
+     "Letras del Tesoro",
+     "Deuda pública de corto plazo (menos de un año) para cubrir faltantes de caja."
+    ],
+    [
+     "Déficit fiscal",
+     "Cuando el gasto del Estado supera sus ingresos en un año."
+    ],
+    [
+     "Deuda pública",
+     "Suma de lo que el Estado debe por los déficits acumulados."
+    ],
+    [
+     "Estabilizador automático",
+     "La recaudación cae sola cuando la economía se frena, lo que amortigua la caída de la DA."
+    ]
+   ],
+   "diagramas": [
+    "politica-fiscal",
+    "bonos"
+   ],
+   "rel": [
+    "deficit-octubre",
+    "vialeras-300m",
+    "pgn-suspendido",
+    "gremios-pgn-recorte"
+   ],
+   "pregunta": {
+    "q": "¿Por qué la apreciación del guaraní reduce la recaudación, según el MEF?",
+    "opts": [
+     "Porque los impuestos sobre importaciones en dólares valen menos guaraníes",
+     "Porque los exportadores pagan más impuestos",
+     "Porque sube la inflación y baja el consumo",
+     "Porque el BCP deja de transferir utilidades"
+    ],
+    "ok": 0,
+    "fb": "Con un dólar más barato, el valor en guaraníes de lo importado baja, y con él el IVA y los aranceles que se cobran en la aduana."
+   },
+   "evaluacion": {
+    "ganan": [
+     [
+      "Proveedores y constructoras",
+      "Pueden cobrar antes de fin de año las deudas atrasadas del Estado."
+     ],
+     [
+      "Trabajadores de la construcción",
+      "Los pagos ayudan a sostener obras y empleos."
+     ]
+    ],
+    "pierden": [
+     [
+      "Contribuyentes futuros",
+      "Pagarán los intereses y el capital de la nueva deuda."
+     ],
+     [
+      "El Estado",
+      "Tiene menos margen fiscal y puede pagar tasas más altas si sube el riesgo país."
+     ]
+    ],
+    "corto": "Las letras dan liquidez para pagar compromisos de 2026 y evitar que la falta de pagos frene aún más la actividad.",
+    "largo": "Si la deuda de corto plazo se renueva una y otra vez, crece el costo de los intereses y puede afectar la calificación.",
+    "supuestos": [
+     "Que el Congreso apruebe la emisión",
+     "Que la recaudación se recupere en 2027",
+     "Que el mercado compre las letras a una tasa razonable"
+    ],
+    "conclusion": "Endeudarse en una caída de la recaudación puede ser razonable para no cortar pagos en plena crisis, pero solo si viene con un plan creíble para bajar el déficit; si no, posterga el problema."
+   }
+  },
+  {
+   "id": "soja-molienda-record",
+   "fecha": "2026-11-27",
+   "medio": "Revista Plus",
+   "url": "https://revistaplus.com.py/2026/11/27/exportaciones-del-complejo-soja-crecen-39-y-generan-us-4-633-millones-hasta-octubre/",
+   "mas": [
+    [
+     "La Nación",
+     "https://www.lanacion.com.py/negocios/2026/11/26/procesamiento-de-soja-supera-en-10-meses-a-todo-lo-registrado-en-2025/",
+     "2026-11-26"
+    ]
+   ],
+   "titulo": "Récord de soja industrializada: en 10 meses se molió más que en todo 2025",
+   "unidad": "global",
+   "tema": "4.10",
+   "kc": "cambio",
+   "sector": [
+    "agro",
+    "industria"
+   ],
+   "resumen": "Según la Cappro, las exportaciones del complejo soja sumaron US$ 4.632,64 millones hasta octubre, 39 % más que un año antes, y ya son el 41 % de todo lo exportado por Paraguay (Revista Plus, 27 nov). Los productos industrializados (harina y aceite) llegaron a US$ 1.315,77 millones (+24 %). La Nación informó que la molienda acumulada a octubre (3.356.500 toneladas) ya supera todo 2025.",
+   "contexto": "Moler la soja en el país en lugar de exportar el grano agrega valor: se crean empleos industriales y se venden productos más elaborados. Aun así, la parte industrializada bajó a 28 % del complejo (4 puntos menos que en 2025), porque la cosecha récord hizo crecer más la venta de grano. Brasil se consolida como segundo destino, con más de un millón de toneladas de grano y aceite, pero Revista Plus menciona congestión y demoras en los pasos fronterizos que suben los costos. Depender tanto de un solo producto (41 % de las exportaciones) expone al país a los cambios de precio y de clima: es la discusión sobre diversificación de la estructura productiva.",
+   "datos": [
+    [
+     "US$ 4.632,64 M",
+     "Exportaciones del complejo soja a octubre (+39 %)"
+    ],
+    [
+     "41 %",
+     "Peso de la soja en todas las exportaciones (+6 puntos)"
+    ],
+    [
+     "US$ 1.315,77 M",
+     "Exportaciones de soja industrializada (+24 %)"
+    ],
+    [
+     "28 %",
+     "Parte industrializada del complejo (4 puntos menos que en 2025)"
+    ],
+    [
+     "3.356.500 t",
+     "Soja molida a octubre: más que todo 2025 (La Nación)"
+    ],
+    [
+     "+29 %",
+     "Aumento del volumen exportado del complejo"
+    ]
+   ],
+   "clave": [
+    "41 %",
+    "de las exportaciones viene de la soja"
+   ],
+   "fig": {
+    "k": "barras",
+    "u": "US$ millones, a octubre de 2026",
+    "rows": [
+     [
+      "Complejo soja total",
+      4632.64
+     ],
+     [
+      "Productos industrializados",
+      1315.77,
+      1
+     ],
+     [
+      "Grano y otros (resto)",
+      3316.87
+     ]
+    ]
+   },
+   "cap": "Exportaciones del complejo soja a octubre de 2026 según la Cappro (Revista Plus): los productos industrializados son US$ 1.315,77 millones; el resto (calculado como diferencia) es sobre todo grano.",
+   "pasos": [
+    "Cosecha récord de soja y mejores precios internacionales",
+    "Las plantas muelen más y pasan el 84 % de su capacidad",
+    "Crecen las exportaciones de harina y aceite (+24 %)",
+    "Pero el grano crece más y la parte industrial baja a 28 %",
+    "La economía depende más de un solo producto"
+   ],
+   "conceptos": [
+    [
+     "Valor agregado",
+     "Lo que suma cada etapa de producción al valor de un bien."
+    ],
+    [
+     "Diversificación",
+     "Ampliar la variedad de lo que un país produce y exporta para reducir riesgos."
+    ],
+    [
+     "Dependencia de materias primas",
+     "Cuando las exportaciones se concentran en pocos productos primarios."
+    ],
+    [
+     "Términos de intercambio",
+     "Relación entre los precios de lo que se exporta y lo que se importa."
+    ]
+   ],
+   "diagramas": [
+    "exportaciones"
+   ],
+   "rel": [
+    "soja-record",
+    "exportaciones-rediex",
+    "maiz-exportaciones"
+   ],
+   "pregunta": {
+    "q": "La soja industrializada creció 24 %, pero su parte en el complejo bajó de 32 % a 28 %. ¿Por qué?",
+    "opts": [
+     "Porque las exportaciones de grano crecieron todavía más",
+     "Porque las plantas cerraron",
+     "Porque bajó el precio de la harina a cero",
+     "Porque Brasil dejó de comprar aceite"
+    ],
+    "ok": 0,
+    "fb": "Una parte puede crecer y aun así perder participación si el total crece más rápido: el complejo creció 39 % por la cosecha récord de grano."
+   },
+   "evaluacion": {
+    "ganan": [
+     [
+      "Industria aceitera",
+      "Usa más su capacidad instalada y vende más harina y aceite."
+     ],
+     [
+      "Productores de soja",
+      "Venden una cosecha récord con mejores precios."
+     ],
+     [
+      "El Estado",
+      "Más divisas y más actividad en la economía."
+     ]
+    ],
+    "pierden": [
+     [
+      "La diversificación",
+      "La economía depende más de un producto expuesto al clima y a los precios mundiales."
+     ],
+     [
+      "Transportistas y exportadores",
+      "Pagan sobrecostos por las demoras en la frontera con Brasil."
+     ]
+    ],
+    "corto": "Más divisas y actividad industrial en 2026; las plantas todavía tienen margen de capacidad.",
+    "largo": "Si se industrializa una parte mayor de la cosecha, Paraguay puede ganar más valor por tonelada; si no, sigue expuesto a los ciclos del precio de la soja.",
+    "supuestos": [
+     "Que los precios internacionales se mantengan",
+     "Que no haya sequía ni bajante en la próxima campaña",
+     "Que la Cappro y otras fuentes midan con la misma base"
+    ],
+    "conclusion": "El récord muestra que la industria agrega valor, pero la mayor parte sigue saliendo como grano; para reducir el riesgo, el país necesita industrializar más y diversificar fuera de la soja."
+   }
+  },
+  {
+   "id": "dragado-puertos",
+   "fecha": "2026-11-28",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.py/negocios/2026/11/28/dejar-de-depender-del-clima-sector-portuario-pide-un-plan-de-dragado-continuo/",
+   "mas": [
+    [
+     "La Nación",
+     "https://www.lanacion.com.py/negocios/2026/11/28/baruja-apunta-a-control-mas-ferreo-en-pesaje-para-mejorar-la-calidad-de-rutas/",
+     "2026-11-28"
+    ]
+   ],
+   "titulo": "Los puertos privados piden un plan permanente de dragado de los ríos",
+   "unidad": "micro",
+   "tema": "2.9",
+   "kc": "eficiencia",
+   "sector": [
+    "comercio",
+    "agro"
+   ],
+   "resumen": "La Cámara Paraguaya de Terminales y Puertos Privados (CATERPPA) pidió un programa permanente de dragado para que la navegabilidad de los ríos no dependa del clima, según La Nación del 28 de noviembre. Su presidente, Roberto Frigola Pecci, contó que en el último trimestre varios puertos del río Paraná vieron afectadas sus operaciones, y que con una cosecha récord de 12,6 millones de toneladas de soja el sector necesita previsibilidad. El mismo día, el ministro de Obras Públicas, Juan Carlos Baruja, propuso controlar más el peso de los camiones y sumar peajes para mantener las rutas.",
+   "contexto": "Un canal navegable se parece a un bien público: cuando está dragado, lo usan todas las barcazas y es difícil cobrarle a cada una (no exclusión), y que pase un barco no impide que pase otro (no rivalidad, hasta que hay congestión). Por eso ninguna empresa privada tiene incentivo a dragar sola: todos esperan que lo haga otro (el problema del polizón), y el mercado ofrece menos de lo que la sociedad necesita. El gremio pide además un plan maestro de la hidrovía acordado entre los países, mejores accesos a las terminales y costos logísticos competitivos. Las rutas tienen un problema parecido: los camiones con sobrepeso las dañan y el costo lo paga toda la sociedad, por eso Baruja plantea controles de peso y peajes.",
+   "datos": [
+    [
+     "12,6 M t",
+     "Cosecha récord de soja de esta campaña, según CATERPPA"
+    ],
+    [
+     "400.000",
+     "Personas que beneficiará la ruta de hormigón Pozo Colorado-Concepción, según el MOPC"
+    ]
+   ],
+   "clave": [
+    "12,6 M t",
+    "de soja que dependen de ríos navegables"
+   ],
+   "fig": {
+    "k": "oalp",
+    "s": 25
+   },
+   "cap": "Política de oferta: invertir en infraestructura (dragado, rutas) baja los costos logísticos y desplaza la OALP a la derecha.",
+   "pasos": [
+    "El dragado beneficia a todas las barcazas, paguen o no",
+    "Ninguna empresa quiere pagar sola: problema del polizón",
+    "El mercado ofrece poco dragado y los ríos dependen del clima",
+    "Con bajantes o crecidas, los puertos frenan y suben los fletes",
+    "El gremio pide que el Estado lo provea de forma permanente"
+   ],
+   "conceptos": [
+    [
+     "Bien público",
+     "Bien no rival y no excluible: el mercado lo ofrece en cantidad insuficiente o no lo ofrece."
+    ],
+    [
+     "Problema del polizón",
+     "Cuando alguien se beneficia de un bien sin pagar por él."
+    ],
+    [
+     "Infraestructura",
+     "Capital físico básico (rutas, puertos, canales) que baja los costos de producir y comerciar."
+    ],
+    [
+     "Política de oferta intervencionista",
+     "Inversión pública que aumenta la capacidad productiva de la economía."
+    ]
+   ],
+   "diagramas": [
+    "politicas-oferta",
+    "externalidad"
+   ],
+   "rel": [
+    "soja-molienda-record",
+    "biodiesel-b100-fluvial",
+    "maiz-exportaciones"
+   ],
+   "pregunta": {
+    "q": "¿Por qué una empresa privada no draga el río por su cuenta, aunque lo necesite?",
+    "opts": [
+     "Porque no puede impedir que otras barcazas usen el canal sin pagar",
+     "Porque el dragado es un bien inferior",
+     "Porque la demanda de dragado es perfectamente elástica",
+     "Porque el Estado prohíbe dragar"
+    ],
+    "ok": 0,
+    "fb": "El canal dragado es no excluible: quien no pagó también lo usa. Ese problema del polizón hace que el mercado lo provea poco."
+   },
+   "evaluacion": {
+    "ganan": [
+     [
+      "Exportadores de granos y carne",
+      "Ríos navegables todo el año bajan los fletes y el riesgo de parar."
+     ],
+     [
+      "Puertos privados",
+      "Pueden operar sin interrupciones por bajantes o crecidas."
+     ]
+    ],
+    "pierden": [
+     [
+      "El Estado",
+      "Tiene que financiar el dragado con impuestos o deuda, en un año de déficit alto."
+     ],
+     [
+      "Transportistas con sobrepeso",
+      "Pagarían más controles y peajes en las rutas."
+     ]
+    ],
+    "corto": "Mientras no haya un plan permanente, los puertos seguirán expuestos a interrupciones por el clima.",
+    "largo": "Un dragado continuo y un plan regional de la hidrovía bajarían los costos logísticos y harían más competitivas las exportaciones.",
+    "supuestos": [
+     "Que el Estado tenga fondos para un contrato permanente",
+     "Que los países de la hidrovía coordinen el plan",
+     "Que el beneficio supere el costo del dragado"
+    ],
+    "conclusion": "El dragado es un caso típico de bien público que el mercado no provee solo; tiene sentido que el Estado lo financie, quizás con un peaje a los usuarios, pero en plena estrechez fiscal tendrá que competir con otros gastos."
+   }
+  },
+  {
+   "id": "municipalidad-bonos",
+   "fecha": "2026-11-25",
+   "medio": "ABC Color",
+   "url": "https://www.abc.com.py/economia/2026/11/25/municipalidad-de-asuncion-deuda-por-emision-de-bonos-genera-intereses-altisimos/",
+   "mas": [
+    [
+     "5Días",
+     "https://5dias.com.py/article/municipalidad-de-asuncin-incumple-nuevamente-pago-de-intereses-por-g-15123-millones",
+     "2026-11-25"
+    ]
+   ],
+   "titulo": "La Municipalidad de Asunción vuelve a no pagar los intereses de sus bonos",
+   "unidad": "macro",
+   "tema": "3.6",
+   "kc": "intervencion",
+   "inst": [
+    "bolsa"
+   ],
+   "resumen": "La Bolsa de Valores de Asunción informó el 24 de noviembre que la Municipalidad de Asunción no pagó una cuota de G. 15.123 millones de intereses del bono G8, emitido por G. 360.000 millones, según ABC Color. Stephan Rasmussen, asesor de la intendenta Soledad Núñez, dijo que la comuna tiene unos US$ 400 millones de pasivos, que sus bonos pagan una tasa cercana a 17 % y que en 2026 generaron G. 123.000 millones de intereses.",
+   "contexto": "Un gobierno que se endeuda para pagar sueldos y no para obras no genera ingresos futuros con qué devolver la deuda. Según Rasmussen, cerca del 50 % de lo emitido se usó en gastos corrientes, algo que la Ley Orgánica Municipal prohíbe. Cuando un emisor no paga, los inversores exigen tasas más altas para volver a prestarle, y eso encarece toda su deuda: es la relación inversa entre el riesgo, el precio del bono y su rendimiento. La nueva administración busca pagar los intereses atrasados en marzo y reestructurar unos G. 200.000 millones vencidos. 5Días calculó la deuda total en más de US$ 290 millones entre capital e intereses.",
+   "datos": [
+    [
+     "G. 15.123 M",
+     "Cuota de intereses impaga del bono G8 (unos US$ 2,6 millones, según 5Días)"
+    ],
+    [
+     "G. 360.000 M",
+     "Monto del bono G8"
+    ],
+    [
+     "≈ 17 %",
+     "Tasa de interés de los bonos municipales"
+    ],
+    [
+     "G. 123.000 M",
+     "Intereses generados en 2026"
+    ],
+    [
+     "≈ 50 %",
+     "Parte de la emisión usada en gastos corrientes, según Rasmussen"
+    ],
+    [
+     "US$ 400 M",
+     "Pasivo total aproximado de la Municipalidad, según Rasmussen"
+    ]
+   ],
+   "clave": [
+    "≈ 17 %",
+    "de interés en los bonos de Asunción"
+   ],
+   "fig": {
+    "k": "bono",
+    "r": 16
+   },
+   "cap": "Precio de un bono según la tasa de interés: cuanto más riesgoso es el emisor, más alta la tasa que exigen los inversores y más bajo el precio del bono.",
+   "pasos": [
+    "La Municipalidad emite bonos a 10-12 años",
+    "Usa cerca de la mitad en gastos corrientes, no en obras",
+    "No genera ingresos para pagar y deja de pagar intereses",
+    "Los intereses vencidos se acumulan a una tasa de 17 %",
+    "Su deuda se encarece y tendrá que reestructurarla"
+   ],
+   "conceptos": [
+    [
+     "Bono",
+     "Título de deuda: el emisor recibe dinero y promete pagar intereses y devolver el capital."
+    ],
+    [
+     "Incumplimiento (default)",
+     "Cuando un deudor no paga a tiempo los intereses o el capital."
+    ],
+    [
+     "Gasto corriente",
+     "Gasto que se consume en el año (sueldos, servicios), a diferencia de la inversión."
+    ],
+    [
+     "Riesgo de crédito",
+     "Probabilidad de que un deudor no pague; sube la tasa que se le exige."
+    ]
+   ],
+   "diagramas": [
+    "bonos",
+    "politica-fiscal"
+   ],
+   "rel": [
+    "letras-tesoro-600m",
+    "bonos-embi"
+   ],
+   "pregunta": {
+    "q": "¿Por qué financiar sueldos con bonos a largo plazo es un problema?",
+    "opts": [
+     "Porque el gasto no genera ingresos futuros para pagar la deuda",
+     "Porque los bonos no pagan intereses",
+     "Porque los sueldos bajan la inflación",
+     "Porque la bolsa prohíbe los bonos municipales"
+    ],
+    "ok": 0,
+    "fb": "La deuda se justifica si financia inversiones que rinden en el futuro; el gasto corriente se consume y deja solo la deuda y sus intereses."
+   },
+   "evaluacion": {
+    "ganan": [
+     [
+      "Funcionarios municipales",
+      "Cobraron sueldos financiados con los bonos."
+     ]
+    ],
+    "pierden": [
+     [
+      "Inversores en bonos",
+      "No cobran a tiempo sus intereses y su bono vale menos."
+     ],
+     [
+      "Vecinos de Asunción",
+      "Las obras prometidas casi no existen y los intereses restan fondos a los servicios."
+     ],
+     [
+      "Otros emisores",
+      "La desconfianza puede subir las tasas en todo el mercado de valores."
+     ]
+    ],
+    "corto": "La Municipalidad busca pagar los intereses atrasados en marzo y prepara una reestructuración de unos G. 200.000 millones vencidos.",
+    "largo": "Sin orden en las cuentas, la comuna tendrá un acceso caro o nulo al crédito y menos dinero para obras.",
+    "supuestos": [
+     "Que se cumpla el acuerdo de pago de marzo",
+     "Que la recaudación de enero mejore la caja, como espera la comuna"
+    ],
+    "conclusion": "El caso muestra por qué la deuda pública debe financiar inversión y no gasto corriente: el costo lo pagan los inversores y los vecinos; una reestructuración ordenada y más transparencia son el camino menos dañino."
+   }
+  },
   {
    "id": "informalidad-bid",
    "fecha": "2026-11-28",
@@ -4987,131 +5534,6 @@
    }
   },
   {
-   "id": "faena-bovina-octubre",
-   "fecha": "2026-11-21",
-   "medio": "Última Hora",
-   "url": "https://www.ultimahora.com/faena-bovina-cae-20-al-decimo-mes-del-ano-aunque-hubo-repunte-en-octubre",
-   "titulo": "La faena de vacunos cae 20 % en el año y los frigoríficos usan menos de la mitad de su capacidad",
-   "unidad": "micro",
-   "tema": "2.3",
-   "kc": "escasez",
-   "sector": [
-    "agro",
-    "industria"
-   ],
-   "resumen": "Según la Asociación Paraguaya de Productores y Exportadores de Carne (APPEC), citada por Última Hora, entre enero y octubre los frigoríficos de exportación faenaron 1.514.248 cabezas, 20 % menos que en el mismo periodo de 2025 (387.551 animales menos). En octubre hubo un repunte: 150.551 cabezas, 22 % más que en septiembre, y el uso de la capacidad instalada subió de 36 % a 41 %.",
-   "contexto": "La industria de la carne depende de cuántos animales listos para faena hay en el campo. Si el stock de ganado baja, los frigoríficos reciben menos vacunos y quedan con plantas a medio usar: en diez meses usaron en promedio solo el 45 % de su capacidad. La APPEC pide condiciones para invertir en ganadería y retener vientres (vacas que paren terneros), lo que muestra que la oferta de ganado tarda años en recuperarse. Este dato se cruza con la denuncia de la Conacom sobre el poder de compra de los frigoríficos: un frigorífico (Minerva) concentra el 40 % de la faena acumulada.",
-   "datos": [
-    [
-     "1.514.248",
-     "Cabezas faenadas en enero-octubre de 2026 (−20 %)"
-    ],
-    [
-     "387.551",
-     "Animales menos que en enero-octubre de 2025"
-    ],
-    [
-     "150.551",
-     "Cabezas faenadas en octubre (+22 % frente a septiembre)"
-    ],
-    [
-     "41 %",
-     "Uso de la capacidad instalada en octubre (36 % en septiembre)"
-    ],
-    [
-     "45 %",
-     "Uso promedio de la capacidad en enero-octubre"
-    ],
-    [
-     "40 %",
-     "Parte de la faena acumulada en Minerva"
-    ]
-   ],
-   "clave": [
-    "−20 %",
-    "de vacunos faenados en enero-octubre"
-   ],
-   "fig": {
-    "k": "mercado",
-    "mueve": "O",
-    "dir": -1
-   },
-   "cap": "Mercado del ganado para faena: con menos animales disponibles, la oferta (O) se desplaza a la izquierda; se faena menos y el precio del ganado tiende a subir.",
-   "pasos": [
-    "El stock de ganado en el campo es menor",
-    "Llegan menos animales a los frigoríficos: la oferta de ganado baja",
-    "Se faena 20 % menos y las plantas usan menos de la mitad de su capacidad",
-    "El costo fijo de cada planta se reparte entre menos kilos de carne",
-    "Para recuperar la oferta hay que retener vientres, algo que tarda años"
-   ],
-   "conceptos": [
-    [
-     "Determinantes de la oferta",
-     "Factores distintos del precio que mueven la curva de oferta, como la cantidad de animales disponibles."
-    ],
-    [
-     "Capacidad instalada",
-     "Producción máxima que una planta puede hacer; si se usa poco, hay capacidad ociosa."
-    ],
-    [
-     "Oferta inelástica a corto plazo",
-     "La producción de ganado no puede aumentar rápido aunque suba el precio, porque criar un animal lleva años."
-    ]
-   ],
-   "diagramas": [
-    "oferta-demanda"
-   ],
-   "rel": [
-    "conacom-frigorificos",
-    "frigorifico-concepcion-bonos",
-    "pollo-exportaciones"
-   ],
-   "pregunta": {
-    "q": "¿Por qué la oferta de ganado no puede recuperarse rápido aunque los frigoríficos tengan capacidad libre?",
-    "opts": [
-     "Porque criar un animal lleva años: la oferta es inelástica a corto plazo",
-     "Porque los frigoríficos no quieren comprar más",
-     "Porque la demanda mundial de carne desapareció",
-     "Porque el BCP subió la tasa de interés"
-    ],
-    "ok": 0,
-    "fb": "La cantidad de ganado depende de decisiones tomadas años antes (retener vientres, criar terneros). Por eso la oferta responde poco al precio en el corto plazo."
-   },
-   "evaluacion": {
-    "ganan": [
-     [
-      "Ganaderos con animales listos",
-      "Con menos oferta, los frigoríficos compiten más por cada animal."
-     ],
-     [
-      "Cooperativas que faenan",
-      "Chortitzer y Fernheim mantienen el 10 % de la faena cada una."
-     ]
-    ],
-    "pierden": [
-     [
-      "Frigoríficos",
-      "Usan menos de la mitad de sus plantas y reparten sus costos fijos entre menos producción."
-     ],
-     [
-      "Trabajadores de la industria",
-      "Menos faena puede significar menos turnos y menos empleo."
-     ],
-     [
-      "Exportaciones",
-      "Hay menos carne para vender afuera."
-     ]
-    ],
-    "corto": "El repunte de octubre alivia, pero el año cierra con mucha menos faena que 2025.",
-    "largo": "Si se retienen vientres y se invierte en ganadería, la oferta puede recuperarse en unos años; si no, la industria seguirá con capacidad ociosa.",
-    "supuestos": [
-     "Que la caída se deba sobre todo a menos stock de ganado y no a problemas de demanda externa",
-     "Que los datos de la ARP reflejen toda la faena de exportación"
-    ],
-    "conclusion": "La caída de la faena es un problema de oferta que no se resuelve en meses: la industria tiene capacidad, pero le faltan animales, y recuperarlos requiere inversión y tiempo."
-   }
-  },
-  {
    "id": "brasilenos-vivienda",
    "fecha": "2026-11-21",
    "medio": "Última Hora",
@@ -5676,137 +6098,6 @@
    }
   },
   {
-   "id": "maiz-exportaciones",
-   "fecha": "2026-11-20",
-   "medio": "Última Hora",
-   "url": "https://www.ultimahora.com/exportacion-de-maiz-zafra-cae-37-por-mayor-demanda-interna",
-   "titulo": "Se exporta 37 % menos maíz porque se usa más dentro del país",
-   "unidad": "micro",
-   "tema": "2.1",
-   "kc": "eleccion",
-   "sector": [
-    "agro",
-    "industria"
-   ],
-   "mundo": [
-    "brasil"
-   ],
-   "resumen": "Según Capeco, de junio a octubre Paraguay exportó 1.446.906 toneladas de maíz de la zafra 2026, frente a 2.305.251 un año antes: 858.345 toneladas menos (−37 %). Entre enero y octubre se embarcaron 2,1 millones de toneladas, que generaron US$ 368 millones frente a US$ 468 millones del mismo periodo de 2025. Brasil compra el 70 % y Uruguay el 20 %.",
-   "contexto": "La caída no se explica por una mala cosecha, sino por una mayor demanda interna: según Capeco, cada vez más maíz se queda en el país para fabricar etanol y para alimentar cerdos y aves. Es una demanda derivada: el maíz se compra porque crecen los mercados del biocombustible y de la carne. Si sube la demanda interna, sube el precio local y queda menos para exportar. Capeco señala además márgenes ajustados y demoras en el Puente de la Amistad. El cambio agrega valor dentro del país, pero reduce los dólares que entran por este grano.",
-   "datos": [
-    [
-     "1.446.906 t",
-     "Maíz zafra exportado de junio a octubre de 2026"
-    ],
-    [
-     "−37 %",
-     "Caída frente a la zafra 2025 (2.305.251 t)"
-    ],
-    [
-     "2,1 M t",
-     "Maíz exportado de enero a octubre"
-    ],
-    [
-     "US$ 368 M",
-     "Divisas por maíz a octubre (US$ 468 M en 2025)"
-    ],
-    [
-     "70 %",
-     "Parte de los envíos que compra Brasil"
-    ],
-    [
-     "20 %",
-     "Parte que compra Uruguay"
-    ],
-    [
-     "68",
-     "Empresas que exportaron maíz zafra"
-    ]
-   ],
-   "clave": [
-    "−37 %",
-    "menos maíz exportado"
-   ],
-   "fig": {
-    "k": "mercado",
-    "mueve": "D",
-    "dir": 1
-   },
-   "cap": "En el mercado interno del maíz, más demanda de las plantas de etanol y de la ganadería mueve D₁ a D₂: sube el precio y queda menos maíz para exportar.",
-   "pasos": [
-    "Crecen las plantas de etanol y la producción de cerdos y aves",
-    "Aumenta la demanda interna de maíz (demanda derivada)",
-    "La curva de demanda se desplaza a la derecha y sube el precio local",
-    "Vender en el país conviene más: queda menos saldo exportable",
-    "Las exportaciones de maíz caen 37 % y entran menos dólares"
-   ],
-   "conceptos": [
-    [
-     "Demanda derivada",
-     "Demanda de un insumo que depende de la demanda del bien que se produce con él."
-    ],
-    [
-     "Desplazamiento de la demanda",
-     "Cambio de toda la curva por un factor distinto del precio, como nuevos usos del producto."
-    ],
-    [
-     "Saldo exportable",
-     "Lo que queda de la producción después de cubrir el consumo interno."
-    ],
-    [
-     "Valor agregado",
-     "Valor que se suma al transformar una materia prima en un producto más elaborado."
-    ]
-   ],
-   "diagramas": [
-    "oferta-demanda",
-    "exportaciones"
-   ],
-   "rel": [
-    "soja-record",
-    "pollo-exportaciones"
-   ],
-   "pregunta": {
-    "q": "Las plantas de etanol compran más maíz. ¿Qué pasa en el mercado interno del maíz?",
-    "opts": [
-     "La demanda se desplaza a la derecha: sube el precio y la cantidad",
-     "La oferta se desplaza a la izquierda: baja la cantidad",
-     "La demanda se desplaza a la izquierda: baja el precio",
-     "Nada, porque el precio lo fija Brasil"
-    ],
-    "ok": 0,
-    "fb": "Un nuevo uso del maíz aumenta su demanda a cada precio: la curva D se mueve a la derecha, sube el precio y se vende más en el país, así que queda menos para exportar."
-   },
-   "evaluacion": {
-    "ganan": [
-     [
-      "Productores de etanol, cerdos y aves",
-      "Tienen maíz local cerca, sin costos de exportar."
-     ],
-     [
-      "Productores de maíz",
-      "Tienen más compradores dentro del país."
-     ]
-    ],
-    "pierden": [
-     [
-      "Exportadoras de granos",
-      "Embarcan menos maíz y facturan menos."
-     ],
-     [
-      "Ingreso de divisas",
-      "Entran US$ 100 millones menos por maíz que en 2025."
-     ]
-    ],
-    "corto": "Menos exportaciones de maíz, pero más producción de etanol y carnes en el país.",
-    "largo": "Si se exportan productos elaborados (carne, etanol) en lugar de grano, el país puede ganar más valor agregado y diversificar sus exportaciones.",
-    "supuestos": [
-     "Que la caída se deba a la demanda interna, como dice Capeco, y no solo a los precios o a las demoras en el puente"
-    ],
-    "conclusion": "Exportar menos grano no es necesariamente malo: si el maíz se transforma en etanol y carne, se crea más valor dentro del país, aunque por ahora entran menos dólares."
-   }
-  },
-  {
    "id": "ueno-vinculadas",
    "fecha": "2026-11-20",
    "medio": "ABC Color",
@@ -5938,167 +6229,6 @@
     ],
     "conclusion": "La ley llena un vacío real de la regulación bancaria, pero su éxito depende de la calidad de la administración estatal: sin controles, el remedio puede convertirse en un fallo del gobierno."
    }
-  },
-  {
-   "id": "caja-fiscal-octubre",
-   "fecha": "2026-11-20",
-   "medio": "ABC Color",
-   "url": "https://www.abc.com.py/economia/2026/11/18/agujero-de-la-caja-fiscal-sigue-creciendo-y-llego-a-us-333-millones-en-diez-meses/",
-   "opinion": false,
-   "titulo": "La Caja Fiscal pierde US$ 1,1 millones por día: su déficit llega a US$ 333 millones",
-   "unidad": "macro",
-   "tema": "3.6",
-   "kc": "sostenibilidad",
-   "inst": [
-    "mef"
-   ],
-   "resumen": "Según el último informe del MEF citado por ABC Color, de enero a octubre la Caja Fiscal (jubilaciones del sector público) recibió G. 3,28 billones en aportes y pagó G. 5,34 billones: un déficit de G. 2,063 billones, unos US$ 333 millones, que se cubre con impuestos. Militares, policías y docentes son los sectores con más déficit. Además, la Caja tenía unos US$ 40 millones en certificados de depósito en Ueno. El 20 de noviembre, ABC Color informó que los depósitos del Fondo de Seguridad Social en el BCP (sobre todo de la Caja Fiscal) bajaron de G. 3,06 billones en febrero de 2025 a G. 566.050 millones en octubre de 2026: una caída de 81,5 %, y de 27,7 % frente a octubre de 2025.",
-   "contexto": "Un sistema de reparto paga las jubilaciones de hoy con los aportes de los trabajadores activos; si los aportes no alcanzan, el Tesoro cubre la diferencia. La Ley 7633 buscaba reducir el déficit 60 %, pero los cambios hechos en el Congreso bajaron su efecto a menos de 40 %, según ABC. El saldo rojo ocupa una parte importante del Presupuesto y compite con otros gastos, como salud o educación: es un costo de oportunidad. La crisis de Ueno agrega un riesgo: la Caja intenta recuperar unos US$ 60 millones con intereses. ABC aclara que esa caída no prueba por sí sola una pérdida patrimonial, pero sí muestra que el sistema tiene menos liquidez para pagar.",
-   "datos": [
-    [
-     "US$ 333 M",
-     "Déficit de la Caja Fiscal de enero a octubre (G. 2,063 billones)"
-    ],
-    [
-     "G. 3,28 bill.",
-     "Aportes recibidos en diez meses"
-    ],
-    [
-     "G. 5,34 bill.",
-     "Pagos de jubilaciones y pensiones en diez meses"
-    ],
-    [
-     "US$ 1,1 M",
-     "Déficit por día"
-    ],
-    [
-     "243.820",
-     "Funcionarios que aportan"
-    ],
-    [
-     "74.881",
-     "Jubilados (más 12.459 pensionados)"
-    ],
-    [
-     "US$ 40 M",
-     "Inversión de la Caja en CDA de Ueno (unos US$ 60 M con intereses)"
-    ],
-    [
-     "−81,5 %",
-     "Caída de los depósitos del Fondo de Seguridad Social en el BCP, feb. 2025–oct. 2026 (G. 566.050 M)"
-    ]
-   ],
-   "clave": [
-    "US$ 333 M",
-    "déficit de la Caja Fiscal en diez meses"
-   ],
-   "fig": {
-    "k": "barras",
-    "u": "billones de G.",
-    "rows": [
-     [
-      "Aportes",
-      3.28,
-      0
-     ],
-     [
-      "Pagos",
-      5.34,
-      1
-     ],
-     [
-      "Déficit",
-      2.063,
-      0
-     ]
-    ]
-   },
-   "cap": "De enero a octubre de 2026, la Caja Fiscal recibió G. 3,28 billones y pagó G. 5,34 billones; la diferencia la cubre el Tesoro (MEF, vía ABC Color).",
-   "pasos": [
-    "Hay muchos jubilados frente a los aportantes y beneficios generosos en algunos sectores",
-    "Los aportes no alcanzan para pagar las jubilaciones",
-    "El Tesoro cubre la diferencia con impuestos",
-    "Sube el déficit fiscal y queda menos para otros gastos",
-    "La reforma de 2025 se suavizó y el déficit casi no baja"
-   ],
-   "conceptos": [
-    [
-     "Sistema de reparto",
-     "Las jubilaciones se pagan con los aportes de los trabajadores activos."
-    ],
-    [
-     "Costo de oportunidad",
-     "Lo que se deja de financiar (salud, educación) por cubrir el déficit de la Caja."
-    ],
-    [
-     "Pasivo contingente",
-     "Obligación futura del Estado que puede crecer, como las jubilaciones."
-    ],
-    [
-     "Equidad intergeneracional",
-     "Reparto justo de costos y beneficios entre generaciones."
-    ]
-   ],
-   "diagramas": [
-    "politica-fiscal"
-   ],
-   "rel": [
-    "deficit-octubre",
-    "ips-ueno",
-    "pgn-suspendido"
-   ],
-   "pregunta": {
-    "q": "¿Por qué el déficit de la Caja Fiscal tiene un costo de oportunidad para la sociedad?",
-    "opts": [
-     "Porque los impuestos que lo cubren no pueden usarse en salud, educación u obras",
-     "Porque aumenta las exportaciones",
-     "Porque baja la tasa de interés",
-     "Porque reduce el número de jubilados"
-    ],
-    "ok": 0,
-    "fb": "Los recursos son escasos: lo que el Tesoro pone para cubrir la Caja es dinero que no se gasta en otros fines."
-   },
-   "evaluacion": {
-    "ganan": [
-     [
-      "Jubilados del sector público",
-      "Cobran sus haberes aunque los aportes no alcancen."
-     ],
-     [
-      "Funcionarios activos de sectores deficitarios",
-      "La reforma se suavizó y sus condiciones cambiaron menos de lo previsto."
-     ]
-    ],
-    "pierden": [
-     [
-      "Contribuyentes",
-      "Pagan con sus impuestos unos US$ 1,1 millones por día."
-     ],
-     [
-      "Usuarios de servicios públicos",
-      "Hay menos recursos para salud, educación u obras."
-     ],
-     [
-      "Trabajadores jóvenes",
-      "Heredarán un sistema con más deuda si no se corrige."
-     ]
-    ],
-    "corto": "El déficit seguirá sumando unos US$ 30 millones por mes y la Caja buscará recuperar sus fondos de Ueno.",
-    "largo": "Sin una reforma más fuerte, el envejecimiento hará crecer el déficit y presionará la deuda pública.",
-    "supuestos": [
-     "Que no haya una nueva reforma en el corto plazo",
-     "Que la Caja recupere solo una parte de lo invertido en Ueno",
-     "Que los aportes crezcan al ritmo de los salarios públicos"
-    ],
-    "conclusion": "La reforma de la Caja Fiscal tuvo poco efecto porque se suavizó en el Congreso. Proteger a los jubilados es legítimo, pero el costo para los contribuyentes y para otros servicios públicos es alto y creciente."
-   },
-   "mas": [
-    [
-     "ABC Color",
-     "https://www.abc.com.py/economia/2026/11/20/recursos-de-la-caja-fiscal-en-el-bcp-se-redujeron-815-desde-febrero-de-2025/",
-     "2026-11-20"
-    ]
-   ]
   },
   {
    "id": "dolar-6600",
@@ -6659,147 +6789,6 @@
     ],
     "conclusion": "Gastar mejor es deseable, pero recortar en plena desaceleración tiene costos; el equilibrio está en ahorrar en ineficiencias (compras, padrones) y proteger el gasto social de los más pobres."
    }
-  },
-  {
-   "id": "soja-record",
-   "fecha": "2026-11-19",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.py/negocios/2026/10/15/paraguay-alcanzaria-record-de-exportacion-de-soja-en-2026/",
-   "mas": [
-    [
-     "ABC Color",
-     "https://www.abc.com.py/negocios/2026/10/23/camino-al-record-de-exportaciones-de-cada-us-100-nuevos-exportados-us-63-los-trajo-la-soja-us-5-el-cobre-y-us-3-las-barcazas/",
-     "2026-10-23"
-    ],
-    [
-     "La Nación",
-     "https://www.lanacion.com.py/negocios/2026/11/14/capeco-reporta-record-absoluto-de-exportaciones-de-soja-en-grano-y-derivados/",
-     "2026-11-14"
-    ],
-    [
-     "ABC Color",
-     "https://www.abc.com.py/negocios/abc-campo/2026/11/19/soja-paraguay-se-encamina-a-un-record-de-produccion-en-la-campana-202526/",
-     "2026-11-19"
-    ]
-   ],
-   "titulo": "Récord histórico de soja: 8,3 millones de toneladas exportadas a octubre",
-   "unidad": "global",
-   "tema": "4.1",
-   "kc": "interdependencia",
-   "resumen": "Según Capeco, hasta octubre se exportaron 8,3 millones de toneladas de soja en grano, 2,1 millones más que un año antes, y se superó el récord de la zafra 2023/24 (7,9 millones). La cosecha 2025/26 llegaría a 12,6 millones de toneladas, también récord, y el complejo sojero ya generó US$ 6.624 millones. El 19 de noviembre, Capeco confirmó a ABC Color la estimación de una cosecha récord de 12,6 millones de toneladas (la anterior marca fue 11,07 millones en 2023/24); además se exportaron 595.298 toneladas de aceite (+10,4 %) y 31.172 de biodiésel, y Argentina compró el 85 % del grano.",
-   "contexto": "El complejo sojero (grano, aceite, harina y biodiésel) casi duplicó sus ingresos: US$ 6.624 millones a octubre frente a US$ 3.330 millones en el mismo periodo del año anterior. Según ABC Color, de cada US$ 100 nuevos exportados en 2026, US$ 63 los aportó la soja, y Argentina compra el 86 % de los envíos de grano. También crece la industrialización local: se exportaron 595.298 toneladas de aceite y 2.090.840 de harina (pellets). Depender tanto de un producto primario expone al país a los precios internacionales y al clima.",
-   "datos": [
-    [
-     "8,3 M t",
-     "Soja en grano exportada a octubre (récord)"
-    ],
-    [
-     "US$ 3.316 M",
-     "Ingresos por soja en grano a octubre (US$ 2.275 M un año antes)"
-    ],
-    [
-     "US$ 6.624 M",
-     "Complejo sojero a octubre (US$ 3.330 M un año antes)"
-    ],
-    [
-     "12,6 M t",
-     "Cosecha 2025/26, récord según Capeco"
-    ],
-    [
-     "2.090.840 t",
-     "Harina (pellets) exportada a octubre"
-    ],
-    [
-     "86 %",
-     "Envíos de grano con destino a Argentina (a septiembre)"
-    ],
-    [
-     "595.298 t",
-     "Aceite de soja exportado a octubre (+10,4 %)"
-    ],
-    [
-     "11,07 M t",
-     "Cosecha récord anterior (2023/24)"
-    ]
-   ],
-   "clave": [
-    "8,3 M t",
-    "soja exportada a octubre, récord"
-   ],
-   "fig": {
-    "k": "exportaciones"
-   },
-   "cap": "El precio mundial Pₘ supera al precio interno: los productores ofrecen Q₂, el mercado local compra Q₁ y la diferencia se exporta.",
-   "pasos": [
-    "Gran cosecha y buen precio internacional",
-    "Los productores venden más al exterior",
-    "Entran más dólares al país",
-    "Crecen las exportaciones netas y la DA",
-    "El guaraní tiende a apreciarse"
-   ],
-   "conceptos": [
-    [
-     "Ventaja comparativa",
-     "Producir algo con menor costo de oportunidad que otros países."
-    ],
-    [
-     "Producto primario",
-     "Bien sin elaborar, como granos, carne o minerales."
-    ],
-    [
-     "Divisas",
-     "Monedas extranjeras que entran al país, sobre todo por exportaciones."
-    ],
-    [
-     "Concentración de exportaciones",
-     "Depender de pocos productos o pocos compradores."
-    ]
-   ],
-   "diagramas": [
-    "exportaciones",
-    "tipo-cambio",
-    "da-oa-da"
-   ],
-   "rel": [],
-   "pregunta": {
-    "q": "El 86 % de la soja va a Argentina. ¿Qué riesgo implica?",
-    "opts": [
-     "Si Argentina compra menos, caen mucho las exportaciones paraguayas",
-     "Ninguno: concentrar siempre es más eficiente",
-     "Sube el desempleo en Argentina",
-     "Baja el precio de la carne en Paraguay"
-    ],
-    "ok": 0,
-    "fb": "Concentrar ventas en un solo comprador hace al país vulnerable a lo que pase en ese mercado: es parte del concepto de interdependencia."
-   },
-   "evaluacion": {
-    "ganan": [
-     [
-      "Productores y exportadores de soja",
-      "Venden más a buen precio."
-     ],
-     [
-      "Transporte, puertos y Estado",
-      "Más actividad y recaudación."
-     ]
-    ],
-    "pierden": [
-     [
-      "Otros exportadores",
-      "El ingreso de dólares aprecia el guaraní y les quita competitividad."
-     ]
-    ],
-    "corto": "Más divisas, crecimiento y apoyo al guaraní en plena crisis de Ueno.",
-    "largo": "Depender de un producto primario y de un comprador (Argentina, 86 %) expone al país a los precios, al clima y a las decisiones del vecino.",
-    "supuestos": [
-     "Que se mantengan los precios internacionales y el buen clima."
-    ],
-    "conclusion": "El récord impulsa el crecimiento, pero diversificar productos y mercados reduciría el riesgo."
-   },
-   "sector": [
-    "agro",
-    "comercio"
-   ]
   },
   {
    "id": "ueno-deficit",
@@ -9739,7 +9728,7 @@
   },
   "2026-11-23": {
    "titulo": "Semana del Presupuesto: el Senado lo aprueba con Ueno de fondo",
-   "texto": "El Senado empezó el lunes 23 a estudiar el Presupuesto 2027 con el ministro Lovera: los senadores objetan los recortes generales y lo votarían el martes 24, mientras el Gobierno anunció ajustes en Hambre Cero para ahorrar unos US$ 130 millones por año. Última Hora reveló que el BCP aprobó en 2024 un plan que dejaba a Ueno repartir en 20 años las pérdidas de Visión, y los datos de Bancard muestran que los pagos electrónicos cayeron 3,3 % frente a octubre tras el cierre del banco. Con el dólar de vuelta en G. 6.400, el MAG ve un escenario más tranquilo para el campo, y Rediex prevé exportaciones récord de más de US$ 13.000 millones. En Itaipú asumió un nuevo Consejo y el canciller de Brasil llega a Asunción a negociar la tarifa, que vence el 31 de diciembre. El martes 24, ABC Color informó que una misión de la Unión Europea audita hasta el 3 de diciembre la sanidad animal para la carne, y los comerciantes de Ciudad del Este estimaron que el Black Friday movió unos US$ 350 millones, menos de lo esperado por la caída del real. El martes 24, la Comisión de Hacienda del Senado dejó el Presupuesto en unos US$ 25.500 millones, con US$ 64 millones menos para Hambre Cero, y el pleno lo vota el jueves 26. Alliana propuso adelantar 5 salarios mínimos a unos 5.000 trabajadores del Grupo Vázquez, los bonistas del grupo reclaman US$ 365 millones y el riesgo país llegó a 155 puntos, su mayor nivel en más de 15 meses. El jueves 26 el Senado aprobó el Presupuesto 2027 en unos G. 165,3 billones, con déficit de 3,9 % del PIB y un recorte de unos US$ 130 millones a Hambre Cero, y lo devolvió a Diputados. El Gobierno anunció pagos de US$ 300 millones a las empresas viales antes de fin de año, el BCP presentó el traspaso a otros bancos de depósitos de Ueno de hasta G. 5.000 millones por cliente, e Itaipú informó unos US$ 183 millones retenidos en el banco y tres obras paralizadas. Dende proyectó que la economía crecerá entre 3,5 % y 4 % en 2027, menos que en 2026, y los organizadores de eventos prevén 30 % menos actividad por la crisis de Ueno. El BCP también envió al Ejecutivo una ley de urgencia para liquidar Ueno fuera de la quiebra y pagar con bienes a los bonistas, y el viernes 27 un estudio del BID publicado por ABC Color estimó que Paraguay necesitará unas 125.000 viviendas urbanas más hacia 2030. El viernes 27, Petropar bajó G. 600 el kilo de gas y el Gobierno anunció que estudia bajar los combustibles; el BCP fijó el tope de interés usurario de diciembre en 27,22 % en guaraníes; y, tras la visita de Milei, Paraguay reclamó un cupo fijo de carne sin arancel para la Unión Europea dentro del Mercosur. El sábado 28, datos del INE mostraron que la informalidad bajó a 56,8 %, aunque hay más trabajadores informales que hace un año.",
+   "texto": "El Senado empezó el lunes 23 a estudiar el Presupuesto 2027 con el ministro Lovera: los senadores objetan los recortes generales y lo votarían el martes 24, mientras el Gobierno anunció ajustes en Hambre Cero para ahorrar unos US$ 130 millones por año. Última Hora reveló que el BCP aprobó en 2024 un plan que dejaba a Ueno repartir en 20 años las pérdidas de Visión, y los datos de Bancard muestran que los pagos electrónicos cayeron 3,3 % frente a octubre tras el cierre del banco. Con el dólar de vuelta en G. 6.400, el MAG ve un escenario más tranquilo para el campo, y Rediex prevé exportaciones récord de más de US$ 13.000 millones. En Itaipú asumió un nuevo Consejo y el canciller de Brasil llega a Asunción a negociar la tarifa, que vence el 31 de diciembre. El martes 24, ABC Color informó que una misión de la Unión Europea audita hasta el 3 de diciembre la sanidad animal para la carne, y los comerciantes de Ciudad del Este estimaron que el Black Friday movió unos US$ 350 millones, menos de lo esperado por la caída del real. El martes 24, la Comisión de Hacienda del Senado dejó el Presupuesto en unos US$ 25.500 millones, con US$ 64 millones menos para Hambre Cero, y el pleno lo vota el jueves 26. Alliana propuso adelantar 5 salarios mínimos a unos 5.000 trabajadores del Grupo Vázquez, los bonistas del grupo reclaman US$ 365 millones y el riesgo país llegó a 155 puntos, su mayor nivel en más de 15 meses. El jueves 26 el Senado aprobó el Presupuesto 2027 en unos G. 165,3 billones, con déficit de 3,9 % del PIB y un recorte de unos US$ 130 millones a Hambre Cero, y lo devolvió a Diputados. El Gobierno anunció pagos de US$ 300 millones a las empresas viales antes de fin de año, el BCP presentó el traspaso a otros bancos de depósitos de Ueno de hasta G. 5.000 millones por cliente, e Itaipú informó unos US$ 183 millones retenidos en el banco y tres obras paralizadas. Dende proyectó que la economía crecerá entre 3,5 % y 4 % en 2027, menos que en 2026, y los organizadores de eventos prevén 30 % menos actividad por la crisis de Ueno. El BCP también envió al Ejecutivo una ley de urgencia para liquidar Ueno fuera de la quiebra y pagar con bienes a los bonistas, y el viernes 27 un estudio del BID publicado por ABC Color estimó que Paraguay necesitará unas 125.000 viviendas urbanas más hacia 2030. El viernes 27, Petropar bajó G. 600 el kilo de gas y el Gobierno anunció que estudia bajar los combustibles; el BCP fijó el tope de interés usurario de diciembre en 27,22 % en guaraníes; y, tras la visita de Milei, Paraguay reclamó un cupo fijo de carne sin arancel para la Unión Europea dentro del Mercosur. El sábado 28, datos del INE mostraron que la informalidad bajó a 56,8 %, aunque hay más trabajadores informales que hace un año. Ese mismo día, Última Hora informó que el MEF pidió emitir letras del Tesoro por G. 3,1 billones porque la recaudación crece solo 1,3 %; la Cappro reportó que en 10 meses se molió más soja que en todo 2025, y los puertos privados pidieron un plan permanente de dragado. Según EFE, un juez dictó prisión preventiva al exministro Carlos Fernández Valdovinos en el caso Ueno.",
    "claves": [
     "pgn-suspendido",
     "ueno-devolucion",
@@ -10155,6 +10144,14 @@
     [
      "2026-11-26",
      "El Senado aprueba el Presupuesto 2027 en unos G. 165,3 billones, con déficit de 3,9 % del PIB, y lo devuelve a Diputados."
+    ],
+    [
+     "2026-11-25",
+     "El MEF presenta al Congreso un proyecto para emitir letras del Tesoro por hasta G. 3,1 billones (unos US$ 489,7 millones), por la menor recaudación (Última Hora)."
+    ],
+    [
+     "2026-11-28",
+     "Un juez dicta prisión preventiva al exministro de Economía Carlos Fernández Valdovinos (ministro entre agosto de 2023 y marzo de 2026), imputado en el caso Ueno, según EFE."
     ]
    ],
    "enlaces": [
@@ -10709,6 +10706,10 @@
    [
     "2026-11-24",
     "Bonistas de Ueno y sus empresas vinculadas reclaman US$ 365 millones en bonos (70 % de empresas distintas del banco); itti convoca a sus acreedores para el 10 de diciembre (Última Hora, 5Días)."
+   ],
+   [
+    "2026-11-24",
+    "La BVA informa que la Municipalidad de Asunción no pagó G. 15.123 millones de intereses del bono G8 (G. 360.000 millones); la comuna busca pagar en marzo y reestructurar (ABC Color, 5Días)."
    ]
   ],
   "ib": [
@@ -11064,6 +11065,10 @@
     [
      "1.514.248",
      "Vacunos faenados en enero-octubre (−20 %, APPEC)"
+    ],
+    [
+     "US$ 1.315,77 M",
+     "Soja industrializada exportada a octubre (+24 %, Cappro)"
     ]
    ],
    "graficos": [
@@ -11125,7 +11130,7 @@
      ]
     }
    ],
-   "fuente": "Capeco y La Nación (14 nov 2026); Senacsa y La Prensa (2 nov 2026). Senacsa y Última Hora (15 nov 2026). APPEC y Última Hora (21 nov 2026).",
+   "fuente": "Capeco y La Nación (14 nov 2026); Senacsa y La Prensa (2 nov 2026). Senacsa y Última Hora (15 nov 2026). APPEC y Última Hora (21 nov 2026). Cappro, Revista Plus y La Nación (26-27 nov 2026).",
    "actores": [
     [
      "Capeco",
@@ -11870,6 +11875,10 @@
      "2026-11-26",
      "El BCP envía al Ejecutivo una ley de urgencia para liquidar Ueno fuera de la quiebra y sumar a los bonistas.",
      "bonistas-ueno"
+    ],
+    [
+     "2026-11-28",
+     "Según EFE, un juez dicta prisión preventiva al exministro de Economía Carlos Fernández Valdovinos por la colocación de fondos públicos en Ueno."
     ]
    ]
   },
@@ -11896,7 +11905,8 @@
     "deficit-octubre",
     "caja-fiscal-octubre",
     "gremios-pgn-recorte",
-    "vialeras-300m"
+    "vialeras-300m",
+    "letras-tesoro-600m"
    ],
    "hitos": [
     [
@@ -12013,6 +12023,11 @@
      "2026-11-25",
      "El Gobierno anuncia pagos de US$ 300 millones a las vialeras antes de fin de año.",
      "vialeras-300m"
+    ],
+    [
+     "2026-11-25",
+     "El MEF pide emitir letras del Tesoro por G. 3,1 billones: la recaudación crece 1,3 % en vez de 8 %.",
+     "letras-tesoro-600m"
     ],
     [
      "2026-11-26",
@@ -12151,7 +12166,8 @@
     "pollo-exportaciones",
     "maiz-exportaciones",
     "exportaciones-rediex",
-    "ue-auditoria-carne"
+    "ue-auditoria-carne",
+    "soja-molienda-record"
    ],
    "hitos": [
     [
@@ -12218,6 +12234,11 @@
      "2026-11-24",
      "La Unión Europea audita la sanidad animal de Paraguay para la carne, hasta el 3 de diciembre.",
      "ue-auditoria-carne"
+    ],
+    [
+     "2026-11-26",
+     "La Cappro informa que en 10 meses se molió más soja que en todo 2025; el complejo soja es el 41 % de las exportaciones.",
+     "soja-molienda-record"
     ]
    ]
   }
@@ -15465,7 +15486,7 @@
  },
  "cambios": {
   "fecha": "2026-11-28",
-  "hora": "09:18",
+  "hora": "11:48",
   "fuente": "Maxicambios (Asunción)",
   "url": "https://www.maxicambios.com.py/",
   "nota": "Precios de referencia de Maxicambios en Asunción, en guaraníes por cada unidad de moneda extranjera. Pueden variar entre casas de cambio, sucursales y a lo largo del día.",
@@ -15473,7 +15494,7 @@
    [
     "USD",
     "Dólar estadounidense",
-    6000,
+    5900,
     6300
    ],
    [
@@ -15589,7 +15610,7 @@
     ],
     [
      "2026-11-28",
-     6000,
+     5900,
      6300
     ]
    ],
@@ -16087,7 +16108,7 @@
   ]
  },
  "ia": {
-  "actualizado": "2026-11-25",
+  "actualizado": "2026-11-29",
   "recomendados": [
    {
     "id": "isc-diesel",
@@ -17632,9 +17653,43 @@
       ]
      ]
     }
+   },
+   {
+    "id": "soja-molienda-record",
+    "to": "Exportaciones del complejo soja crecen 39% y generan US$ 4.633 millones hasta octubre",
+    "fo": "2026-11-27",
+    "e": 2,
+    "niv": "Media",
+    "por": "Muestra con cifras el peso de la soja (41 % de las exportaciones) y la parte industrializada (28 %): sirve para evaluar la dependencia de materias primas y la estrategia de agregar valor.",
+    "kc": [
+     [
+      "cambio",
+      "La parte industrializada bajó 4 puntos aunque creció 24 %."
+     ],
+     [
+      "sostenibilidad",
+      "Depender de un producto expuesto al clima y a los precios es un riesgo para el desarrollo."
+     ]
+    ],
+    "dg": "Exportaciones con libre comercio (precio mundial por encima del interno) y, como apoyo, un gráfico de barras de la composición.",
+    "ev": "Ventajas y riesgos de concentrar las exportaciones en la soja; industrialización frente a diversificación; papel de la infraestructura en la frontera con Brasil.",
+    "g": {
+     "p": [
+      "¿Cuánto exportó el complejo soja hasta octubre y cuánto creció?",
+      "¿Por qué bajó la parte industrializada si sus exportaciones crecieron?",
+      "¿Qué problemas logísticos se mencionan con Brasil?"
+     ],
+     "d": "El complejo soja exportó US$ 4.632,64 millones hasta octubre, 39 % más, y representa el 41 % de las exportaciones registradas.",
+     "a": [
+      [
+       "exportaciones",
+       "Exportaciones con libre comercio"
+      ]
+     ]
+    }
    }
   ],
-  "enlaces": "2026-11-28",
+  "enlaces": "2026-11-29",
   "reservas": "https://script.google.com/macros/s/AKfycbzXOrEyQdhJYrYTNBw5-G-DvkYBoUF6obGpfHGQMsS06-GmLXMW5z4EjEbcPj_3LqSouw/exec"
  }
 }
