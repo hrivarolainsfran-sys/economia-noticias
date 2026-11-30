@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-29",
+ "actualizado": "2026-11-30",
  "indicadores": [
   {
    "n": "Tasa del BCP",
@@ -362,6 +362,11 @@
     "26 nov",
     "El BCP propone una ley de liquidación extrajudicial de Ueno que permitiría pagar también a los bonistas.",
     "bonistas-ueno"
+   ],
+   [
+    "30 nov",
+    "El BCP prepara el traspaso de depósitos de unos 1.100 clientes de Ueno a otros bancos.",
+    "ueno-devolucion"
    ]
   ],
   "lentes": [
@@ -380,6 +385,241 @@
   ]
  },
  "noticias": [
+  {
+   "id": "el-nino-cosecha",
+   "fecha": "2026-11-28",
+   "medio": "Última Hora",
+   "url": "https://www.ultimahora.com/sector-productivo-se-prepara-ante-los-efectos-de-el-nino-y-preve-un-leve-atraso-en-la-cosecha",
+   "titulo": "El Niño trae lluvias en exceso: la cosecha de soja podría atrasarse",
+   "unidad": "micro",
+   "tema": "2.2",
+   "kc": "sostenibilidad",
+   "sector": [
+    "agro"
+   ],
+   "resumen": "Según el informe «Panorama económico de América Latina y el Caribe» del Banco Mundial, citado por Última Hora, Paraguay está entre los tres países más expuestos al fenómeno de El Niño, junto con Argentina y Ecuador, y el efecto podría subir precios. El fenómeno se extendería hasta marzo de 2027. Héctor Cristaldo, presidente de la UGP, dijo que las lluvias, tormentas y granizadas de noviembre complican el cuidado de los cultivos y que la cosecha de enero podría atrasarse unos días.",
+   "contexto": "La oferta agrícola depende de factores que el productor no controla, como el clima. El exceso de lluvia y los días sin sol retrasan el crecimiento de la soja, impiden que las máquinas entren al campo a curar las plantas y pueden bajar la calidad del grano, lo que obliga a los silos a usar secadores (un costo extra). En la ganadería, la APPEC advierte que el agua puede reducir la superficie de pastoreo y subir los costos de manejo. Como la soja y la carne son la base de las exportaciones, un golpe a la oferta agrícola se siente en toda la economía, justo cuando, según Cristaldo, está «bastante golpeada» por la crisis financiera. Por ahora la UGP no ajusta sus estimaciones de rendimiento.",
+   "datos": [
+    [
+     "Top 3",
+     "Paraguay, entre los países más afectados por El Niño en la región (Banco Mundial)"
+    ],
+    [
+     "Marzo 2027",
+     "Hasta cuándo se extendería El Niño"
+    ],
+    [
+     "Enero",
+     "Cuando empieza la cosecha de soja, que podría atrasarse unos días"
+    ]
+   ],
+   "clave": [
+    "Top 3",
+    "de los más golpeados por El Niño, según el Banco Mundial"
+   ],
+   "fig": {
+    "k": "mercado",
+    "mueve": "O",
+    "dir": -1
+   },
+   "cap": "Mercado de la soja: el exceso de lluvias sube los costos y puede bajar el rendimiento, así que la oferta (O) se desplaza a la izquierda; a igual demanda, baja la cantidad y sube el precio.",
+   "pasos": [
+    "El Niño trae lluvias por encima del promedio hasta marzo de 2027",
+    "Menos días de sol, campos encharcados y granizadas dañan cultivos",
+    "Suben los costos (secado, curas tardías, traslado de ganado) y se atrasa la cosecha",
+    "La curva de oferta agrícola se desplaza a la izquierda",
+    "Riesgo de precios más altos y menos exportaciones"
+   ],
+   "conceptos": [
+    [
+     "Determinantes de la oferta",
+     "Factores distintos del precio que mueven la curva de oferta, como el clima o los costos."
+    ],
+    [
+     "Shock de oferta",
+     "Un hecho inesperado que cambia de golpe la capacidad de producir."
+    ],
+    [
+     "Oferta inelástica a corto plazo",
+     "En el agro, la producción no se puede ajustar rápido después de sembrar."
+    ]
+   ],
+   "diagramas": [
+    "oferta-demanda",
+    "da-oa-da"
+   ],
+   "rel": [
+    "soja-molienda-record",
+    "exportaciones-rediex",
+    "dolar-agro"
+   ],
+   "pregunta": {
+    "q": "¿Qué le pasa a la curva de oferta de soja si las lluvias de El Niño bajan el rendimiento?",
+    "opts": [
+     "Se desplaza a la izquierda",
+     "Se desplaza a la derecha",
+     "Hay un movimiento a lo largo de la curva",
+     "La demanda se desplaza a la izquierda"
+    ],
+    "ok": 0,
+    "fb": "El clima es un determinante de la oferta, no el precio: si se puede producir menos a cada precio, toda la curva se mueve a la izquierda."
+   },
+   "evaluacion": {
+    "ganan": [
+     [
+      "Productores de otras regiones",
+      "Si baja la oferta paraguaya, pueden vender a mejor precio."
+     ],
+     [
+      "Proveedores de secado y logística",
+      "Los silos necesitan usar secadores y más servicios."
+     ]
+    ],
+    "pierden": [
+     [
+      "Productores de soja y ganaderos",
+      "Suben sus costos y puede bajar su cosecha."
+     ],
+     [
+      "Consumidores",
+      "Pueden pagar más por alimentos si cae la oferta."
+     ],
+     [
+      "La economía en general",
+      "Menos exportaciones agrícolas significan menos divisas y menos actividad."
+     ]
+    ],
+    "corto": "Atrasos de algunos días en la cosecha de enero, más costos de manejo y riesgo de daños puntuales por tormentas y granizo.",
+    "largo": "Si estos eventos se repiten, crece la necesidad de invertir en drenaje, caminos, seguros agrícolas y diversificar la economía.",
+    "supuestos": [
+     "Que las lluvias no sean más extremas de lo previsto",
+     "Que haya días de sol en enero y febrero",
+     "Que los precios internacionales de la soja no cambien mucho"
+    ],
+    "conclusion": "Por ahora es un riesgo moderado, porque el cultivo va bien encaminado, pero muestra lo expuesta que está la oferta de Paraguay al clima: un mal año agrícola se sumaría a la crisis financiera."
+   }
+  },
+  {
+   "id": "maquinaria-agricola-27",
+   "fecha": "2026-11-29",
+   "medio": "Última Hora",
+   "url": "https://www.ultimahora.com/importaciones-de-maquinarias-agricolas-crecieron-27-en-10-meses",
+   "titulo": "Las importaciones de maquinaria agrícola crecen 27 % con el guaraní fuerte",
+   "unidad": "macro",
+   "tema": "3.2",
+   "kc": "cambio",
+   "sector": [
+    "agro",
+    "comercio"
+   ],
+   "mundo": [
+    "petroleo"
+   ],
+   "resumen": "Entre enero y octubre de 2026 entraron maquinarias agrícolas por US$ 293,1 millones, según la Capeco citada por Última Hora. Los tractores lideran: 1.869 unidades por US$ 132 millones, 48 % más unidades que en 2025. Las cosechadoras fueron la única categoría que bajó (−16 % en unidades).",
+   "contexto": "Comprar tractores, sembradoras o pulverizadoras es inversión: el componente de la demanda agregada que además aumenta la capacidad de producir del país. La Capeco cree que el aumento se explica en parte por la apreciación del guaraní, que abarató en moneda local los equipos importados. Es un ejemplo de cómo el tipo de cambio afecta las decisiones de inversión. El mismo informe muestra que el petróleo Brent promedió US$ 89,7 por barril en diez meses, 29,6 % más que un año antes, y que el gasoil importado costó en promedio US$ 1 por litro, frente a US$ 0,6 en 2025: un costo más alto para el campo.",
+   "datos": [
+    [
+     "US$ 293,1 M",
+     "Importación de maquinaria agrícola, enero-octubre de 2026"
+    ],
+    [
+     "1.869",
+     "Tractores importados (US$ 132 M), 48 % más unidades"
+    ],
+    [
+     "US$ 54,9 M",
+     "Pulverizadoras (390 unidades, 23,8 % más)"
+    ],
+    [
+     "−16 %",
+     "Cosechadoras: 273 unidades, la única categoría que bajó"
+    ],
+    [
+     "US$ 89,7",
+     "Precio promedio del Brent en 10 meses (+29,6 %)"
+    ]
+   ],
+   "clave": [
+    "+27 %",
+    "de maquinaria agrícola importada en 10 meses"
+   ],
+   "fig": {
+    "k": "oalp",
+    "s": 20
+   },
+   "cap": "Más maquinaria es más inversión: a corto plazo sube la demanda agregada y, a largo plazo, crece la capacidad productiva, lo que desplaza la OALP a la derecha.",
+   "pasos": [
+    "El guaraní se aprecia frente al dólar",
+    "Los equipos importados cuestan menos guaraníes",
+    "Los productores invierten en tractores, pulverizadoras y sembradoras",
+    "Sube la inversión (I), un componente de la DA",
+    "Con más capital, crece la capacidad productiva (OALP a la derecha)"
+   ],
+   "conceptos": [
+    [
+     "Inversión",
+     "Gasto de las empresas en bienes de capital, como maquinaria, que sirven para producir otros bienes."
+    ],
+    [
+     "Bienes de capital",
+     "Bienes que se usan para producir, no para consumir."
+    ],
+    [
+     "Apreciación",
+     "Cuando la moneda local gana valor y lo importado se vuelve más barato."
+    ]
+   ],
+   "diagramas": [
+    "da-oa-oacp",
+    "tipo-cambio"
+   ],
+   "rel": [
+    "dolar-agro",
+    "soja-molienda-record",
+    "el-nino-cosecha"
+   ],
+   "pregunta": {
+    "q": "¿Por qué la compra de tractores importados puede desplazar la OALP a la derecha?",
+    "opts": [
+     "Porque aumenta el capital y la capacidad de producir",
+     "Porque baja los precios de los alimentos de inmediato",
+     "Porque reduce las importaciones",
+     "Porque aumenta el consumo de los hogares"
+    ],
+    "ok": 0,
+    "fb": "La inversión en bienes de capital aumenta la cantidad y calidad de los factores de producción, así que crece la producción potencial."
+   },
+   "evaluacion": {
+    "ganan": [
+     [
+      "Productores agrícolas",
+      "Equipan su campo a menor costo en guaraníes."
+     ],
+     [
+      "Importadores de maquinaria",
+      "Venden más unidades."
+     ]
+    ],
+    "pierden": [
+     [
+      "Fabricantes locales de equipos",
+      "Compiten con importados más baratos."
+     ],
+     [
+      "Balanza comercial",
+      "Más importaciones restan a las exportaciones netas a corto plazo."
+     ]
+    ],
+    "corto": "La inversión aumenta la DA, aunque parte del gasto se va al exterior como importaciones.",
+    "largo": "Más maquinaria puede subir la productividad y la cosecha, y con ella las exportaciones futuras.",
+    "supuestos": [
+     "Que el aumento se deba en parte al tipo de cambio, como estima la Capeco",
+     "Que la maquinaria se use de forma eficiente",
+     "Que el clima y los precios permitan rentabilizarla"
+    ],
+    "conclusion": "Es una buena señal para la capacidad productiva del agro, aunque depende de un tipo de cambio que ya cambió con la crisis de noviembre y de cosechas que El Niño puede afectar."
+   }
+  },
   {
    "id": "letras-tesoro-600m",
    "fecha": "2026-11-28",
@@ -1224,7 +1464,7 @@
   },
   {
    "id": "pgn-suspendido",
-   "fecha": "2026-11-27",
+   "fecha": "2026-11-30",
    "medio": "ABC Color",
    "url": "https://www.abc.com.py/economia/2026/11/27/pgn-2027-senado-repone-remuneraciones-extras-y-recorta-rubros-para-hambre-cero/",
    "titulo": "Presupuesto 2027: el Senado lo aprueba en G. 165,3 billones, con déficit de 3,9 %, y lo devuelve a Diputados",
@@ -1235,7 +1475,7 @@
     "mef"
    ],
    "resumen": "El 12 de noviembre, en sesión extraordinaria, Diputados dio media sanción al Presupuesto 2027 tomando como base la versión del Ejecutivo con su adenda, según Última Hora. El plan suma unos G. 164 billones (US$ 25.478,2 millones), 11,1 % más que lo aprobado para 2026, con un recorte de G. 1,7 billones (US$ 276 millones) en gastos de funcionamiento. El déficit previsto se mantiene en 3,9 % del PIB y el proyecto pasa al Senado, que tiene 15 días para estudiarlo. Para el exministro de Hacienda Benigno López, citado por Última Hora, el recorte es «un gesto, no una reforma»: hacen falta más formalidad y más recaudación genuina. El 16 de noviembre, el presidente Alliana y los gremios (UIP, Centro de Importadores y otros) acordaron crear un «Gabinete de Impulso Económico» para proponer cambios al proyecto en el Senado; el presidente de la UIP, Enrique Duarte, dijo a Última Hora que tras la crisis el Presupuesto está «aún más desfasado de la realidad». Alliana anunció además un recorte de hasta US$ 100 millones en Hambre Cero, según La Nación. El 18 de noviembre, Última Hora informó que el Senado prevé estudiar el proyecto el lunes 23 con el ministro de Economía, Oscar Lovera, y votarlo el martes 24; el Congreso tiene hasta el 20 de diciembre para enviarlo al Ejecutivo. Ese día, funcionarios del Hospital de Clínicas marcharon contra un recorte que, según su sindicato, reduciría hasta G. 1,3 millones los ingresos de unos 6.000 trabajadores (ABC Color). El 22 de noviembre, Última Hora informó que el Senado empieza el lunes 23 con el ministro Lovera y prevé votar en plenaria el martes 24. Según ese diario, la versión con media sanción de Diputados suma G. 164,9 billones (US$ 25.546,5 millones), 10,7 % más que en 2026, con un déficit de 3,8 % del PIB, levemente por debajo del 3,9 % inicial; Diputados sumó, entre otros, fondos para el salario de médicos, la Justicia Electoral y las universidades. El 23 de noviembre, la Comisión de Hacienda del Senado recibió al ministro Oscar Lovera. Su presidente, Silvio Ovelar, dijo a Última Hora que varios senadores rechazan los recortes generalizados a remuneraciones extraordinarias y bonificaciones y prefieren revisar entidad por entidad, protegiendo a las universidades y al MEC. Diputados había sumado G. 44.000 millones para las universidades nacionales. El Senado puede aprobar la versión inicial, la de la Comisión Bicameral, la de Diputados o una propia. El 24 de noviembre, tras unas 11 horas de estudio, la Comisión de Hacienda del Senado dejó el proyecto en unos US$ 25.500 millones, US$ 200 millones menos que la propuesta del Ejecutivo (US$ 25.754 millones), según su presidente Silvio Ovelar (ABC Color). Repuso fondos para Salud, la UNA y las universidades del interior, y todas las remuneraciones extraordinarias y bonificaciones que había recortado Diputados; Hambre Cero pierde US$ 64 millones, pero la alimentación escolar cubriría 155 días (Última Hora). El pleno lo trata el jueves 26 de noviembre; por ley debe votarlo antes del 30 de noviembre y luego vuelve a Diputados. El 26 de noviembre, tras una sesión de más de 10 horas, el pleno del Senado aprobó el Presupuesto con cambios y lo remitió a Diputados, según ABC Color. Sobre la base de la Comisión de Hacienda, el total ronda G. 165,3 billones (US$ 25.596 millones al tipo de cambio presupuestado de G. 6.458), G. 1 billón menos que el proyecto del Ejecutivo, aunque el monto final todavía se recalculaba. Según el presidente de la comisión, Silvio Ovelar, el déficit previsto es 3,9 % del PIB (unos US$ 2.615 millones) y Hambre Cero tendrá un recorte de G. 830.000 millones (unos US$ 130 millones); los días de entrega de alimentos bajan de cerca de 190 a 153. El Senado repuso las remuneraciones complementarias que habían recortado el Ejecutivo y Diputados, G. 159.000 millones para máquinas de votación y G. 45.000 millones para combustible de la Policía. Ese mismo día, la Unión Industrial Paraguaya pidió al Congreso un recorte equivalente al 1,5 % del PIB y criticó que el proyecto use deuda para gastos corrientes (ABC Color). El 27 de noviembre, la Asociación Rural del Paraguay (ARP) rechazó la versión del Senado y reiteró la propuesta del Foro Multisectorial (más de 100 gremios): recortar hasta US$ 670 millones y bajar el déficit un punto, a 2,9 % del PIB. También pidió explicar un proyecto de ley que prevé emitir Letras del Tesoro por G. 3,1 billones (US$ 482 millones) para cubrir el Presupuesto 2026 (Última Hora).",
-   "contexto": "El recorte se concentra en pasajes, viáticos y traslados (G. 741.562 millones, sobre todo de la Presidencia), además de mantenimiento, publicidad, consultorías y bonificaciones; los gastos reservados del presidente bajan a la mitad. Salud, IPS, Educación, Obras Públicas y la Diben quedaron fuera de los recortes, y US$ 95,1 millones se reasignaron a medicamentos, obras y educación. Como no se tocó la Fuente 20 (crédito público), el Gobierno sigue previendo endeudarse por US$ 469,9 millones más US$ 1.520,6 millones para pagar deudas con proveedores, explicó el ministro Óscar Lovera. Es un caso de reasignación del gasto público: cambia su composición más que su tamaño total, por eso el déficit no baja. El 13 de noviembre el ministro Oscar Lovera dijo a Diputados que la crisis de Ueno es un caso puntual y que espera mantener la emisión de bonos en el exterior: el plan prevé colocar G. 17,4 billones (US$ 2.708,7 millones), hasta 70 % más que en 2026, el 99 % en el mercado internacional (Última Hora). En la versión del Senado, Salud recibe unos G. 18 billones, de los cuales G. 6,3 billones (US$ 975 millones) son deudas pendientes con proveedores; Ovelar atribuyó parte del déficit a esas cuentas atrasadas con proveedores de medicamentos y empresas de obras (ABC Color, 27 nov). También se suman 30.000 adultos mayores a la pensión alimentaria (406.000 en total) y Tekoporã recibe G. 587.000 millones. Para el analista Jorge Garicoche, citado por ABC Color (26 nov), un déficit de 3,9 % «no es sostenible en el mediano plazo»: el proyecto incluye US$ 870 millones de «otros ingresos» que considera difíciles de concretar, y habría que conseguir unos US$ 2.500 millones en deuda, cerca de US$ 1.000 millones más si esos ingresos no llegan.",
+   "contexto": "El recorte se concentra en pasajes, viáticos y traslados (G. 741.562 millones, sobre todo de la Presidencia), además de mantenimiento, publicidad, consultorías y bonificaciones; los gastos reservados del presidente bajan a la mitad. Salud, IPS, Educación, Obras Públicas y la Diben quedaron fuera de los recortes, y US$ 95,1 millones se reasignaron a medicamentos, obras y educación. Como no se tocó la Fuente 20 (crédito público), el Gobierno sigue previendo endeudarse por US$ 469,9 millones más US$ 1.520,6 millones para pagar deudas con proveedores, explicó el ministro Óscar Lovera. Es un caso de reasignación del gasto público: cambia su composición más que su tamaño total, por eso el déficit no baja. El 13 de noviembre el ministro Oscar Lovera dijo a Diputados que la crisis de Ueno es un caso puntual y que espera mantener la emisión de bonos en el exterior: el plan prevé colocar G. 17,4 billones (US$ 2.708,7 millones), hasta 70 % más que en 2026, el 99 % en el mercado internacional (Última Hora). En la versión del Senado, Salud recibe unos G. 18 billones, de los cuales G. 6,3 billones (US$ 975 millones) son deudas pendientes con proveedores; Ovelar atribuyó parte del déficit a esas cuentas atrasadas con proveedores de medicamentos y empresas de obras (ABC Color, 27 nov). También se suman 30.000 adultos mayores a la pensión alimentaria (406.000 en total) y Tekoporã recibe G. 587.000 millones. Para el analista Jorge Garicoche, citado por ABC Color (26 nov), un déficit de 3,9 % «no es sostenible en el mediano plazo»: el proyecto incluye US$ 870 millones de «otros ingresos» que considera difíciles de concretar, y habría que conseguir unos US$ 2.500 millones en deuda, cerca de US$ 1.000 millones más si esos ingresos no llegan. El 30 de noviembre, el presidente de la UIP, Enrique Duarte, advirtió en ABC Color que el déficit puede volverse «una bola de nieve» y pidió focalizar los programas sociales y volver a la disciplina fiscal.",
    "datos": [
     [
      "G. 165,3 bill.",
@@ -1531,6 +1771,11 @@
      "Última Hora",
      "https://www.ultimahora.com/arp-rechaza-pgn-2027-aprobado-en-senado-e-insta-a-evitar-mas-deuda-publica",
      "2026-11-27"
+    ],
+    [
+     "ABC Color",
+     "https://www.abc.com.py/economia/2026/11/30/pgn-2027-uip-advierte-que-el-deficit-fiscal-puede-convertirse-en-un-problema-dificil-de-controlar/",
+     "2026-11-30"
     ]
    ]
   },
@@ -1801,7 +2046,7 @@
   },
   {
    "id": "cupos-ue-mercosur",
-   "fecha": "2026-11-27",
+   "fecha": "2026-11-29",
    "medio": "ABC Color",
    "url": "https://www.abc.com.py/economia/2026/11/27/tras-visita-de-milei-paraguay-pone-en-la-mesa-su-reclamo-por-cuotas-de-exportacion-a-europa/",
    "titulo": "Paraguay pide un cupo fijo de carne sin arancel para la Unión Europea dentro del Mercosur",
@@ -1817,7 +2062,7 @@
     "brasil"
    ],
    "resumen": "Tras la visita de Javier Milei, el viceministro de Comercio Alberto Sborovsky dijo a ABC Color que Paraguay reclama cupos fijos dentro del Mercosur para exportar sin arancel a la Unión Europea, sobre todo carne bovina, y después arroz y etanol. Hoy rige el sistema «primero llegado, primero servido», que según el viceministro favorece a Brasil; Paraguay pide alrededor de 25 % y el tema se discutirá en la cumbre del Mercosur de principios de diciembre en Uruguay.",
-   "contexto": "El acuerdo Mercosur-Unión Europea da cuotas: una cantidad de producto que entra a Europa sin arancel; lo que pasa de esa cantidad paga el arancel normal. El bloque reparte esas cuotas entre sus miembros con el sistema SACME. Argentina, Brasil y Uruguay proponen repartirlas según una división pareja y el historial de exportaciones, criterio que según Sborovsky castiga a Paraguay porque exporta a Europa hace menos tiempo. Paraguay propone que lo que un país no use vuelva a repartirse. Es un caso de integración económica: un mercado común negocia como bloque con terceros, pero sus miembros siguen compitiendo entre sí.",
+   "contexto": "El acuerdo Mercosur-Unión Europea da cuotas: una cantidad de producto que entra a Europa sin arancel; lo que pasa de esa cantidad paga el arancel normal. El bloque reparte esas cuotas entre sus miembros con el sistema SACME. Argentina, Brasil y Uruguay proponen repartirlas según una división pareja y el historial de exportaciones, criterio que según Sborovsky castiga a Paraguay porque exporta a Europa hace menos tiempo. Paraguay propone que lo que un país no use vuelva a repartirse. Es un caso de integración económica: un mercado común negocia como bloque con terceros, pero sus miembros siguen compitiendo entre sí. Según ABC Color (29 de noviembre), el tema vuelve a la cumbre del Mercosur del 3 y 4 de diciembre en Montevideo; el ministro Marco Riquelme insiste en el 25 % por país y, mientras no haya acuerdo, rige el sistema de «primero en llegar».",
    "datos": [
     [
      "25 %",
@@ -1834,6 +2079,10 @@
     [
      "25 años",
      "Lo que tardó en concretarse el acuerdo Mercosur-UE"
+    ],
+    [
+     "11.000 t",
+     "Cupo de carne bovina habilitado para el primer periodo de 2026 (de 99.000 t anuales)"
     ]
    ],
    "clave": [
@@ -1918,7 +2167,14 @@
      "Que el acuerdo Mercosur-UE se aplique sin nuevas demoras."
     ],
     "conclusion": "El reclamo tiene lógica de desarrollo, pero choca con los intereses de socios más grandes; como las cuotas son chicas, el beneficio real depende tanto del cupo como de cumplir las normas sanitarias."
-   }
+   },
+   "mas": [
+    [
+     "ABC Color",
+     "https://www.abc.com.py/economia/2026/11/29/cuotas-del-mercosur-ue-paraguay-reivindica-su-potencia-productiva-en-reclamo-de-un-reparto-equitativo/",
+     "2026-11-29"
+    ]
+   ]
   },
   {
    "id": "biodiesel-b100-fluvial",
@@ -2431,7 +2687,7 @@
   },
   {
    "id": "ueno-devolucion",
-   "fecha": "2026-11-26",
+   "fecha": "2026-11-30",
    "medio": "ABC Color",
    "url": "https://www.abc.com.py/economia/2026/11/04/bcp-designa-nuevo-presidente-interino-y-detalla-como-devolvera-la-plata-a-ahorristas-de-ueno/",
    "mas": [
@@ -2479,13 +2735,18 @@
      "Última Hora",
      "https://www.ultimahora.com/caso-ueno-bcp-estima-traspasar-a-cerca-de-1-000-depositantes-y-cubrir-hasta-g-5-000-millones-por-cliente",
      "2026-11-26"
+    ],
+    [
+     "ABC Color",
+     "https://www.abc.com.py/economia/2026/11/30/se-espera-luz-verde-para-transferir-depositos-a-ahorristas-y-mipymes-pendientes-esta-semana/",
+     "2026-11-30"
     ]
    ],
    "titulo": "Ueno: tras el anticipo del fondo de garantía, el BCP traspasará depósitos de hasta G. 5.000 millones a otros bancos",
    "unidad": "micro",
    "tema": "2.10",
    "kc": "intervencion",
-   "resumen": "Con la Ley 7755/26, el fondo de garantía de depósitos (FGD) puede adelantar hasta G. 121.760.000 (40 salarios mínimos) por cliente de Ueno Bank. Según el BCP, citado por Última Hora, al vencer el plazo legal el 11 de noviembre el anticipo llegó al 100 % de los clientes: 1.812.348 personas, por G. 3,99 billones (unos US$ 644 millones). A 29.988 titulares de certificados de depósito (CDA) el dinero ya se transfirió, pero se libera después de validar sus datos en una plataforma del BCP; el resto, hasta 75 salarios mínimos, se pagará en las próximas semanas. Según ABC Color (16 nov), queda un remanente de poco más de G. 1 billón por cubrir y el lunes 16 vence el plazo del balance de exclusión; después se licitarán las carteras entre bancos y financieras, y lo obtenido servirá para pagar los 35 salarios mínimos que faltan hasta el tope de 75 (G. 228.300.000). El 20 de noviembre, tras reunirse con el presidente del BCP, Jorge Schreiner, el presidente Pedro Alliana aseguró que se devolverá el 100 % de los depósitos a la vista, a plazo y en CDA, según La Nación; el BCP detallaría el cronograma en los próximos días. El diario informó además que hay unos G. 9 billones (unos US$ 1.450 millones) en activos valuados para transferir a los bancos en lotes de US$ 60 a 80 millones, con 10 días para analizarlos. Según ABC Color (20 nov), la presidenta ejecutiva de Asoban, Liz Cramer, explicó que los depósitos de hasta 40 salarios mínimos ya fueron transferidos a los bancos, pero los ahorristas podrán usarlos cuando el BCP verifique a quién pertenecen y ordene el desbloqueo; los bancos ofrecen créditos para gastos diarios, que pueden incluir seis meses de gracia. El 26 de noviembre, el presidente del BCP, Jorge Schreiner, y los directores Pedro Acosta y Fernando Rivarola presentaron una nueva hoja de ruta, según La Nación y Última Hora: desde la semana siguiente, otros bancos asumirán los depósitos de unos 1.000 clientes (personas, mipymes y medianas empresas) con un tope inicial de G. 2.000 millones, ampliable a G. 5.000 millones, lo que alcanzaría a más del 99 % de los depositantes originales. Los bancos receptores reciben a cambio activos sanos de Ueno, sin un desembolso directo del FGD. Quedarían entre 100 y 160 grandes depositantes para una etapa posterior, y una ley de urgencia fijaría hasta 180 días para la liquidación, con metas cada 30 días.",
+   "resumen": "Con la Ley 7755/26, el fondo de garantía de depósitos (FGD) puede adelantar hasta G. 121.760.000 (40 salarios mínimos) por cliente de Ueno Bank. Según el BCP, citado por Última Hora, al vencer el plazo legal el 11 de noviembre el anticipo llegó al 100 % de los clientes: 1.812.348 personas, por G. 3,99 billones (unos US$ 644 millones). A 29.988 titulares de certificados de depósito (CDA) el dinero ya se transfirió, pero se libera después de validar sus datos en una plataforma del BCP; el resto, hasta 75 salarios mínimos, se pagará en las próximas semanas. Según ABC Color (16 nov), queda un remanente de poco más de G. 1 billón por cubrir y el lunes 16 vence el plazo del balance de exclusión; después se licitarán las carteras entre bancos y financieras, y lo obtenido servirá para pagar los 35 salarios mínimos que faltan hasta el tope de 75 (G. 228.300.000). El 20 de noviembre, tras reunirse con el presidente del BCP, Jorge Schreiner, el presidente Pedro Alliana aseguró que se devolverá el 100 % de los depósitos a la vista, a plazo y en CDA, según La Nación; el BCP detallaría el cronograma en los próximos días. El diario informó además que hay unos G. 9 billones (unos US$ 1.450 millones) en activos valuados para transferir a los bancos en lotes de US$ 60 a 80 millones, con 10 días para analizarlos. Según ABC Color (20 nov), la presidenta ejecutiva de Asoban, Liz Cramer, explicó que los depósitos de hasta 40 salarios mínimos ya fueron transferidos a los bancos, pero los ahorristas podrán usarlos cuando el BCP verifique a quién pertenecen y ordene el desbloqueo; los bancos ofrecen créditos para gastos diarios, que pueden incluir seis meses de gracia. El 26 de noviembre, el presidente del BCP, Jorge Schreiner, y los directores Pedro Acosta y Fernando Rivarola presentaron una nueva hoja de ruta, según La Nación y Última Hora: desde la semana siguiente, otros bancos asumirán los depósitos de unos 1.000 clientes (personas, mipymes y medianas empresas) con un tope inicial de G. 2.000 millones, ampliable a G. 5.000 millones, lo que alcanzaría a más del 99 % de los depositantes originales. Los bancos receptores reciben a cambio activos sanos de Ueno, sin un desembolso directo del FGD. Quedarían entre 100 y 160 grandes depositantes para una etapa posterior, y una ley de urgencia fijaría hasta 180 días para la liquidación, con metas cada 30 días. Según ABC Color (30 de noviembre), el balance de exclusión estaría listo el lunes 30 y, tras una licitación entre bancos, unos 1.100 clientes (incluidas mipymes) recibirían esta semana hasta G. 5.000 millones en otra entidad; los 160 mayores depositantes, sobre todo entidades públicas, quedan para después.",
    "contexto": "La garantía de depósitos protege a los ahorristas que no pueden saber cómo maneja un banco su dinero: el banco sabe mucho más que el cliente, un caso de información asimétrica. Pero también tiene un costo: si los bancos saben que el Estado cubrirá a sus clientes, pueden asumir más riesgos (riesgo moral). Por eso la garantía tiene un tope y viene acompañada de supervisión. Unos 280.000 clientes que solo tenían cuenta en Ueno recibirán cuentas temporales por 90 días en otros bancos. El BCP informó que Ueno tenía unos G. 14,5 billones en depósitos y que el FGD cubre hasta G. 4,5 billones, el 26 %; la próxima etapa es pasar activos y pasivos a otra entidad. El FGD ya desembolsó unos US$ 644 millones, dispone de unos US$ 900 millones y pasará a figurar entre los acreedores de Ueno (La Nación). Según Última Hora, Schreiner dijo que las tasas de los CDA traspasados podrían bajar de 12 % a 7 u 8 %: el ahorrista recupera su dinero, pero con un rendimiento menor. Los 30.000 cuotapartistas de los fondos mutuos de Ueno podrán rescatar hasta G. 30 millones por semana.",
    "datos": [
     [
@@ -2531,6 +2792,14 @@
     [
      "G. 228.300.000",
      "Garantía total por cliente (75 salarios mínimos)"
+    ],
+    [
+     "G. 9,2 billones",
+     "Activos sanos preliminares de Ueno que se licitarían entre bancos (unos US$ 1.492 M)"
+    ],
+    [
+     "2 dic",
+     "Plazo para pagar el saldo del fondo de garantía (35 salarios mínimos)"
     ]
    ],
    "clave": [
@@ -2769,7 +3038,7 @@
   },
   {
    "id": "itaipu-ueno-obras",
-   "fecha": "2026-11-26",
+   "fecha": "2026-11-29",
    "medio": "Última Hora",
    "url": "https://www.ultimahora.com/itaipu-obras-paralizadas-por-retencion-de-fondos-en-ueno-y-aun-no-hay-un-plan-de-accion-definido",
    "titulo": "Itaipú tiene unos US$ 183 millones retenidos en Ueno y paraliza tres obras",
@@ -2780,7 +3049,7 @@
     "energia"
    ],
    "resumen": "Según Última Hora, el director paraguayo de Itaipú, Hugo Zárate Chávez, dijo que al cierre de Ueno la binacional tenía unos US$ 163 millones y G. 115.000 millones en el banco: en total, unos US$ 183 millones, el 18 % de las colocaciones de la entidad. El Parque Tecnológico Itaipú tenía además unos US$ 40 millones para proyectos del Gobierno. Por eso quedaron paralizadas tres obras: un tramo de ruta con el MOPC, un edificio en el Instituto Nacional del Cáncer y un proyecto de energía para inteligencia artificial con el MIC.",
-   "contexto": "Itaipú financia obras públicas con sus «gastos sociales», así que sus fondos funcionan como inversión pública: si se congelan, ese gasto se frena y la demanda agregada recibe menos impulso. Zárate dijo que aún no hay un plan de contingencia definido: se estudia usar fondos de Itaipú en otros bancos y que la Fundación PTI los devuelva si se recuperan los de Ueno. Itaipú prevé presentar una denuncia penal contra el banco y sus directivos. Según el mismo diario, una resolución de enero de 2025, firmada por Zárate cuando era director técnico, había incorporado a Ueno a la lista de bancos donde Itaipú tiene cuentas. Con lo retenido de la ANDE, el golpe al sector energético podría superar US$ 300 millones, según el experto Victorio Oxilia.",
+   "contexto": "Itaipú financia obras públicas con sus «gastos sociales», así que sus fondos funcionan como inversión pública: si se congelan, ese gasto se frena y la demanda agregada recibe menos impulso. Zárate dijo que aún no hay un plan de contingencia definido: se estudia usar fondos de Itaipú en otros bancos y que la Fundación PTI los devuelva si se recuperan los de Ueno. Itaipú prevé presentar una denuncia penal contra el banco y sus directivos. Según el mismo diario, una resolución de enero de 2025, firmada por Zárate cuando era director técnico, había incorporado a Ueno a la lista de bancos donde Itaipú tiene cuentas. Con lo retenido de la ANDE, el golpe al sector energético podría superar US$ 300 millones, según el experto Victorio Oxilia. Según ABC Color (29 de noviembre), el director interino Hugo Zárate dijo que firmó con el aval de sus asesores la resolución de enero de 2025 que habilitó a Ueno, aunque la norma interna IP 02 pide cinco años de experiencia en el mercado, y ordenó dos auditorías internas binacionales.",
    "datos": [
     [
      "US$ 183 M",
@@ -2878,7 +3147,14 @@
      "El artículo no precisa cuánto se recuperará ni cuándo."
     ],
     "conclusion": "El caso muestra un riesgo de concentración: poner el 18 % de los depósitos de un banco en un solo organismo público expone obras sociales a la caída de ese banco; hace falta una regla clara de dónde depositan las entidades públicas."
-   }
+   },
+   "mas": [
+    [
+     "ABC Color",
+     "https://www.abc.com.py/economia/2026/11/29/itaipu-zarate-dice-que-firmo-con-el-aval-de-asesores-la-habilitacion-de-ueno-y-ordena-dos-auditorias/",
+     "2026-11-29"
+    ]
+   ]
   },
   {
    "id": "dende-2027",
@@ -5534,120 +5810,6 @@
    }
   },
   {
-   "id": "brasilenos-vivienda",
-   "fecha": "2026-11-21",
-   "medio": "Última Hora",
-   "url": "https://www.ultimahora.com/brasilenos-buscan-casa-en-paraguay-tras-eleccion-de-lula-segun-infocasas",
-   "titulo": "Tras la elección en Brasil, se cuadruplican las búsquedas de casas en Paraguay desde ese país",
-   "unidad": "micro",
-   "tema": "2.2",
-   "kc": "interdependencia",
-   "mundo": [
-    "brasil"
-   ],
-   "resumen": "Según InfoCasas, citado por Última Hora, en los 18 días posteriores al balotaje en Brasil entraron 97.322 visitas desde ese país a su portal de inmuebles en Paraguay, cuatro veces más que en los 18 días previos. Las búsquedas de inmuebles en Itapúa se multiplicaron por nueve y Encarnación fue la ciudad más buscada. La crisis de Ueno solo frenó una semana las búsquedas de los paraguayos.",
-   "contexto": "Es un ejemplo de cómo cambia la demanda por factores distintos del precio: aquí, las expectativas y las preferencias de compradores extranjeros después de un hecho político. Si esas visitas se convierten en compras o alquileres, la demanda de viviendas en ciudades como Encarnación y Ciudad del Este se desplazaría a la derecha y subirían los precios y alquileres. Hay que tener cuidado: una visita a un portal no es una compra, así que el dato mide interés, no ventas. Para los paraguayos que buscan casa, más demanda externa puede significar precios más altos.",
-   "datos": [
-    [
-     "97.322",
-     "Visitas desde Brasil en los 18 días posteriores a la elección"
-    ],
-    [
-     "×4",
-     "Aumento frente a los 18 días previos"
-    ],
-    [
-     "×9",
-     "Aumento de las búsquedas de inmuebles en Itapúa"
-    ],
-    [
-     "21.573",
-     "Visitantes desde São Paulo"
-    ],
-    [
-     "−18 %",
-     "Caída de la navegación de paraguayos entre el 3 y el 9 de noviembre (crisis de Ueno)"
-    ],
-    [
-     "+7 %",
-     "Navegación de paraguayos desde el 10 de noviembre, frente a semanas previas"
-    ]
-   ],
-   "clave": [
-    "×4",
-    "visitas desde Brasil a casas en Paraguay"
-   ],
-   "fig": {
-    "k": "mercado",
-    "mueve": "D",
-    "dir": 1
-   },
-   "cap": "Mercado de viviendas en Encarnación o Ciudad del Este: si más brasileños compran o alquilan, la demanda (D) se desplaza a la derecha y suben el precio y la cantidad.",
-   "pasos": [
-    "Un hecho político en Brasil cambia las expectativas de algunas familias",
-    "Buscan vivir o invertir en Paraguay: crece el interés por casas",
-    "Si compran o alquilan, aumenta la demanda de viviendas",
-    "A corto plazo la oferta de casas casi no cambia, así que suben los precios",
-    "Con el tiempo, precios más altos atraen más construcción"
-   ],
-   "conceptos": [
-    [
-     "Determinantes de la demanda",
-     "Factores distintos del precio que mueven la curva: gustos, expectativas, ingresos, número de compradores."
-    ],
-    [
-     "Número de compradores",
-     "Si llegan más compradores al mercado, la demanda total aumenta."
-    ],
-    [
-     "Oferta inelástica de vivienda",
-     "Construir casas lleva tiempo, así que la cantidad ofrecida cambia poco a corto plazo."
-    ]
-   ],
-   "diagramas": [
-    "oferta-demanda"
-   ],
-   "rel": [
-    "black-friday-cde"
-   ],
-   "pregunta": {
-    "q": "Si más familias brasileñas compran casas en Encarnación, ¿qué pasa en ese mercado?",
-    "opts": [
-     "La demanda se mueve a la derecha y sube el precio",
-     "La oferta se mueve a la derecha y baja el precio",
-     "La demanda se mueve a la izquierda y baja el precio",
-     "No cambia nada porque son extranjeros"
-    ],
-    "ok": 0,
-    "fb": "Más compradores aumentan la demanda. Como la oferta de casas no cambia rápido, el precio de equilibrio sube."
-   },
-   "evaluacion": {
-    "ganan": [
-     [
-      "Propietarios e inmobiliarias",
-      "Más interesados permiten vender o alquilar más y a mejor precio."
-     ],
-     [
-      "Construcción",
-      "Una demanda más alta puede impulsar nuevos proyectos."
-     ]
-    ],
-    "pierden": [
-     [
-      "Familias paraguayas que buscan casa",
-      "Pueden enfrentar precios y alquileres más altos en las ciudades más buscadas."
-     ]
-    ],
-    "corto": "Por ahora es interés en internet; el efecto en precios dependerá de cuántas visitas terminen en compras o alquileres.",
-    "largo": "Una llegada sostenida de compradores brasileños podría subir los precios en Itapúa y Alto Paraná y atraer inversión en construcción.",
-    "supuestos": [
-     "Que las visitas al portal se conviertan en operaciones reales",
-     "Que el interés no sea solo una reacción pasajera a la elección"
-    ],
-    "conclusion": "El dato muestra un posible aumento de la demanda por un factor externo, pero mide interés y no ventas; conviene esperar datos de operaciones antes de hablar de un alza de precios."
-   }
-  },
-  {
    "id": "calificadoras-ueno",
    "fecha": "2026-11-21",
    "medio": "Última Hora",
@@ -5793,151 +5955,6 @@
      "Que las notas hayan influido en las decisiones de las entidades, algo que los datos no prueban por sí solos"
     ],
     "conclusion": "Las calificadoras reducen la falta de información, pero si dependen del pago del calificado pueden fallar; el caso Ueno muestra que hacen falta supervisión y límites para concentrar fondos públicos en un solo banco."
-   }
-  },
-  {
-   "id": "bancos-felaban",
-   "fecha": "2026-11-21",
-   "medio": "ABC Color",
-   "url": "https://www.abc.com.py/economia/2026/11/21/paraguay-mostraba-una-rentabilidad-bancaria-superior-a-promedio-regional/",
-   "titulo": "Antes de Ueno, los bancos paraguayos ganaban más que el promedio, pero con menos colchón",
-   "unidad": "micro",
-   "tema": "2.10",
-   "kc": "intervencion",
-   "inst": [
-    "bcp"
-   ],
-   "resumen": "Según un informe de la Federación Latinoamericana de Bancos (FELABAN) con datos de junio de 2026, citado por ABC Color, los bancos de Paraguay tenían una rentabilidad sobre activos de 1,9 % (región: 1,63 %) y una morosidad de 2,7 % (región: 2,82 %). Pero sus previsiones cubrían solo el 109 % de la cartera vencida, frente al 163 % del promedio regional. Los activos bancarios llegaron a US$ 45.014 millones, 12,4 % más que en diciembre de 2025.",
-   "contexto": "Los datos son anteriores a la resolución de Ueno, por eso sirven para ver cómo estaba el sistema antes de la crisis. El análisis, elaborado por MF Economía para ABC, muestra que un sistema puede tener buenos promedios y, al mismo tiempo, un banco con graves problemas: los promedios esconden la situación de cada entidad. Es un caso de información asimétrica: los depositantes no pueden ver la calidad de los préstamos de un banco, por eso hacen falta un supervisor fuerte e información individual. La cobertura más baja que la de los vecinos indica menos capacidad de absorber pérdidas, aunque el informe aclara que las reglas para medirla cambian entre países.",
-   "datos": [
-    [
-     "1,9 %",
-     "Rentabilidad sobre activos (ROA) de Paraguay; región 1,63 %"
-    ],
-    [
-     "16,1 %",
-     "Rentabilidad sobre patrimonio (ROE); región 15,9 %"
-    ],
-    [
-     "2,7 %",
-     "Morosidad bancaria; región 2,82 %"
-    ],
-    [
-     "109 %",
-     "Cobertura de la cartera vencida con previsiones; región 163 %"
-    ],
-    [
-     "US$ 45.014 M",
-     "Activos bancarios de Paraguay (junio 2026)"
-    ],
-    [
-     "US$ 434 M",
-     "Ganancia de los bancos en el primer semestre"
-    ]
-   ],
-   "clave": [
-    "109 %",
-    "de cobertura, frente a 163 % en la región"
-   ],
-   "fig": {
-    "k": "barras",
-    "u": "%",
-    "rows": [
-     [
-      "Paraguay",
-      109,
-      1
-     ],
-     [
-      "Promedio regional",
-      163
-     ],
-     [
-      "Brasil",
-      170
-     ],
-     [
-      "Perú",
-      183
-     ],
-     [
-      "Uruguay",
-      224
-     ]
-    ]
-   },
-   "cap": "Cobertura de la cartera vencida con previsiones (junio de 2026, FELABAN): Paraguay tenía el colchón más bajo de la comparación.",
-   "pasos": [
-    "Los bancos prestan los depósitos y algunos préstamos no se pagan",
-    "Las previsiones son el colchón para cubrir esas pérdidas",
-    "En Paraguay ese colchón era menor que en la región",
-    "Los depositantes no ven la calidad de cada banco (información asimétrica)",
-    "Si un banco oculta problemas, la crisis aparece de golpe, como con Ueno"
-   ],
-   "conceptos": [
-    [
-     "Información asimétrica",
-     "Cuando una parte sabe más que la otra; aquí, el banco sabe más que sus depositantes."
-    ],
-    [
-     "Morosidad",
-     "Parte de los préstamos que no se pagan a tiempo."
-    ],
-    [
-     "Previsiones",
-     "Dinero que un banco reserva para cubrir préstamos que tal vez no cobre."
-    ],
-    [
-     "Rentabilidad sobre activos (ROA)",
-     "Ganancia del banco dividida por todo lo que tiene."
-    ]
-   ],
-   "diagramas": [
-    "politica-monetaria"
-   ],
-   "rel": [
-    "ueno-morosidad",
-    "asoban-regulacion",
-    "ueno-deficit"
-   ],
-   "pregunta": {
-    "q": "¿Por qué los promedios buenos del sistema bancario no evitaron la crisis de Ueno?",
-    "opts": [
-     "Porque un promedio puede esconder los problemas de un solo banco",
-     "Porque la morosidad de Paraguay era la más alta de la región",
-     "Porque los bancos paraguayos no ganaban dinero",
-     "Porque el BCP no publica datos"
-    ],
-    "ok": 0,
-    "fb": "Los promedios mezclan a todos los bancos. Un banco con graves problemas puede pasar desapercibido si los demás están bien: por eso importa la información de cada entidad."
-   },
-   "evaluacion": {
-    "ganan": [
-     [
-      "Bancos bien capitalizados",
-      "Pueden mostrar sus números y ganar la confianza de los depositantes."
-     ],
-     [
-      "Supervisión bancaria",
-      "El informe da argumentos para pedir más previsiones y más información por entidad."
-     ]
-    ],
-    "pierden": [
-     [
-      "Depositantes",
-      "No pueden ver los riesgos de cada banco y dependen del supervisor."
-     ],
-     [
-      "Bancos con poco colchón",
-      "Podrían tener que reservar más dinero y ganar menos."
-     ]
-    ],
-    "corto": "Las cifras del sistema van a cambiar cuando se cuenten las pérdidas de Ueno.",
-    "largo": "Más previsiones y más transparencia harían al sistema más seguro, aunque los bancos ganarían algo menos y el crédito podría encarecerse.",
-    "supuestos": [
-     "Que las reglas de previsiones sean comparables entre países: el informe advierte que no siempre lo son"
-    ],
-    "conclusion": "Paraguay tenía bancos rentables y con baja morosidad, pero con un colchón menor que sus vecinos; la crisis de Ueno muestra que hace falta mirar a cada banco y no solo los promedios."
    }
   },
   {
@@ -9736,6 +9753,17 @@
     "itaipu-tarifa-2027",
     "bonos-embi"
    ]
+  },
+  "2026-11-30": {
+   "titulo": "Semana de traspasos: los depósitos de Ueno pasan a otros bancos",
+   "texto": "La semana empieza con el BCP esperando el balance de exclusión de Ueno para licitar sus activos sanos (unos G. 9,2 billones) y traspasar a otros bancos los depósitos de unos 1.100 clientes, mientras el saldo del fondo de garantía vence el miércoles 2. En Itaipú, el director interino Hugo Zárate dijo que firmó la habilitación de Ueno con el aval de sus asesores y ordenó dos auditorías. El Presupuesto 2027 sigue en Diputados y la UIP advierte que un déficit de 3,9 % del PIB puede volverse una bola de nieve. En el campo, El Niño trae lluvias en exceso que podrían atrasar la cosecha, y la maquinaria agrícola importada crece 27 % con el guaraní fuerte; el 3 y 4 de diciembre la cumbre del Mercosur discute el reparto de cuotas con la UE.",
+   "claves": [
+    "ueno-devolucion",
+    "pgn-suspendido",
+    "el-nino-cosecha",
+    "maquinaria-agricola-27",
+    "cupos-ue-mercosur"
+   ]
   }
  },
  "instituciones": {
@@ -10861,12 +10889,30 @@
     "fuente": "ABC Color"
    },
    {
+    "f": "2026-12-02",
+    "t": "Vence el plazo para pagar el saldo del fondo de garantía de Ueno",
+    "d": "Los 35 salarios mínimos restantes para depositantes con más de G. 123,76 millones.",
+    "tipo": "BCP",
+    "tema": "3.5",
+    "url": "https://www.abc.com.py/economia/2026/11/30/se-espera-luz-verde-para-transferir-depositos-a-ahorristas-y-mipymes-pendientes-esta-semana/",
+    "fuente": "ABC Color"
+   },
+   {
     "f": "2026-12-03",
     "t": "Termina la auditoría sanitaria de la UE a la carne paraguaya",
     "d": "La misión de la DG-SANTE revisa aftosa, trazabilidad y frigoríficos; de su resultado depende el acceso al mercado europeo.",
     "tipo": "Datos",
     "tema": "4.2",
     "url": "https://www.abc.com.py/negocios/abc-campo/2026/11/24/auditoria-de-la-union-europea-verifica-el-sistema-sanitario-de-paraguay-para-exportar-carne/",
+    "fuente": "ABC Color"
+   },
+   {
+    "f": "2026-12-03",
+    "t": "Cumbre del Mercosur en Montevideo (3 y 4 de diciembre)",
+    "d": "Se evalúa el acuerdo con la UE y el reparto de cuotas de exportación; Argentina asume la presidencia pro tempore.",
+    "tipo": "Región",
+    "tema": "4.3",
+    "url": "https://www.abc.com.py/economia/2026/11/29/cuotas-del-mercosur-ue-paraguay-reivindica-su-potencia-productiva-en-reclamo-de-un-reparto-equitativo/",
     "fuente": "ABC Color"
    },
    {
@@ -11879,6 +11925,16 @@
     [
      "2026-11-28",
      "Según EFE, un juez dicta prisión preventiva al exministro de Economía Carlos Fernández Valdovinos por la colocación de fondos públicos en Ueno."
+    ],
+    [
+     "2026-11-29",
+     "Hugo Zárate (Itaipú) dice que firmó la habilitación de Ueno con el aval de asesores y ordena dos auditorías.",
+     "itaipu-ueno-obras"
+    ],
+    [
+     "2026-11-30",
+     "El BCP espera el balance de exclusión para traspasar esta semana a otros bancos los depósitos de unos 1.100 clientes.",
+     "ueno-devolucion"
     ]
    ]
   },
@@ -12038,6 +12094,11 @@
      "2026-11-27",
      "La ARP y el Foro Multisectorial rechazan la versión del Senado y piden bajar el déficit a 2,9 % del PIB.",
      "pgn-suspendido"
+    ],
+    [
+     "2026-11-30",
+     "La UIP advierte que el déficit de 3,9 % del PIB puede volverse una bola de nieve.",
+     "pgn-suspendido"
     ]
    ]
   },
@@ -12062,7 +12123,8 @@
     "bcp-cambiaria",
     "eve-noviembre",
     "capadei-dolar",
-    "dolar-agro"
+    "dolar-agro",
+    "maquinaria-agricola-27"
    ],
    "hitos": [
     [
@@ -12141,6 +12203,11 @@
      "2026-11-23",
      "El dólar vuelve a G. 6.400 y el MAG ve más previsibilidad para los agroexportadores.",
      "dolar-agro"
+    ],
+    [
+     "2026-11-29",
+     "La Capeco atribuye en parte a la apreciación del guaraní el aumento de 27 % en la maquinaria agrícola importada.",
+     "maquinaria-agricola-27"
     ]
    ]
   },
@@ -12167,7 +12234,8 @@
     "maiz-exportaciones",
     "exportaciones-rediex",
     "ue-auditoria-carne",
-    "soja-molienda-record"
+    "soja-molienda-record",
+    "el-nino-cosecha"
    ],
    "hitos": [
     [
@@ -12239,6 +12307,11 @@
      "2026-11-26",
      "La Cappro informa que en 10 meses se molió más soja que en todo 2025; el complejo soja es el 41 % de las exportaciones.",
      "soja-molienda-record"
+    ],
+    [
+     "2026-11-28",
+     "El Banco Mundial ubica a Paraguay entre los más expuestos a El Niño; la UGP prevé un leve atraso en la cosecha.",
+     "el-nino-cosecha"
     ]
    ]
   }
@@ -15485,8 +15558,8 @@
   }
  },
  "cambios": {
-  "fecha": "2026-11-28",
-  "hora": "11:48",
+  "fecha": "2026-11-30",
+  "hora": "06:41",
   "fuente": "Maxicambios (Asunción)",
   "url": "https://www.maxicambios.com.py/",
   "nota": "Precios de referencia de Maxicambios en Asunción, en guaraníes por cada unidad de moneda extranjera. Pueden variar entre casas de cambio, sucursales y a lo largo del día.",
@@ -15612,6 +15685,11 @@
      "2026-11-28",
      5900,
      6300
+    ],
+    [
+     "2026-11-30",
+     5900,
+     6300
     ]
    ],
    "ARS": [
@@ -15707,6 +15785,11 @@
     ],
     [
      "2026-11-28",
+     3,
+     3.7
+    ],
+    [
+     "2026-11-30",
      3,
      3.7
     ]
@@ -15806,6 +15889,11 @@
      "2026-11-28",
      1050,
      1150
+    ],
+    [
+     "2026-11-30",
+     1050,
+     1150
     ]
    ],
    "EUR": [
@@ -15901,6 +15989,11 @@
     ],
     [
      "2026-11-28",
+     6100,
+     6850
+    ],
+    [
+     "2026-11-30",
      6100,
      6850
     ]
@@ -17689,7 +17782,7 @@
     }
    }
   ],
-  "enlaces": "2026-11-29",
+  "enlaces": "2026-11-30",
   "reservas": "https://script.google.com/macros/s/AKfycbzXOrEyQdhJYrYTNBw5-G-DvkYBoUF6obGpfHGQMsS06-GmLXMW5z4EjEbcPj_3LqSouw/exec"
  }
 }

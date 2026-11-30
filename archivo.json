@@ -1,5 +1,264 @@
 [
  {
+  "id": "bancos-felaban",
+  "fecha": "2026-11-21",
+  "medio": "ABC Color",
+  "url": "https://www.abc.com.py/economia/2026/11/21/paraguay-mostraba-una-rentabilidad-bancaria-superior-a-promedio-regional/",
+  "titulo": "Antes de Ueno, los bancos paraguayos ganaban más que el promedio, pero con menos colchón",
+  "unidad": "micro",
+  "tema": "2.10",
+  "kc": "intervencion",
+  "inst": [
+   "bcp"
+  ],
+  "resumen": "Según un informe de la Federación Latinoamericana de Bancos (FELABAN) con datos de junio de 2026, citado por ABC Color, los bancos de Paraguay tenían una rentabilidad sobre activos de 1,9 % (región: 1,63 %) y una morosidad de 2,7 % (región: 2,82 %). Pero sus previsiones cubrían solo el 109 % de la cartera vencida, frente al 163 % del promedio regional. Los activos bancarios llegaron a US$ 45.014 millones, 12,4 % más que en diciembre de 2025.",
+  "contexto": "Los datos son anteriores a la resolución de Ueno, por eso sirven para ver cómo estaba el sistema antes de la crisis. El análisis, elaborado por MF Economía para ABC, muestra que un sistema puede tener buenos promedios y, al mismo tiempo, un banco con graves problemas: los promedios esconden la situación de cada entidad. Es un caso de información asimétrica: los depositantes no pueden ver la calidad de los préstamos de un banco, por eso hacen falta un supervisor fuerte e información individual. La cobertura más baja que la de los vecinos indica menos capacidad de absorber pérdidas, aunque el informe aclara que las reglas para medirla cambian entre países.",
+  "datos": [
+   [
+    "1,9 %",
+    "Rentabilidad sobre activos (ROA) de Paraguay; región 1,63 %"
+   ],
+   [
+    "16,1 %",
+    "Rentabilidad sobre patrimonio (ROE); región 15,9 %"
+   ],
+   [
+    "2,7 %",
+    "Morosidad bancaria; región 2,82 %"
+   ],
+   [
+    "109 %",
+    "Cobertura de la cartera vencida con previsiones; región 163 %"
+   ],
+   [
+    "US$ 45.014 M",
+    "Activos bancarios de Paraguay (junio 2026)"
+   ],
+   [
+    "US$ 434 M",
+    "Ganancia de los bancos en el primer semestre"
+   ]
+  ],
+  "clave": [
+   "109 %",
+   "de cobertura, frente a 163 % en la región"
+  ],
+  "fig": {
+   "k": "barras",
+   "u": "%",
+   "rows": [
+    [
+     "Paraguay",
+     109,
+     1
+    ],
+    [
+     "Promedio regional",
+     163
+    ],
+    [
+     "Brasil",
+     170
+    ],
+    [
+     "Perú",
+     183
+    ],
+    [
+     "Uruguay",
+     224
+    ]
+   ]
+  },
+  "cap": "Cobertura de la cartera vencida con previsiones (junio de 2026, FELABAN): Paraguay tenía el colchón más bajo de la comparación.",
+  "pasos": [
+   "Los bancos prestan los depósitos y algunos préstamos no se pagan",
+   "Las previsiones son el colchón para cubrir esas pérdidas",
+   "En Paraguay ese colchón era menor que en la región",
+   "Los depositantes no ven la calidad de cada banco (información asimétrica)",
+   "Si un banco oculta problemas, la crisis aparece de golpe, como con Ueno"
+  ],
+  "conceptos": [
+   [
+    "Información asimétrica",
+    "Cuando una parte sabe más que la otra; aquí, el banco sabe más que sus depositantes."
+   ],
+   [
+    "Morosidad",
+    "Parte de los préstamos que no se pagan a tiempo."
+   ],
+   [
+    "Previsiones",
+    "Dinero que un banco reserva para cubrir préstamos que tal vez no cobre."
+   ],
+   [
+    "Rentabilidad sobre activos (ROA)",
+    "Ganancia del banco dividida por todo lo que tiene."
+   ]
+  ],
+  "diagramas": [
+   "politica-monetaria"
+  ],
+  "rel": [
+   "ueno-morosidad",
+   "asoban-regulacion",
+   "ueno-deficit"
+  ],
+  "pregunta": {
+   "q": "¿Por qué los promedios buenos del sistema bancario no evitaron la crisis de Ueno?",
+   "opts": [
+    "Porque un promedio puede esconder los problemas de un solo banco",
+    "Porque la morosidad de Paraguay era la más alta de la región",
+    "Porque los bancos paraguayos no ganaban dinero",
+    "Porque el BCP no publica datos"
+   ],
+   "ok": 0,
+   "fb": "Los promedios mezclan a todos los bancos. Un banco con graves problemas puede pasar desapercibido si los demás están bien: por eso importa la información de cada entidad."
+  },
+  "evaluacion": {
+   "ganan": [
+    [
+     "Bancos bien capitalizados",
+     "Pueden mostrar sus números y ganar la confianza de los depositantes."
+    ],
+    [
+     "Supervisión bancaria",
+     "El informe da argumentos para pedir más previsiones y más información por entidad."
+    ]
+   ],
+   "pierden": [
+    [
+     "Depositantes",
+     "No pueden ver los riesgos de cada banco y dependen del supervisor."
+    ],
+    [
+     "Bancos con poco colchón",
+     "Podrían tener que reservar más dinero y ganar menos."
+    ]
+   ],
+   "corto": "Las cifras del sistema van a cambiar cuando se cuenten las pérdidas de Ueno.",
+   "largo": "Más previsiones y más transparencia harían al sistema más seguro, aunque los bancos ganarían algo menos y el crédito podría encarecerse.",
+   "supuestos": [
+    "Que las reglas de previsiones sean comparables entre países: el informe advierte que no siempre lo son"
+   ],
+   "conclusion": "Paraguay tenía bancos rentables y con baja morosidad, pero con un colchón menor que sus vecinos; la crisis de Ueno muestra que hace falta mirar a cada banco y no solo los promedios."
+  }
+ },
+ {
+  "id": "brasilenos-vivienda",
+  "fecha": "2026-11-21",
+  "medio": "Última Hora",
+  "url": "https://www.ultimahora.com/brasilenos-buscan-casa-en-paraguay-tras-eleccion-de-lula-segun-infocasas",
+  "titulo": "Tras la elección en Brasil, se cuadruplican las búsquedas de casas en Paraguay desde ese país",
+  "unidad": "micro",
+  "tema": "2.2",
+  "kc": "interdependencia",
+  "mundo": [
+   "brasil"
+  ],
+  "resumen": "Según InfoCasas, citado por Última Hora, en los 18 días posteriores al balotaje en Brasil entraron 97.322 visitas desde ese país a su portal de inmuebles en Paraguay, cuatro veces más que en los 18 días previos. Las búsquedas de inmuebles en Itapúa se multiplicaron por nueve y Encarnación fue la ciudad más buscada. La crisis de Ueno solo frenó una semana las búsquedas de los paraguayos.",
+  "contexto": "Es un ejemplo de cómo cambia la demanda por factores distintos del precio: aquí, las expectativas y las preferencias de compradores extranjeros después de un hecho político. Si esas visitas se convierten en compras o alquileres, la demanda de viviendas en ciudades como Encarnación y Ciudad del Este se desplazaría a la derecha y subirían los precios y alquileres. Hay que tener cuidado: una visita a un portal no es una compra, así que el dato mide interés, no ventas. Para los paraguayos que buscan casa, más demanda externa puede significar precios más altos.",
+  "datos": [
+   [
+    "97.322",
+    "Visitas desde Brasil en los 18 días posteriores a la elección"
+   ],
+   [
+    "×4",
+    "Aumento frente a los 18 días previos"
+   ],
+   [
+    "×9",
+    "Aumento de las búsquedas de inmuebles en Itapúa"
+   ],
+   [
+    "21.573",
+    "Visitantes desde São Paulo"
+   ],
+   [
+    "−18 %",
+    "Caída de la navegación de paraguayos entre el 3 y el 9 de noviembre (crisis de Ueno)"
+   ],
+   [
+    "+7 %",
+    "Navegación de paraguayos desde el 10 de noviembre, frente a semanas previas"
+   ]
+  ],
+  "clave": [
+   "×4",
+   "visitas desde Brasil a casas en Paraguay"
+  ],
+  "fig": {
+   "k": "mercado",
+   "mueve": "D",
+   "dir": 1
+  },
+  "cap": "Mercado de viviendas en Encarnación o Ciudad del Este: si más brasileños compran o alquilan, la demanda (D) se desplaza a la derecha y suben el precio y la cantidad.",
+  "pasos": [
+   "Un hecho político en Brasil cambia las expectativas de algunas familias",
+   "Buscan vivir o invertir en Paraguay: crece el interés por casas",
+   "Si compran o alquilan, aumenta la demanda de viviendas",
+   "A corto plazo la oferta de casas casi no cambia, así que suben los precios",
+   "Con el tiempo, precios más altos atraen más construcción"
+  ],
+  "conceptos": [
+   [
+    "Determinantes de la demanda",
+    "Factores distintos del precio que mueven la curva: gustos, expectativas, ingresos, número de compradores."
+   ],
+   [
+    "Número de compradores",
+    "Si llegan más compradores al mercado, la demanda total aumenta."
+   ],
+   [
+    "Oferta inelástica de vivienda",
+    "Construir casas lleva tiempo, así que la cantidad ofrecida cambia poco a corto plazo."
+   ]
+  ],
+  "diagramas": [
+   "oferta-demanda"
+  ],
+  "rel": [
+   "black-friday-cde"
+  ],
+  "pregunta": {
+   "q": "Si más familias brasileñas compran casas en Encarnación, ¿qué pasa en ese mercado?",
+   "opts": [
+    "La demanda se mueve a la derecha y sube el precio",
+    "La oferta se mueve a la derecha y baja el precio",
+    "La demanda se mueve a la izquierda y baja el precio",
+    "No cambia nada porque son extranjeros"
+   ],
+   "ok": 0,
+   "fb": "Más compradores aumentan la demanda. Como la oferta de casas no cambia rápido, el precio de equilibrio sube."
+  },
+  "evaluacion": {
+   "ganan": [
+    [
+     "Propietarios e inmobiliarias",
+     "Más interesados permiten vender o alquilar más y a mejor precio."
+    ],
+    [
+     "Construcción",
+     "Una demanda más alta puede impulsar nuevos proyectos."
+    ]
+   ],
+   "pierden": [
+    [
+     "Familias paraguayas que buscan casa",
+     "Pueden enfrentar precios y alquileres más altos en las ciudades más buscadas."
+    ]
+   ],
+   "corto": "Por ahora es interés en internet; el efecto en precios dependerá de cuántas visitas terminen en compras o alquileres.",
+   "largo": "Una llegada sostenida de compradores brasileños podría subir los precios en Itapúa y Alto Paraná y atraer inversión en construcción.",
+   "supuestos": [
+    "Que las visitas al portal se conviertan en operaciones reales",
+    "Que el interés no sea solo una reacción pasajera a la elección"
+   ],
+   "conclusion": "El dato muestra un posible aumento de la demanda por un factor externo, pero mide interés y no ventas; conviene esperar datos de operaciones antes de hablar de un alza de precios."
+  }
+ },
+ {
   "id": "soja-record",
   "fecha": "2026-11-19",
   "medio": "La Nación",
