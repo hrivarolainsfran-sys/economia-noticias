@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-30",
+ "actualizado": "2026-12-01",
  "indicadores": [
   {
    "n": "Tasa del BCP",
@@ -367,6 +367,11 @@
     "30 nov",
     "El BCP prepara el traspaso de depósitos de unos 1.100 clientes de Ueno a otros bancos.",
     "ueno-devolucion"
+   ],
+   [
+    "30 nov",
+    "El BCP extiende hasta el 18 de diciembre la exoneración de intereses a deudores de Ueno; el saldo del fondo de garantía vence el 2.",
+    "ueno-devolucion"
    ]
   ],
   "lentes": [
@@ -385,6 +390,471 @@
   ]
  },
  "noticias": [
+  {
+   "id": "pib-2025-71",
+   "fecha": "2026-11-30",
+   "medio": "Última Hora",
+   "url": "https://www.ultimahora.com/pib-crecio-un-7-1-en-2025-segun-el-bcp",
+   "mas": [
+    [
+     "La Nación",
+     "https://www.lanacion.com.py/negocios/2026/11/30/paraguay-crecio-71-en-2025-la-mayor-expansion-desde-el-2013/",
+     "2026-11-30"
+    ],
+    [
+     "ABC Color",
+     "https://www.abc.com.py/economia/2026/12/01/bcp-actualizo-datos-del-pib-y-confirmo-crecimiento-del-71-en-el-2025/",
+     "2026-12-01"
+    ],
+    [
+     "Prensa Mercosur",
+     "https://prensamercosur.org/2026/12/01/paraguay-el-pib-crecio-71-en-2025-con-expansion-en-casi-todos-los-sectores-de-la-economia/",
+     "2026-12-01"
+    ]
+   ],
+   "opinion": false,
+   "titulo": "El BCP corrige el PIB de 2025: creció 7,1 %, el mayor salto desde 2013",
+   "unidad": "macro",
+   "tema": "3.1",
+   "kc": "cambio",
+   "inst": [
+    "bcp"
+   ],
+   "sector": [
+    "agro",
+    "energia",
+    "industria"
+   ],
+   "resumen": "Con sus Cuentas Nacionales Anuales, el BCP elevó el crecimiento real de 2025 de 6,6 % a 7,1 %, la cifra más alta desde 2013 (8,3 %) y más del doble del promedio de la última década (3,2 %). En valores corrientes, el PIB llegó a G. 370,98 billones, 9,7 % más que en 2024. Por el lado del gasto, la inversión (formación bruta de capital, +17,6 %) y el consumo privado (+5,8 %) explicaron casi todo el crecimiento, mientras que las importaciones (+8,0 %) crecieron más que las exportaciones (+5,7 %).",
+   "contexto": "Según La Nación, la corrección se debe sobre todo a que el MAG revisó al alza sus estimaciones de cosecha: la agricultura creció 13,3 % (antes se calculaba 10,5 %), con maíz, caña de azúcar, soja y canola. Electricidad y agua subió 10,1 % porque el río recuperó caudal y las binacionales generaron más; la industria creció 6,2 %, empujada por la elaboración de aceites (+26,2 %), y los servicios 6,7 %, con hoteles y restaurantes (+13,7 %) y transporte (+12,3 %) al frente. Última Hora destaca dos datos útiles para medir la economía: el Ingreso Nacional Bruto (G. 356,76 billones) es menor que el PIB porque Paraguay paga más rentas al exterior de las que recibe, y las ganancias empresariales (excedente bruto de explotación, +11,0 %) crecieron más que los salarios (+8,4 %). ABC Color advierte que, pese a las buenas cifras, para muchos ciudadanos ese crecimiento «no llega», y que parte del salto es un efecto estadístico de recuperación del agro y la energía tras años malos.",
+   "datos": [
+    [
+     "7,1 %",
+     "Crecimiento real del PIB en 2025 (antes: 6,6 %)"
+    ],
+    [
+     "G. 370,98 bill.",
+     "PIB nominal de 2025 (+9,7 % en valores corrientes)"
+    ],
+    [
+     "3,2 %",
+     "Crecimiento promedio de los últimos diez años"
+    ],
+    [
+     "+13,3 %",
+     "Agricultura (maíz, arroz, trigo y algodón)"
+    ],
+    [
+     "+17,6 %",
+     "Formación bruta de capital: aportó 4,2 puntos al crecimiento"
+    ],
+    [
+     "+5,8 %",
+     "Consumo privado: aportó 3,8 puntos"
+    ],
+    [
+     "−0,4 %",
+     "Consumo público"
+    ],
+    [
+     "−0,9 pp",
+     "Aporte de las exportaciones netas (importaciones +8,0 %, exportaciones +5,7 %)"
+    ],
+    [
+     "G. 356,76 bill.",
+     "Ingreso Nacional Bruto, menor que el PIB por el pago neto de rentas al exterior"
+    ],
+    [
+     "+11,0 % / +8,4 %",
+     "Ganancias empresariales frente a remuneraciones de los trabajadores"
+    ]
+   ],
+   "clave": [
+    "7,1 %",
+    "Crecimiento del PIB en 2025, el mayor desde 2013"
+   ],
+   "fig": {
+    "k": "barras",
+    "u": "% de crecimiento real en 2025",
+    "rows": [
+     [
+      "Agricultura",
+      13.3,
+      1
+     ],
+     [
+      "Electricidad y agua",
+      10.1
+     ],
+     [
+      "Servicios",
+      6.7
+     ],
+     [
+      "Industria",
+      6.2
+     ],
+     [
+      "Construcción",
+      5.8
+     ],
+     [
+      "Ganadería",
+      5.6
+     ],
+     [
+      "PIB total",
+      7.1,
+      1
+     ]
+    ]
+   },
+   "cap": "Crecimiento real de cada sector en 2025, según las Cuentas Nacionales Anuales del BCP: la agricultura y la energía crecieron mucho más que el PIB total (7,1 %).",
+   "pasos": [
+    "El MAG corrige al alza sus datos de cosecha de 2025",
+    "El BCP recalcula el valor agregado de la agricultura: 13,3 %",
+    "Más generación en las binacionales y más inversión empujan el resto",
+    "El PIB real de 2025 pasa de 6,6 % a 7,1 %",
+    "Las importaciones crecen más que las exportaciones y restan 0,9 puntos"
+   ],
+   "conceptos": [
+    [
+     "PIB real",
+     "Valor de la producción a precios constantes: mide cuánto más se produjo, sin el efecto de los precios."
+    ],
+    [
+     "PIB nominal",
+     "Valor de la producción a precios corrientes; aquí creció 9,7 % porque también subieron los precios."
+    ],
+    [
+     "Método del gasto",
+     "PIB = C + I + G + (X − M)."
+    ],
+    [
+     "Ingreso Nacional Bruto (INB)",
+     "PIB más las rentas recibidas del exterior menos las pagadas al exterior."
+    ],
+    [
+     "Efecto estadístico (de base)",
+     "Una tasa alta que se explica en parte porque el año anterior fue malo."
+    ]
+   ],
+   "diagramas": [
+    "da-oa-da",
+    "da-oa-oacp"
+   ],
+   "rel": [
+    "dende-2027",
+    "itau-proyeccion",
+    "soja-molienda-record",
+    "maquinaria-agricola-27",
+    "el-nino-cosecha"
+   ],
+   "pregunta": {
+    "q": "En 2025 el PIB nominal de Paraguay creció 9,7 % y el PIB real 7,1 %. ¿Qué explica la diferencia?",
+    "opts": [
+     "Que también subieron los precios de lo producido",
+     "Que el país pagó rentas al exterior",
+     "Que las importaciones crecieron más que las exportaciones",
+     "Que el consumo público cayó 0,4 %"
+    ],
+    "ok": 0,
+    "fb": "El PIB nominal mide la producción a precios corrientes; el real, a precios constantes. La brecha entre ambos refleja el aumento de los precios (el deflactor del PIB)."
+   },
+   "evaluacion": {
+    "ganan": [
+     [
+      "Productores agrícolas",
+      "La cosecha de maíz, arroz, trigo y algodón se recuperó y la agricultura creció 13,3 %."
+     ],
+     [
+      "Empresas",
+      "El excedente bruto de explotación subió 11,0 %, más que las remuneraciones."
+     ],
+     [
+      "Estado (calificación y deuda)",
+      "Un PIB más grande baja la deuda como porcentaje del PIB y mejora la imagen ante inversores."
+     ]
+    ],
+    "pierden": [
+     [
+      "Trabajadores, en términos relativos",
+      "Las remuneraciones crecieron 8,4 %, menos que las ganancias: su parte del ingreso cae."
+     ],
+     [
+      "Industria del azúcar y del calzado",
+      "La producción de azúcar cayó 25,3 % y la de cuero y calzado 2,5 %."
+     ]
+    ],
+    "corto": "La revisión mejora los indicadores que se calculan sobre el PIB (deuda, déficit, presión tributaria), pero no cambia la situación de 2026, marcada por la crisis de Ueno.",
+    "largo": "Un crecimiento basado en la inversión (+17,6 %) amplía la capacidad productiva (OALP a la derecha); si depende del clima y de la soja, puede volver a caer en un año de sequía o de El Niño.",
+    "supuestos": [
+     "Que los datos del MAG y del BCP sean fiables.",
+     "Que la inversión de 2025 se mantenga y no haya sido algo puntual.",
+     "Que no cuente la economía informal que el PIB no mide bien."
+    ],
+    "conclusion": "El 7,1 % es un buen dato de producción, pero el PIB no muestra cómo se reparte: las ganancias crecieron más que los salarios y buena parte del salto se explica por la recuperación del agro tras años malos."
+   }
+  },
+  {
+   "id": "dolar-6700-2027",
+   "fecha": "2026-12-01",
+   "medio": "ABC Color",
+   "url": "https://www.abc.com.py/economia/2026/12/01/proyectan-una-cotizacion-de-g-6700-segun-exportaciones-y-flujos-de-capital/",
+   "mas": [
+    [
+     "La Nación",
+     "https://www.lanacion.com.py/negocios/2026/11/30/el-dolar-arranca-la-semana-a-la-baja-y-se-ubica-por-debajo-de-los-g-6300/",
+     "2026-11-30"
+    ]
+   ],
+   "opinion": false,
+   "titulo": "Proyectan un dólar a G. 6.700 en 2027: dependerá de la Fed, la soja y los capitales",
+   "unidad": "global",
+   "tema": "4.5",
+   "kc": "interdependencia",
+   "mundo": [
+    "eeuu",
+    "brasil",
+    "argentina"
+   ],
+   "resumen": "ABC Color recoge un análisis de Bloomberg Línea, con estimaciones de UBS Global Wealth Management y Greyhound Trading, según el cual el guaraní podría depreciarse hasta unos G. 6.700 por dólar en 2027; el diario aclara que es un escenario probable, no una certeza. Para Brasil, UBS proyecta R$ 5,50 por dólar en el primer trimestre y R$ 5,80 a fin de año, y en Argentina el mercado espera entre ARS 1.950 y 2.000 de promedio. Por ahora el dólar baja: el 30 de noviembre cotizaba G. 6.120 a la compra y G. 6.280 a la venta en las casas de cambio, y el promedio interbancario fue G. 6.357,79, según La Nación.",
+   "contexto": "El análisis señala tres factores para Paraguay: las exportaciones agrícolas, los ingresos de las binacionales y la entrada de capitales por la deuda pública emitida en guaraníes en el exterior. Si la Reserva Federal sube sus tasas y el BCP no lo acompaña, la diferencia de tasas se achica, los activos en guaraníes atraen menos y aumenta la demanda de dólares. En cambio, mejores precios de la soja traerían más dólares al país y frenarían la depreciación. ABC Color advierte que hay que distinguir los dólares que vienen de la producción de los que vienen de operaciones financieras, que son menos estables. Un real o un peso argentino que se deprecien más que el guaraní abaratan los productos de Brasil y Argentina y restan competitividad a los productores paraguayos.",
+   "datos": [
+    [
+     "G. 6.700",
+     "Dólar proyectado para 2027 (escenario de UBS y Greyhound Trading, vía Bloomberg Línea)"
+    ],
+    [
+     "G. 6.120 / 6.280",
+     "Compra y venta minorista el 30 de noviembre (La Nación)"
+    ],
+    [
+     "G. 6.357,79",
+     "Promedio interbancario del 30 de noviembre, según el BCP (La Nación)"
+    ],
+    [
+     "G. 6.255 / 6.100",
+     "Dólar previsto para fin de 2026 por analistas locales y por Itaú"
+    ],
+    [
+     "R$ 5,50 → 5,80",
+     "Real por dólar proyectado por UBS para 2027"
+    ],
+    [
+     "ARS 1.950-2.000",
+     "Peso argentino por dólar, promedio esperado para 2027"
+    ]
+   ],
+   "clave": [
+    "G. 6.700",
+    "Dólar proyectado para 2027"
+   ],
+   "fig": {
+    "k": "divisas",
+    "mueve": "D",
+    "dir": -1
+   },
+   "cap": "Si la Fed sube su tasa y la del BCP no cambia, invertir en guaraníes atrae menos: cae la demanda de guaraníes (D₁ a D₂) y el guaraní se deprecia (el dólar sube hacia G. 6.700).",
+   "pasos": [
+    "La Fed podría subir su tasa de interés",
+    "Se achica la diferencia entre las tasas de Paraguay y EE.UU.",
+    "Los inversores compran menos activos en guaraníes",
+    "Cae la demanda de guaraníes y el guaraní se deprecia",
+    "Mejores precios de la soja podrían compensar con más dólares"
+   ],
+   "conceptos": [
+    [
+     "Depreciación",
+     "Pérdida de valor de una moneda flotante frente a otra."
+    ],
+    [
+     "Diferencial de tasas",
+     "Diferencia entre la tasa de interés local y la de otro país; atrae o espanta capitales."
+    ],
+    [
+     "Flujos de capital",
+     "Dinero que entra o sale del país para invertir en activos financieros."
+    ],
+    [
+     "Tipo de cambio flotante",
+     "Lo fijan la oferta y la demanda de divisas, con intervenciones ocasionales del banco central."
+    ]
+   ],
+   "diagramas": [
+    "tipo-cambio",
+    "politica-monetaria"
+   ],
+   "rel": [
+    "dolar-agro",
+    "dolar-6600",
+    "guarani-cae",
+    "maquinaria-agricola-27",
+    "bcp-cambiaria"
+   ],
+   "pregunta": {
+    "q": "Si la Reserva Federal sube su tasa y el BCP mantiene la suya, ¿qué le pasaría al guaraní, todo lo demás igual?",
+    "opts": [
+     "Se depreciaría, porque cae la demanda de activos en guaraníes",
+     "Se apreciaría, porque llegan más capitales",
+     "No cambiaría, porque el tipo de cambio es fijo",
+     "Se apreciaría, porque suben las importaciones"
+    ],
+    "ok": 0,
+    "fb": "Con menos diferencia de tasas, invertir en guaraníes rinde menos en comparación: baja la demanda de guaraníes y sube el dólar."
+   },
+   "evaluacion": {
+    "ganan": [
+     [
+      "Exportadores",
+      "Recibirían más guaraníes por cada dólar vendido."
+     ],
+     [
+      "Producción local que compite con importaciones",
+      "Lo importado se encarece en guaraníes."
+     ]
+    ],
+    "pierden": [
+     [
+      "Importadores y consumidores",
+      "Pagan más por bienes importados, lo que puede subir la inflación."
+     ],
+     [
+      "Hogares y empresas con deudas en dólares",
+      "Su deuda pesa más si ganan en guaraníes."
+     ]
+    ],
+    "corto": "Hoy el dólar baja hacia G. 6.300 tras el pico de la crisis de Ueno; la proyección habla de 2027.",
+    "largo": "El tipo de cambio dependerá de la tasa de la Fed, del precio de la soja y de que sigan entrando capitales por la deuda pública; los dólares financieros son menos estables que los de la producción.",
+    "supuestos": [
+     "Que la Fed suba sus tasas.",
+     "Que el BCP no acompañe con su tasa.",
+     "Que la cosecha y los precios de la soja sean normales."
+    ],
+    "conclusion": "Una proyección no es un pronóstico seguro: sirve para ver cómo se conectan tasas, comercio y capitales; para el BCP el desafío es cuidar la estabilidad sin encarecer el crédito."
+   }
+  },
+  {
+   "id": "pesca-veda-subsidio",
+   "fecha": "2026-11-30",
+   "medio": "ABC Color",
+   "url": "https://www.abc.com.py/economia/2026/11/30/pescadores-reciben-subsidio-por-veda-y-reclaman-cambios-en-la-ley/",
+   "opinion": false,
+   "titulo": "Veda pesquera: el MDS paga G. 1.350 millones de subsidio y los pescadores piden cambiar la ley",
+   "unidad": "micro",
+   "tema": "2.8",
+   "kc": "sostenibilidad",
+   "sector": [
+    "agro"
+   ],
+   "resumen": "El Ministerio de Desarrollo Social habilitó el pago de unos G. 1.350 millones como subsidio a los pescadores durante la veda 2026-2027, informó Agustín Segovia, de la Asociación de Pescadores Profesionales del Río Paraná, a ABC Color. Hay 831 trabajadores registrados y la veda dura entre 50 y 51 días. Los pescadores piden desde hace dos años cambiar la Ley de Pesca para que el subsidio llegue de verdad a quienes pescan y cumplen la veda.",
+   "contexto": "Los peces de un río son un recurso común: nadie puede impedir que otro pesque (no excluible), pero lo que pesca uno ya no lo puede pescar otro (rival). Por eso cada pescador tiende a pescar de más y el recurso se agota, la llamada tragedia de los comunes. La veda prohíbe pescar durante la época de reproducción para que la población de peces se recupere, y el subsidio compensa el ingreso que los pescadores pierden en esas semanas, lo que ayuda a que cumplan la norma. Según Segovia, 2026 fue un buen año para la pesca por la crecida de los ríos y la mayor presencia de peces, después de periodos de escasez. El problema que plantean los pescadores es de diseño: si el subsidio lo cobran personas que no pescan, se gasta dinero público sin proteger el recurso.",
+   "datos": [
+    [
+     "G. 1.350 M",
+     "Subsidio por la veda 2026-2027, pagado por el MDS"
+    ],
+    [
+     "831",
+     "Trabajadores pesqueros beneficiarios"
+    ],
+    [
+     "50-51 días",
+     "Duración de la veda"
+    ],
+    [
+     "30-40",
+     "Pescadores que ya podían cobrar con su tarjeta de débito al momento del acto"
+    ]
+   ],
+   "clave": [
+    "G. 1.350 M",
+    "Subsidio a pescadores durante la veda"
+   ],
+   "fig": {
+    "k": "externalidad",
+    "t": 0
+   },
+   "cap": "Sin veda, cada pescador solo mira su costo privado y pesca más de lo socialmente óptimo, porque no paga el costo de dejar menos peces para los demás. La veda y el subsidio buscan acercar la cantidad pescada al óptimo social.",
+   "pasos": [
+    "Los peces del río son un recurso común: rivales y no excluibles",
+    "Cada pescador tiende a pescar de más y el recurso se agota",
+    "El Estado impone una veda de unos 50 días en la época de reproducción",
+    "El MDS paga un subsidio para compensar el ingreso perdido",
+    "Si el subsidio llega a quienes no pescan, se gasta sin proteger el recurso"
+   ],
+   "conceptos": [
+    [
+     "Recurso común",
+     "Bien rival y no excluible, como los peces de un río."
+    ],
+    [
+     "Tragedia de los comunes",
+     "Sobreexplotación de un recurso común porque nadie tiene incentivo a cuidarlo."
+    ],
+    [
+     "Veda",
+     "Prohibición temporal de pescar o cazar para proteger la reproducción."
+    ],
+    [
+     "Subsidio",
+     "Pago del Estado a productores o personas; aquí compensa el ingreso perdido."
+    ],
+    [
+     "Sostenibilidad",
+     "Usar un recurso sin comprometer su disponibilidad futura."
+    ]
+   ],
+   "diagramas": [
+    "externalidad"
+   ],
+   "rel": [
+    "dragado-puertos",
+    "el-nino-cosecha",
+    "biodiesel-b100-fluvial"
+   ],
+   "pregunta": {
+    "q": "¿Por qué el Estado prohíbe pescar durante unas semanas al año en el río Paraná?",
+    "opts": [
+     "Porque los peces son un recurso común que tiende a sobreexplotarse",
+     "Porque los peces son un bien público puro",
+     "Para subir el precio del pescado a favor de los pescadores",
+     "Porque la pesca genera una externalidad positiva"
+    ],
+    "ok": 0,
+    "fb": "Los peces son rivales y no excluibles: cada pescador tiende a pescar de más y el recurso se agota. La veda limita la captura en la época de reproducción."
+   },
+   "evaluacion": {
+    "ganan": [
+     [
+      "Pescadores que cumplen la veda",
+      "Reciben un ingreso mientras no pueden trabajar."
+     ],
+     [
+      "Futuros pescadores y consumidores",
+      "Si la veda funciona, habrá más peces en los próximos años."
+     ]
+    ],
+    "pierden": [
+     [
+      "Contribuyentes",
+      "Financian G. 1.350 millones, que se desperdician si cobran personas que no pescan."
+     ],
+     [
+      "Pescadores no registrados",
+      "No pueden pescar durante la veda y no reciben el subsidio."
+     ]
+    ],
+    "corto": "Durante unos 50 días baja la oferta de pescado de río; los pescadores registrados cobran el subsidio.",
+    "largo": "Si la veda se cumple, la población de peces se recupera y la pesca es sostenible; si el subsidio está mal focalizado, pierde apoyo y la norma se cumple menos.",
+    "supuestos": [
+     "Que la veda se controle y se cumpla.",
+     "Que el registro de pescadores sea correcto.",
+     "Que el clima y el caudal de los ríos no cambien mucho la población de peces."
+    ],
+    "conclusion": "Combinar una prohibición con un subsidio es una forma razonable de cuidar un recurso común sin dejar sin ingreso a los pescadores, pero solo funciona si el pago está bien focalizado, que es justamente lo que reclama el sector."
+   }
+  },
   {
    "id": "el-nino-cosecha",
    "fecha": "2026-11-28",
@@ -1475,7 +1945,7 @@
     "mef"
    ],
    "resumen": "El 12 de noviembre, en sesión extraordinaria, Diputados dio media sanción al Presupuesto 2027 tomando como base la versión del Ejecutivo con su adenda, según Última Hora. El plan suma unos G. 164 billones (US$ 25.478,2 millones), 11,1 % más que lo aprobado para 2026, con un recorte de G. 1,7 billones (US$ 276 millones) en gastos de funcionamiento. El déficit previsto se mantiene en 3,9 % del PIB y el proyecto pasa al Senado, que tiene 15 días para estudiarlo. Para el exministro de Hacienda Benigno López, citado por Última Hora, el recorte es «un gesto, no una reforma»: hacen falta más formalidad y más recaudación genuina. El 16 de noviembre, el presidente Alliana y los gremios (UIP, Centro de Importadores y otros) acordaron crear un «Gabinete de Impulso Económico» para proponer cambios al proyecto en el Senado; el presidente de la UIP, Enrique Duarte, dijo a Última Hora que tras la crisis el Presupuesto está «aún más desfasado de la realidad». Alliana anunció además un recorte de hasta US$ 100 millones en Hambre Cero, según La Nación. El 18 de noviembre, Última Hora informó que el Senado prevé estudiar el proyecto el lunes 23 con el ministro de Economía, Oscar Lovera, y votarlo el martes 24; el Congreso tiene hasta el 20 de diciembre para enviarlo al Ejecutivo. Ese día, funcionarios del Hospital de Clínicas marcharon contra un recorte que, según su sindicato, reduciría hasta G. 1,3 millones los ingresos de unos 6.000 trabajadores (ABC Color). El 22 de noviembre, Última Hora informó que el Senado empieza el lunes 23 con el ministro Lovera y prevé votar en plenaria el martes 24. Según ese diario, la versión con media sanción de Diputados suma G. 164,9 billones (US$ 25.546,5 millones), 10,7 % más que en 2026, con un déficit de 3,8 % del PIB, levemente por debajo del 3,9 % inicial; Diputados sumó, entre otros, fondos para el salario de médicos, la Justicia Electoral y las universidades. El 23 de noviembre, la Comisión de Hacienda del Senado recibió al ministro Oscar Lovera. Su presidente, Silvio Ovelar, dijo a Última Hora que varios senadores rechazan los recortes generalizados a remuneraciones extraordinarias y bonificaciones y prefieren revisar entidad por entidad, protegiendo a las universidades y al MEC. Diputados había sumado G. 44.000 millones para las universidades nacionales. El Senado puede aprobar la versión inicial, la de la Comisión Bicameral, la de Diputados o una propia. El 24 de noviembre, tras unas 11 horas de estudio, la Comisión de Hacienda del Senado dejó el proyecto en unos US$ 25.500 millones, US$ 200 millones menos que la propuesta del Ejecutivo (US$ 25.754 millones), según su presidente Silvio Ovelar (ABC Color). Repuso fondos para Salud, la UNA y las universidades del interior, y todas las remuneraciones extraordinarias y bonificaciones que había recortado Diputados; Hambre Cero pierde US$ 64 millones, pero la alimentación escolar cubriría 155 días (Última Hora). El pleno lo trata el jueves 26 de noviembre; por ley debe votarlo antes del 30 de noviembre y luego vuelve a Diputados. El 26 de noviembre, tras una sesión de más de 10 horas, el pleno del Senado aprobó el Presupuesto con cambios y lo remitió a Diputados, según ABC Color. Sobre la base de la Comisión de Hacienda, el total ronda G. 165,3 billones (US$ 25.596 millones al tipo de cambio presupuestado de G. 6.458), G. 1 billón menos que el proyecto del Ejecutivo, aunque el monto final todavía se recalculaba. Según el presidente de la comisión, Silvio Ovelar, el déficit previsto es 3,9 % del PIB (unos US$ 2.615 millones) y Hambre Cero tendrá un recorte de G. 830.000 millones (unos US$ 130 millones); los días de entrega de alimentos bajan de cerca de 190 a 153. El Senado repuso las remuneraciones complementarias que habían recortado el Ejecutivo y Diputados, G. 159.000 millones para máquinas de votación y G. 45.000 millones para combustible de la Policía. Ese mismo día, la Unión Industrial Paraguaya pidió al Congreso un recorte equivalente al 1,5 % del PIB y criticó que el proyecto use deuda para gastos corrientes (ABC Color). El 27 de noviembre, la Asociación Rural del Paraguay (ARP) rechazó la versión del Senado y reiteró la propuesta del Foro Multisectorial (más de 100 gremios): recortar hasta US$ 670 millones y bajar el déficit un punto, a 2,9 % del PIB. También pidió explicar un proyecto de ley que prevé emitir Letras del Tesoro por G. 3,1 billones (US$ 482 millones) para cubrir el Presupuesto 2026 (Última Hora).",
-   "contexto": "El recorte se concentra en pasajes, viáticos y traslados (G. 741.562 millones, sobre todo de la Presidencia), además de mantenimiento, publicidad, consultorías y bonificaciones; los gastos reservados del presidente bajan a la mitad. Salud, IPS, Educación, Obras Públicas y la Diben quedaron fuera de los recortes, y US$ 95,1 millones se reasignaron a medicamentos, obras y educación. Como no se tocó la Fuente 20 (crédito público), el Gobierno sigue previendo endeudarse por US$ 469,9 millones más US$ 1.520,6 millones para pagar deudas con proveedores, explicó el ministro Óscar Lovera. Es un caso de reasignación del gasto público: cambia su composición más que su tamaño total, por eso el déficit no baja. El 13 de noviembre el ministro Oscar Lovera dijo a Diputados que la crisis de Ueno es un caso puntual y que espera mantener la emisión de bonos en el exterior: el plan prevé colocar G. 17,4 billones (US$ 2.708,7 millones), hasta 70 % más que en 2026, el 99 % en el mercado internacional (Última Hora). En la versión del Senado, Salud recibe unos G. 18 billones, de los cuales G. 6,3 billones (US$ 975 millones) son deudas pendientes con proveedores; Ovelar atribuyó parte del déficit a esas cuentas atrasadas con proveedores de medicamentos y empresas de obras (ABC Color, 27 nov). También se suman 30.000 adultos mayores a la pensión alimentaria (406.000 en total) y Tekoporã recibe G. 587.000 millones. Para el analista Jorge Garicoche, citado por ABC Color (26 nov), un déficit de 3,9 % «no es sostenible en el mediano plazo»: el proyecto incluye US$ 870 millones de «otros ingresos» que considera difíciles de concretar, y habría que conseguir unos US$ 2.500 millones en deuda, cerca de US$ 1.000 millones más si esos ingresos no llegan. El 30 de noviembre, el presidente de la UIP, Enrique Duarte, advirtió en ABC Color que el déficit puede volverse «una bola de nieve» y pidió focalizar los programas sociales y volver a la disciplina fiscal.",
+   "contexto": "El recorte se concentra en pasajes, viáticos y traslados (G. 741.562 millones, sobre todo de la Presidencia), además de mantenimiento, publicidad, consultorías y bonificaciones; los gastos reservados del presidente bajan a la mitad. Salud, IPS, Educación, Obras Públicas y la Diben quedaron fuera de los recortes, y US$ 95,1 millones se reasignaron a medicamentos, obras y educación. Como no se tocó la Fuente 20 (crédito público), el Gobierno sigue previendo endeudarse por US$ 469,9 millones más US$ 1.520,6 millones para pagar deudas con proveedores, explicó el ministro Óscar Lovera. Es un caso de reasignación del gasto público: cambia su composición más que su tamaño total, por eso el déficit no baja. El 13 de noviembre el ministro Oscar Lovera dijo a Diputados que la crisis de Ueno es un caso puntual y que espera mantener la emisión de bonos en el exterior: el plan prevé colocar G. 17,4 billones (US$ 2.708,7 millones), hasta 70 % más que en 2026, el 99 % en el mercado internacional (Última Hora). En la versión del Senado, Salud recibe unos G. 18 billones, de los cuales G. 6,3 billones (US$ 975 millones) son deudas pendientes con proveedores; Ovelar atribuyó parte del déficit a esas cuentas atrasadas con proveedores de medicamentos y empresas de obras (ABC Color, 27 nov). También se suman 30.000 adultos mayores a la pensión alimentaria (406.000 en total) y Tekoporã recibe G. 587.000 millones. Para el analista Jorge Garicoche, citado por ABC Color (26 nov), un déficit de 3,9 % «no es sostenible en el mediano plazo»: el proyecto incluye US$ 870 millones de «otros ingresos» que considera difíciles de concretar, y habría que conseguir unos US$ 2.500 millones en deuda, cerca de US$ 1.000 millones más si esos ingresos no llegan. El 30 de noviembre, el presidente de la UIP, Enrique Duarte, advirtió en ABC Color que el déficit puede volverse «una bola de nieve» y pidió focalizar los programas sociales y volver a la disciplina fiscal. El 30 de noviembre, el economista Rodrigo Ibarrola (Cadep) dijo a Última Hora que el endeudamiento previsto pasa de G. 13,9 a G. 23,74 billones y que la deuda subiría de 35 % a 38 % del PIB en un año; criticó que el MEF conserve la facultad de emitir hasta US$ 1.990 millones sin ratificación del Congreso y que la meta tributaria (G. 48,68 billones, +7,4 %) sea optimista. Jorge Garicoche (Mentu) señaló que el servicio de la deuda ya supera el presupuesto de Obras Públicas.",
    "datos": [
     [
      "G. 165,3 bill.",
@@ -1552,6 +2022,10 @@
     [
      "US$ 2.500 M",
      "Deuda que habría que conseguir para financiar 2027, según Jorge Garicoche"
+    ],
+    [
+     "35 % → 38 %",
+     "Deuda pública sobre el PIB con el Presupuesto 2027, según Rodrigo Ibarrola (Cadep)"
     ]
    ],
    "clave": [
@@ -1775,6 +2249,11 @@
     [
      "ABC Color",
      "https://www.abc.com.py/economia/2026/11/30/pgn-2027-uip-advierte-que-el-deficit-fiscal-puede-convertirse-en-un-problema-dificil-de-controlar/",
+     "2026-11-30"
+    ],
+    [
+     "Última Hora",
+     "https://www.ultimahora.com/mas-deudas-y-dudas-sobre-los-ingresos-ponen-presion-al-pgn-2027-advierten-expertos",
      "2026-11-30"
     ]
    ]
@@ -2466,7 +2945,7 @@
   },
   {
    "id": "consumo-cae",
-   "fecha": "2026-11-26",
+   "fecha": "2026-11-30",
    "medio": "La Nación",
    "url": "https://www.lanacion.com.py/negocios/2026/11/09/crisis-de-ueno-bank-pone-en-riesgo-el-repunte-de-ventas-en-diciembre-advierte-capasu/",
    "mas": [
@@ -2524,6 +3003,11 @@
      "ABC Color",
      "https://www.abc.com.py/economia/2026/11/26/ahorro-py-comercios-preparan-descuentos-con-campana-de-fin-de-ano-ante-incertidumbre-en-el-consumo/",
      "2026-11-26"
+    ],
+    [
+     "Última Hora",
+     "https://www.ultimahora.com/comercios-y-proveedores-lanzan-descuentos-para-abaratar-canasta-basica",
+     "2026-11-30"
     ]
    ],
    "titulo": "La crisis de Ueno frena el consumo: multitiendas venden hasta 70 % menos",
@@ -2533,7 +3017,7 @@
    "sector": [
     "comercio"
    ],
-   "resumen": "Según La Nación, los socios de Asimcopar (importadores y comerciantes) reportan caídas de ventas de hasta 70 % en las multitiendas tras la caída de Ueno Bank. La Cámara de Supermercados (Capasu) dice que sus ventas cayeron cerca de 10 % en las primeras 72 horas y que unas 9.000 personas podrían quedar sin empleo entre trabajadores directos e indirectos del grupo. El 13 de noviembre, Asimcopar informó que sus ventas siguen 30 % abajo y que el efectivo pasó a ser el 70 % de los pagos; antes de la crisis cerca del 80 % de las compras se hacían con medios digitales (Última Hora). El 18 de noviembre, el presidente de Asimcopar, Eugenio Caje, dijo a La Nación que las ventas siguen entre 30 % y 40 % abajo, que 8 de cada 10 pagos se hacen en efectivo y que solo llega el 10 % de los unos 100 contenedores semanales habituales; el gremio pidió al MIC un préstamo puente. El 20 de noviembre, ABC Color describió el Mercadito de Asunción casi vacío: muchos clientes pagaban con tarjetas o transferencias de Ueno, ahora pagan en efectivo y el efectivo escasea; los vendedores dicen que no pueden bajar precios y tratan de no subirlos. Según Última Hora, el presidente de la Asociación de Restaurantes (Arpy), Oliver Gayet, estima que la gastronomía facturó 30 % menos en octubre que un año antes (20 % menos en septiembre) y que los primeros días de noviembre fueron peores, sobre todo en delivery. El 21 de noviembre, el presidente de Capasu, Gustavo Lezcano, dijo a ABC Color que las ventas de los supermercados volvieron a niveles normales, aunque rubros de ocio como las bebidas alcohólicas siguen rezagados; Gayet (Arpy) contó a ABC que la gente sigue saliendo a comer, pero gasta menos, y que las empresas reducen a la mitad lo que pagan por persona en eventos de fin de año. El 26 de noviembre, La Nación informó que la Asociación de Organizadores de Eventos (Aseppe) estima 30 % menos actividades en el corto plazo, con efectos hasta el primer trimestre de 2027, y que las agencias de viajes también venden menos. Ese día, el MIC y la Comampar lanzaron la campaña de descuentos «Ahorra PY», del 27 de noviembre al 11 de diciembre, con 21 comercios y más de 70 marcas, ante la incertidumbre en el consumo (ABC Color).",
+   "resumen": "Según La Nación, los socios de Asimcopar (importadores y comerciantes) reportan caídas de ventas de hasta 70 % en las multitiendas tras la caída de Ueno Bank. La Cámara de Supermercados (Capasu) dice que sus ventas cayeron cerca de 10 % en las primeras 72 horas y que unas 9.000 personas podrían quedar sin empleo entre trabajadores directos e indirectos del grupo. El 13 de noviembre, Asimcopar informó que sus ventas siguen 30 % abajo y que el efectivo pasó a ser el 70 % de los pagos; antes de la crisis cerca del 80 % de las compras se hacían con medios digitales (Última Hora). El 18 de noviembre, el presidente de Asimcopar, Eugenio Caje, dijo a La Nación que las ventas siguen entre 30 % y 40 % abajo, que 8 de cada 10 pagos se hacen en efectivo y que solo llega el 10 % de los unos 100 contenedores semanales habituales; el gremio pidió al MIC un préstamo puente. El 20 de noviembre, ABC Color describió el Mercadito de Asunción casi vacío: muchos clientes pagaban con tarjetas o transferencias de Ueno, ahora pagan en efectivo y el efectivo escasea; los vendedores dicen que no pueden bajar precios y tratan de no subirlos. Según Última Hora, el presidente de la Asociación de Restaurantes (Arpy), Oliver Gayet, estima que la gastronomía facturó 30 % menos en octubre que un año antes (20 % menos en septiembre) y que los primeros días de noviembre fueron peores, sobre todo en delivery. El 21 de noviembre, el presidente de Capasu, Gustavo Lezcano, dijo a ABC Color que las ventas de los supermercados volvieron a niveles normales, aunque rubros de ocio como las bebidas alcohólicas siguen rezagados; Gayet (Arpy) contó a ABC que la gente sigue saliendo a comer, pero gasta menos, y que las empresas reducen a la mitad lo que pagan por persona en eventos de fin de año. El 26 de noviembre, La Nación informó que la Asociación de Organizadores de Eventos (Aseppe) estima 30 % menos actividades en el corto plazo, con efectos hasta el primer trimestre de 2027, y que las agencias de viajes también venden menos. Ese día, el MIC y la Comampar lanzaron la campaña de descuentos «Ahorra PY», del 27 de noviembre al 11 de diciembre, con 21 comercios y más de 70 marcas, ante la incertidumbre en el consumo (ABC Color). El 30 de noviembre, el MIC y los gremios anunciaron descuentos en la canasta básica durante diciembre: por primera vez se suman los almaceneros (más de 50.000 despensas, más del 60 % del consumo masivo), del 14 al 27 de diciembre; los supermercados de Capasu harán «Oferta Porã» del 18 al 31, con descuentos de 15 % a 40 % en más de 200 productos, y la carne vacuna todavía no está incluida (Última Hora y ABC Color). El presidente de la UIP, Enrique Duarte, dijo que el consumo está «prácticamente recuperado».",
    "contexto": "El consumo es el componente más grande de la demanda agregada. Cuando miles de familias no pueden usar sus ahorros por unos días y crece la incertidumbre, gastan menos y la DA se mueve a la izquierda. Según Capasu, las ventas empezaron a normalizarse a medida que el Fondo de Garantía de Depósitos devolvió el dinero a los pequeños ahorristas, pero el riesgo ahora es el desempleo: hasta octubre los supermercados crecían entre 8 % y 10 %, y en diciembre suelen vender entre 15 % y 20 % más que otros meses por el aguinaldo. Asimcopar advierte además que muchos comercios perdieron capital para reponer mercadería, y que la mitad de lo que venden las multitiendas lo producen mipymes nacionales.",
    "datos": [
     [
@@ -2591,6 +3075,10 @@
     [
      "−30 %",
      "Caída prevista de los eventos en el corto plazo, según la Aseppe"
+    ],
+    [
+     "50.000+",
+     "Despensas que se suman por primera vez a la campaña de descuentos de diciembre"
     ]
    ],
    "clave": [
@@ -2740,13 +3228,23 @@
      "ABC Color",
      "https://www.abc.com.py/economia/2026/11/30/se-espera-luz-verde-para-transferir-depositos-a-ahorristas-y-mipymes-pendientes-esta-semana/",
      "2026-11-30"
+    ],
+    [
+     "ABC Color",
+     "https://www.abc.com.py/economia/2026/11/30/ueno-bank-bcp-extiende-plazo-de-exoneracion-de-intereses-moratorios-y-recargos-por-prestamos-y-tarjetas/",
+     "2026-11-30"
+    ],
+    [
+     "Última Hora",
+     "https://www.ultimahora.com/caso-ueno-plazo-de-resolucion-vence-esta-semana",
+     "2026-11-30"
     ]
    ],
    "titulo": "Ueno: tras el anticipo del fondo de garantía, el BCP traspasará depósitos de hasta G. 5.000 millones a otros bancos",
    "unidad": "micro",
    "tema": "2.10",
    "kc": "intervencion",
-   "resumen": "Con la Ley 7755/26, el fondo de garantía de depósitos (FGD) puede adelantar hasta G. 121.760.000 (40 salarios mínimos) por cliente de Ueno Bank. Según el BCP, citado por Última Hora, al vencer el plazo legal el 11 de noviembre el anticipo llegó al 100 % de los clientes: 1.812.348 personas, por G. 3,99 billones (unos US$ 644 millones). A 29.988 titulares de certificados de depósito (CDA) el dinero ya se transfirió, pero se libera después de validar sus datos en una plataforma del BCP; el resto, hasta 75 salarios mínimos, se pagará en las próximas semanas. Según ABC Color (16 nov), queda un remanente de poco más de G. 1 billón por cubrir y el lunes 16 vence el plazo del balance de exclusión; después se licitarán las carteras entre bancos y financieras, y lo obtenido servirá para pagar los 35 salarios mínimos que faltan hasta el tope de 75 (G. 228.300.000). El 20 de noviembre, tras reunirse con el presidente del BCP, Jorge Schreiner, el presidente Pedro Alliana aseguró que se devolverá el 100 % de los depósitos a la vista, a plazo y en CDA, según La Nación; el BCP detallaría el cronograma en los próximos días. El diario informó además que hay unos G. 9 billones (unos US$ 1.450 millones) en activos valuados para transferir a los bancos en lotes de US$ 60 a 80 millones, con 10 días para analizarlos. Según ABC Color (20 nov), la presidenta ejecutiva de Asoban, Liz Cramer, explicó que los depósitos de hasta 40 salarios mínimos ya fueron transferidos a los bancos, pero los ahorristas podrán usarlos cuando el BCP verifique a quién pertenecen y ordene el desbloqueo; los bancos ofrecen créditos para gastos diarios, que pueden incluir seis meses de gracia. El 26 de noviembre, el presidente del BCP, Jorge Schreiner, y los directores Pedro Acosta y Fernando Rivarola presentaron una nueva hoja de ruta, según La Nación y Última Hora: desde la semana siguiente, otros bancos asumirán los depósitos de unos 1.000 clientes (personas, mipymes y medianas empresas) con un tope inicial de G. 2.000 millones, ampliable a G. 5.000 millones, lo que alcanzaría a más del 99 % de los depositantes originales. Los bancos receptores reciben a cambio activos sanos de Ueno, sin un desembolso directo del FGD. Quedarían entre 100 y 160 grandes depositantes para una etapa posterior, y una ley de urgencia fijaría hasta 180 días para la liquidación, con metas cada 30 días. Según ABC Color (30 de noviembre), el balance de exclusión estaría listo el lunes 30 y, tras una licitación entre bancos, unos 1.100 clientes (incluidas mipymes) recibirían esta semana hasta G. 5.000 millones en otra entidad; los 160 mayores depositantes, sobre todo entidades públicas, quedan para después.",
+   "resumen": "Con la Ley 7755/26, el fondo de garantía de depósitos (FGD) puede adelantar hasta G. 121.760.000 (40 salarios mínimos) por cliente de Ueno Bank. Según el BCP, citado por Última Hora, al vencer el plazo legal el 11 de noviembre el anticipo llegó al 100 % de los clientes: 1.812.348 personas, por G. 3,99 billones (unos US$ 644 millones). A 29.988 titulares de certificados de depósito (CDA) el dinero ya se transfirió, pero se libera después de validar sus datos en una plataforma del BCP; el resto, hasta 75 salarios mínimos, se pagará en las próximas semanas. Según ABC Color (16 nov), queda un remanente de poco más de G. 1 billón por cubrir y el lunes 16 vence el plazo del balance de exclusión; después se licitarán las carteras entre bancos y financieras, y lo obtenido servirá para pagar los 35 salarios mínimos que faltan hasta el tope de 75 (G. 228.300.000). El 20 de noviembre, tras reunirse con el presidente del BCP, Jorge Schreiner, el presidente Pedro Alliana aseguró que se devolverá el 100 % de los depósitos a la vista, a plazo y en CDA, según La Nación; el BCP detallaría el cronograma en los próximos días. El diario informó además que hay unos G. 9 billones (unos US$ 1.450 millones) en activos valuados para transferir a los bancos en lotes de US$ 60 a 80 millones, con 10 días para analizarlos. Según ABC Color (20 nov), la presidenta ejecutiva de Asoban, Liz Cramer, explicó que los depósitos de hasta 40 salarios mínimos ya fueron transferidos a los bancos, pero los ahorristas podrán usarlos cuando el BCP verifique a quién pertenecen y ordene el desbloqueo; los bancos ofrecen créditos para gastos diarios, que pueden incluir seis meses de gracia. El 26 de noviembre, el presidente del BCP, Jorge Schreiner, y los directores Pedro Acosta y Fernando Rivarola presentaron una nueva hoja de ruta, según La Nación y Última Hora: desde la semana siguiente, otros bancos asumirán los depósitos de unos 1.000 clientes (personas, mipymes y medianas empresas) con un tope inicial de G. 2.000 millones, ampliable a G. 5.000 millones, lo que alcanzaría a más del 99 % de los depositantes originales. Los bancos receptores reciben a cambio activos sanos de Ueno, sin un desembolso directo del FGD. Quedarían entre 100 y 160 grandes depositantes para una etapa posterior, y una ley de urgencia fijaría hasta 180 días para la liquidación, con metas cada 30 días. Según ABC Color (30 de noviembre), el balance de exclusión estaría listo el lunes 30 y, tras una licitación entre bancos, unos 1.100 clientes (incluidas mipymes) recibirían esta semana hasta G. 5.000 millones en otra entidad; los 160 mayores depositantes, sobre todo entidades públicas, quedan para después. El 30 de noviembre, el BCP extendió hasta el 18 de diciembre la exoneración de intereses moratorios y recargos para los deudores de Ueno, porque todavía no se definió el traspaso de las carteras de crédito; los canales para pagar esas deudas aún no están habilitados (ABC Color). El plazo para pagar el saldo del fondo de garantía vence el miércoles 2 de diciembre, y según Última Hora el BCP identificó G. 9,2 billones (unos US$ 1.500 millones) en activos para respaldar el traspaso de depósitos y créditos.",
    "contexto": "La garantía de depósitos protege a los ahorristas que no pueden saber cómo maneja un banco su dinero: el banco sabe mucho más que el cliente, un caso de información asimétrica. Pero también tiene un costo: si los bancos saben que el Estado cubrirá a sus clientes, pueden asumir más riesgos (riesgo moral). Por eso la garantía tiene un tope y viene acompañada de supervisión. Unos 280.000 clientes que solo tenían cuenta en Ueno recibirán cuentas temporales por 90 días en otros bancos. El BCP informó que Ueno tenía unos G. 14,5 billones en depósitos y que el FGD cubre hasta G. 4,5 billones, el 26 %; la próxima etapa es pasar activos y pasivos a otra entidad. El FGD ya desembolsó unos US$ 644 millones, dispone de unos US$ 900 millones y pasará a figurar entre los acreedores de Ueno (La Nación). Según Última Hora, Schreiner dijo que las tasas de los CDA traspasados podrían bajar de 12 % a 7 u 8 %: el ahorrista recupera su dinero, pero con un rendimiento menor. Los 30.000 cuotapartistas de los fondos mutuos de Ueno podrán rescatar hasta G. 30 millones por semana.",
    "datos": [
     [
@@ -2800,6 +3298,10 @@
     [
      "2 dic",
      "Plazo para pagar el saldo del fondo de garantía (35 salarios mínimos)"
+    ],
+    [
+     "18 dic",
+     "Nuevo plazo de la exoneración de intereses moratorios a deudores de Ueno (antes: 30 nov)"
     ]
    ],
    "clave": [
@@ -4004,7 +4506,7 @@
   },
   {
    "id": "indemnizacion-vazquez",
-   "fecha": "2026-11-24",
+   "fecha": "2026-11-30",
    "medio": "Última Hora",
    "url": "https://www.ultimahora.com/grupo-vazquez-ejecutivo-propone-ley-para-indemnizacion-parcial-de-g-15-millones-a-ex-trabajadores",
    "mas": [
@@ -4012,6 +4514,11 @@
      "ABC Color",
      "https://www.abc.com.py/economia/2026/11/24/grupo-vazquez-proyecto-de-alliana-para-auxiliar-a-trabajadores-es-un-parche-dice-abogado-laboralista/",
      "2026-11-24"
+    ],
+    [
+     "Última Hora",
+     "https://www.ultimahora.com/proponen-duplicar-monto-del-pago-de-anticipo-a-ex-trabajadores-del-grupo-vazquez",
+     "2026-11-30"
     ]
    ],
    "titulo": "Alliana propone adelantar 5 salarios mínimos a los trabajadores del Grupo Vázquez",
@@ -4021,7 +4528,7 @@
    "inst": [
     "ips"
    ],
-   "resumen": "El presidente Pedro Alliana anunció un proyecto de ley para adelantar a cada extrabajador de las empresas del Grupo Vázquez una indemnización parcial de hasta 5 salarios mínimos (G. 15.220.000). Según Última Hora, son casi 5.000 trabajadores y la medida costaría G. 62.000 millones (unos US$ 10 millones); Alliana dijo que el Estado luego cobrará a las empresas, pero no precisó de dónde saldrán los fondos. También se mantiene la cobertura del IPS hasta fin de año.",
+   "resumen": "El presidente Pedro Alliana anunció un proyecto de ley para adelantar a cada extrabajador de las empresas del Grupo Vázquez una indemnización parcial de hasta 5 salarios mínimos (G. 15.220.000). Según Última Hora, son casi 5.000 trabajadores y la medida costaría G. 62.000 millones (unos US$ 10 millones); Alliana dijo que el Estado luego cobrará a las empresas, pero no precisó de dónde saldrán los fondos. También se mantiene la cobertura del IPS hasta fin de año. El 30 de noviembre, la Comisión de Legislación del Senado estudió el proyecto; los extrabajadores pidieron duplicar el anticipo a G. 30 millones para unos 6.000 afectados, incluidos tercerizados y prestadores de servicios, y el Senado prevé tratarlo en sesión extraordinaria el martes 1 de diciembre, según Última Hora.",
    "contexto": "A tres semanas del cierre de las empresas ligadas a Ueno, los trabajadores no cobran sueldos ni liquidaciones y protestan a diario. Perder el ingreso de golpe reduce el consumo de esas familias, un efecto que se suma a la caída de ventas del comercio. El adelanto funciona como una transferencia temporal: sostiene el consumo y la equidad mientras se liquidan los bienes de las empresas. El riesgo es fiscal: si el Estado no logra recuperar el dinero, el costo termina en los contribuyentes. Un abogado laboralista citado por ABC Color calificó el proyecto de «parche».",
    "datos": [
     [
@@ -4043,6 +4550,10 @@
     [
      "31 dic",
      "Hasta cuándo se mantiene la cobertura del IPS"
+    ],
+    [
+     "G. 30 M",
+     "Anticipo que piden los extrabajadores (el doble del proyecto), para unos 6.000 afectados"
     ]
    ],
    "clave": [
@@ -4991,7 +5502,7 @@
   },
   {
    "id": "black-friday-cde",
-   "fecha": "2026-11-23",
+   "fecha": "2026-11-30",
    "medio": "Última Hora",
    "url": "https://www.ultimahora.com/black-friday-arranca-con-una-multitud-de-compradores-en-ciudad-del-este",
    "opinion": false,
@@ -5005,7 +5516,7 @@
    "mundo": [
     "brasil"
    ],
-   "resumen": "El Black Friday comenzó el 19 de noviembre en Ciudad del Este con largas filas de compradores, en su mayoría brasileños que cruzaron el Puente de la Amistad, según Última Hora. El intendente Daniel Pereira Mujica estimó que llegarán unas 500.000 personas a la región. Las tiendas ofrecen descuentos de hasta 50 % en televisores, notebooks y productos gaming; lo más buscado fueron celulares, consolas, perfumes y electrónicos. Al terminar, los comerciantes estimaron, según ABC Color, que los cuatro días movieron unos US$ 350 millones (US$ 300 millones el año pasado): las ventas crecieron entre 10 % y 15 %, por debajo del 30 % esperado, por la devaluación del real y la situación económica de Paraguay y Brasil.",
+   "resumen": "El Black Friday comenzó el 19 de noviembre en Ciudad del Este con largas filas de compradores, en su mayoría brasileños que cruzaron el Puente de la Amistad, según Última Hora. El intendente Daniel Pereira Mujica estimó que llegarán unas 500.000 personas a la región. Las tiendas ofrecen descuentos de hasta 50 % en televisores, notebooks y productos gaming; lo más buscado fueron celulares, consolas, perfumes y electrónicos. Al terminar, los comerciantes estimaron, según ABC Color, que los cuatro días movieron unos US$ 350 millones (US$ 300 millones el año pasado): las ventas crecieron entre 10 % y 15 %, por debajo del 30 % esperado, por la devaluación del real y la situación económica de Paraguay y Brasil. El 30 de noviembre, el viceministro de Comercio, Alberto Sborovsky, confirmó a ABC Color que el Black Friday movió más de US$ 350 millones solo en Ciudad del Este, que más de 74.000 personas cruzaron a pie el Puente de la Amistad el jueves y el viernes, y que las transacciones con tarjeta ya se estabilizaron y están algo por encima del año pasado.",
    "contexto": "Cuando un turista extranjero compra en Paraguay, esa venta entra al país como una exportación de servicios (turismo y comercio de frontera) en la cuenta corriente. El comercio de Ciudad del Este depende mucho de la demanda brasileña y, por lo tanto, de la economía de Brasil y del tipo de cambio entre el real y el guaraní. La fiesta llega en un momento en que el consumo local cae por la crisis de Ueno, por lo que la demanda externa es un alivio para el comercio. La Municipalidad anunció G. 25.000 millones de inversión en el microcentro para 2027.",
    "datos": [
     [
@@ -5035,6 +5546,10 @@
     [
      "G. 25.000 M",
      "Inversión municipal prevista en el microcentro para 2027"
+    ],
+    [
+     "74.000+",
+     "Personas que cruzaron a pie el Puente de la Amistad el jueves y viernes"
     ]
    ],
    "clave": [
@@ -5130,6 +5645,11 @@
      "ABC Color",
      "https://www.abc.com.py/este/2026/11/23/black-friday-de-ciudad-del-este-habria-movido-usd-350-millones-en-cuatro-dias/",
      "2026-11-23"
+    ],
+    [
+     "ABC Color",
+     "https://www.abc.com.py/economia/2026/11/30/mas-de-us-350-millones-movio-el-black-friday-en-frontera-dice-viceministro-de-comercio/",
+     "2026-11-30"
     ]
    ]
   },
@@ -5322,374 +5842,6 @@
      "2026-11-24"
     ]
    ]
-  },
-  {
-   "id": "cadiem-fondos",
-   "fecha": "2026-11-22",
-   "medio": "ABC Color",
-   "url": "https://www.abc.com.py/economia/2026/11/22/ueno-bank-afectados-por-rescates-de-fondos-mutuos-en-cadiem-informan-avances-tras-reunion/",
-   "opinion": false,
-   "titulo": "Fondos mutuos de Cadiem: los afectados negocian, pero aún no hay fecha para cobrar todo",
-   "unidad": "micro",
-   "tema": "2.10",
-   "kc": "interdependencia",
-   "inst": [
-    "bolsa"
-   ],
-   "resumen": "Los inversionistas de Cadiem Casa de Bolsa que no pueden retirar todo su dinero de los fondos mutuos tras la caída de Ueno Bank tuvieron su primera reunión con el directorio de la firma y esperan una respuesta formal esta semana, según ABC Color. No hay fecha para normalizar todos los rescates: los fondos deben vender sus títulos y bancos y financieras no están obligados a comprarlos. En uno de los fondos solo se podía retirar el 15 % de lo invertido.",
-   "contexto": "Un fondo mutuo junta el dinero de muchos ahorristas y lo invierte en bonos y otros títulos; promete devolverlo rápido, pero sus inversiones no siempre se pueden vender rápido. Cuando muchos piden su dinero a la vez, el fondo tiene que vender títulos en un mercado con pocos compradores, y eso empuja su precio hacia abajo. Según el representante de los afectados, parte de los inversores no sabía bien cómo funcionaban estos productos, un ejemplo de información asimétrica. Cadiem eliminó los costos de rescate y bajó sus comisiones, lo que ayudó a reducir los pedidos de retiro.",
-   "datos": [
-    [
-     "15 %",
-     "Parte de la inversión que se podía retirar en uno de los fondos"
-    ],
-    [
-     "1.ª reunión",
-     "Entre los afectados y el directorio de Cadiem"
-    ],
-    [
-     "Sin fecha",
-     "Para normalizar todos los rescates"
-    ]
-   ],
-   "clave": [
-    "15 %",
-    "lo que se podía retirar en uno de los fondos"
-   ],
-   "fig": {
-    "k": "mercado",
-    "mueve": "O",
-    "dir": 1
-   },
-   "cap": "Mercado de los títulos de los fondos: muchos rescates obligan a vender (la oferta se desplaza a la derecha) y, con pocos compradores, el precio de los títulos baja.",
-   "pasos": [
-    "Cae Ueno y los inversores temen por sus fondos",
-    "Muchos piden retirar su dinero al mismo tiempo",
-    "El fondo debe vender títulos, pero hay pocos compradores",
-    "La oferta de títulos sube y su precio cae",
-    "Los rescates se limitan y se demoran"
-   ],
-   "conceptos": [
-    [
-     "Fondo mutuo",
-     "Fondo que reúne el dinero de muchos inversores y lo invierte en títulos."
-    ],
-    [
-     "Rescate",
-     "Retiro del dinero invertido en un fondo."
-    ],
-    [
-     "Liquidez",
-     "Facilidad para convertir un activo en dinero sin perder valor."
-    ]
-   ],
-   "diagramas": [
-    "oferta-demanda",
-    "bonos"
-   ],
-   "rel": [
-    "ueno-deficit"
-   ],
-   "pregunta": {
-    "q": "Si muchos inversores rescatan a la vez y el fondo debe vender títulos con pocos compradores, ¿qué pasa con el precio de esos títulos?",
-    "opts": [
-     "Baja, porque aumenta la oferta",
-     "Sube, porque aumenta la demanda",
-     "No cambia",
-     "Sube, porque baja la oferta"
-    ],
-    "ok": 0,
-    "fb": "La venta forzada desplaza la oferta a la derecha; con una demanda débil, el precio de equilibrio cae."
-   },
-   "evaluacion": {
-    "ganan": [
-     [
-      "Compradores de títulos",
-      "Pueden comprar bonos más baratos a fondos que necesitan vender."
-     ],
-     [
-      "Inversores que esperan",
-      "Si el diálogo funciona, evitan vender con pérdida en el peor momento."
-     ]
-    ],
-    "pierden": [
-     [
-      "Ahorristas de los fondos",
-      "No pueden usar su dinero y quizá reciban menos si los títulos se venden barato."
-     ],
-     [
-      "Cadiem",
-      "Pierde ingresos por comisiones más bajas y su reputación sufre."
-     ],
-     [
-      "Mercado de valores",
-      "La desconfianza puede alejar a nuevos inversores pequeños."
-     ]
-    ],
-    "corto": "Los rescates seguirán limitados hasta que Cadiem consiga vender títulos o encuentre compradores.",
-    "largo": "Puede llevar a reglas más estrictas de liquidez para los fondos y a más educación financiera para los inversores.",
-    "supuestos": [
-     "Que los títulos de los fondos conserven su valor",
-     "Que los bancos decidan comprar esos títulos"
-    ],
-    "conclusion": "El caso muestra que un fondo puede ser seguro en papel pero poco líquido en una crisis; la salida depende de encontrar compradores y de informar mejor a los inversores."
-   }
-  },
-  {
-   "id": "che-roga-pora",
-   "fecha": "2026-11-22",
-   "medio": "Última Hora",
-   "url": "https://www.ultimahora.com/fondos-alcanzaran-hasta-mediados-de-2027-y-sigue-en-tramite-nuevo-prestamo",
-   "titulo": "Che Róga Porã: la demanda agota antes de tiempo los fondos para viviendas",
-   "unidad": "micro",
-   "tema": "2.7",
-   "kc": "intervencion",
-   "inst": [
-    "mef"
-   ],
-   "resumen": "El programa de viviendas Che Róga Porã empezó con US$ 260 millones (US$ 60 millones propios y US$ 200 millones de crédito) que debían durar hasta 2028, pero ya se usaron casi US$ 200 millones y la plata alcanzaría solo hasta mediados de 2027, según el ministro interino de Urbanismo, Víctor Villasboa, a Última Hora. El Gobierno pidió a Taiwán un segundo crédito de US$ 200 millones, sin fecha. Los préstamos son a hasta 30 años, con tasas de 6,5 % o 9,9 % según el ingreso.",
-   "contexto": "El programa abarata el crédito hipotecario: es como un subsidio a la tasa de interés para que más familias compren su primera vivienda. Con una tasa más baja, más familias pueden pagar la cuota y la demanda de viviendas aumenta; por eso los fondos se gastan más rápido de lo previsto. El Gobierno considera la vivienda un bien que el mercado ofrece de menos a las familias de ingresos medios. El costo es fiscal: se financia con deuda, en un momento de déficit alto y de crisis bancaria.",
-   "datos": [
-    [
-     "US$ 260 M",
-     "Fondo inicial (US$ 60 M propios + US$ 200 M de crédito)"
-    ],
-    [
-     "≈ US$ 200 M",
-     "Fondos ya utilizados"
-    ],
-    [
-     "mediados de 2027",
-     "Hasta cuándo alcanzan los recursos (antes: 2028)"
-    ],
-    [
-     "US$ 200 M",
-     "Segundo crédito pedido a Taiwán"
-    ],
-    [
-     "6,5 %",
-     "Tasa para ingresos de 1 a 6 salarios mínimos"
-    ],
-    [
-     "9,9 %",
-     "Tasa para ingresos de 6 a 9 salarios mínimos"
-    ],
-    [
-     "30 años",
-     "Plazo máximo de los créditos"
-    ]
-   ],
-   "clave": [
-    "6,5 %",
-    "tasa de interés para la primera vivienda"
-   ],
-   "fig": {
-    "k": "mercado",
-    "mueve": "D",
-    "dir": 1
-   },
-   "cap": "Mercado de viviendas: el crédito barato de Che Róga Porã permite a más familias pagar una casa; la demanda (D) se desplaza a la derecha y suben la cantidad vendida y el precio.",
-   "pasos": [
-    "El Estado presta a tasas más bajas que las del mercado",
-    "Más familias pueden pagar la cuota de una casa",
-    "Aumenta la demanda de viviendas y de crédito",
-    "Los fondos se agotan antes de lo previsto",
-    "El Gobierno busca otro préstamo para seguir"
-   ],
-   "conceptos": [
-    [
-     "Subsidio",
-     "Pago o ventaja del Estado que baja el costo de un bien para el consumidor o el productor."
-    ],
-    [
-     "Bien preferente (merit good)",
-     "Bien que el mercado provee menos de lo socialmente deseable, como la vivienda o la educación."
-    ],
-    [
-     "Costo de oportunidad",
-     "Lo que el Estado deja de hacer con el dinero que usa en el programa."
-    ]
-   ],
-   "diagramas": [
-    "oferta-demanda",
-    "politica-fiscal"
-   ],
-   "rel": [
-    "capadei-dolar",
-    "pgn-suspendido"
-   ],
-   "pregunta": {
-    "q": "¿Por qué los fondos de Che Róga Porã se agotan antes de lo previsto?",
-    "opts": [
-     "Porque la tasa subsidiada aumentó mucho la demanda de crédito para viviendas",
-     "Porque bajó la oferta de casas",
-     "Porque subió la tasa de interés del programa",
-     "Porque Taiwán retiró el préstamo"
-    ],
-    "ok": 0,
-    "fb": "Una tasa más baja que la del mercado hace que más familias pidan crédito: la demanda crece y el dinero se usa más rápido."
-   },
-   "evaluacion": {
-    "ganan": [
-     [
-      "Familias de ingresos medios",
-      "Acceden a su primera casa con cuotas más bajas."
-     ],
-     [
-      "Constructoras y bancos",
-      "Venden más viviendas y otorgan más créditos."
-     ]
-    ],
-    "pierden": [
-     [
-      "Contribuyentes",
-      "El programa se paga con deuda que luego hay que devolver."
-     ],
-     [
-      "Familias que no califican",
-      "Si suben los precios de las casas, quienes no tienen el crédito pagan más."
-     ]
-    ],
-    "corto": "El programa sigue hasta mediados de 2027 aunque Ueno, que daba parte de los créditos, esté en resolución.",
-    "largo": "Si llega el nuevo crédito, más familias tendrán casa propia, pero también crece la deuda pública y la presión sobre los precios de la vivienda.",
-    "supuestos": [
-     "Que el segundo crédito de Taiwán se apruebe",
-     "Que la oferta de viviendas responda a la mayor demanda"
-    ],
-    "conclusion": "El subsidio cumple su objetivo de ampliar el acceso a la vivienda, pero su éxito lo vuelve caro: con déficit alto, el Gobierno tendrá que decidir cuánto más endeudarse para sostenerlo."
-   }
-  },
-  {
-   "id": "uranio-ia",
-   "fecha": "2026-11-22",
-   "medio": "Última Hora",
-   "url": "https://www.ultimahora.com/uranio-agua-y-energia-los-proyectos-mineros-que-situan-a-paraguay-en-la-carrera-de-la-ia",
-   "titulo": "Uranio y energía de Itaipú: Paraguay entra en la cadena de la inteligencia artificial",
-   "unidad": "global",
-   "tema": "4.10",
-   "kc": "sostenibilidad",
-   "sector": [
-    "energia",
-    "industria"
-   ],
-   "mundo": [
-    "eeuu"
-   ],
-   "resumen": "Según Última Hora, el 23 de octubre Paraguay fue el país número 26 en firmar Pax Silica, la iniciativa de EE.UU. para asegurar chips, minerales y energía para la inteligencia artificial. Un día antes se cerró un contrato de 15 años por hasta 286 megavatios para un centro de datos, a entre US$ 48,91 y 56,39 por megavatio hora. La empresa texana Uranium Energy Corp tiene proyectos de uranio en Caazapá y Caaguazú que, según la Cámara Paraguaya de Minería, podrían explotarse en tres o cuatro años.",
-   "contexto": "Paraguay busca crecer atrayendo inversión extranjera directa en recursos naturales y en energía limpia, una estrategia de crecimiento orientada a los mercados externos. El gerente de UEC en Paraguay estima 1.200 empleos y entre US$ 10 y 17 millones al año en impuestos y regalías, pero el único dato auditado es un recurso de 8,96 millones de libras de óxido de uranio, que todavía no se demostró rentable. Vender electricidad a centros de datos da valor a la energía de Itaipú, aunque compite con un consumo interno que ya crece rápido. La minería también puede tener costos ambientales que el mercado no cuenta.",
-   "datos": [
-    [
-     "26",
-     "Lugar de Paraguay entre los firmantes de Pax Silica (23 oct)"
-    ],
-    [
-     "286 MW",
-     "Potencia contratada por 15 años para un centro de datos de IA"
-    ],
-    [
-     "US$ 48,91–56,39",
-     "Precio por megavatio hora del contrato"
-    ],
-    [
-     "117.000 ha",
-     "Área de los proyectos de uranio de UEC"
-    ],
-    [
-     "8,96 M lb",
-     "Recurso indicado de óxido de uranio en Yuty (SEC)"
-    ],
-    [
-     "1.200",
-     "Empleos directos e indirectos estimados por UEC"
-    ],
-    [
-     "US$ 10–17 M",
-     "Impuestos y regalías al año estimados por UEC"
-    ]
-   ],
-   "clave": [
-    "286 MW",
-    "de energía para un centro de datos de IA"
-   ],
-   "fig": {
-    "k": "oalp",
-    "s": 30
-   },
-   "cap": "Si la inversión extranjera en minería y centros de datos se concreta, aumenta el capital y la capacidad productiva: la OALP se desplaza a la derecha y crece el producto potencial.",
-   "pasos": [
-    "EE.UU. busca proveedores de energía y minerales fuera de China",
-    "Paraguay firma Pax Silica y un memorándum nuclear civil",
-    "Empresas extranjeras invierten en uranio y centros de datos",
-    "Más capital, empleo e impuestos si los proyectos avanzan",
-    "Crece la capacidad productiva, con riesgos ambientales a vigilar"
-   ],
-   "conceptos": [
-    [
-     "Inversión extranjera directa (IED)",
-     "Inversión de empresas de otro país para producir en Paraguay."
-    ],
-    [
-     "Recurso vs. reserva",
-     "Un recurso existe; una reserva, además, se demostró rentable de extraer."
-    ],
-    [
-     "Estrategia orientada al exterior",
-     "Crecer vendiendo al mundo y atrayendo inversión extranjera."
-    ]
-   ],
-   "diagramas": [
-    "politicas-oferta",
-    "externalidad"
-   ],
-   "rel": [
-    "consumo-electrico",
-    "itaipu-tarifa-2027"
-   ],
-   "pregunta": {
-    "q": "UEC informó un «recurso indicado» de uranio en Yuty. ¿Qué significa?",
-    "opts": [
-     "Que el uranio existe, pero aún no se demostró que sacarlo sea rentable",
-     "Que ya es una reserva lista para vender",
-     "Que el Estado ya cobra regalías por ese uranio",
-     "Que la mina ya produce 400 toneladas al año"
-    ],
-    "ok": 0,
-    "fb": "Un recurso es una cantidad estimada de mineral. Recién es reserva cuando se demuestra que extraerlo es rentable; por eso el empleo y las regalías todavía son estimaciones."
-   },
-   "evaluacion": {
-    "ganan": [
-     [
-      "Estado",
-      "Podría cobrar regalías e impuestos y vender más energía."
-     ],
-     [
-      "Trabajadores de Caazapá y Caaguazú",
-      "Los proyectos podrían generar unos 1.200 empleos, según UEC."
-     ],
-     [
-      "Empresas de EE.UU.",
-      "Aseguran energía y minerales fuera de China."
-     ]
-    ],
-    "pierden": [
-     [
-      "Comunidades cercanas y el ambiente",
-      "La minería puede contaminar agua y suelo, un costo externo."
-     ],
-     [
-      "Consumidores de la ANDE",
-      "Si se vende mucha energía a centros de datos, queda menos margen para el consumo interno que crece."
-     ]
-    ],
-    "corto": "Por ahora son acuerdos y estudios: no hay producción ni regalías.",
-    "largo": "Si los proyectos se vuelven rentables, Paraguay podría sumar exportaciones mineras y de servicios digitales, diversificando más allá de la soja y la carne.",
-    "supuestos": [
-     "Que el uranio resulte rentable de extraer",
-     "Que haya reglas ambientales y de regalías claras",
-     "Que sobre energía para el país y para los centros de datos"
-    ],
-    "conclusion": "Es una oportunidad de diversificar el crecimiento con inversión extranjera, pero las cifras de empleo e impuestos son estimaciones de la propia empresa y hay que pesar los costos ambientales."
-   }
   },
   {
    "id": "capadei-dolar",
@@ -9756,12 +9908,12 @@
   },
   "2026-11-30": {
    "titulo": "Semana de traspasos: los depósitos de Ueno pasan a otros bancos",
-   "texto": "La semana empieza con el BCP esperando el balance de exclusión de Ueno para licitar sus activos sanos (unos G. 9,2 billones) y traspasar a otros bancos los depósitos de unos 1.100 clientes, mientras el saldo del fondo de garantía vence el miércoles 2. En Itaipú, el director interino Hugo Zárate dijo que firmó la habilitación de Ueno con el aval de sus asesores y ordenó dos auditorías. El Presupuesto 2027 sigue en Diputados y la UIP advierte que un déficit de 3,9 % del PIB puede volverse una bola de nieve. En el campo, El Niño trae lluvias en exceso que podrían atrasar la cosecha, y la maquinaria agrícola importada crece 27 % con el guaraní fuerte; el 3 y 4 de diciembre la cumbre del Mercosur discute el reparto de cuotas con la UE.",
+   "texto": "La semana empieza con el BCP esperando el balance de exclusión de Ueno para licitar sus activos sanos (unos G. 9,2 billones) y traspasar a otros bancos los depósitos de unos 1.100 clientes, mientras el saldo del fondo de garantía vence el miércoles 2. En Itaipú, el director interino Hugo Zárate dijo que firmó la habilitación de Ueno con el aval de sus asesores y ordenó dos auditorías. El Presupuesto 2027 sigue en Diputados y la UIP advierte que un déficit de 3,9 % del PIB puede volverse una bola de nieve. En el campo, El Niño trae lluvias en exceso que podrían atrasar la cosecha, y la maquinaria agrícola importada crece 27 % con el guaraní fuerte; el 3 y 4 de diciembre la cumbre del Mercosur discute el reparto de cuotas con la UE. El lunes 30, el BCP corrigió el crecimiento de 2025 a 7,1 %, el mayor desde 2013, y extendió hasta el 18 de diciembre el alivio a los deudores de Ueno; el Gobierno y los gremios lanzaron descuentos para reactivar el consumo, y un análisis internacional proyecta un dólar a G. 6.700 en 2027.",
    "claves": [
     "ueno-devolucion",
     "pgn-suspendido",
+    "pib-2025-71",
     "el-nino-cosecha",
-    "maquinaria-agricola-27",
     "cupos-ue-mercosur"
    ]
   }
@@ -9968,6 +10120,14 @@
     [
      "2026-11-27",
      "La Superintendencia de Bancos fija el tope de interés usurario de diciembre: 27,22 % en guaraníes y 11,29 % en dólares."
+    ],
+    [
+     "2026-11-30",
+     "El BCP publica las Cuentas Nacionales Anuales: el PIB de 2025 creció 7,1 % (antes 6,6 %)."
+    ],
+    [
+     "2026-11-30",
+     "El BCP extiende hasta el 18 de diciembre la exoneración de intereses moratorios a los deudores de Ueno."
     ]
    ],
    "enlaces": [
@@ -10873,7 +11033,7 @@
    {
     "f": "2026-11-30",
     "t": "Termina la exoneración de intereses moratorios de Ueno",
-    "d": "Hasta esta fecha los clientes con préstamos y tarjetas no pagan intereses moratorios ni punitorios.",
+    "d": "Hasta esta fecha los clientes con préstamos y tarjetas no pagan intereses moratorios ni punitorios. El 30 de noviembre el BCP la extendió hasta el 18 de diciembre.",
     "tipo": "BCP",
     "tema": "2.10",
     "url": "https://www.abc.com.py/economia/2026/11/12/clientes-de-ueno-bcp-exoneran-temporalmente-intereses-moratorios-y-recargos-por-prestamos-y-tarjetas/",
@@ -10968,6 +11128,15 @@
     "tema": "3.5",
     "url": "https://www.ultimahora.com/bonistas-de-frigorifico-concepcion-aprueban-reestructuracion-de-deuda",
     "fuente": "Última Hora"
+   },
+   {
+    "f": "2026-12-18",
+    "t": "Termina la exoneración de intereses moratorios a deudores de Ueno",
+    "d": "El BCP la extendió porque todavía no se definió el traspaso de las carteras de crédito de Ueno a otros bancos.",
+    "tipo": "BCP",
+    "tema": "2.10",
+    "url": "https://www.abc.com.py/economia/2026/11/30/ueno-bank-bcp-extiende-plazo-de-exoneracion-de-intereses-moratorios-y-recargos-por-prestamos-y-tarjetas/",
+    "fuente": "ABC Color, 30 nov 2026"
    },
    {
     "f": "2026-12-20",
@@ -11935,6 +12104,16 @@
      "2026-11-30",
      "El BCP espera el balance de exclusión para traspasar esta semana a otros bancos los depósitos de unos 1.100 clientes.",
      "ueno-devolucion"
+    ],
+    [
+     "2026-11-30",
+     "El BCP extiende hasta el 18 de diciembre la exoneración de intereses moratorios a los deudores de Ueno.",
+     "ueno-devolucion"
+    ],
+    [
+     "2026-11-30",
+     "Los extrabajadores del Grupo Vázquez piden al Senado un anticipo de G. 30 millones.",
+     "indemnizacion-vazquez"
     ]
    ]
   },
@@ -12099,6 +12278,11 @@
      "2026-11-30",
      "La UIP advierte que el déficit de 3,9 % del PIB puede volverse una bola de nieve.",
      "pgn-suspendido"
+    ],
+    [
+     "2026-11-30",
+     "Economistas advierten que la deuda subiría de 35 % a 38 % del PIB con el Presupuesto 2027.",
+     "pgn-suspendido"
     ]
    ]
   },
@@ -12124,7 +12308,8 @@
     "eve-noviembre",
     "capadei-dolar",
     "dolar-agro",
-    "maquinaria-agricola-27"
+    "maquinaria-agricola-27",
+    "dolar-6700-2027"
    ],
    "hitos": [
     [
@@ -12208,6 +12393,11 @@
      "2026-11-29",
      "La Capeco atribuye en parte a la apreciación del guaraní el aumento de 27 % en la maquinaria agrícola importada.",
      "maquinaria-agricola-27"
+    ],
+    [
+     "2026-12-01",
+     "Un análisis de UBS y Greyhound Trading proyecta un dólar a G. 6.700 en 2027; hoy baja a menos de G. 6.300.",
+     "dolar-6700-2027"
     ]
    ]
   },
@@ -12235,7 +12425,8 @@
     "exportaciones-rediex",
     "ue-auditoria-carne",
     "soja-molienda-record",
-    "el-nino-cosecha"
+    "el-nino-cosecha",
+    "pib-2025-71"
    ],
    "hitos": [
     [
@@ -12312,6 +12503,11 @@
      "2026-11-28",
      "El Banco Mundial ubica a Paraguay entre los más expuestos a El Niño; la UGP prevé un leve atraso en la cosecha.",
      "el-nino-cosecha"
+    ],
+    [
+     "2026-11-30",
+     "El BCP corrige el PIB de 2025 a 7,1 %, con la agricultura creciendo 13,3 %.",
+     "pib-2025-71"
     ]
    ]
   }
@@ -12358,9 +12554,9 @@
     "t": "Economía",
     "items": [
      [
-      "6,6 %",
+      "7,1 %",
       "Crecimiento del PIB en 2025",
-      "BCP y CEPAL"
+      "BCP, Cuentas Nacionales Anuales (30 nov 2026)"
      ],
      [
       "5,0 %",
@@ -12710,7 +12906,7 @@
   "nota": "No hay un dato reciente y confiable de acceso a agua potable; se agregará cuando se publique."
  },
  "mundo": {
-  "actualizado": "2026-11-20",
+  "actualizado": "2026-12-01",
   "intro": "Paraguay es una economía pequeña y abierta: lo que pasa con el petróleo, sus vecinos, China o las tasas de Estados Unidos llega rápido a los precios, al dólar y a las exportaciones. Cada tarjeta explica por qué importa y por dónde llega el efecto.",
   "actores": [
    {
@@ -15558,8 +15754,8 @@
   }
  },
  "cambios": {
-  "fecha": "2026-11-30",
-  "hora": "06:41",
+  "fecha": "2026-12-01",
+  "hora": "07:24",
   "fuente": "Maxicambios (Asunción)",
   "url": "https://www.maxicambios.com.py/",
   "nota": "Precios de referencia de Maxicambios en Asunción, en guaraníes por cada unidad de moneda extranjera. Pueden variar entre casas de cambio, sucursales y a lo largo del día.",
@@ -15568,7 +15764,7 @@
     "USD",
     "Dólar estadounidense",
     5900,
-    6300
+    6250
    ],
    [
     "ARS",
@@ -15586,7 +15782,7 @@
     "EUR",
     "Euro",
     6100,
-    6850
+    6800
    ]
   ],
   "historial": {
@@ -15690,6 +15886,11 @@
      "2026-11-30",
      5900,
      6300
+    ],
+    [
+     "2026-12-01",
+     5900,
+     6250
     ]
    ],
    "ARS": [
@@ -15790,6 +15991,11 @@
     ],
     [
      "2026-11-30",
+     3,
+     3.7
+    ],
+    [
+     "2026-12-01",
      3,
      3.7
     ]
@@ -15894,6 +16100,11 @@
      "2026-11-30",
      1050,
      1150
+    ],
+    [
+     "2026-12-01",
+     1050,
+     1150
     ]
    ],
    "EUR": [
@@ -15996,6 +16207,11 @@
      "2026-11-30",
      6100,
      6850
+    ],
+    [
+     "2026-12-01",
+     6100,
+     6800
     ]
    ]
   }
@@ -17782,7 +17998,7 @@
     }
    }
   ],
-  "enlaces": "2026-11-30",
+  "enlaces": "2026-12-01",
   "reservas": "https://script.google.com/macros/s/AKfycbzXOrEyQdhJYrYTNBw5-G-DvkYBoUF6obGpfHGQMsS06-GmLXMW5z4EjEbcPj_3LqSouw/exec"
  }
 }

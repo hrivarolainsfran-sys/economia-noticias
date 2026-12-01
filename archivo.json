@@ -1,5 +1,373 @@
 [
  {
+  "id": "uranio-ia",
+  "fecha": "2026-11-22",
+  "medio": "Última Hora",
+  "url": "https://www.ultimahora.com/uranio-agua-y-energia-los-proyectos-mineros-que-situan-a-paraguay-en-la-carrera-de-la-ia",
+  "titulo": "Uranio y energía de Itaipú: Paraguay entra en la cadena de la inteligencia artificial",
+  "unidad": "global",
+  "tema": "4.10",
+  "kc": "sostenibilidad",
+  "sector": [
+   "energia",
+   "industria"
+  ],
+  "mundo": [
+   "eeuu"
+  ],
+  "resumen": "Según Última Hora, el 23 de octubre Paraguay fue el país número 26 en firmar Pax Silica, la iniciativa de EE.UU. para asegurar chips, minerales y energía para la inteligencia artificial. Un día antes se cerró un contrato de 15 años por hasta 286 megavatios para un centro de datos, a entre US$ 48,91 y 56,39 por megavatio hora. La empresa texana Uranium Energy Corp tiene proyectos de uranio en Caazapá y Caaguazú que, según la Cámara Paraguaya de Minería, podrían explotarse en tres o cuatro años.",
+  "contexto": "Paraguay busca crecer atrayendo inversión extranjera directa en recursos naturales y en energía limpia, una estrategia de crecimiento orientada a los mercados externos. El gerente de UEC en Paraguay estima 1.200 empleos y entre US$ 10 y 17 millones al año en impuestos y regalías, pero el único dato auditado es un recurso de 8,96 millones de libras de óxido de uranio, que todavía no se demostró rentable. Vender electricidad a centros de datos da valor a la energía de Itaipú, aunque compite con un consumo interno que ya crece rápido. La minería también puede tener costos ambientales que el mercado no cuenta.",
+  "datos": [
+   [
+    "26",
+    "Lugar de Paraguay entre los firmantes de Pax Silica (23 oct)"
+   ],
+   [
+    "286 MW",
+    "Potencia contratada por 15 años para un centro de datos de IA"
+   ],
+   [
+    "US$ 48,91–56,39",
+    "Precio por megavatio hora del contrato"
+   ],
+   [
+    "117.000 ha",
+    "Área de los proyectos de uranio de UEC"
+   ],
+   [
+    "8,96 M lb",
+    "Recurso indicado de óxido de uranio en Yuty (SEC)"
+   ],
+   [
+    "1.200",
+    "Empleos directos e indirectos estimados por UEC"
+   ],
+   [
+    "US$ 10–17 M",
+    "Impuestos y regalías al año estimados por UEC"
+   ]
+  ],
+  "clave": [
+   "286 MW",
+   "de energía para un centro de datos de IA"
+  ],
+  "fig": {
+   "k": "oalp",
+   "s": 30
+  },
+  "cap": "Si la inversión extranjera en minería y centros de datos se concreta, aumenta el capital y la capacidad productiva: la OALP se desplaza a la derecha y crece el producto potencial.",
+  "pasos": [
+   "EE.UU. busca proveedores de energía y minerales fuera de China",
+   "Paraguay firma Pax Silica y un memorándum nuclear civil",
+   "Empresas extranjeras invierten en uranio y centros de datos",
+   "Más capital, empleo e impuestos si los proyectos avanzan",
+   "Crece la capacidad productiva, con riesgos ambientales a vigilar"
+  ],
+  "conceptos": [
+   [
+    "Inversión extranjera directa (IED)",
+    "Inversión de empresas de otro país para producir en Paraguay."
+   ],
+   [
+    "Recurso vs. reserva",
+    "Un recurso existe; una reserva, además, se demostró rentable de extraer."
+   ],
+   [
+    "Estrategia orientada al exterior",
+    "Crecer vendiendo al mundo y atrayendo inversión extranjera."
+   ]
+  ],
+  "diagramas": [
+   "politicas-oferta",
+   "externalidad"
+  ],
+  "rel": [
+   "consumo-electrico",
+   "itaipu-tarifa-2027"
+  ],
+  "pregunta": {
+   "q": "UEC informó un «recurso indicado» de uranio en Yuty. ¿Qué significa?",
+   "opts": [
+    "Que el uranio existe, pero aún no se demostró que sacarlo sea rentable",
+    "Que ya es una reserva lista para vender",
+    "Que el Estado ya cobra regalías por ese uranio",
+    "Que la mina ya produce 400 toneladas al año"
+   ],
+   "ok": 0,
+   "fb": "Un recurso es una cantidad estimada de mineral. Recién es reserva cuando se demuestra que extraerlo es rentable; por eso el empleo y las regalías todavía son estimaciones."
+  },
+  "evaluacion": {
+   "ganan": [
+    [
+     "Estado",
+     "Podría cobrar regalías e impuestos y vender más energía."
+    ],
+    [
+     "Trabajadores de Caazapá y Caaguazú",
+     "Los proyectos podrían generar unos 1.200 empleos, según UEC."
+    ],
+    [
+     "Empresas de EE.UU.",
+     "Aseguran energía y minerales fuera de China."
+    ]
+   ],
+   "pierden": [
+    [
+     "Comunidades cercanas y el ambiente",
+     "La minería puede contaminar agua y suelo, un costo externo."
+    ],
+    [
+     "Consumidores de la ANDE",
+     "Si se vende mucha energía a centros de datos, queda menos margen para el consumo interno que crece."
+    ]
+   ],
+   "corto": "Por ahora son acuerdos y estudios: no hay producción ni regalías.",
+   "largo": "Si los proyectos se vuelven rentables, Paraguay podría sumar exportaciones mineras y de servicios digitales, diversificando más allá de la soja y la carne.",
+   "supuestos": [
+    "Que el uranio resulte rentable de extraer",
+    "Que haya reglas ambientales y de regalías claras",
+    "Que sobre energía para el país y para los centros de datos"
+   ],
+   "conclusion": "Es una oportunidad de diversificar el crecimiento con inversión extranjera, pero las cifras de empleo e impuestos son estimaciones de la propia empresa y hay que pesar los costos ambientales."
+  }
+ },
+ {
+  "id": "che-roga-pora",
+  "fecha": "2026-11-22",
+  "medio": "Última Hora",
+  "url": "https://www.ultimahora.com/fondos-alcanzaran-hasta-mediados-de-2027-y-sigue-en-tramite-nuevo-prestamo",
+  "titulo": "Che Róga Porã: la demanda agota antes de tiempo los fondos para viviendas",
+  "unidad": "micro",
+  "tema": "2.7",
+  "kc": "intervencion",
+  "inst": [
+   "mef"
+  ],
+  "resumen": "El programa de viviendas Che Róga Porã empezó con US$ 260 millones (US$ 60 millones propios y US$ 200 millones de crédito) que debían durar hasta 2028, pero ya se usaron casi US$ 200 millones y la plata alcanzaría solo hasta mediados de 2027, según el ministro interino de Urbanismo, Víctor Villasboa, a Última Hora. El Gobierno pidió a Taiwán un segundo crédito de US$ 200 millones, sin fecha. Los préstamos son a hasta 30 años, con tasas de 6,5 % o 9,9 % según el ingreso.",
+  "contexto": "El programa abarata el crédito hipotecario: es como un subsidio a la tasa de interés para que más familias compren su primera vivienda. Con una tasa más baja, más familias pueden pagar la cuota y la demanda de viviendas aumenta; por eso los fondos se gastan más rápido de lo previsto. El Gobierno considera la vivienda un bien que el mercado ofrece de menos a las familias de ingresos medios. El costo es fiscal: se financia con deuda, en un momento de déficit alto y de crisis bancaria.",
+  "datos": [
+   [
+    "US$ 260 M",
+    "Fondo inicial (US$ 60 M propios + US$ 200 M de crédito)"
+   ],
+   [
+    "≈ US$ 200 M",
+    "Fondos ya utilizados"
+   ],
+   [
+    "mediados de 2027",
+    "Hasta cuándo alcanzan los recursos (antes: 2028)"
+   ],
+   [
+    "US$ 200 M",
+    "Segundo crédito pedido a Taiwán"
+   ],
+   [
+    "6,5 %",
+    "Tasa para ingresos de 1 a 6 salarios mínimos"
+   ],
+   [
+    "9,9 %",
+    "Tasa para ingresos de 6 a 9 salarios mínimos"
+   ],
+   [
+    "30 años",
+    "Plazo máximo de los créditos"
+   ]
+  ],
+  "clave": [
+   "6,5 %",
+   "tasa de interés para la primera vivienda"
+  ],
+  "fig": {
+   "k": "mercado",
+   "mueve": "D",
+   "dir": 1
+  },
+  "cap": "Mercado de viviendas: el crédito barato de Che Róga Porã permite a más familias pagar una casa; la demanda (D) se desplaza a la derecha y suben la cantidad vendida y el precio.",
+  "pasos": [
+   "El Estado presta a tasas más bajas que las del mercado",
+   "Más familias pueden pagar la cuota de una casa",
+   "Aumenta la demanda de viviendas y de crédito",
+   "Los fondos se agotan antes de lo previsto",
+   "El Gobierno busca otro préstamo para seguir"
+  ],
+  "conceptos": [
+   [
+    "Subsidio",
+    "Pago o ventaja del Estado que baja el costo de un bien para el consumidor o el productor."
+   ],
+   [
+    "Bien preferente (merit good)",
+    "Bien que el mercado provee menos de lo socialmente deseable, como la vivienda o la educación."
+   ],
+   [
+    "Costo de oportunidad",
+    "Lo que el Estado deja de hacer con el dinero que usa en el programa."
+   ]
+  ],
+  "diagramas": [
+   "oferta-demanda",
+   "politica-fiscal"
+  ],
+  "rel": [
+   "capadei-dolar",
+   "pgn-suspendido"
+  ],
+  "pregunta": {
+   "q": "¿Por qué los fondos de Che Róga Porã se agotan antes de lo previsto?",
+   "opts": [
+    "Porque la tasa subsidiada aumentó mucho la demanda de crédito para viviendas",
+    "Porque bajó la oferta de casas",
+    "Porque subió la tasa de interés del programa",
+    "Porque Taiwán retiró el préstamo"
+   ],
+   "ok": 0,
+   "fb": "Una tasa más baja que la del mercado hace que más familias pidan crédito: la demanda crece y el dinero se usa más rápido."
+  },
+  "evaluacion": {
+   "ganan": [
+    [
+     "Familias de ingresos medios",
+     "Acceden a su primera casa con cuotas más bajas."
+    ],
+    [
+     "Constructoras y bancos",
+     "Venden más viviendas y otorgan más créditos."
+    ]
+   ],
+   "pierden": [
+    [
+     "Contribuyentes",
+     "El programa se paga con deuda que luego hay que devolver."
+    ],
+    [
+     "Familias que no califican",
+     "Si suben los precios de las casas, quienes no tienen el crédito pagan más."
+    ]
+   ],
+   "corto": "El programa sigue hasta mediados de 2027 aunque Ueno, que daba parte de los créditos, esté en resolución.",
+   "largo": "Si llega el nuevo crédito, más familias tendrán casa propia, pero también crece la deuda pública y la presión sobre los precios de la vivienda.",
+   "supuestos": [
+    "Que el segundo crédito de Taiwán se apruebe",
+    "Que la oferta de viviendas responda a la mayor demanda"
+   ],
+   "conclusion": "El subsidio cumple su objetivo de ampliar el acceso a la vivienda, pero su éxito lo vuelve caro: con déficit alto, el Gobierno tendrá que decidir cuánto más endeudarse para sostenerlo."
+  }
+ },
+ {
+  "id": "cadiem-fondos",
+  "fecha": "2026-11-22",
+  "medio": "ABC Color",
+  "url": "https://www.abc.com.py/economia/2026/11/22/ueno-bank-afectados-por-rescates-de-fondos-mutuos-en-cadiem-informan-avances-tras-reunion/",
+  "opinion": false,
+  "titulo": "Fondos mutuos de Cadiem: los afectados negocian, pero aún no hay fecha para cobrar todo",
+  "unidad": "micro",
+  "tema": "2.10",
+  "kc": "interdependencia",
+  "inst": [
+   "bolsa"
+  ],
+  "resumen": "Los inversionistas de Cadiem Casa de Bolsa que no pueden retirar todo su dinero de los fondos mutuos tras la caída de Ueno Bank tuvieron su primera reunión con el directorio de la firma y esperan una respuesta formal esta semana, según ABC Color. No hay fecha para normalizar todos los rescates: los fondos deben vender sus títulos y bancos y financieras no están obligados a comprarlos. En uno de los fondos solo se podía retirar el 15 % de lo invertido.",
+  "contexto": "Un fondo mutuo junta el dinero de muchos ahorristas y lo invierte en bonos y otros títulos; promete devolverlo rápido, pero sus inversiones no siempre se pueden vender rápido. Cuando muchos piden su dinero a la vez, el fondo tiene que vender títulos en un mercado con pocos compradores, y eso empuja su precio hacia abajo. Según el representante de los afectados, parte de los inversores no sabía bien cómo funcionaban estos productos, un ejemplo de información asimétrica. Cadiem eliminó los costos de rescate y bajó sus comisiones, lo que ayudó a reducir los pedidos de retiro.",
+  "datos": [
+   [
+    "15 %",
+    "Parte de la inversión que se podía retirar en uno de los fondos"
+   ],
+   [
+    "1.ª reunión",
+    "Entre los afectados y el directorio de Cadiem"
+   ],
+   [
+    "Sin fecha",
+    "Para normalizar todos los rescates"
+   ]
+  ],
+  "clave": [
+   "15 %",
+   "lo que se podía retirar en uno de los fondos"
+  ],
+  "fig": {
+   "k": "mercado",
+   "mueve": "O",
+   "dir": 1
+  },
+  "cap": "Mercado de los títulos de los fondos: muchos rescates obligan a vender (la oferta se desplaza a la derecha) y, con pocos compradores, el precio de los títulos baja.",
+  "pasos": [
+   "Cae Ueno y los inversores temen por sus fondos",
+   "Muchos piden retirar su dinero al mismo tiempo",
+   "El fondo debe vender títulos, pero hay pocos compradores",
+   "La oferta de títulos sube y su precio cae",
+   "Los rescates se limitan y se demoran"
+  ],
+  "conceptos": [
+   [
+    "Fondo mutuo",
+    "Fondo que reúne el dinero de muchos inversores y lo invierte en títulos."
+   ],
+   [
+    "Rescate",
+    "Retiro del dinero invertido en un fondo."
+   ],
+   [
+    "Liquidez",
+    "Facilidad para convertir un activo en dinero sin perder valor."
+   ]
+  ],
+  "diagramas": [
+   "oferta-demanda",
+   "bonos"
+  ],
+  "rel": [
+   "ueno-deficit"
+  ],
+  "pregunta": {
+   "q": "Si muchos inversores rescatan a la vez y el fondo debe vender títulos con pocos compradores, ¿qué pasa con el precio de esos títulos?",
+   "opts": [
+    "Baja, porque aumenta la oferta",
+    "Sube, porque aumenta la demanda",
+    "No cambia",
+    "Sube, porque baja la oferta"
+   ],
+   "ok": 0,
+   "fb": "La venta forzada desplaza la oferta a la derecha; con una demanda débil, el precio de equilibrio cae."
+  },
+  "evaluacion": {
+   "ganan": [
+    [
+     "Compradores de títulos",
+     "Pueden comprar bonos más baratos a fondos que necesitan vender."
+    ],
+    [
+     "Inversores que esperan",
+     "Si el diálogo funciona, evitan vender con pérdida en el peor momento."
+    ]
+   ],
+   "pierden": [
+    [
+     "Ahorristas de los fondos",
+     "No pueden usar su dinero y quizá reciban menos si los títulos se venden barato."
+    ],
+    [
+     "Cadiem",
+     "Pierde ingresos por comisiones más bajas y su reputación sufre."
+    ],
+    [
+     "Mercado de valores",
+     "La desconfianza puede alejar a nuevos inversores pequeños."
+    ]
+   ],
+   "corto": "Los rescates seguirán limitados hasta que Cadiem consiga vender títulos o encuentre compradores.",
+   "largo": "Puede llevar a reglas más estrictas de liquidez para los fondos y a más educación financiera para los inversores.",
+   "supuestos": [
+    "Que los títulos de los fondos conserven su valor",
+    "Que los bancos decidan comprar esos títulos"
+   ],
+   "conclusion": "El caso muestra que un fondo puede ser seguro en papel pero poco líquido en una crisis; la salida depende de encontrar compradores y de informar mejor a los inversores."
+  }
+ },
+ {
   "id": "bancos-felaban",
   "fecha": "2026-11-21",
   "medio": "ABC Color",
