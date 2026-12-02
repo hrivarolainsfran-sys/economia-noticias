@@ -11218,5 +11218,643 @@
    ],
    "conclusion": "La reestructuración es una salida racional para ambos lados frente a una quiebra, pero traslada el riesgo al futuro y muestra que los bonos corporativos no son libres de riesgo."
   }
+ },
+ {
+  "id": "itau-proyeccion",
+  "fecha": "2026-11-23",
+  "medio": "Última Hora",
+  "url": "https://www.ultimahora.com/banco-mantiene-proyeccion-de-crecimiento-de-4-5-para-2026-pero-advierte-mayores-riesgos",
+  "opinion": false,
+  "titulo": "Itaú mantiene su pronóstico: Paraguay crecería 4,5 % en 2026, pero con más riesgos",
+  "unidad": "macro",
+  "tema": "3.3",
+  "kc": "cambio",
+  "inst": [
+   "bcp"
+  ],
+  "resumen": "El banco Itaú mantuvo su escenario base para Paraguay pese a la crisis de Ueno: prevé un crecimiento del PIB de 4,5 % y una inflación de 3,0 % en 2026, un dólar de G. 6.100 a fin de año y la tasa del BCP en 5,50 % hasta fines de 2027, según Última Hora. La economía creció 5,4 % interanual en el tercer trimestre, empujada por electricidad, manufactura y construcción. El banco advierte, sin embargo, que los riesgos aumentaron, sobre todo para el tipo de cambio y para las cuentas fiscales.",
+  "contexto": "Los cuatro grandes objetivos macroeconómicos son crecimiento, inflación baja y estable, empleo y equilibrio externo, y este informe los repasa todos. La inflación de 1,7 % está cerca del límite inferior de la meta del BCP (3,5 % ± 2 puntos), lo que da margen para no subir la tasa; pero el guaraní se depreció en octubre y noviembre, y un dólar más caro encarece los bienes importados. En lo fiscal, el déficit de 12 meses ya llegó a 3,0 % del PIB en setiembre y Itaú lo proyecta en 3,2 % para 2026; los depósitos públicos en Ueno (unos US$ 850 millones, US$ 350 millones del IPS) podrían exigir más deuda. Con una deuda de 35,4 % del PIB, el banco considera que todavía hay espacio fiscal.",
+  "datos": [
+   [
+    "4,5 %",
+    "Crecimiento del PIB proyectado por Itaú para 2026"
+   ],
+   [
+    "3,0 %",
+    "Inflación proyectada para 2026"
+   ],
+   [
+    "G. 6.100",
+    "Dólar previsto a fin de 2026"
+   ],
+   [
+    "5,50 %",
+    "Tasa del BCP que Itaú espera hasta fines de 2027"
+   ],
+   [
+    "5,4 %",
+    "Crecimiento interanual del tercer trimestre"
+   ],
+   [
+    "4,9 %",
+    "IMAEP sin agricultura ni binacionales, tercer trimestre"
+   ],
+   [
+    "1,7 %",
+    "Inflación interanual de octubre"
+   ],
+   [
+    "3,2 %",
+    "Déficit fiscal proyectado para 2026 (% del PIB)"
+   ],
+   [
+    "US$ 850 M",
+    "Depósitos del sector público en Ueno (US$ 350 M del IPS)"
+   ],
+   [
+    "35,4 %",
+    "Deuda pública bruta / PIB a setiembre"
+   ]
+  ],
+  "clave": [
+   "4,5 %",
+   "crecimiento previsto para 2026"
+  ],
+  "fig": {
+   "k": "barras",
+   "u": "%",
+   "rows": [
+    [
+     "Crecimiento 2026",
+     4.5,
+     1
+    ],
+    [
+     "Inflación 2026",
+     3.0,
+     0
+    ],
+    [
+     "Inflación oct.",
+     1.7,
+     0
+    ],
+    [
+     "Tasa BCP",
+     5.5,
+     0
+    ],
+    [
+     "Déficit 2026",
+     3.2,
+     0
+    ]
+   ]
+  },
+  "cap": "Las proyecciones de Itaú para 2026: crecimiento de 4,5 %, inflación de 3,0 % y déficit fiscal de 3,2 % del PIB, con la tasa del BCP en 5,50 %.",
+  "pasos": [
+   "La crisis de Ueno y las elecciones en Brasil aumentan la incertidumbre",
+   "El guaraní se deprecia y el BCP interviene en el mercado cambiario",
+   "La inflación baja (1,7 %) da margen para mantener la tasa en 5,50 %",
+   "La actividad sigue firme por la cosecha récord, la electricidad y la construcción",
+   "El riesgo principal pasa a ser fiscal: más déficit y más deuda para cubrir a Ueno"
+  ],
+  "conceptos": [
+   [
+    "Objetivos macroeconómicos",
+    "Crecimiento, inflación baja y estable, bajo desempleo y equilibrio externo."
+   ],
+   [
+    "Meta de inflación",
+    "Rango que el banco central busca para la inflación: en Paraguay, 3,5 % ± 2 puntos."
+   ],
+   [
+    "Espacio fiscal",
+    "Margen que tiene el Estado para gastar o endeudarse sin poner en riesgo su solvencia."
+   ],
+   [
+    "Balance de riesgos",
+    "Si es más probable que el dato final quede por encima o por debajo de la proyección."
+   ]
+  ],
+  "diagramas": [
+   "da-oa-da",
+   "politica-monetaria"
+  ],
+  "rel": [
+   "tpm-noviembre",
+   "eve-noviembre",
+   "deficit-octubre",
+   "dolar-6600"
+  ],
+  "pregunta": {
+   "q": "La inflación (1,7 %) está cerca del piso de la meta del BCP, pero el guaraní se depreció. ¿Por qué el BCP no baja la tasa, según Itaú?",
+   "opts": [
+    "Porque la incertidumbre interna y externa es alta y una baja podría presionar más el dólar",
+    "Porque la inflación está por encima de la meta",
+    "Porque la economía está en recesión",
+    "Porque el déficit fiscal es cero"
+   ],
+   "ok": 0,
+   "fb": "Con la inflación baja habría margen para recortar, pero una tasa menor haría menos atractivo el guaraní en plena volatilidad; por eso se espera que la tasa quede en 5,50 %."
+  },
+  "evaluacion": {
+   "ganan": [
+    [
+     "Exportadores",
+     "Un dólar más alto que a inicios de año mejora sus ingresos en guaraníes."
+    ],
+    [
+     "Ahorristas en guaraníes",
+     "La inflación baja y la tasa estable protegen el valor de su ahorro."
+    ]
+   ],
+   "pierden": [
+    [
+     "Contribuyentes futuros",
+     "Si el Estado debe reponer los depósitos públicos en Ueno, habrá más deuda e intereses."
+    ],
+    [
+     "Importadores y consumidores",
+     "La depreciación del guaraní encarece los bienes importados."
+    ]
+   ],
+   "corto": "La economía sigue creciendo y la inflación está contenida; el BCP mantiene la tasa mientras vigila el dólar.",
+   "largo": "Si el déficit no baja y la deuda sube para cubrir a Ueno, el espacio fiscal y la calificación del país pueden deteriorarse.",
+   "supuestos": [
+    "Que la cosecha récord se concrete",
+    "Que la crisis de Ueno siga siendo un caso aislado",
+    "Que la depreciación no se traslade mucho a los precios"
+   ],
+   "conclusion": "Los fundamentos (crecimiento, inflación baja, deuda moderada) siguen sólidos, pero el informe muestra que el riesgo se mudó del lado monetario al fiscal; es una proyección de un banco privado, no un dato oficial."
+  }
+ },
+ {
+  "id": "dolar-agro",
+  "fecha": "2026-11-23",
+  "medio": "ABC Color",
+  "url": "https://www.abc.com.py/economia/2026/11/23/dolar-en-repunte-da-un-escenario-mas-tranquilizador-para-el-campo-afirma-el-mag/",
+  "opinion": false,
+  "titulo": "El dólar vuelve a G. 6.400 y el MAG ve un escenario más tranquilo para el campo",
+  "unidad": "global",
+  "tema": "4.5",
+  "kc": "interdependencia",
+  "sector": [
+   "agro"
+  ],
+  "resumen": "El ministro de Agricultura, Carlos Giménez, dijo a ABC Color que la recuperación del dólar, que volvió a rondar G. 6.400 tras caer hasta G. 5.800, da más previsibilidad a los agroexportadores después de meses de pérdida de rentabilidad. Entre enero y octubre, Paraguay exportó 8.388.016 toneladas de soja, 35 % más que en el mismo periodo de 2025, y la Capeco estima una zafra récord de 12,6 millones de toneladas. El ministro aclaró que todavía es prematuro saber si el dólar más alto impulsará nuevas inversiones.",
+  "contexto": "Los exportadores venden en dólares y pagan muchos costos en guaraníes: cuando el guaraní se aprecia (dólar barato), reciben menos guaraníes por cada tonelada vendida. Durante gran parte de 2026 el dólar estuvo bajo, incluso por debajo de G. 6.000 en octubre según casas de cambio, y eso afectó a la soja, el maíz, el trigo y la carne. La crisis de Ueno empujó la demanda de dólares y depreció el guaraní, lo que mejora la competitividad de las exportaciones. Giménez dijo que no puede afirmar si la suba es un rebote por la crisis financiera o si antes el tipo de cambio estaba presionado por el BCP.",
+  "datos": [
+   [
+    "G. 6.400",
+    "Nivel al que volvió el dólar, según ABC Color"
+   ],
+   [
+    "G. 5.800",
+    "Mínimo al que llegó semanas antes"
+   ],
+   [
+    "8.388.016 t",
+    "Soja exportada entre enero y octubre de 2026"
+   ],
+   [
+    "+35 %",
+    "Aumento frente a enero-octubre de 2025 (6.188.331 t)"
+   ],
+   [
+    "12,6 M t",
+    "Producción récord de soja estimada para la zafra 2025/26 (Capeco)"
+   ]
+  ],
+  "clave": [
+   "G. 6.400",
+   "el dólar se recupera para el campo"
+  ],
+  "fig": {
+   "k": "divisas",
+   "mueve": "O",
+   "dir": 1
+  },
+  "cap": "Tras la crisis de Ueno, más gente cambia guaraníes por dólares: la oferta de guaraníes pasa de O₁ a O₂ y el guaraní se deprecia; con un dólar más caro, las exportaciones paraguayas son más competitivas.",
+  "pasos": [
+   "Durante 2026 el guaraní se apreció y el dólar bajó hasta G. 5.800",
+   "Los exportadores recibían menos guaraníes por cada dólar vendido",
+   "La crisis de Ueno aumentó la demanda de dólares (más oferta de guaraníes)",
+   "El guaraní se depreció y el dólar volvió a G. 6.400",
+   "Los ingresos en guaraníes de los agroexportadores mejoran y hay más previsibilidad"
+  ],
+  "conceptos": [
+   [
+    "Depreciación",
+    "Pérdida de valor de una moneda en un régimen de tipo de cambio flotante."
+   ],
+   [
+    "Competitividad de precios",
+    "Con una moneda más débil, los productos del país son más baratos para los extranjeros."
+   ],
+   [
+    "Tipo de cambio flotante",
+    "Lo fija la oferta y la demanda de divisas, con intervenciones del banco central."
+   ],
+   [
+    "Previsibilidad",
+    "Un tipo de cambio estable reduce el riesgo de exportar e invertir."
+   ]
+  ],
+  "diagramas": [
+   "tipo-cambio",
+   "exportaciones"
+  ],
+  "rel": [
+   "dolar-6600",
+   "capadei-dolar",
+   "soja-record",
+   "maiz-exportaciones",
+   "guarani-cae"
+  ],
+  "pregunta": {
+   "q": "¿Por qué un dólar a G. 6.400 en lugar de G. 5.800 favorece a los exportadores de soja?",
+   "opts": [
+    "Porque reciben más guaraníes por cada dólar que cobran por sus ventas",
+    "Porque la soja se vuelve más cara en el exterior",
+    "Porque baja el precio internacional de la soja",
+    "Porque aumentan las importaciones"
+   ],
+   "ok": 0,
+   "fb": "La depreciación del guaraní aumenta el ingreso en moneda local de quien vende en dólares, y abarata el producto para los compradores extranjeros."
+  },
+  "evaluacion": {
+   "ganan": [
+    [
+     "Agroexportadores (soja, maíz, carne)",
+     "Reciben más guaraníes por cada dólar exportado."
+    ],
+    [
+     "Productores que compiten con importaciones",
+     "Lo importado se encarece."
+    ]
+   ],
+   "pierden": [
+    [
+     "Importadores y consumidores",
+     "Los bienes importados y los insumos en dólares suben de precio."
+    ],
+    [
+     "Endeudados en dólares con ingresos en guaraníes",
+     "Su deuda pesa más en moneda local."
+    ]
+   ],
+   "corto": "Mejora la rentabilidad del campo en plena cosecha récord y hay algo más de previsibilidad.",
+   "largo": "Si el tipo de cambio se estabiliza, puede alentar inversiones en el agro; si sigue volátil, la incertidumbre frena decisiones.",
+   "supuestos": [
+    "Que la depreciación no sea un rebote pasajero por la crisis",
+    "Que los precios internacionales de la soja no caigan"
+   ],
+   "conclusion": "La depreciación ayuda a los exportadores, pero el propio ministro no sabe si es duradera; para invertir, al campo le importa más un tipo de cambio estable que uno alto."
+  }
+ },
+ {
+  "id": "exportaciones-rediex",
+  "fecha": "2026-11-23",
+  "medio": "MarketData",
+  "url": "https://marketdata.com.py/noticias/exportaciones-paraguayas-podrian-superar-los-usd-13-000-millones-en-2026-y-alcanzar-un-nuevo-record-157184/",
+  "opinion": false,
+  "titulo": "Exportaciones récord: podrían pasar US$ 13.000 millones con más industria y maquila",
+  "unidad": "global",
+  "tema": "4.10",
+  "kc": "cambio",
+  "sector": [
+   "industria",
+   "comercio"
+  ],
+  "resumen": "Las exportaciones registradas de Paraguay sumaron US$ 11.363 millones entre enero y octubre de 2026, cerca de 20 % más que un año antes, según datos del BCP citados por MarketData. El viceministro de la Rediex, Eduardo Gustale, estima que el año cerraría por encima de US$ 13.000 millones, un récord. Las manufacturas de origen industrial crecieron más de 32 % y la maquila acumuló cerca de US$ 1.300 millones, con una meta de US$ 1.500 millones a fin de año.",
+  "contexto": "Paraguay depende mucho de pocos productos primarios (soja, carne, energía), cuyos precios y cosechas son volátiles. Que crezcan las manufacturas y la maquila es una señal de diversificación de exportaciones, una estrategia de crecimiento orientada al exterior. La maquila importa insumos sin aranceles, los transforma con mano de obra local y reexporta: crea empleo formal y transfiere conocimiento. Según MarketData, Rediex ve interés de inversores en inteligencia artificial, industria forestal y minería, atraídos por la estabilidad, la energía barata y la ubicación, aunque el interés no garantiza que los proyectos se concreten.",
+  "datos": [
+   [
+    "US$ 11.363 M",
+    "Exportaciones registradas de enero a octubre de 2026 (BCP)"
+   ],
+   [
+    "≈ +20 %",
+    "Aumento frente a enero-octubre de 2025"
+   ],
+   [
+    "> US$ 13.000 M",
+    "Proyección de Rediex para todo 2026"
+   ],
+   [
+    "+32 %",
+    "Manufacturas de origen industrial, enero-octubre"
+   ],
+   [
+    "≈ US$ 1.300 M",
+    "Exportaciones de maquila hasta octubre"
+   ],
+   [
+    "US$ 1.500 M",
+    "Maquila esperada al cierre de 2026"
+   ],
+   [
+    "102",
+    "Casos de productos exportados a destinos nuevos"
+   ]
+  ],
+  "clave": [
+   "US$ 13.000 M",
+   "exportaciones esperadas en 2026"
+  ],
+  "fig": {
+   "k": "barras",
+   "u": "US$ M",
+   "rows": [
+    [
+     "Ene-oct 2026",
+     11363,
+     0
+    ],
+    [
+     "Proyección 2026",
+     13000,
+     1
+    ],
+    [
+     "Maquila a oct.",
+     1300,
+     0
+    ],
+    [
+     "Maquila 2026 (meta)",
+     1500,
+     0
+    ]
+   ]
+  },
+  "cap": "Exportaciones registradas acumuladas a octubre (US$ 11.363 millones) y la proyección de Rediex para el año; la maquila aporta cerca de US$ 1.300 millones.",
+  "pasos": [
+   "La cosecha récord y la industria impulsan las ventas al exterior",
+   "Las manufacturas crecen más de 32 % y la maquila suma US$ 1.300 millones",
+   "Se abren 102 destinos nuevos para productos paraguayos",
+   "Las exportaciones pueden superar US$ 13.000 millones en 2026",
+   "Una canasta más diversificada reduce la dependencia de las materias primas"
+  ],
+  "conceptos": [
+   [
+    "Diversificación de exportaciones",
+    "Vender más productos y a más países para depender menos de pocos bienes primarios."
+   ],
+   [
+    "Maquila",
+    "Régimen que permite importar insumos sin impuestos, transformarlos y reexportar."
+   ],
+   [
+    "Crecimiento orientado al exterior",
+    "Estrategia de desarrollo basada en exportar y atraer inversión extranjera."
+   ],
+   [
+    "Inversión extranjera directa",
+    "Empresas de otros países que instalan plantas o negocios en el país."
+   ]
+  ],
+  "diagramas": [
+   "exportaciones",
+   "politicas-oferta"
+  ],
+  "rel": [
+   "soja-record",
+   "pollo-exportaciones",
+   "uranio-ia",
+   "maiz-exportaciones"
+  ],
+  "pregunta": {
+   "q": "¿Por qué el crecimiento de la maquila y las manufacturas ayuda al desarrollo de Paraguay?",
+   "opts": [
+    "Porque diversifica las exportaciones y reduce la dependencia de las materias primas",
+    "Porque aumenta los aranceles a las importaciones",
+    "Porque hace subir el precio de la soja",
+    "Porque reduce el empleo formal"
+   ],
+   "ok": 0,
+   "fb": "Exportar bienes industriales hace a la economía menos vulnerable a las cosechas y a los precios de los commodities, y crea empleo formal."
+  },
+  "evaluacion": {
+   "ganan": [
+    [
+     "Trabajadores de la industria",
+     "La maquila y las manufacturas generan empleo formal."
+    ],
+    [
+     "Economía en su conjunto",
+     "Más divisas y una canasta exportadora menos concentrada."
+    ]
+   ],
+   "pierden": [
+    [
+     "Fisco en el corto plazo",
+     "La maquila paga menos impuestos que otras actividades."
+    ],
+    [
+     "Productores locales sin acceso a los incentivos",
+     "Compiten por mano de obra y energía con empresas beneficiadas."
+    ]
+   ],
+   "corto": "Las exportaciones cerrarían 2026 en un récord, lo que sostiene la entrada de divisas.",
+   "largo": "Si la industria y la maquila siguen creciendo, Paraguay depende menos del clima y de los precios de la soja.",
+   "supuestos": [
+    "Que se mantenga el ritmo de noviembre y diciembre (más de US$ 818 millones por mes)",
+    "Que el interés de los inversores se concrete en proyectos",
+    "Que la energía siga siendo barata"
+   ],
+   "conclusion": "El récord y el avance industrial son buenas noticias para el desarrollo, pero buena parte del aumento sigue viniendo de la cosecha; la diversificación todavía es incipiente."
+  }
+ },
+ {
+  "id": "hambre-cero-recorte",
+  "fecha": "2026-11-23",
+  "medio": "La Nación",
+  "url": "https://www.lanacion.com.py/politica_edicion_impresa/2026/11/17/hambre-cero-tendra-recortes-de-hasta-usd-100-millones-en-2027/",
+  "titulo": "Hambre Cero: el Gobierno quiere ahorrar US$ 130 millones por año hasta 2030",
+  "unidad": "macro",
+  "tema": "3.4",
+  "kc": "equidad",
+  "resumen": "El presidente Pedro Alliana anunció que el almuerzo escolar de Hambre Cero se dará de marzo a noviembre y no en feriados, lo que ahorraría entre US$ 80 y US$ 100 millones en 2027, según La Nación. El ministro de Desarrollo Social, Tadeo Rojas, dijo que el servicio cubriría unos 151 a 153 días de clase con asistencia plena. Hoy ya se redujo 40 % la provisión diaria por la baja asistencia en época de exámenes. El 22 de noviembre, La Nación informó que en escuelas como una de Horqueta la alimentación escolar, a cargo de las gobernaciones, terminó el viernes 20, aunque las clases siguen hasta el 30 de noviembre. El 23 de noviembre, tras reunirse con Alliana, los ministros Tadeo Rojas (MDS) y Luis Ramírez (MEC) anunciaron tres ajustes desde 2027, según ABC Color: almuerzo solo de marzo a octubre (ahorro de casi US$ 70 millones por año), 10 % menos en las órdenes de servicio por la inasistencia habitual de 10 % a 15 % (US$ 44,2 millones por año) y un precio más bajo del catering. En total, Rojas estimó un ahorro cercano a US$ 130 millones por año y US$ 460 millones hasta julio de 2030. Ese día, el titular de la Comisión de Hacienda del Senado, Silvio Ovelar, dijo a Última Hora que la idea sigue siendo recortar unos US$ 70 a 80 millones reduciendo los días de servicio. El 24 de noviembre, la Comisión de Hacienda del Senado recortó US$ 64 millones de Hambre Cero en el Presupuesto 2027, con el objetivo de cubrir 155 días de alimentación escolar (Última Hora, ABC Color).",
+  "contexto": "Hambre Cero es una transferencia en especie que busca mejorar la nutrición y la asistencia escolar de los niños, sobre todo de familias pobres: es un programa de equidad. En plena revisión del Presupuesto 2027, con un déficit de 3,9 % del PIB, el Gobierno busca recortar gastos sin quitar el beneficio en los días de clase. El argumento oficial es de eficiencia: no pagar comida que se desperdicia cuando los alumnos no van a la escuela. La pregunta económica es si el ahorro reduce solo el desperdicio o también deja sin comida a niños que la necesitan.",
+  "datos": [
+   [
+    "US$ 130 M",
+    "Ahorro anual estimado con los tres ajustes desde 2027 (ABC Color, 23 nov)"
+   ],
+   [
+    "US$ 460 M",
+    "Ahorro total estimado entre 2027 y julio de 2030"
+   ],
+   [
+    "≈ US$ 70 M",
+    "Ahorro anual por dar el almuerzo solo de marzo a octubre"
+   ],
+   [
+    "US$ 44,2 M",
+    "Ahorro anual por recortar 10 % las órdenes de servicio"
+   ],
+   [
+    "10–15 %",
+    "Inasistencia escolar habitual, según el MDS"
+   ],
+   [
+    "US$ 80–100 M",
+    "Ahorro estimado en 2027 con el nuevo calendario"
+   ],
+   [
+    "US$ 16 M",
+    "Ahorro que corresponde al Ministerio de Desarrollo Social"
+   ],
+   [
+    "151–153",
+    "Días de almuerzo escolar previstos por año"
+   ],
+   [
+    "40 %",
+    "Reducción actual de la provisión diaria por los exámenes"
+   ],
+   [
+    "G. 300.000 M",
+    "Saldo que el MDS espera tener al cerrar el contrato en julio"
+   ],
+   [
+    "25.000",
+    "Estudiantes de la media sumados el año pasado sin ampliar el presupuesto"
+   ],
+   [
+    "20 nov",
+    "Último día de alimentación escolar en algunas escuelas; las clases siguen hasta el 30 (La Nación)"
+   ]
+  ],
+  "clave": [
+   "US$ 130 M",
+   "ahorro anual buscado en Hambre Cero"
+  ],
+  "fig": {
+   "k": "barras",
+   "u": "US$ M por año",
+   "rows": [
+    [
+     "Calendario mar-oct",
+     70,
+     0
+    ],
+    [
+     "10 % menos órdenes",
+     44.2,
+     0
+    ],
+    [
+     "Total estimado",
+     130,
+     1
+    ]
+   ]
+  },
+  "cap": "El Gobierno estima ahorrar unos US$ 130 millones por año desde 2027: casi US$ 70 millones por acortar el calendario, US$ 44,2 millones por recortar 10 % las órdenes de servicio y el resto por un catering más barato.",
+  "pasos": [
+   "El Presupuesto 2027 tiene un déficit alto y el Gobierno busca recortes",
+   "Hambre Cero se limitará a los días con asistencia plena",
+   "Se gasta menos en comida que se desperdiciaba",
+   "El Estado ahorra hasta US$ 100 millones",
+   "El riesgo: que algunos niños pierdan comidas que necesitaban"
+  ],
+  "conceptos": [
+   [
+    "Transferencia en especie",
+    "Ayuda que el Estado da en bienes (comida) en lugar de dinero."
+   ],
+   [
+    "Bien preferente",
+    "Bien que la sociedad considera que todos deberían consumir, como la nutrición infantil."
+   ],
+   [
+    "Eficiencia vs. equidad",
+    "Ahorrar recursos puede chocar con el objetivo de proteger a los más pobres."
+   ],
+   [
+    "Gasto público",
+    "Lo que gasta el Estado; su recorte reduce el déficit."
+   ]
+  ],
+  "diagramas": [
+   "politica-fiscal",
+   "lorenz"
+  ],
+  "rel": [
+   "pgn-suspendido",
+   "isc-diesel",
+   "mipymes-fogapy",
+   "indice-hambre-2026"
+  ],
+  "pregunta": {
+   "q": "¿Qué dilema económico plantea el recorte de Hambre Cero?",
+   "opts": [
+    "Eficiencia frente a equidad: ahorrar sin dejar de proteger a los niños pobres",
+    "Oferta frente a demanda de alimentos",
+    "Inflación frente a desempleo",
+    "Exportaciones frente a importaciones"
+   ],
+   "ok": 0,
+   "fb": "Recortar el desperdicio mejora la eficiencia del gasto, pero si se reduce el beneficio de quienes lo necesitan se pierde equidad."
+  },
+  "evaluacion": {
+   "ganan": [
+    [
+     "El Estado (MEF)",
+     "Reduce el gasto y ayuda a bajar el déficit de 2027."
+    ],
+    [
+     "Contribuyentes",
+     "Menos desperdicio de recursos públicos."
+    ]
+   ],
+   "pierden": [
+    [
+     "Niños de familias pobres",
+     "Pueden perder comidas en semanas en que igual asisten a la escuela."
+    ],
+    [
+     "Proveedores del programa",
+     "Venden menos raciones al Estado."
+    ]
+   ],
+   "corto": "El Presupuesto 2027 suma un ahorro de hasta US$ 130 millones por año, aunque el Senado habla de US$ 70 a 80 millones.",
+   "largo": "Si el recorte afecta la nutrición o la asistencia, puede dañar la educación y el capital humano de los más pobres.",
+   "supuestos": [
+    "Que la asistencia sea realmente baja en febrero y noviembre",
+    "Que el ahorro estimado se cumpla",
+    "Que los controles eviten dejar sin comida a quienes van a clase"
+   ],
+   "conclusion": "Gastar solo cuando los alumnos están en clase es razonable desde la eficiencia, pero el ahorro es pequeño frente al déficit y el programa protege a los más vulnerables; conviene medir su efecto en la asistencia y la nutrición."
+  },
+  "inst": [
+   "mef"
+  ],
+  "opinion": false,
+  "mas": [
+   [
+    "La Nación",
+    "https://www.lanacion.com.py/pais/2026/11/22/alumnos-quedan-sin-alimentacion-por-suspension-de-hambre-cero/",
+    "2026-11-22"
+   ],
+   [
+    "ABC Color",
+    "https://www.abc.com.py/economia/2026/11/23/hambre-cero-gobierno-busca-ahorrar-us-130-millones-anuales-y-sostener-el-programa-hasta-2030/",
+    "2026-11-23"
+   ],
+   [
+    "Última Hora",
+    "https://www.ultimahora.com/senado-objeta-recortes-transversales-planteados-por-el-ejecutivo-en-pgn-2027",
+    "2026-11-23"
+   ],
+   [
+    "Última Hora",
+    "https://www.ultimahora.com/pgn-2027-recortan-usd-64-millones-de-hambre-cero-y-reponen-gastos-salariales-extras",
+    "2026-11-24"
+   ]
+  ]
  }
 ]

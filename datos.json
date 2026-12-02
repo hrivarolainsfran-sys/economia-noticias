@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-01",
+ "actualizado": "2026-12-02",
  "indicadores": [
   {
    "n": "Tasa del BCP",
@@ -15,8 +15,8 @@
   },
   {
    "n": "Dólar",
-   "v": "G. 6.310",
-   "s": "BCP referencial · 19 nov",
+   "v": "G. 6.358",
+   "s": "BCP interbancario · 30 nov",
    "alert": 1,
    "k": "dolar"
   },
@@ -372,6 +372,16 @@
     "30 nov",
     "El BCP extiende hasta el 18 de diciembre la exoneración de intereses a deudores de Ueno; el saldo del fondo de garantía vence el 2.",
     "ueno-devolucion"
+   ],
+   [
+    "1 dic",
+    "S&P ratifica la nota BBB−; los fondos mutuos de Ueno se rescatan con pérdidas de hasta 7,94 %.",
+    "fondos-mutuos-ueno"
+   ],
+   [
+    "1 dic",
+    "El Senado aprueba adelantar indemnizaciones a 3.682 trabajadores del Grupo Vázquez.",
+    "indemnizacion-vazquez"
    ]
   ],
   "lentes": [
@@ -390,6 +400,550 @@
   ]
  },
  "noticias": [
+  {
+   "id": "carne-exporta-menos",
+   "fecha": "2026-12-01",
+   "medio": "Última Hora",
+   "url": "https://www.ultimahora.com/envios-del-sector-carnico-cayeron-hasta-24-5-en-un-ano-ante-menor-faena",
+   "opinion": false,
+   "titulo": "Se exporta 24,5 % menos carne, pero los dólares casi no caen: el precio subió",
+   "unidad": "micro",
+   "tema": "2.6",
+   "kc": "cambio",
+   "sector": [
+    "agro"
+   ],
+   "resumen": "Según el informe mensual del Senacsa, de enero a noviembre el sector cárnico vacuno exportó por US$ 1.955 millones, 7,2 % menos que los US$ 2.107,6 millones del mismo periodo de 2025. El volumen cayó mucho más: de 402.312 a 303.627 toneladas (−24,5 %). La faena bajó 23 % en el año, según el presidente del Senacsa, José Carlos Martin, citado por Última Hora.",
+   "contexto": "Si los ingresos caen 7 % mientras las toneladas caen casi 25 %, es porque el precio por tonelada subió con fuerza: la carne paraguaya se vende más cara. La causa está del lado de la oferta: hay menos ganado para faenar, y en el corto plazo la oferta de carne es muy inelástica, porque criar un novillo lleva años. Además, según Martin, con el guaraní fuerte los frigoríficos prefirieron vender más en el mercado local, donde reciben guaraníes. Chile sigue siendo el principal comprador (31 % del total) y Estados Unidos el segundo (19 %).",
+   "datos": [
+    [
+     "US$ 1.955 M",
+     "Exportaciones del sector cárnico vacuno, enero-noviembre 2026 (−7,2 %)"
+    ],
+    [
+     "303.627 t",
+     "Volumen exportado en el mismo periodo (−24,5 %)"
+    ],
+    [
+     "−23 %",
+     "Caída de la faena en el año, según el Senacsa"
+    ],
+    [
+     "−6,1 %",
+     "Caída del ingreso por carne bovina (−22,5 % en volumen)"
+    ],
+    [
+     "31 %",
+     "Participación de Chile, primer destino (US$ 570,4 millones)"
+    ],
+    [
+     "19 %",
+     "Participación de EE.UU. (US$ 359 millones)"
+    ]
+   ],
+   "clave": [
+    "−24,5 %",
+    "toneladas exportadas, con ingresos −7,2 %"
+   ],
+   "fig": {
+    "k": "mercado",
+    "mueve": "O",
+    "dir": -1
+   },
+   "cap": "Menos ganado para faenar: la oferta de carne se desplaza a la izquierda (O₁ a O₂). Como la oferta es inelástica en el corto plazo, el precio sube mucho y el ingreso cae menos que la cantidad.",
+   "pasos": [
+    "Hay menos ganado disponible y la faena cae 23 %",
+    "La oferta de carne se desplaza a la izquierda",
+    "El precio de la carne sube",
+    "Se exportan muchas menos toneladas",
+    "El ingreso en dólares cae poco porque cada tonelada vale más"
+   ],
+   "conceptos": [
+    [
+     "Elasticidad precio de la oferta (EPO)",
+     "Cuánto responde la cantidad ofrecida a un cambio del precio."
+    ],
+    [
+     "Oferta inelástica",
+     "La cantidad cambia poco ante el precio, por ejemplo porque producir lleva tiempo."
+    ],
+    [
+     "Ingreso por exportaciones",
+     "Precio por cantidad vendida al exterior."
+    ],
+    [
+     "Mercado interno",
+     "Ventas dentro del país, en guaraníes."
+    ]
+   ],
+   "diagramas": [
+    "oferta-demanda",
+    "exportaciones"
+   ],
+   "rel": [
+    "ue-auditoria-carne",
+    "cupos-ue-mercosur"
+   ],
+   "pregunta": {
+    "q": "Las toneladas exportadas cayeron 24,5 % y los ingresos solo 7,2 %. ¿Qué lo explica mejor?",
+    "opts": [
+     "Subió el precio por tonelada, porque la oferta se redujo",
+     "Bajó el precio, porque cayó la demanda mundial",
+     "El guaraní se depreció y los dólares valen más",
+     "Aumentó la elasticidad de la oferta"
+    ],
+    "ok": 0,
+    "fb": "Si el ingreso cae menos que la cantidad, el precio por tonelada subió: con menos ganado, la oferta se contrajo y el precio aumentó."
+   },
+   "evaluacion": {
+    "ganan": [
+     [
+      "Ganaderos con hacienda",
+      "Venden cada animal a precios históricos."
+     ],
+     [
+      "Consumidores de países compradores con poco abastecimiento local",
+      "Siguen recibiendo carne paraguaya, aunque más cara."
+     ]
+    ],
+    "pierden": [
+     [
+      "Consumidores paraguayos",
+      "La carne más cara pesa en la canasta básica."
+     ],
+     [
+      "Trabajadores de frigoríficos",
+      "Con 23 % menos faena hay menos horas y turnos."
+     ],
+     [
+      "Frigoríficos exportadores",
+      "Tienen capacidad ociosa y menos volumen para vender."
+     ]
+    ],
+    "corto": "La faena seguirá baja y el precio alto; el guaraní fuerte sigue empujando ventas al mercado local.",
+    "largo": "Los precios altos incentivan a retener vientres y ampliar el rodeo: en unos años la oferta será más elástica y la cantidad puede recuperarse.",
+    "supuestos": [
+     "Que la demanda externa (Chile, EE.UU., Israel, Taiwán) se mantenga firme.",
+     "Que no haya problemas sanitarios que cierren mercados.",
+     "Que el tipo de cambio no cambie bruscamente."
+    ],
+    "conclusion": "El caso muestra que el ingreso depende del precio y de la cantidad: una oferta inelástica protege los dólares en el corto plazo, pero no reemplaza la necesidad de producir más ganado."
+   }
+  },
+  {
+   "id": "recaudacion-noviembre",
+   "fecha": "2026-12-01",
+   "medio": "Última Hora",
+   "url": "https://www.ultimahora.com/caso-ueno-tuvo-impacto-minimo-en-recaudacion-de-noviembre-pero-sigue-caida-en-aduanas",
+   "opinion": false,
+   "titulo": "Recaudación a noviembre: sube 1,3 %, con impuestos internos en alza y la aduana en caída",
+   "unidad": "macro",
+   "tema": "3.6",
+   "kc": "intervencion",
+   "inst": [
+    "dnit",
+    "mef"
+   ],
+   "resumen": "La DNIT informó que de enero a noviembre recaudó G. 39,7 billones, 1,3 % más que en el mismo periodo de 2025. En noviembre, los impuestos internos sumaron G. 2,4 billones (+4,4 %), mientras que la aduana cayó 8,2 % en el mes y 9,8 % en el acumulado del año. Según el titular de la DNIT, Óscar Orué, Ueno afectó la primera quincena, pero luego los pagos se normalizaron.",
+   "contexto": "La aduana cobra sobre el valor en dólares de lo importado: con un guaraní más fuerte, el mismo cargamento equivale a menos guaraníes y se recauda menos. A eso se suma la rebaja del 50 % del impuesto al diésel. Los impuestos internos crecen sobre todo por el IRE y el impuesto a los dividendos, en especial de la banca, la electricidad y la construcción. Con ingresos que crecen mucho menos de lo previsto en el Presupuesto, el Gobierno pidió más de US$ 600 millones de deuda para cerrar el año.",
+   "datos": [
+    [
+     "G. 39,7 billones",
+     "Recaudación de la DNIT, enero-noviembre 2026 (+1,3 %)"
+    ],
+    [
+     "+4,4 %",
+     "Impuestos internos en noviembre (G. 2,4 billones)"
+    ],
+    [
+     "+9,4 %",
+     "Impuestos internos acumulados en el año"
+    ],
+    [
+     "−8,2 %",
+     "Recaudación aduanera en noviembre"
+    ],
+    [
+     "−9,8 %",
+     "Aduana acumulada a noviembre (G. 14,7 billones)"
+    ],
+    [
+     "5 % del PIB",
+     "Crecimiento de los ingresos que proyecta la DNIT para fin de año"
+    ]
+   ],
+   "clave": [
+    "+1,3 %",
+    "recaudación acumulada a noviembre"
+   ],
+   "fig": {
+    "k": "barras",
+    "u": "%",
+    "rows": [
+     [
+      "Impuestos internos (nov.)",
+      4.4,
+      0
+     ],
+     [
+      "Internos acumulados",
+      9.4,
+      0
+     ],
+     [
+      "Total acumulado",
+      1.3,
+      1
+     ],
+     [
+      "Aduana (nov.)",
+      -8.2,
+      0
+     ],
+     [
+      "Aduana acumulada",
+      -9.8,
+      0
+     ]
+    ]
+   },
+   "cap": "Variación frente a 2025: los impuestos internos crecen, pero la caída de la aduana (guaraní fuerte y rebaja del ISC al diésel) deja el total casi estancado.",
+   "pasos": [
+    "El guaraní se aprecia frente al dólar",
+    "Las importaciones valen menos guaraníes en la aduana",
+    "Además se rebaja a la mitad el ISC del diésel",
+    "La recaudación aduanera cae 9,8 % en el año",
+    "El total apenas crece y el Gobierno se endeuda para cerrar 2026"
+   ],
+   "conceptos": [
+    [
+     "Ingresos tributarios",
+     "Lo que el Estado recauda con impuestos; financia el gasto público."
+    ],
+    [
+     "Impuesto indirecto",
+     "Grava el consumo o las importaciones, como el IVA o el ISC."
+    ],
+    [
+     "Déficit fiscal",
+     "Cuando el gasto público supera los ingresos."
+    ],
+    [
+     "Estabilizador automático",
+     "Recaudación que cae sola cuando se enfría la actividad."
+    ]
+   ],
+   "diagramas": [
+    "politica-fiscal",
+    "tipo-cambio"
+   ],
+   "rel": [
+    "letras-tesoro-600m",
+    "deficit-octubre",
+    "isc-diesel",
+    "dnit-ueno"
+   ],
+   "pregunta": {
+    "q": "¿Por qué un guaraní más fuerte reduce la recaudación de la aduana?",
+    "opts": [
+     "Porque las importaciones valen menos guaraníes y el impuesto se calcula sobre ese valor",
+     "Porque suben los aranceles",
+     "Porque se importa menos por la depreciación",
+     "Porque baja el IRE de los bancos"
+    ],
+    "ok": 0,
+    "fb": "Los tributos de aduana se calculan sobre el valor en guaraníes de lo importado; si el dólar baja, el mismo bien paga menos."
+   },
+   "evaluacion": {
+    "ganan": [
+     [
+      "Importadores y consumidores",
+      "Pagan menos impuestos en guaraníes por los bienes importados y el diésel."
+     ],
+     [
+      "Transportistas",
+      "Se benefician de la rebaja del ISC al diésel."
+     ]
+    ],
+    "pierden": [
+     [
+      "El Estado",
+      "Recauda menos de lo presupuestado y tiene que endeudarse."
+     ],
+     [
+      "Proveedores y beneficiarios del gasto",
+      "Corren el riesgo de atrasos en los pagos."
+     ]
+    ],
+    "corto": "La DNIT espera que diciembre, el mes de más compras, mejore la recaudación; el déficit se cubre con letras del Tesoro y préstamos.",
+    "largo": "Si la recaudación depende mucho de la aduana y del tipo de cambio, las cuentas públicas quedan expuestas a los vaivenes del dólar; ampliar la base de impuestos internos da más estabilidad.",
+    "supuestos": [
+     "Que el consumo de diciembre no caiga por la crisis de Ueno.",
+     "Que el guaraní no siga apreciándose.",
+     "Que la rebaja del ISC termine el 31 de diciembre."
+    ],
+    "conclusion": "Los impuestos internos muestran que la economía sigue creciendo, pero la caída de la aduana y las rebajas de impuestos dejan al fisco con poco margen; el desafío es no cerrar el año con más deuda de corto plazo."
+   }
+  },
+  {
+   "id": "carne-porcina-mercados",
+   "fecha": "2026-12-02",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.py/negocios/2026/12/02/anuncian-apertura-de-mercados-de-chile-y-japon-para-la-carne-porcina-paraguaya/",
+   "opinion": false,
+   "titulo": "Chile y Japón abrirán sus mercados a la carne de cerdo paraguaya en 2027",
+   "unidad": "global",
+   "tema": "4.1",
+   "kc": "interdependencia",
+   "sector": [
+    "agro",
+    "industria"
+   ],
+   "resumen": "El ministro de Industria y Comercio, Marco Riquelme, anunció en la Expo Agrodinámica que el año que viene Chile y Japón habilitarán la carne porcina paraguaya, por primera vez. Hasta octubre se exportaron más de 16.000 toneladas de cerdo por más de US$ 43 millones, según el Senacsa citado por La Nación. Taiwán compra el 85 % del valor.",
+   "contexto": "Abrir un mercado no es bajar un arancel: es superar barreras sanitarias que cada país exige antes de comprar carne. Hoy las exportaciones de cerdo dependen casi de un solo comprador (Taiwán), y sumar destinos reduce ese riesgo. Con más demanda externa, los productores pueden crecer y aprovechar economías de escala; La Nación menciona que el grupo español Costa comprometió una inversión de US$ 300 millones en el rubro. Es un ejemplo de cómo el comercio internacional permite especializarse y vender a precios mundiales.",
+   "datos": [
+    [
+     "16.000 t",
+     "Carne porcina exportada a octubre de 2026"
+    ],
+    [
+     "US$ 43 M",
+     "Ingresos por esas exportaciones"
+    ],
+    [
+     "85 %",
+     "Participación de Taiwán en el valor exportado (12.497 t)"
+    ],
+    [
+     "US$ 4,4 M",
+     "Exportaciones a Brasil, segundo destino (2.354 t)"
+    ],
+    [
+     "US$ 300 M",
+     "Inversión comprometida por el Grupo Costa en el rubro"
+    ]
+   ],
+   "clave": [
+    "2",
+    "mercados nuevos para el cerdo en 2027"
+   ],
+   "fig": {
+    "k": "exportaciones"
+   },
+   "cap": "Con acceso al mercado mundial, los productores venden al precio mundial (más alto que el interno): la cantidad producida sube y la diferencia con el consumo local se exporta.",
+   "pasos": [
+    "Chile y Japón aprueban las condiciones sanitarias del cerdo paraguayo",
+    "Los productores pueden vender a más compradores",
+    "Aumenta la demanda de carne porcina paraguaya",
+    "Crecen la producción, la inversión y el empleo",
+    "Baja la dependencia de un solo mercado (Taiwán)"
+   ],
+   "conceptos": [
+    [
+     "Ventaja comparativa",
+     "Producir a menor costo de oportunidad que otro país."
+    ],
+    [
+     "Barrera no arancelaria",
+     "Exigencias sanitarias o técnicas que limitan importaciones."
+    ],
+    [
+     "Diversificación de mercados",
+     "Vender a más países para reducir el riesgo."
+    ],
+    [
+     "Economías de escala",
+     "Costo medio más bajo al producir más."
+    ]
+   ],
+   "diagramas": [
+    "exportaciones",
+    "arancel"
+   ],
+   "rel": [
+    "carne-exporta-menos",
+    "ue-auditoria-carne"
+   ],
+   "pregunta": {
+    "q": "¿Qué tipo de barrera se supera cuando Japón habilita la carne porcina paraguaya?",
+    "opts": [
+     "Una barrera no arancelaria (sanitaria)",
+     "Un arancel",
+     "Una cuota de importación de bienes industriales",
+     "Un subsidio a la exportación"
+    ],
+    "ok": 0,
+    "fb": "La habilitación sanitaria elimina una barrera no arancelaria: sin ella, la carne no puede entrar aunque no haya arancel."
+   },
+   "evaluacion": {
+    "ganan": [
+     [
+      "Productores e industria porcina",
+      "Tienen más compradores y pueden vender más caro."
+     ],
+     [
+      "Trabajadores del rubro",
+      "La expansión y la inversión crean empleo."
+     ],
+     [
+      "Consumidores de Chile y Japón",
+      "Tienen otra fuente de carne y más competencia."
+     ]
+    ],
+    "pierden": [
+     [
+      "Productores de cerdo de los países que importan",
+      "Enfrentan más competencia."
+     ],
+     [
+      "Consumidores paraguayos de cerdo",
+      "Si la demanda externa sube mucho, el precio interno puede subir."
+     ]
+    ],
+    "corto": "La habilitación rige desde 2027; en el corto plazo el beneficio son las inversiones que se anuncian.",
+    "largo": "Si se cumplen los controles sanitarios, el cerdo puede ser un rubro de exportación diversificado; un brote o un rechazo sanitario puede cerrar mercados de golpe.",
+    "supuestos": [
+     "Que la habilitación se concrete en 2027 como anunció el ministro.",
+     "Que se mantengan los estándares sanitarios.",
+     "Que la producción crezca para abastecer nuevos mercados."
+    ],
+    "conclusion": "Abrir mercados ayuda a diversificar exportaciones y depender menos de Taiwán, pero el beneficio depende de producir más con buena sanidad; el anuncio es una oportunidad, no un resultado."
+   }
+  },
+  {
+   "id": "fondos-mutuos-ueno",
+   "fecha": "2026-12-01",
+   "medio": "ABC Color",
+   "url": "https://www.abc.com.py/economia/2026/12/01/rescate-de-fondos-mutuos-ueno-cuanto-valor-perdieron-las-inversiones-en-guaranies-y-en-dolares/",
+   "opinion": false,
+   "titulo": "Fondos mutuos de Ueno: quien rescate perderá 4,8 % en guaraníes y 7,9 % en dólares",
+   "unidad": "micro",
+   "tema": "2.10",
+   "kc": "eleccion",
+   "inst": [
+    "bolsa"
+   ],
+   "resumen": "Ueno AFPISA informó el valor de sus fondos mutuos para los rescates: la cuota del fondo Cash Dólares cayó 7,94 % desde el 2 de noviembre y la del Cash Guaraníes, 4,76 %. Quien tenía G. 10 millones recibiría G. 9.524.000 y quien tenía US$ 1.000, US$ 920, según ABC Color. Investor Casa de Bolsa venderá los títulos y pagará los rescates.",
+   "contexto": "Un fondo mutuo junta el ahorro de muchas personas y lo invierte en títulos (bonos, certificados de depósito). Muchos inversores lo veían casi como una cuenta de ahorro, pero no tiene la cobertura del Fondo de Garantía de Depósitos: si los títulos pierden valor, pierde el inversor. Es un caso de información asimétrica: la administradora sabía mejor que el ahorrista dónde estaba invertido el dinero y cuánto riesgo había. Los certificados de depósito y bonos se valuaron al 100 % gracias a la baja del encaje que dispuso el BCP para dar liquidez al mercado de valores.",
+   "datos": [
+    [
+     "−7,94 %",
+     "Variación de la cuota del fondo Cash Dólares desde el 2 de noviembre"
+    ],
+    [
+     "−4,76 %",
+     "Variación de la cuota del fondo Cash Guaraníes"
+    ],
+    [
+     "G. 9.524.000",
+     "Lo que recibe quien tenía G. 10 millones en Cash Guaraníes"
+    ],
+    [
+     "US$ 920",
+     "Lo que recibe quien tenía US$ 1.000 en Cash Dólares"
+    ],
+    [
+     "100 %",
+     "Valor nominal al que se valuaron CDA y bonos financieros"
+    ]
+   ],
+   "clave": [
+    "−7,94 %",
+    "fondo Cash Dólares de Ueno"
+   ],
+   "fig": {
+    "k": "barras",
+    "u": "%",
+    "rows": [
+     [
+      "Cash Dólares",
+      -7.94,
+      1
+     ],
+     [
+      "Cash Guaraníes",
+      -4.76,
+      0
+     ]
+    ]
+   },
+   "cap": "Variación del valor de la cuota de los dos fondos mutuos de Ueno AFPISA entre el 2 de noviembre y el rescate.",
+   "pasos": [
+    "Ueno Bank entra en resolución el 3 de noviembre",
+    "Los títulos de empresas ligadas al grupo pierden valor",
+    "Baja el valor de la cuota de los fondos mutuos",
+    "Los inversores que rescaten reciben menos de lo que pusieron",
+    "Investor Casa de Bolsa vende los títulos para pagar"
+   ],
+   "conceptos": [
+    [
+     "Fondo mutuo",
+     "Fondo que reúne el dinero de muchos inversores y lo invierte en títulos."
+    ],
+    [
+     "Información asimétrica",
+     "Una parte sabe más que la otra sobre la calidad o el riesgo de lo que se compra."
+    ],
+    [
+     "Riesgo de crédito",
+     "Posibilidad de que el emisor de un título no pague."
+    ],
+    [
+     "Liquidez",
+     "Facilidad para convertir un activo en dinero sin perder valor."
+    ]
+   ],
+   "diagramas": [
+    "bonos"
+   ],
+   "rel": [
+    "bonistas-ueno",
+    "encaje-ueno",
+    "ueno-devolucion",
+    "calificadoras-ueno"
+   ],
+   "pregunta": {
+    "q": "¿Por qué perdieron dinero los inversores de los fondos mutuos de Ueno, aunque existía un Fondo de Garantía?",
+    "opts": [
+     "Porque los fondos mutuos no son depósitos y no tienen esa garantía",
+     "Porque el BCP subió la tasa de interés",
+     "Porque el guaraní se apreció",
+     "Porque el Fondo de Garantía se quedó sin dinero"
+    ],
+    "ok": 0,
+    "fb": "El Fondo de Garantía cubre depósitos bancarios; un fondo mutuo es una inversión en títulos y su valor cae si los títulos pierden valor."
+   },
+   "evaluacion": {
+    "ganan": [
+     [
+      "Inversores que necesitan liquidez",
+      "Pueden rescatar su dinero ya, aunque con una pérdida acotada."
+     ],
+     [
+      "Casa de bolsa intermediaria",
+      "Cobra por vender los títulos y pagar los rescates."
+     ]
+    ],
+    "pierden": [
+     [
+      "Inversores de los fondos",
+      "Pierden entre 4,8 % y 7,9 % de su ahorro."
+     ],
+     [
+      "Mercado de valores",
+      "Cae la confianza en los fondos mutuos y en los títulos de empresas vinculadas."
+     ]
+    ],
+    "corto": "Los inversores eligen entre rescatar con pérdida o esperar a que los títulos recuperen valor; los intereses siguen corriendo.",
+    "largo": "El caso puede llevar a reglas más estrictas sobre en qué invierten los fondos y cómo informan el riesgo, y a una educación financiera que distinga depósitos de inversiones.",
+    "supuestos": [
+     "Que los CDA y bonos sigan valuados al 100 %.",
+     "Que la venta de títulos alcance para pagar los rescates.",
+     "Que no haya nuevas pérdidas en emisores vinculados al grupo."
+    ],
+    "conclusion": "La pérdida es menor que la de un colapso total gracias a la liquidez del BCP, pero deja una lección: más rendimiento implica más riesgo, y el ahorrista necesita información clara para elegir."
+   }
+  },
   {
    "id": "pib-2025-71",
    "fecha": "2026-11-30",
@@ -1092,7 +1646,7 @@
   },
   {
    "id": "letras-tesoro-600m",
-   "fecha": "2026-11-28",
+   "fecha": "2026-12-02",
    "medio": "Última Hora",
    "url": "https://www.ultimahora.com/menor-ingreso-fiscal-y-caso-ueno-obligan-al-gobierno-a-buscar-mas-de-usd-600-millones-en-nuevas-deudas",
    "mas": [
@@ -1105,6 +1659,11 @@
      "La Nación",
      "https://www.lanacion.com.py/negocios/2026/11/28/gremios-insisten-en-mantener-responsabilidad-fiscal-y-piden-mayor-eficiencia-en-el-gasto/",
      "2026-11-28"
+    ],
+    [
+     "ABC Color",
+     "https://www.abc.com.py/economia/2026/12/02/pgn-2026-ejecutivo-pide-otros-us-150-millones-de-deuda-un-dia-despues-de-solicitar-us-482-millones/",
+     "2026-12-02"
     ]
    ],
    "titulo": "Recauda menos de lo previsto: el Gobierno pide emitir letras del Tesoro por G. 3,1 billones",
@@ -1114,7 +1673,7 @@
    "inst": [
     "mef"
    ],
-   "resumen": "El 25 de noviembre, el MEF presentó al Congreso un proyecto para emitir letras del Tesoro por hasta G. 3,1 billones (unos US$ 489,7 millones a G. 6.330), que se pagarían dentro de los 12 meses siguientes. Con un préstamo de US$ 150 millones del Banco Mundial, la nueva deuda pasa los US$ 600 millones, según Última Hora. La causa: al 20 de noviembre, los ingresos tributarios crecieron solo 1,3 % frente a 2025, cuando el Presupuesto 2026 suponía 8 %.",
+   "resumen": "El 25 de noviembre, el MEF presentó al Congreso un proyecto para emitir letras del Tesoro por hasta G. 3,1 billones (unos US$ 489,7 millones a G. 6.330), que se pagarían dentro de los 12 meses siguientes. Con un préstamo de US$ 150 millones del Banco Mundial, la nueva deuda pasa los US$ 600 millones, según Última Hora. La causa: al 20 de noviembre, los ingresos tributarios crecieron solo 1,3 % frente a 2025, cuando el Presupuesto 2026 suponía 8 %. ABC Color detalla que el 26 de noviembre el Ejecutivo envió el segundo pedido: el préstamo 9862-PY del Banco Mundial por US$ 150 millones, de apoyo presupuestario, y una ampliación del Presupuesto 2026 de G. 939.147 millones para el MOPC (rutas, caminos vecinales, puentes y dragado). Entre ambos pedidos suman G. 4,04 billones, unos US$ 639 millones.",
    "contexto": "Cuando el Estado recauda menos de lo que planeó pero mantiene el gasto, el déficit crece y hay que financiarlo con deuda. Según el MEF, la recaudación sufrió por la apreciación del guaraní (13,9 % acumulada a octubre), que reduce en guaraníes los impuestos de importación, por la caída de hasta 15 % de los ingresos de las binacionales y por la crisis de Ueno. Las letras son deuda de corto plazo: ayudan a pagar a proveedores y a las constructoras a fin de año, pero hay que renovarlas o pagarlas en 2027. La Asociación Rural del Paraguay rechazó el nuevo endeudamiento y, junto con el Foro Multisectorial, pide bajar el déficit de 3,9 % a 2,9 % del PIB, según La Nación. Con el riesgo país en alza, cada nueva emisión puede costar una tasa de interés más alta.",
    "datos": [
     [
@@ -1140,6 +1699,14 @@
     [
      "US$ 454 M",
      "Préstamos que esperan aprobación del Congreso (CAF y BID)"
+    ],
+    [
+     "G. 4,04 billones",
+     "Total de los dos pedidos de deuda (unos US$ 639 millones), según ABC Color"
+    ],
+    [
+     "G. 939.147 M",
+     "Ampliación del Presupuesto 2026 para el MOPC con el préstamo del Banco Mundial"
     ]
    ],
    "clave": [
@@ -1195,7 +1762,8 @@
     "deficit-octubre",
     "vialeras-300m",
     "pgn-suspendido",
-    "gremios-pgn-recorte"
+    "gremios-pgn-recorte",
+    "recaudacion-noviembre"
    ],
    "pregunta": {
     "q": "¿Por qué la apreciación del guaraní reduce la recaudación, según el MEF?",
@@ -4506,7 +5074,7 @@
   },
   {
    "id": "indemnizacion-vazquez",
-   "fecha": "2026-11-30",
+   "fecha": "2026-12-01",
    "medio": "Última Hora",
    "url": "https://www.ultimahora.com/grupo-vazquez-ejecutivo-propone-ley-para-indemnizacion-parcial-de-g-15-millones-a-ex-trabajadores",
    "mas": [
@@ -4519,16 +5087,21 @@
      "Última Hora",
      "https://www.ultimahora.com/proponen-duplicar-monto-del-pago-de-anticipo-a-ex-trabajadores-del-grupo-vazquez",
      "2026-11-30"
+    ],
+    [
+     "Última Hora",
+     "https://www.ultimahora.com/trabajadores-del-grupo-vazquez-senado-da-luz-verde-a-un-fondo-de-g-62-000-millones",
+     "2026-12-01"
     ]
    ],
-   "titulo": "Alliana propone adelantar 5 salarios mínimos a los trabajadores del Grupo Vázquez",
+   "titulo": "El Senado aprueba adelantar hasta 5 salarios mínimos a 3.682 trabajadores del Grupo Vázquez",
    "unidad": "macro",
    "tema": "3.3",
    "kc": "equidad",
    "inst": [
     "ips"
    ],
-   "resumen": "El presidente Pedro Alliana anunció un proyecto de ley para adelantar a cada extrabajador de las empresas del Grupo Vázquez una indemnización parcial de hasta 5 salarios mínimos (G. 15.220.000). Según Última Hora, son casi 5.000 trabajadores y la medida costaría G. 62.000 millones (unos US$ 10 millones); Alliana dijo que el Estado luego cobrará a las empresas, pero no precisó de dónde saldrán los fondos. También se mantiene la cobertura del IPS hasta fin de año. El 30 de noviembre, la Comisión de Legislación del Senado estudió el proyecto; los extrabajadores pidieron duplicar el anticipo a G. 30 millones para unos 6.000 afectados, incluidos tercerizados y prestadores de servicios, y el Senado prevé tratarlo en sesión extraordinaria el martes 1 de diciembre, según Última Hora.",
+   "resumen": "El presidente Pedro Alliana anunció un proyecto de ley para adelantar a cada extrabajador de las empresas del Grupo Vázquez una indemnización parcial de hasta 5 salarios mínimos (G. 15.220.000). Según Última Hora, son casi 5.000 trabajadores y la medida costaría G. 62.000 millones (unos US$ 10 millones); Alliana dijo que el Estado luego cobrará a las empresas, pero no precisó de dónde saldrán los fondos. También se mantiene la cobertura del IPS hasta fin de año. El 30 de noviembre, la Comisión de Legislación del Senado estudió el proyecto; los extrabajadores pidieron duplicar el anticipo a G. 30 millones para unos 6.000 afectados, incluidos tercerizados y prestadores de servicios, y el Senado prevé tratarlo en sesión extraordinaria el martes 1 de diciembre, según Última Hora. El 1 de diciembre, el Senado aprobó la ley con cambios: el MEF podrá usar hasta G. 62.000 millones del Tesoro, en una cuenta especial, para pagar hasta cinco salarios mínimos (unos G. 15 millones) a 3.682 trabajadores de 29 empresas del grupo, una cifra depurada tras cruzar datos del BCP, el IPS, el Ministerio de Trabajo y la Fiscalía. El plazo para adherirse bajó a cinco días hábiles y el Estado intentará recuperar el dinero con los bienes del grupo; el proyecto vuelve a Diputados, según Última Hora.",
    "contexto": "A tres semanas del cierre de las empresas ligadas a Ueno, los trabajadores no cobran sueldos ni liquidaciones y protestan a diario. Perder el ingreso de golpe reduce el consumo de esas familias, un efecto que se suma a la caída de ventas del comercio. El adelanto funciona como una transferencia temporal: sostiene el consumo y la equidad mientras se liquidan los bienes de las empresas. El riesgo es fiscal: si el Estado no logra recuperar el dinero, el costo termina en los contribuyentes. Un abogado laboralista citado por ABC Color calificó el proyecto de «parche».",
    "datos": [
     [
@@ -4536,16 +5109,16 @@
      "Adelanto por trabajador: 5 salarios mínimos"
     ],
     [
-     "5.000",
-     "Trabajadores alcanzados, aproximadamente"
+     "3.682",
+     "Trabajadores alcanzados según la ley aprobada por el Senado (al principio se contaban 4.451)"
     ],
     [
      "G. 62.000 M",
      "Costo total estimado (unos US$ 10 millones)"
     ],
     [
-     "22",
-     "Empresas del Grupo Vázquez afectadas"
+     "29",
+     "Empresas del grupo que cerraron, incluidas en la ley"
     ],
     [
      "31 dic",
@@ -4916,176 +5489,6 @@
    }
   },
   {
-   "id": "itau-proyeccion",
-   "fecha": "2026-11-23",
-   "medio": "Última Hora",
-   "url": "https://www.ultimahora.com/banco-mantiene-proyeccion-de-crecimiento-de-4-5-para-2026-pero-advierte-mayores-riesgos",
-   "opinion": false,
-   "titulo": "Itaú mantiene su pronóstico: Paraguay crecería 4,5 % en 2026, pero con más riesgos",
-   "unidad": "macro",
-   "tema": "3.3",
-   "kc": "cambio",
-   "inst": [
-    "bcp"
-   ],
-   "resumen": "El banco Itaú mantuvo su escenario base para Paraguay pese a la crisis de Ueno: prevé un crecimiento del PIB de 4,5 % y una inflación de 3,0 % en 2026, un dólar de G. 6.100 a fin de año y la tasa del BCP en 5,50 % hasta fines de 2027, según Última Hora. La economía creció 5,4 % interanual en el tercer trimestre, empujada por electricidad, manufactura y construcción. El banco advierte, sin embargo, que los riesgos aumentaron, sobre todo para el tipo de cambio y para las cuentas fiscales.",
-   "contexto": "Los cuatro grandes objetivos macroeconómicos son crecimiento, inflación baja y estable, empleo y equilibrio externo, y este informe los repasa todos. La inflación de 1,7 % está cerca del límite inferior de la meta del BCP (3,5 % ± 2 puntos), lo que da margen para no subir la tasa; pero el guaraní se depreció en octubre y noviembre, y un dólar más caro encarece los bienes importados. En lo fiscal, el déficit de 12 meses ya llegó a 3,0 % del PIB en setiembre y Itaú lo proyecta en 3,2 % para 2026; los depósitos públicos en Ueno (unos US$ 850 millones, US$ 350 millones del IPS) podrían exigir más deuda. Con una deuda de 35,4 % del PIB, el banco considera que todavía hay espacio fiscal.",
-   "datos": [
-    [
-     "4,5 %",
-     "Crecimiento del PIB proyectado por Itaú para 2026"
-    ],
-    [
-     "3,0 %",
-     "Inflación proyectada para 2026"
-    ],
-    [
-     "G. 6.100",
-     "Dólar previsto a fin de 2026"
-    ],
-    [
-     "5,50 %",
-     "Tasa del BCP que Itaú espera hasta fines de 2027"
-    ],
-    [
-     "5,4 %",
-     "Crecimiento interanual del tercer trimestre"
-    ],
-    [
-     "4,9 %",
-     "IMAEP sin agricultura ni binacionales, tercer trimestre"
-    ],
-    [
-     "1,7 %",
-     "Inflación interanual de octubre"
-    ],
-    [
-     "3,2 %",
-     "Déficit fiscal proyectado para 2026 (% del PIB)"
-    ],
-    [
-     "US$ 850 M",
-     "Depósitos del sector público en Ueno (US$ 350 M del IPS)"
-    ],
-    [
-     "35,4 %",
-     "Deuda pública bruta / PIB a setiembre"
-    ]
-   ],
-   "clave": [
-    "4,5 %",
-    "crecimiento previsto para 2026"
-   ],
-   "fig": {
-    "k": "barras",
-    "u": "%",
-    "rows": [
-     [
-      "Crecimiento 2026",
-      4.5,
-      1
-     ],
-     [
-      "Inflación 2026",
-      3.0,
-      0
-     ],
-     [
-      "Inflación oct.",
-      1.7,
-      0
-     ],
-     [
-      "Tasa BCP",
-      5.5,
-      0
-     ],
-     [
-      "Déficit 2026",
-      3.2,
-      0
-     ]
-    ]
-   },
-   "cap": "Las proyecciones de Itaú para 2026: crecimiento de 4,5 %, inflación de 3,0 % y déficit fiscal de 3,2 % del PIB, con la tasa del BCP en 5,50 %.",
-   "pasos": [
-    "La crisis de Ueno y las elecciones en Brasil aumentan la incertidumbre",
-    "El guaraní se deprecia y el BCP interviene en el mercado cambiario",
-    "La inflación baja (1,7 %) da margen para mantener la tasa en 5,50 %",
-    "La actividad sigue firme por la cosecha récord, la electricidad y la construcción",
-    "El riesgo principal pasa a ser fiscal: más déficit y más deuda para cubrir a Ueno"
-   ],
-   "conceptos": [
-    [
-     "Objetivos macroeconómicos",
-     "Crecimiento, inflación baja y estable, bajo desempleo y equilibrio externo."
-    ],
-    [
-     "Meta de inflación",
-     "Rango que el banco central busca para la inflación: en Paraguay, 3,5 % ± 2 puntos."
-    ],
-    [
-     "Espacio fiscal",
-     "Margen que tiene el Estado para gastar o endeudarse sin poner en riesgo su solvencia."
-    ],
-    [
-     "Balance de riesgos",
-     "Si es más probable que el dato final quede por encima o por debajo de la proyección."
-    ]
-   ],
-   "diagramas": [
-    "da-oa-da",
-    "politica-monetaria"
-   ],
-   "rel": [
-    "tpm-noviembre",
-    "eve-noviembre",
-    "deficit-octubre",
-    "dolar-6600"
-   ],
-   "pregunta": {
-    "q": "La inflación (1,7 %) está cerca del piso de la meta del BCP, pero el guaraní se depreció. ¿Por qué el BCP no baja la tasa, según Itaú?",
-    "opts": [
-     "Porque la incertidumbre interna y externa es alta y una baja podría presionar más el dólar",
-     "Porque la inflación está por encima de la meta",
-     "Porque la economía está en recesión",
-     "Porque el déficit fiscal es cero"
-    ],
-    "ok": 0,
-    "fb": "Con la inflación baja habría margen para recortar, pero una tasa menor haría menos atractivo el guaraní en plena volatilidad; por eso se espera que la tasa quede en 5,50 %."
-   },
-   "evaluacion": {
-    "ganan": [
-     [
-      "Exportadores",
-      "Un dólar más alto que a inicios de año mejora sus ingresos en guaraníes."
-     ],
-     [
-      "Ahorristas en guaraníes",
-      "La inflación baja y la tasa estable protegen el valor de su ahorro."
-     ]
-    ],
-    "pierden": [
-     [
-      "Contribuyentes futuros",
-      "Si el Estado debe reponer los depósitos públicos en Ueno, habrá más deuda e intereses."
-     ],
-     [
-      "Importadores y consumidores",
-      "La depreciación del guaraní encarece los bienes importados."
-     ]
-    ],
-    "corto": "La economía sigue creciendo y la inflación está contenida; el BCP mantiene la tasa mientras vigila el dólar.",
-    "largo": "Si el déficit no baja y la deuda sube para cubrir a Ueno, el espacio fiscal y la calificación del país pueden deteriorarse.",
-    "supuestos": [
-     "Que la cosecha récord se concrete",
-     "Que la crisis de Ueno siga siendo un caso aislado",
-     "Que la depreciación no se traslade mucho a los precios"
-    ],
-    "conclusion": "Los fundamentos (crecimiento, inflación baja, deuda moderada) siguen sólidos, pero el informe muestra que el riesgo se mudó del lado monetario al fiscal; es una proyección de un banco privado, no un dato oficial."
-   }
-  },
-  {
    "id": "pagos-bancard",
    "fecha": "2026-11-23",
    "medio": "ABC Color",
@@ -5220,284 +5623,6 @@
      "Que los datos de Bancard representen al total del comercio"
     ],
     "conclusion": "El shock de Ueno golpeó el consumo de forma clara pero acotada; el dato sirve como señal temprana, aunque no mide las compras en efectivo y puede exagerar la caída real del gasto."
-   }
-  },
-  {
-   "id": "dolar-agro",
-   "fecha": "2026-11-23",
-   "medio": "ABC Color",
-   "url": "https://www.abc.com.py/economia/2026/11/23/dolar-en-repunte-da-un-escenario-mas-tranquilizador-para-el-campo-afirma-el-mag/",
-   "opinion": false,
-   "titulo": "El dólar vuelve a G. 6.400 y el MAG ve un escenario más tranquilo para el campo",
-   "unidad": "global",
-   "tema": "4.5",
-   "kc": "interdependencia",
-   "sector": [
-    "agro"
-   ],
-   "resumen": "El ministro de Agricultura, Carlos Giménez, dijo a ABC Color que la recuperación del dólar, que volvió a rondar G. 6.400 tras caer hasta G. 5.800, da más previsibilidad a los agroexportadores después de meses de pérdida de rentabilidad. Entre enero y octubre, Paraguay exportó 8.388.016 toneladas de soja, 35 % más que en el mismo periodo de 2025, y la Capeco estima una zafra récord de 12,6 millones de toneladas. El ministro aclaró que todavía es prematuro saber si el dólar más alto impulsará nuevas inversiones.",
-   "contexto": "Los exportadores venden en dólares y pagan muchos costos en guaraníes: cuando el guaraní se aprecia (dólar barato), reciben menos guaraníes por cada tonelada vendida. Durante gran parte de 2026 el dólar estuvo bajo, incluso por debajo de G. 6.000 en octubre según casas de cambio, y eso afectó a la soja, el maíz, el trigo y la carne. La crisis de Ueno empujó la demanda de dólares y depreció el guaraní, lo que mejora la competitividad de las exportaciones. Giménez dijo que no puede afirmar si la suba es un rebote por la crisis financiera o si antes el tipo de cambio estaba presionado por el BCP.",
-   "datos": [
-    [
-     "G. 6.400",
-     "Nivel al que volvió el dólar, según ABC Color"
-    ],
-    [
-     "G. 5.800",
-     "Mínimo al que llegó semanas antes"
-    ],
-    [
-     "8.388.016 t",
-     "Soja exportada entre enero y octubre de 2026"
-    ],
-    [
-     "+35 %",
-     "Aumento frente a enero-octubre de 2025 (6.188.331 t)"
-    ],
-    [
-     "12,6 M t",
-     "Producción récord de soja estimada para la zafra 2025/26 (Capeco)"
-    ]
-   ],
-   "clave": [
-    "G. 6.400",
-    "el dólar se recupera para el campo"
-   ],
-   "fig": {
-    "k": "divisas",
-    "mueve": "O",
-    "dir": 1
-   },
-   "cap": "Tras la crisis de Ueno, más gente cambia guaraníes por dólares: la oferta de guaraníes pasa de O₁ a O₂ y el guaraní se deprecia; con un dólar más caro, las exportaciones paraguayas son más competitivas.",
-   "pasos": [
-    "Durante 2026 el guaraní se apreció y el dólar bajó hasta G. 5.800",
-    "Los exportadores recibían menos guaraníes por cada dólar vendido",
-    "La crisis de Ueno aumentó la demanda de dólares (más oferta de guaraníes)",
-    "El guaraní se depreció y el dólar volvió a G. 6.400",
-    "Los ingresos en guaraníes de los agroexportadores mejoran y hay más previsibilidad"
-   ],
-   "conceptos": [
-    [
-     "Depreciación",
-     "Pérdida de valor de una moneda en un régimen de tipo de cambio flotante."
-    ],
-    [
-     "Competitividad de precios",
-     "Con una moneda más débil, los productos del país son más baratos para los extranjeros."
-    ],
-    [
-     "Tipo de cambio flotante",
-     "Lo fija la oferta y la demanda de divisas, con intervenciones del banco central."
-    ],
-    [
-     "Previsibilidad",
-     "Un tipo de cambio estable reduce el riesgo de exportar e invertir."
-    ]
-   ],
-   "diagramas": [
-    "tipo-cambio",
-    "exportaciones"
-   ],
-   "rel": [
-    "dolar-6600",
-    "capadei-dolar",
-    "soja-record",
-    "maiz-exportaciones",
-    "guarani-cae"
-   ],
-   "pregunta": {
-    "q": "¿Por qué un dólar a G. 6.400 en lugar de G. 5.800 favorece a los exportadores de soja?",
-    "opts": [
-     "Porque reciben más guaraníes por cada dólar que cobran por sus ventas",
-     "Porque la soja se vuelve más cara en el exterior",
-     "Porque baja el precio internacional de la soja",
-     "Porque aumentan las importaciones"
-    ],
-    "ok": 0,
-    "fb": "La depreciación del guaraní aumenta el ingreso en moneda local de quien vende en dólares, y abarata el producto para los compradores extranjeros."
-   },
-   "evaluacion": {
-    "ganan": [
-     [
-      "Agroexportadores (soja, maíz, carne)",
-      "Reciben más guaraníes por cada dólar exportado."
-     ],
-     [
-      "Productores que compiten con importaciones",
-      "Lo importado se encarece."
-     ]
-    ],
-    "pierden": [
-     [
-      "Importadores y consumidores",
-      "Los bienes importados y los insumos en dólares suben de precio."
-     ],
-     [
-      "Endeudados en dólares con ingresos en guaraníes",
-      "Su deuda pesa más en moneda local."
-     ]
-    ],
-    "corto": "Mejora la rentabilidad del campo en plena cosecha récord y hay algo más de previsibilidad.",
-    "largo": "Si el tipo de cambio se estabiliza, puede alentar inversiones en el agro; si sigue volátil, la incertidumbre frena decisiones.",
-    "supuestos": [
-     "Que la depreciación no sea un rebote pasajero por la crisis",
-     "Que los precios internacionales de la soja no caigan"
-    ],
-    "conclusion": "La depreciación ayuda a los exportadores, pero el propio ministro no sabe si es duradera; para invertir, al campo le importa más un tipo de cambio estable que uno alto."
-   }
-  },
-  {
-   "id": "exportaciones-rediex",
-   "fecha": "2026-11-23",
-   "medio": "MarketData",
-   "url": "https://marketdata.com.py/noticias/exportaciones-paraguayas-podrian-superar-los-usd-13-000-millones-en-2026-y-alcanzar-un-nuevo-record-157184/",
-   "opinion": false,
-   "titulo": "Exportaciones récord: podrían pasar US$ 13.000 millones con más industria y maquila",
-   "unidad": "global",
-   "tema": "4.10",
-   "kc": "cambio",
-   "sector": [
-    "industria",
-    "comercio"
-   ],
-   "resumen": "Las exportaciones registradas de Paraguay sumaron US$ 11.363 millones entre enero y octubre de 2026, cerca de 20 % más que un año antes, según datos del BCP citados por MarketData. El viceministro de la Rediex, Eduardo Gustale, estima que el año cerraría por encima de US$ 13.000 millones, un récord. Las manufacturas de origen industrial crecieron más de 32 % y la maquila acumuló cerca de US$ 1.300 millones, con una meta de US$ 1.500 millones a fin de año.",
-   "contexto": "Paraguay depende mucho de pocos productos primarios (soja, carne, energía), cuyos precios y cosechas son volátiles. Que crezcan las manufacturas y la maquila es una señal de diversificación de exportaciones, una estrategia de crecimiento orientada al exterior. La maquila importa insumos sin aranceles, los transforma con mano de obra local y reexporta: crea empleo formal y transfiere conocimiento. Según MarketData, Rediex ve interés de inversores en inteligencia artificial, industria forestal y minería, atraídos por la estabilidad, la energía barata y la ubicación, aunque el interés no garantiza que los proyectos se concreten.",
-   "datos": [
-    [
-     "US$ 11.363 M",
-     "Exportaciones registradas de enero a octubre de 2026 (BCP)"
-    ],
-    [
-     "≈ +20 %",
-     "Aumento frente a enero-octubre de 2025"
-    ],
-    [
-     "> US$ 13.000 M",
-     "Proyección de Rediex para todo 2026"
-    ],
-    [
-     "+32 %",
-     "Manufacturas de origen industrial, enero-octubre"
-    ],
-    [
-     "≈ US$ 1.300 M",
-     "Exportaciones de maquila hasta octubre"
-    ],
-    [
-     "US$ 1.500 M",
-     "Maquila esperada al cierre de 2026"
-    ],
-    [
-     "102",
-     "Casos de productos exportados a destinos nuevos"
-    ]
-   ],
-   "clave": [
-    "US$ 13.000 M",
-    "exportaciones esperadas en 2026"
-   ],
-   "fig": {
-    "k": "barras",
-    "u": "US$ M",
-    "rows": [
-     [
-      "Ene-oct 2026",
-      11363,
-      0
-     ],
-     [
-      "Proyección 2026",
-      13000,
-      1
-     ],
-     [
-      "Maquila a oct.",
-      1300,
-      0
-     ],
-     [
-      "Maquila 2026 (meta)",
-      1500,
-      0
-     ]
-    ]
-   },
-   "cap": "Exportaciones registradas acumuladas a octubre (US$ 11.363 millones) y la proyección de Rediex para el año; la maquila aporta cerca de US$ 1.300 millones.",
-   "pasos": [
-    "La cosecha récord y la industria impulsan las ventas al exterior",
-    "Las manufacturas crecen más de 32 % y la maquila suma US$ 1.300 millones",
-    "Se abren 102 destinos nuevos para productos paraguayos",
-    "Las exportaciones pueden superar US$ 13.000 millones en 2026",
-    "Una canasta más diversificada reduce la dependencia de las materias primas"
-   ],
-   "conceptos": [
-    [
-     "Diversificación de exportaciones",
-     "Vender más productos y a más países para depender menos de pocos bienes primarios."
-    ],
-    [
-     "Maquila",
-     "Régimen que permite importar insumos sin impuestos, transformarlos y reexportar."
-    ],
-    [
-     "Crecimiento orientado al exterior",
-     "Estrategia de desarrollo basada en exportar y atraer inversión extranjera."
-    ],
-    [
-     "Inversión extranjera directa",
-     "Empresas de otros países que instalan plantas o negocios en el país."
-    ]
-   ],
-   "diagramas": [
-    "exportaciones",
-    "politicas-oferta"
-   ],
-   "rel": [
-    "soja-record",
-    "pollo-exportaciones",
-    "uranio-ia",
-    "maiz-exportaciones"
-   ],
-   "pregunta": {
-    "q": "¿Por qué el crecimiento de la maquila y las manufacturas ayuda al desarrollo de Paraguay?",
-    "opts": [
-     "Porque diversifica las exportaciones y reduce la dependencia de las materias primas",
-     "Porque aumenta los aranceles a las importaciones",
-     "Porque hace subir el precio de la soja",
-     "Porque reduce el empleo formal"
-    ],
-    "ok": 0,
-    "fb": "Exportar bienes industriales hace a la economía menos vulnerable a las cosechas y a los precios de los commodities, y crea empleo formal."
-   },
-   "evaluacion": {
-    "ganan": [
-     [
-      "Trabajadores de la industria",
-      "La maquila y las manufacturas generan empleo formal."
-     ],
-     [
-      "Economía en su conjunto",
-      "Más divisas y una canasta exportadora menos concentrada."
-     ]
-    ],
-    "pierden": [
-     [
-      "Fisco en el corto plazo",
-      "La maquila paga menos impuestos que otras actividades."
-     ],
-     [
-      "Productores locales sin acceso a los incentivos",
-      "Compiten por mano de obra y energía con empresas beneficiadas."
-     ]
-    ],
-    "corto": "Las exportaciones cerrarían 2026 en un récord, lo que sostiene la entrada de divisas.",
-    "largo": "Si la industria y la maquila siguen creciendo, Paraguay depende menos del clima y de los precios de la soja.",
-    "supuestos": [
-     "Que se mantenga el ritmo de noviembre y diciembre (más de US$ 818 millones por mes)",
-     "Que el interés de los inversores se concrete en proyectos",
-     "Que la energía siga siendo barata"
-    ],
-    "conclusion": "El récord y el avance industrial son buenas noticias para el desarrollo, pero buena parte del aumento sigue viniendo de la cosecha; la diversificación todavía es incipiente."
    }
   },
   {
@@ -5650,196 +5775,6 @@
      "ABC Color",
      "https://www.abc.com.py/economia/2026/11/30/mas-de-us-350-millones-movio-el-black-friday-en-frontera-dice-viceministro-de-comercio/",
      "2026-11-30"
-    ]
-   ]
-  },
-  {
-   "id": "hambre-cero-recorte",
-   "fecha": "2026-11-23",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.py/politica_edicion_impresa/2026/11/17/hambre-cero-tendra-recortes-de-hasta-usd-100-millones-en-2027/",
-   "titulo": "Hambre Cero: el Gobierno quiere ahorrar US$ 130 millones por año hasta 2030",
-   "unidad": "macro",
-   "tema": "3.4",
-   "kc": "equidad",
-   "resumen": "El presidente Pedro Alliana anunció que el almuerzo escolar de Hambre Cero se dará de marzo a noviembre y no en feriados, lo que ahorraría entre US$ 80 y US$ 100 millones en 2027, según La Nación. El ministro de Desarrollo Social, Tadeo Rojas, dijo que el servicio cubriría unos 151 a 153 días de clase con asistencia plena. Hoy ya se redujo 40 % la provisión diaria por la baja asistencia en época de exámenes. El 22 de noviembre, La Nación informó que en escuelas como una de Horqueta la alimentación escolar, a cargo de las gobernaciones, terminó el viernes 20, aunque las clases siguen hasta el 30 de noviembre. El 23 de noviembre, tras reunirse con Alliana, los ministros Tadeo Rojas (MDS) y Luis Ramírez (MEC) anunciaron tres ajustes desde 2027, según ABC Color: almuerzo solo de marzo a octubre (ahorro de casi US$ 70 millones por año), 10 % menos en las órdenes de servicio por la inasistencia habitual de 10 % a 15 % (US$ 44,2 millones por año) y un precio más bajo del catering. En total, Rojas estimó un ahorro cercano a US$ 130 millones por año y US$ 460 millones hasta julio de 2030. Ese día, el titular de la Comisión de Hacienda del Senado, Silvio Ovelar, dijo a Última Hora que la idea sigue siendo recortar unos US$ 70 a 80 millones reduciendo los días de servicio. El 24 de noviembre, la Comisión de Hacienda del Senado recortó US$ 64 millones de Hambre Cero en el Presupuesto 2027, con el objetivo de cubrir 155 días de alimentación escolar (Última Hora, ABC Color).",
-   "contexto": "Hambre Cero es una transferencia en especie que busca mejorar la nutrición y la asistencia escolar de los niños, sobre todo de familias pobres: es un programa de equidad. En plena revisión del Presupuesto 2027, con un déficit de 3,9 % del PIB, el Gobierno busca recortar gastos sin quitar el beneficio en los días de clase. El argumento oficial es de eficiencia: no pagar comida que se desperdicia cuando los alumnos no van a la escuela. La pregunta económica es si el ahorro reduce solo el desperdicio o también deja sin comida a niños que la necesitan.",
-   "datos": [
-    [
-     "US$ 130 M",
-     "Ahorro anual estimado con los tres ajustes desde 2027 (ABC Color, 23 nov)"
-    ],
-    [
-     "US$ 460 M",
-     "Ahorro total estimado entre 2027 y julio de 2030"
-    ],
-    [
-     "≈ US$ 70 M",
-     "Ahorro anual por dar el almuerzo solo de marzo a octubre"
-    ],
-    [
-     "US$ 44,2 M",
-     "Ahorro anual por recortar 10 % las órdenes de servicio"
-    ],
-    [
-     "10–15 %",
-     "Inasistencia escolar habitual, según el MDS"
-    ],
-    [
-     "US$ 80–100 M",
-     "Ahorro estimado en 2027 con el nuevo calendario"
-    ],
-    [
-     "US$ 16 M",
-     "Ahorro que corresponde al Ministerio de Desarrollo Social"
-    ],
-    [
-     "151–153",
-     "Días de almuerzo escolar previstos por año"
-    ],
-    [
-     "40 %",
-     "Reducción actual de la provisión diaria por los exámenes"
-    ],
-    [
-     "G. 300.000 M",
-     "Saldo que el MDS espera tener al cerrar el contrato en julio"
-    ],
-    [
-     "25.000",
-     "Estudiantes de la media sumados el año pasado sin ampliar el presupuesto"
-    ],
-    [
-     "20 nov",
-     "Último día de alimentación escolar en algunas escuelas; las clases siguen hasta el 30 (La Nación)"
-    ]
-   ],
-   "clave": [
-    "US$ 130 M",
-    "ahorro anual buscado en Hambre Cero"
-   ],
-   "fig": {
-    "k": "barras",
-    "u": "US$ M por año",
-    "rows": [
-     [
-      "Calendario mar-oct",
-      70,
-      0
-     ],
-     [
-      "10 % menos órdenes",
-      44.2,
-      0
-     ],
-     [
-      "Total estimado",
-      130,
-      1
-     ]
-    ]
-   },
-   "cap": "El Gobierno estima ahorrar unos US$ 130 millones por año desde 2027: casi US$ 70 millones por acortar el calendario, US$ 44,2 millones por recortar 10 % las órdenes de servicio y el resto por un catering más barato.",
-   "pasos": [
-    "El Presupuesto 2027 tiene un déficit alto y el Gobierno busca recortes",
-    "Hambre Cero se limitará a los días con asistencia plena",
-    "Se gasta menos en comida que se desperdiciaba",
-    "El Estado ahorra hasta US$ 100 millones",
-    "El riesgo: que algunos niños pierdan comidas que necesitaban"
-   ],
-   "conceptos": [
-    [
-     "Transferencia en especie",
-     "Ayuda que el Estado da en bienes (comida) en lugar de dinero."
-    ],
-    [
-     "Bien preferente",
-     "Bien que la sociedad considera que todos deberían consumir, como la nutrición infantil."
-    ],
-    [
-     "Eficiencia vs. equidad",
-     "Ahorrar recursos puede chocar con el objetivo de proteger a los más pobres."
-    ],
-    [
-     "Gasto público",
-     "Lo que gasta el Estado; su recorte reduce el déficit."
-    ]
-   ],
-   "diagramas": [
-    "politica-fiscal",
-    "lorenz"
-   ],
-   "rel": [
-    "pgn-suspendido",
-    "isc-diesel",
-    "mipymes-fogapy",
-    "indice-hambre-2026"
-   ],
-   "pregunta": {
-    "q": "¿Qué dilema económico plantea el recorte de Hambre Cero?",
-    "opts": [
-     "Eficiencia frente a equidad: ahorrar sin dejar de proteger a los niños pobres",
-     "Oferta frente a demanda de alimentos",
-     "Inflación frente a desempleo",
-     "Exportaciones frente a importaciones"
-    ],
-    "ok": 0,
-    "fb": "Recortar el desperdicio mejora la eficiencia del gasto, pero si se reduce el beneficio de quienes lo necesitan se pierde equidad."
-   },
-   "evaluacion": {
-    "ganan": [
-     [
-      "El Estado (MEF)",
-      "Reduce el gasto y ayuda a bajar el déficit de 2027."
-     ],
-     [
-      "Contribuyentes",
-      "Menos desperdicio de recursos públicos."
-     ]
-    ],
-    "pierden": [
-     [
-      "Niños de familias pobres",
-      "Pueden perder comidas en semanas en que igual asisten a la escuela."
-     ],
-     [
-      "Proveedores del programa",
-      "Venden menos raciones al Estado."
-     ]
-    ],
-    "corto": "El Presupuesto 2027 suma un ahorro de hasta US$ 130 millones por año, aunque el Senado habla de US$ 70 a 80 millones.",
-    "largo": "Si el recorte afecta la nutrición o la asistencia, puede dañar la educación y el capital humano de los más pobres.",
-    "supuestos": [
-     "Que la asistencia sea realmente baja en febrero y noviembre",
-     "Que el ahorro estimado se cumpla",
-     "Que los controles eviten dejar sin comida a quienes van a clase"
-    ],
-    "conclusion": "Gastar solo cuando los alumnos están en clase es razonable desde la eficiencia, pero el ahorro es pequeño frente al déficit y el programa protege a los más vulnerables; conviene medir su efecto en la asistencia y la nutrición."
-   },
-   "inst": [
-    "mef"
-   ],
-   "opinion": false,
-   "mas": [
-    [
-     "La Nación",
-     "https://www.lanacion.com.py/pais/2026/11/22/alumnos-quedan-sin-alimentacion-por-suspension-de-hambre-cero/",
-     "2026-11-22"
-    ],
-    [
-     "ABC Color",
-     "https://www.abc.com.py/economia/2026/11/23/hambre-cero-gobierno-busca-ahorrar-us-130-millones-anuales-y-sostener-el-programa-hasta-2030/",
-     "2026-11-23"
-    ],
-    [
-     "Última Hora",
-     "https://www.ultimahora.com/senado-objeta-recortes-transversales-planteados-por-el-ejecutivo-en-pgn-2027",
-     "2026-11-23"
-    ],
-    [
-     "Última Hora",
-     "https://www.ultimahora.com/pgn-2027-recortan-usd-64-millones-de-hambre-cero-y-reponen-gastos-salariales-extras",
-     "2026-11-24"
     ]
    ]
   },
@@ -7404,16 +7339,20 @@
   },
   {
    "id": "isc-diesel",
-   "fecha": "2026-11-16",
+   "fecha": "2026-12-01",
    "medio": "Última Hora",
    "url": "https://www.ultimahora.com/experto-preve-mayores-bajas-en-el-precio-de-los-combustibles",
-   "titulo": "El Gobierno baja a la mitad el impuesto al diésel: G. 300 menos por litro",
+   "titulo": "El diésel baja otra vez: ya cuesta G. 600 menos por litro que antes de noviembre",
    "unidad": "micro",
    "tema": "2.8",
    "kc": "intervencion",
-   "resumen": "Un decreto del presidente Pedro Alliana redujo 50 % el impuesto selectivo al consumo (ISC) del diésel hasta el 31 de diciembre de 2026. Desde el 13 de noviembre Petropar bajó G. 300 por litro el diésel común y sus tres naftas, y los emblemas privados anunciaron que acompañarán la rebaja. Petropar dice que mantendrá los nuevos precios al menos hasta mediados o fines de enero de 2027. Los gremios de transporte consideran insuficiente la rebaja: reclaman G. 2.500 menos por litro y anunciaron una movilización por tiempo indefinido, según Última Hora. El 16 de noviembre seguía el paro con cierres intermitentes de rutas: más de 100 camioneros y volqueteros, según su vocero Miguel Sanabria, que calificó la rebaja de G. 300 como «una burla» y dio plazo al Gobierno hasta fin de semana.",
+   "resumen": "Un decreto del presidente Pedro Alliana redujo 50 % el impuesto selectivo al consumo (ISC) del diésel hasta el 31 de diciembre de 2026. Desde el 13 de noviembre Petropar bajó G. 300 por litro el diésel común y sus tres naftas, y los emblemas privados anunciaron que acompañarán la rebaja. Petropar dice que mantendrá los nuevos precios al menos hasta mediados o fines de enero de 2027. Los gremios de transporte consideran insuficiente la rebaja: reclaman G. 2.500 menos por litro y anunciaron una movilización por tiempo indefinido, según Última Hora. El 16 de noviembre seguía el paro con cierres intermitentes de rutas: más de 100 camioneros y volqueteros, según su vocero Miguel Sanabria, que calificó la rebaja de G. 300 como «una burla» y dio plazo al Gobierno hasta fin de semana. El 1 de diciembre, el presidente Alliana anunció una segunda rebaja de G. 300 por litro en los dos diésel de Petropar: el Mbareté pasa de G. 11.395 a G. 11.095 y el común queda en unos G. 8.685, según Última Hora. Con esto, el diésel acumula G. 600 menos por litro. Petropar dice que el diésel importado seguía por encima de US$ 1.100 por metro cúbico y que las rebajas se harán mientras lo permitan los precios internacionales y el dólar.",
    "contexto": "Un impuesto indirecto como el ISC sube el costo de vender cada litro y desplaza la oferta hacia arriba; al reducirlo, la oferta baja y el precio cae. Según el especialista Victorio Oxilia Dávalos, la medida es una transferencia del bolsillo del MEF a los consumidores: el Estado recauda menos. En las naftas, la baja vino sobre todo del petróleo más barato; en el diésel, que volvió a subir en el mercado internacional, fue necesario recortar el impuesto. El experto advierte que, si los privados no trasladan la rebaja al precio, la transferencia iría a las empresas y no a los consumidores.",
    "datos": [
+    [
+     "−G. 600",
+     "Baja acumulada del diésel de Petropar por litro (dos rebajas de G. 300, al 1 de diciembre)"
+    ],
     [
      "50 %",
      "Reducción del ISC al diésel, hasta el 31 de diciembre de 2026"
@@ -7441,11 +7380,19 @@
     [
      "100+",
      "Camioneros en el paro con cierre de rutas (16 nov), según la Asociación de Volqueteros"
+    ],
+    [
+     "G. 11.095",
+     "Diésel Mbareté de Petropar desde el 1 de diciembre (antes G. 11.395)"
+    ],
+    [
+     "US$ 1.100/m³",
+     "Precio del diésel importado, todavía alto según Petropar"
     ]
    ],
    "clave": [
-    "−G. 300",
-    "por litro de diésel"
+    "−G. 600",
+    "por litro de diésel, en dos rebajas"
    ],
    "fig": {
     "k": "mercado",
@@ -7545,6 +7492,11 @@
      "Última Hora",
      "https://www.ultimahora.com/camioneros-continuan-con-paro-indefinido-para-exigir-reduccion-de-g-2-500-en-combustibles",
      "2026-11-16"
+    ],
+    [
+     "Última Hora",
+     "https://www.ultimahora.com/gobierno-rebaja-g-300-por-litro-los-dos-tipos-de-diesel-de-petropar",
+     "2026-12-01"
     ]
    ]
   },
@@ -8853,7 +8805,7 @@
   },
   {
    "id": "sp-calificacion",
-   "fecha": "2026-11-07",
+   "fecha": "2026-12-01",
    "medio": "La Nación",
    "url": "https://www.lanacion.com.py/negocios/2026/11/07/transicion-politica-no-altera-la-calificacion-de-paraguay-segun-sp-global-ratings/",
    "mas": [
@@ -8861,42 +8813,55 @@
      "ABC Color",
      "https://www.abc.com.py/negocios/2026/11/06/sp-las-calificaciones-de-paraguay-no-se-verian-afectadas-de-inmediato-por-el-proceso-de-transicion-presidencial/",
      "2026-11-06"
+    ],
+    [
+     "ABC Color",
+     "https://www.abc.com.py/economia/2026/12/01/sp-mantiene-grado-de-inversion-de-paraguay-en-bbb-con-perspectiva-estable/",
+     "2026-12-01"
     ]
    ],
-   "titulo": "S&P mantiene el grado de inversión de Paraguay pese a la crisis",
+   "titulo": "S&P ratifica el grado de inversión de Paraguay (BBB−) con perspectiva estable",
    "unidad": "macro",
    "tema": "3.6",
    "kc": "cambio",
    "inst": [
     "mef"
    ],
-   "resumen": "La calificadora S&P Global Ratings informó que la crisis de Ueno Bank y el cambio de presidente no tienen un efecto inmediato en la nota de Paraguay, que sigue en BBB− con perspectiva estable, el primer escalón del grado de inversión. S&P proyecta que el PIB crecerá 4,8 % en 2026 y 3,5 % en 2027 y 2028.",
+   "resumen": "El 1 de diciembre, S&P Global Ratings ratificó la nota soberana de Paraguay en BBB−, el primer escalón del grado de inversión, con perspectiva estable, tres semanas después de que Fitch pusiera su nota BB+ en revisión negativa. S&P señaló que la crisis de Ueno mostró «controles y equilibrios» limitados y una gobernanza débil, pero valoró la transición ordenada, la respuesta rápida para devolver depósitos y la credibilidad del BCP, según ABC Color. Proyecta un crecimiento de 4,7 % en 2026 y de 3,6 % anual en 2027 y 2028, y un déficit fiscal de alrededor de 3,5 % del PIB en 2026 y 2027.",
    "contexto": "Una calificación de riesgo es la opinión de una agencia sobre la capacidad de un país de pagar su deuda; con grado de inversión, el Estado y las empresas consiguen crédito más barato. Según ABC Color, S&P advirtió que la transición política podría frenar la corrección del déficit y que cubrir los depósitos de Ueno no garantizados, incluidos fondos públicos, podría tener un costo fiscal. También recordó que en agosto el Gobierno postergó hasta 2028 la meta de la Ley de Responsabilidad Fiscal. Si la incertidumbre política crece o cae la confianza en las instituciones, la agencia podría revisar la nota a la baja.",
    "datos": [
     [
      "BBB−",
-     "Calificación de S&P, con perspectiva estable"
+     "Calificación de S&P, ratificada el 1 de diciembre, perspectiva estable"
     ],
     [
-     "4,8 %",
+     "4,7 %",
      "Crecimiento del PIB que S&P proyecta para 2026"
     ],
     [
-     "3,5 %",
-     "Crecimiento proyectado para 2027 y 2028"
+     "3,6 %",
+     "Crecimiento promedio proyectado para 2027 y 2028"
     ],
     [
-     "≈97 %",
-     "Depositantes de Ueno cubiertos por el Fondo de Garantía (según ABC Color)"
+     "≈3,5 % del PIB",
+     "Déficit fiscal que prevé S&P para 2026 y 2027 (la meta oficial de 2027 es 3,9 %)"
+    ],
+    [
+     "< 30 % del PIB",
+     "Deuda pública neta esperada por S&P"
+    ],
+    [
+     "18 % del PIB",
+     "Reservas internacionales, según S&P"
     ],
     [
      "2028",
-     "Año al que se postergó la meta de la Ley de Responsabilidad Fiscal"
+     "Año al que se postergó el regreso al tope de déficit de 1,5 %"
     ]
    ],
    "clave": [
     "BBB−",
-    "S&P mantiene el grado de inversión"
+    "S&P ratifica el grado de inversión"
    ],
    "fig": {
     "k": "barras",
@@ -9619,6 +9584,10 @@
     [
      "2026-11-19",
      6310.3
+    ],
+    [
+     "2026-11-30",
+     6357.79
     ]
    ],
    "lee": "El guaraní se apreció casi todo el año, se depreció con fuerza en la primera semana de noviembre por la crisis de Ueno Bank y empezó a recuperarse el 9 de noviembre.",
@@ -9908,13 +9877,13 @@
   },
   "2026-11-30": {
    "titulo": "Semana de traspasos: los depósitos de Ueno pasan a otros bancos",
-   "texto": "La semana empieza con el BCP esperando el balance de exclusión de Ueno para licitar sus activos sanos (unos G. 9,2 billones) y traspasar a otros bancos los depósitos de unos 1.100 clientes, mientras el saldo del fondo de garantía vence el miércoles 2. En Itaipú, el director interino Hugo Zárate dijo que firmó la habilitación de Ueno con el aval de sus asesores y ordenó dos auditorías. El Presupuesto 2027 sigue en Diputados y la UIP advierte que un déficit de 3,9 % del PIB puede volverse una bola de nieve. En el campo, El Niño trae lluvias en exceso que podrían atrasar la cosecha, y la maquinaria agrícola importada crece 27 % con el guaraní fuerte; el 3 y 4 de diciembre la cumbre del Mercosur discute el reparto de cuotas con la UE. El lunes 30, el BCP corrigió el crecimiento de 2025 a 7,1 %, el mayor desde 2013, y extendió hasta el 18 de diciembre el alivio a los deudores de Ueno; el Gobierno y los gremios lanzaron descuentos para reactivar el consumo, y un análisis internacional proyecta un dólar a G. 6.700 en 2027.",
+   "texto": "La semana empieza con el BCP esperando el balance de exclusión de Ueno para licitar sus activos sanos (unos G. 9,2 billones) y traspasar a otros bancos los depósitos de unos 1.100 clientes, mientras el saldo del fondo de garantía vence el miércoles 2. En Itaipú, el director interino Hugo Zárate dijo que firmó la habilitación de Ueno con el aval de sus asesores y ordenó dos auditorías. El Presupuesto 2027 sigue en Diputados y la UIP advierte que un déficit de 3,9 % del PIB puede volverse una bola de nieve. En el campo, El Niño trae lluvias en exceso que podrían atrasar la cosecha, y la maquinaria agrícola importada crece 27 % con el guaraní fuerte; el 3 y 4 de diciembre la cumbre del Mercosur discute el reparto de cuotas con la UE. El lunes 30, el BCP corrigió el crecimiento de 2025 a 7,1 %, el mayor desde 2013, y extendió hasta el 18 de diciembre el alivio a los deudores de Ueno; el Gobierno y los gremios lanzaron descuentos para reactivar el consumo, y un análisis internacional proyecta un dólar a G. 6.700 en 2027. El martes 1, S&P ratificó la nota BBB− de Paraguay, el Senado aprobó adelantar hasta cinco salarios mínimos a 3.682 trabajadores del Grupo Vázquez y el diésel bajó otros G. 300; la DNIT informó que la recaudación crece solo 1,3 % a noviembre, con la aduana en caída, y el Senacsa, que la carne exportada cae 24,5 % en toneladas pero solo 7,2 % en dólares.",
    "claves": [
     "ueno-devolucion",
     "pgn-suspendido",
     "pib-2025-71",
-    "el-nino-cosecha",
-    "cupos-ue-mercosur"
+    "recaudacion-noviembre",
+    "sp-calificacion"
    ]
   }
  },
@@ -10330,16 +10299,28 @@
      "El Gobierno anuncia pagos de US$ 300 millones a las empresas viales antes de fin de año, la mitad con un préstamo."
     ],
     [
-     "2026-11-26",
-     "El Senado aprueba el Presupuesto 2027 en unos G. 165,3 billones, con déficit de 3,9 % del PIB, y lo devuelve a Diputados."
-    ],
-    [
      "2026-11-25",
      "El MEF presenta al Congreso un proyecto para emitir letras del Tesoro por hasta G. 3,1 billones (unos US$ 489,7 millones), por la menor recaudación (Última Hora)."
     ],
     [
+     "2026-11-26",
+     "El Senado aprueba el Presupuesto 2027 en unos G. 165,3 billones, con déficit de 3,9 % del PIB, y lo devuelve a Diputados."
+    ],
+    [
+     "2026-11-26",
+     "El Ejecutivo pide al Congreso aprobar un préstamo de US$ 150 millones del Banco Mundial y ampliar en G. 939.147 millones el presupuesto del MOPC (ABC Color)."
+    ],
+    [
      "2026-11-28",
      "Un juez dicta prisión preventiva al exministro de Economía Carlos Fernández Valdovinos (ministro entre agosto de 2023 y marzo de 2026), imputado en el caso Ueno, según EFE."
+    ],
+    [
+     "2026-12-01",
+     "S&P ratifica la nota BBB− de Paraguay con perspectiva estable."
+    ],
+    [
+     "2026-12-01",
+     "El Senado aprueba que el MEF use hasta G. 62.000 millones del Tesoro para adelantar indemnizaciones a 3.682 trabajadores del Grupo Vázquez; vuelve a Diputados."
     ]
    ],
    "enlaces": [
@@ -10454,6 +10435,10 @@
     [
      "2026-11-09",
      "Anuncia que reprogramará vencimientos y eliminará multas e intereses a unos 45.000 afectados por Ueno."
+    ],
+    [
+     "2026-12-01",
+     "Informa que la recaudación a noviembre suma G. 39,7 billones (+1,3 %): los impuestos internos suben y la aduana cae 9,8 % en el año."
     ]
    ],
    "enlaces": [
@@ -10898,6 +10883,10 @@
    [
     "2026-11-24",
     "La BVA informa que la Municipalidad de Asunción no pagó G. 15.123 millones de intereses del bono G8 (G. 360.000 millones); la comuna busca pagar en marzo y reestructurar (ABC Color, 5Días)."
+   ],
+   [
+    "2026-12-01",
+    "Ueno AFPISA fija el valor de rescate de sus fondos mutuos: −7,94 % en Cash Dólares y −4,76 % en Cash Guaraníes desde el 2 de noviembre; Investor Casa de Bolsa actúa como agente de pago (ABC Color)."
    ]
   ],
   "ib": [
@@ -11284,6 +11273,14 @@
     [
      "US$ 1.315,77 M",
      "Soja industrializada exportada a octubre (+24 %, Cappro)"
+    ],
+    [
+     "US$ 1.955 M",
+     "Exportaciones del sector cárnico vacuno a noviembre (−7,2 %; −24,5 % en toneladas, Senacsa)"
+    ],
+    [
+     "US$ 43 M",
+     "Carne porcina exportada a octubre (85 % a Taiwán); Chile y Japón se abren en 2027"
     ]
    ],
    "graficos": [
@@ -11345,7 +11342,7 @@
      ]
     }
    ],
-   "fuente": "Capeco y La Nación (14 nov 2026); Senacsa y La Prensa (2 nov 2026). Senacsa y Última Hora (15 nov 2026). APPEC y Última Hora (21 nov 2026). Cappro, Revista Plus y La Nación (26-27 nov 2026).",
+   "fuente": "Capeco y La Nación (14 nov 2026); Senacsa y La Prensa (2 nov 2026). Senacsa y Última Hora (15 nov 2026). APPEC y Última Hora (21 nov 2026). Cappro, Revista Plus y La Nación (26-27 nov 2026). Senacsa y Última Hora (1 dic 2026). Senacsa, MIC y La Nación (2 dic 2026).",
    "actores": [
     [
      "Capeco",
@@ -11811,7 +11808,8 @@
     "itau-proyeccion",
     "indemnizacion-vazquez",
     "bonistas-ueno",
-    "itaipu-ueno-obras"
+    "itaipu-ueno-obras",
+    "fondos-mutuos-ueno"
    ],
    "hitos": [
     [
@@ -12114,6 +12112,21 @@
      "2026-11-30",
      "Los extrabajadores del Grupo Vázquez piden al Senado un anticipo de G. 30 millones.",
      "indemnizacion-vazquez"
+    ],
+    [
+     "2026-12-01",
+     "Los fondos mutuos de Ueno se rescatan con pérdidas de 4,76 % (guaraníes) y 7,94 % (dólares).",
+     "fondos-mutuos-ueno"
+    ],
+    [
+     "2026-12-01",
+     "El Senado aprueba adelantar hasta 5 salarios mínimos a 3.682 trabajadores del Grupo Vázquez; vuelve a Diputados.",
+     "indemnizacion-vazquez"
+    ],
+    [
+     "2026-12-01",
+     "S&P ratifica la nota BBB− de Paraguay pese a la crisis.",
+     "sp-calificacion"
     ]
    ]
   },
@@ -12141,7 +12154,8 @@
     "caja-fiscal-octubre",
     "gremios-pgn-recorte",
     "vialeras-300m",
-    "letras-tesoro-600m"
+    "letras-tesoro-600m",
+    "recaudacion-noviembre"
    ],
    "hitos": [
     [
@@ -12283,6 +12297,16 @@
      "2026-11-30",
      "Economistas advierten que la deuda subiría de 35 % a 38 % del PIB con el Presupuesto 2027.",
      "pgn-suspendido"
+    ],
+    [
+     "2026-12-01",
+     "La DNIT informa que la recaudación crece solo 1,3 % a noviembre; la aduana cae 9,8 %.",
+     "recaudacion-noviembre"
+    ],
+    [
+     "2026-12-02",
+     "ABC Color: entre letras del Tesoro y un préstamo del Banco Mundial, el Gobierno pide unos US$ 639 millones de deuda para cerrar 2026.",
+     "letras-tesoro-600m"
     ]
    ]
   },
@@ -12426,7 +12450,9 @@
     "ue-auditoria-carne",
     "soja-molienda-record",
     "el-nino-cosecha",
-    "pib-2025-71"
+    "pib-2025-71",
+    "carne-exporta-menos",
+    "carne-porcina-mercados"
    ],
    "hitos": [
     [
@@ -12508,6 +12534,16 @@
      "2026-11-30",
      "El BCP corrige el PIB de 2025 a 7,1 %, con la agricultura creciendo 13,3 %.",
      "pib-2025-71"
+    ],
+    [
+     "2026-12-01",
+     "El Senacsa informa que la carne vacuna exportada cae 24,5 % en toneladas y 7,2 % en dólares a noviembre.",
+     "carne-exporta-menos"
+    ],
+    [
+     "2026-12-02",
+     "El MIC anuncia que Chile y Japón abrirán sus mercados a la carne de cerdo paraguaya en 2027.",
+     "carne-porcina-mercados"
     ]
    ]
   }
@@ -15754,8 +15790,8 @@
   }
  },
  "cambios": {
-  "fecha": "2026-12-01",
-  "hora": "07:24",
+  "fecha": "2026-12-02",
+  "hora": "10:19",
   "fuente": "Maxicambios (Asunción)",
   "url": "https://www.maxicambios.com.py/",
   "nota": "Precios de referencia de Maxicambios en Asunción, en guaraníes por cada unidad de moneda extranjera. Pueden variar entre casas de cambio, sucursales y a lo largo del día.",
@@ -15764,13 +15800,13 @@
     "USD",
     "Dólar estadounidense",
     5900,
-    6250
+    6290
    ],
    [
     "ARS",
     "Peso argentino",
-    3,
-    3.7
+    3.3,
+    3.8
    ],
    [
     "BRL",
@@ -15781,8 +15817,8 @@
    [
     "EUR",
     "Euro",
-    6100,
-    6800
+    6000,
+    6700
    ]
   ],
   "historial": {
@@ -15891,6 +15927,11 @@
      "2026-12-01",
      5900,
      6250
+    ],
+    [
+     "2026-12-02",
+     5900,
+     6290
     ]
    ],
    "ARS": [
@@ -15998,6 +16039,11 @@
      "2026-12-01",
      3,
      3.7
+    ],
+    [
+     "2026-12-02",
+     3.3,
+     3.8
     ]
    ],
    "BRL": [
@@ -16103,6 +16149,11 @@
     ],
     [
      "2026-12-01",
+     1050,
+     1150
+    ],
+    [
+     "2026-12-02",
      1050,
      1150
     ]
@@ -16212,6 +16263,11 @@
      "2026-12-01",
      6100,
      6800
+    ],
+    [
+     "2026-12-02",
+     6000,
+     6700
     ]
    ]
   }
@@ -16305,6 +16361,11 @@
     "US$ 94 M+",
     "Pérdida de la ANDE por Ueno, según el exgerente Fabián Cáceres",
     "ande-ueno"
+   ],
+   [
+    "−7,94 %",
+    "Pérdida del fondo mutuo Cash Dólares de Ueno AFPISA al rescatar",
+    "fondos-mutuos-ueno"
    ]
   ],
   "actores": [
@@ -16407,6 +16468,11 @@
     "Itaipú (Hugo Zárate)",
     "Informó unos US$ 183 millones retenidos y tres obras paralizadas.",
     "itaipu-ueno-obras"
+   ],
+   [
+    "Senado",
+    "Aprobó con cambios el adelanto de hasta 5 salarios mínimos a 3.682 trabajadores del Grupo Vázquez",
+    "indemnizacion-vazquez"
    ]
   ],
   "preguntas": [
@@ -17998,7 +18064,7 @@
     }
    }
   ],
-  "enlaces": "2026-12-01",
+  "enlaces": "2026-12-02",
   "reservas": "https://script.google.com/macros/s/AKfycbzXOrEyQdhJYrYTNBw5-G-DvkYBoUF6obGpfHGQMsS06-GmLXMW5z4EjEbcPj_3LqSouw/exec"
  }
 }
