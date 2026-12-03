@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-02",
+ "actualizado": "2026-12-03",
  "indicadores": [
   {
    "n": "Tasa del BCP",
@@ -9,14 +9,14 @@
   },
   {
    "n": "Inflación anual",
-   "v": "1,7 %",
-   "s": "IPC · octubre",
+   "v": "2,2 %",
+   "s": "IPC · noviembre",
    "k": "inflacion"
   },
   {
    "n": "Dólar",
-   "v": "G. 6.358",
-   "s": "BCP interbancario · 30 nov",
+   "v": "G. 6.352",
+   "s": "BCP · 2 dic",
    "alert": 1,
    "k": "dolar"
   },
@@ -381,6 +381,16 @@
    [
     "1 dic",
     "El Senado aprueba adelantar indemnizaciones a 3.682 trabajadores del Grupo Vázquez.",
+    "indemnizacion-vazquez"
+   ],
+   [
+    "2 dic",
+    "Vence el plazo de ofertas por Ueno; el BCP completa su directorio y el traspaso empezaría el 4.",
+    "ueno-devolucion"
+   ],
+   [
+    "2 dic",
+    "Diputados sanciona el adelanto a trabajadores del Grupo Vázquez.",
     "indemnizacion-vazquez"
    ]
   ],
@@ -2076,136 +2086,6 @@
    }
   },
   {
-   "id": "municipalidad-bonos",
-   "fecha": "2026-11-25",
-   "medio": "ABC Color",
-   "url": "https://www.abc.com.py/economia/2026/11/25/municipalidad-de-asuncion-deuda-por-emision-de-bonos-genera-intereses-altisimos/",
-   "mas": [
-    [
-     "5Días",
-     "https://5dias.com.py/article/municipalidad-de-asuncin-incumple-nuevamente-pago-de-intereses-por-g-15123-millones",
-     "2026-11-25"
-    ]
-   ],
-   "titulo": "La Municipalidad de Asunción vuelve a no pagar los intereses de sus bonos",
-   "unidad": "macro",
-   "tema": "3.6",
-   "kc": "intervencion",
-   "inst": [
-    "bolsa"
-   ],
-   "resumen": "La Bolsa de Valores de Asunción informó el 24 de noviembre que la Municipalidad de Asunción no pagó una cuota de G. 15.123 millones de intereses del bono G8, emitido por G. 360.000 millones, según ABC Color. Stephan Rasmussen, asesor de la intendenta Soledad Núñez, dijo que la comuna tiene unos US$ 400 millones de pasivos, que sus bonos pagan una tasa cercana a 17 % y que en 2026 generaron G. 123.000 millones de intereses.",
-   "contexto": "Un gobierno que se endeuda para pagar sueldos y no para obras no genera ingresos futuros con qué devolver la deuda. Según Rasmussen, cerca del 50 % de lo emitido se usó en gastos corrientes, algo que la Ley Orgánica Municipal prohíbe. Cuando un emisor no paga, los inversores exigen tasas más altas para volver a prestarle, y eso encarece toda su deuda: es la relación inversa entre el riesgo, el precio del bono y su rendimiento. La nueva administración busca pagar los intereses atrasados en marzo y reestructurar unos G. 200.000 millones vencidos. 5Días calculó la deuda total en más de US$ 290 millones entre capital e intereses.",
-   "datos": [
-    [
-     "G. 15.123 M",
-     "Cuota de intereses impaga del bono G8 (unos US$ 2,6 millones, según 5Días)"
-    ],
-    [
-     "G. 360.000 M",
-     "Monto del bono G8"
-    ],
-    [
-     "≈ 17 %",
-     "Tasa de interés de los bonos municipales"
-    ],
-    [
-     "G. 123.000 M",
-     "Intereses generados en 2026"
-    ],
-    [
-     "≈ 50 %",
-     "Parte de la emisión usada en gastos corrientes, según Rasmussen"
-    ],
-    [
-     "US$ 400 M",
-     "Pasivo total aproximado de la Municipalidad, según Rasmussen"
-    ]
-   ],
-   "clave": [
-    "≈ 17 %",
-    "de interés en los bonos de Asunción"
-   ],
-   "fig": {
-    "k": "bono",
-    "r": 16
-   },
-   "cap": "Precio de un bono según la tasa de interés: cuanto más riesgoso es el emisor, más alta la tasa que exigen los inversores y más bajo el precio del bono.",
-   "pasos": [
-    "La Municipalidad emite bonos a 10-12 años",
-    "Usa cerca de la mitad en gastos corrientes, no en obras",
-    "No genera ingresos para pagar y deja de pagar intereses",
-    "Los intereses vencidos se acumulan a una tasa de 17 %",
-    "Su deuda se encarece y tendrá que reestructurarla"
-   ],
-   "conceptos": [
-    [
-     "Bono",
-     "Título de deuda: el emisor recibe dinero y promete pagar intereses y devolver el capital."
-    ],
-    [
-     "Incumplimiento (default)",
-     "Cuando un deudor no paga a tiempo los intereses o el capital."
-    ],
-    [
-     "Gasto corriente",
-     "Gasto que se consume en el año (sueldos, servicios), a diferencia de la inversión."
-    ],
-    [
-     "Riesgo de crédito",
-     "Probabilidad de que un deudor no pague; sube la tasa que se le exige."
-    ]
-   ],
-   "diagramas": [
-    "bonos",
-    "politica-fiscal"
-   ],
-   "rel": [
-    "letras-tesoro-600m",
-    "bonos-embi"
-   ],
-   "pregunta": {
-    "q": "¿Por qué financiar sueldos con bonos a largo plazo es un problema?",
-    "opts": [
-     "Porque el gasto no genera ingresos futuros para pagar la deuda",
-     "Porque los bonos no pagan intereses",
-     "Porque los sueldos bajan la inflación",
-     "Porque la bolsa prohíbe los bonos municipales"
-    ],
-    "ok": 0,
-    "fb": "La deuda se justifica si financia inversiones que rinden en el futuro; el gasto corriente se consume y deja solo la deuda y sus intereses."
-   },
-   "evaluacion": {
-    "ganan": [
-     [
-      "Funcionarios municipales",
-      "Cobraron sueldos financiados con los bonos."
-     ]
-    ],
-    "pierden": [
-     [
-      "Inversores en bonos",
-      "No cobran a tiempo sus intereses y su bono vale menos."
-     ],
-     [
-      "Vecinos de Asunción",
-      "Las obras prometidas casi no existen y los intereses restan fondos a los servicios."
-     ],
-     [
-      "Otros emisores",
-      "La desconfianza puede subir las tasas en todo el mercado de valores."
-     ]
-    ],
-    "corto": "La Municipalidad busca pagar los intereses atrasados en marzo y prepara una reestructuración de unos G. 200.000 millones vencidos.",
-    "largo": "Sin orden en las cuentas, la comuna tendrá un acceso caro o nulo al crédito y menos dinero para obras.",
-    "supuestos": [
-     "Que se cumpla el acuerdo de pago de marzo",
-     "Que la recaudación de enero mejore la caja, como espera la comuna"
-    ],
-    "conclusion": "El caso muestra por qué la deuda pública debe financiar inversión y no gasto corriente: el costo lo pagan los inversores y los vecinos; una reestructuración ordenada y más transparencia son el camino menos dañino."
-   }
-  },
-  {
    "id": "informalidad-bid",
    "fecha": "2026-11-28",
    "medio": "ABC Color",
@@ -2502,19 +2382,35 @@
   },
   {
    "id": "pgn-suspendido",
-   "fecha": "2026-11-30",
+   "fecha": "2026-12-03",
    "medio": "ABC Color",
    "url": "https://www.abc.com.py/economia/2026/11/27/pgn-2027-senado-repone-remuneraciones-extras-y-recorta-rubros-para-hambre-cero/",
-   "titulo": "Presupuesto 2027: el Senado lo aprueba en G. 165,3 billones, con déficit de 3,9 %, y lo devuelve a Diputados",
+   "titulo": "Presupuesto 2027 sancionado: Diputados acepta la versión del Senado y lo envía al Ejecutivo",
    "unidad": "macro",
    "tema": "3.6",
    "kc": "intervencion",
    "inst": [
     "mef"
    ],
-   "resumen": "El 12 de noviembre, en sesión extraordinaria, Diputados dio media sanción al Presupuesto 2027 tomando como base la versión del Ejecutivo con su adenda, según Última Hora. El plan suma unos G. 164 billones (US$ 25.478,2 millones), 11,1 % más que lo aprobado para 2026, con un recorte de G. 1,7 billones (US$ 276 millones) en gastos de funcionamiento. El déficit previsto se mantiene en 3,9 % del PIB y el proyecto pasa al Senado, que tiene 15 días para estudiarlo. Para el exministro de Hacienda Benigno López, citado por Última Hora, el recorte es «un gesto, no una reforma»: hacen falta más formalidad y más recaudación genuina. El 16 de noviembre, el presidente Alliana y los gremios (UIP, Centro de Importadores y otros) acordaron crear un «Gabinete de Impulso Económico» para proponer cambios al proyecto en el Senado; el presidente de la UIP, Enrique Duarte, dijo a Última Hora que tras la crisis el Presupuesto está «aún más desfasado de la realidad». Alliana anunció además un recorte de hasta US$ 100 millones en Hambre Cero, según La Nación. El 18 de noviembre, Última Hora informó que el Senado prevé estudiar el proyecto el lunes 23 con el ministro de Economía, Oscar Lovera, y votarlo el martes 24; el Congreso tiene hasta el 20 de diciembre para enviarlo al Ejecutivo. Ese día, funcionarios del Hospital de Clínicas marcharon contra un recorte que, según su sindicato, reduciría hasta G. 1,3 millones los ingresos de unos 6.000 trabajadores (ABC Color). El 22 de noviembre, Última Hora informó que el Senado empieza el lunes 23 con el ministro Lovera y prevé votar en plenaria el martes 24. Según ese diario, la versión con media sanción de Diputados suma G. 164,9 billones (US$ 25.546,5 millones), 10,7 % más que en 2026, con un déficit de 3,8 % del PIB, levemente por debajo del 3,9 % inicial; Diputados sumó, entre otros, fondos para el salario de médicos, la Justicia Electoral y las universidades. El 23 de noviembre, la Comisión de Hacienda del Senado recibió al ministro Oscar Lovera. Su presidente, Silvio Ovelar, dijo a Última Hora que varios senadores rechazan los recortes generalizados a remuneraciones extraordinarias y bonificaciones y prefieren revisar entidad por entidad, protegiendo a las universidades y al MEC. Diputados había sumado G. 44.000 millones para las universidades nacionales. El Senado puede aprobar la versión inicial, la de la Comisión Bicameral, la de Diputados o una propia. El 24 de noviembre, tras unas 11 horas de estudio, la Comisión de Hacienda del Senado dejó el proyecto en unos US$ 25.500 millones, US$ 200 millones menos que la propuesta del Ejecutivo (US$ 25.754 millones), según su presidente Silvio Ovelar (ABC Color). Repuso fondos para Salud, la UNA y las universidades del interior, y todas las remuneraciones extraordinarias y bonificaciones que había recortado Diputados; Hambre Cero pierde US$ 64 millones, pero la alimentación escolar cubriría 155 días (Última Hora). El pleno lo trata el jueves 26 de noviembre; por ley debe votarlo antes del 30 de noviembre y luego vuelve a Diputados. El 26 de noviembre, tras una sesión de más de 10 horas, el pleno del Senado aprobó el Presupuesto con cambios y lo remitió a Diputados, según ABC Color. Sobre la base de la Comisión de Hacienda, el total ronda G. 165,3 billones (US$ 25.596 millones al tipo de cambio presupuestado de G. 6.458), G. 1 billón menos que el proyecto del Ejecutivo, aunque el monto final todavía se recalculaba. Según el presidente de la comisión, Silvio Ovelar, el déficit previsto es 3,9 % del PIB (unos US$ 2.615 millones) y Hambre Cero tendrá un recorte de G. 830.000 millones (unos US$ 130 millones); los días de entrega de alimentos bajan de cerca de 190 a 153. El Senado repuso las remuneraciones complementarias que habían recortado el Ejecutivo y Diputados, G. 159.000 millones para máquinas de votación y G. 45.000 millones para combustible de la Policía. Ese mismo día, la Unión Industrial Paraguaya pidió al Congreso un recorte equivalente al 1,5 % del PIB y criticó que el proyecto use deuda para gastos corrientes (ABC Color). El 27 de noviembre, la Asociación Rural del Paraguay (ARP) rechazó la versión del Senado y reiteró la propuesta del Foro Multisectorial (más de 100 gremios): recortar hasta US$ 670 millones y bajar el déficit un punto, a 2,9 % del PIB. También pidió explicar un proyecto de ley que prevé emitir Letras del Tesoro por G. 3,1 billones (US$ 482 millones) para cubrir el Presupuesto 2026 (Última Hora).",
+   "resumen": "El 12 de noviembre, en sesión extraordinaria, Diputados dio media sanción al Presupuesto 2027 tomando como base la versión del Ejecutivo con su adenda, según Última Hora. El plan suma unos G. 164 billones (US$ 25.478,2 millones), 11,1 % más que lo aprobado para 2026, con un recorte de G. 1,7 billones (US$ 276 millones) en gastos de funcionamiento. El déficit previsto se mantiene en 3,9 % del PIB y el proyecto pasa al Senado, que tiene 15 días para estudiarlo. Para el exministro de Hacienda Benigno López, citado por Última Hora, el recorte es «un gesto, no una reforma»: hacen falta más formalidad y más recaudación genuina. El 16 de noviembre, el presidente Alliana y los gremios (UIP, Centro de Importadores y otros) acordaron crear un «Gabinete de Impulso Económico» para proponer cambios al proyecto en el Senado; el presidente de la UIP, Enrique Duarte, dijo a Última Hora que tras la crisis el Presupuesto está «aún más desfasado de la realidad». Alliana anunció además un recorte de hasta US$ 100 millones en Hambre Cero, según La Nación. El 18 de noviembre, Última Hora informó que el Senado prevé estudiar el proyecto el lunes 23 con el ministro de Economía, Oscar Lovera, y votarlo el martes 24; el Congreso tiene hasta el 20 de diciembre para enviarlo al Ejecutivo. Ese día, funcionarios del Hospital de Clínicas marcharon contra un recorte que, según su sindicato, reduciría hasta G. 1,3 millones los ingresos de unos 6.000 trabajadores (ABC Color). El 22 de noviembre, Última Hora informó que el Senado empieza el lunes 23 con el ministro Lovera y prevé votar en plenaria el martes 24. Según ese diario, la versión con media sanción de Diputados suma G. 164,9 billones (US$ 25.546,5 millones), 10,7 % más que en 2026, con un déficit de 3,8 % del PIB, levemente por debajo del 3,9 % inicial; Diputados sumó, entre otros, fondos para el salario de médicos, la Justicia Electoral y las universidades. El 23 de noviembre, la Comisión de Hacienda del Senado recibió al ministro Oscar Lovera. Su presidente, Silvio Ovelar, dijo a Última Hora que varios senadores rechazan los recortes generalizados a remuneraciones extraordinarias y bonificaciones y prefieren revisar entidad por entidad, protegiendo a las universidades y al MEC. Diputados había sumado G. 44.000 millones para las universidades nacionales. El Senado puede aprobar la versión inicial, la de la Comisión Bicameral, la de Diputados o una propia. El 24 de noviembre, tras unas 11 horas de estudio, la Comisión de Hacienda del Senado dejó el proyecto en unos US$ 25.500 millones, US$ 200 millones menos que la propuesta del Ejecutivo (US$ 25.754 millones), según su presidente Silvio Ovelar (ABC Color). Repuso fondos para Salud, la UNA y las universidades del interior, y todas las remuneraciones extraordinarias y bonificaciones que había recortado Diputados; Hambre Cero pierde US$ 64 millones, pero la alimentación escolar cubriría 155 días (Última Hora). El pleno lo trata el jueves 26 de noviembre; por ley debe votarlo antes del 30 de noviembre y luego vuelve a Diputados. El 26 de noviembre, tras una sesión de más de 10 horas, el pleno del Senado aprobó el Presupuesto con cambios y lo remitió a Diputados, según ABC Color. Sobre la base de la Comisión de Hacienda, el total ronda G. 165,3 billones (US$ 25.596 millones al tipo de cambio presupuestado de G. 6.458), G. 1 billón menos que el proyecto del Ejecutivo, aunque el monto final todavía se recalculaba. Según el presidente de la comisión, Silvio Ovelar, el déficit previsto es 3,9 % del PIB (unos US$ 2.615 millones) y Hambre Cero tendrá un recorte de G. 830.000 millones (unos US$ 130 millones); los días de entrega de alimentos bajan de cerca de 190 a 153. El Senado repuso las remuneraciones complementarias que habían recortado el Ejecutivo y Diputados, G. 159.000 millones para máquinas de votación y G. 45.000 millones para combustible de la Policía. Ese mismo día, la Unión Industrial Paraguaya pidió al Congreso un recorte equivalente al 1,5 % del PIB y criticó que el proyecto use deuda para gastos corrientes (ABC Color). El 27 de noviembre, la Asociación Rural del Paraguay (ARP) rechazó la versión del Senado y reiteró la propuesta del Foro Multisectorial (más de 100 gremios): recortar hasta US$ 670 millones y bajar el déficit un punto, a 2,9 % del PIB. También pidió explicar un proyecto de ley que prevé emitir Letras del Tesoro por G. 3,1 billones (US$ 482 millones) para cubrir el Presupuesto 2026 (Última Hora). El 2 de diciembre, en sesión extraordinaria, Diputados aceptó con 54 votos las modificaciones del Senado y el Presupuesto 2027 quedó sancionado; pasa al Poder Ejecutivo para su promulgación, según La Nación. Entre los cambios figuran un recorte de US$ 80 millones a Hambre Cero, la transferencia de G. 367.000 millones del Mitic al MOPC, G. 10.000 millones para cada gobernación y fondos para el Ministerio Público, la Justicia y la equiparación salarial de médicos del IPS. Ese mismo día, según ABC Color, la Coordinadora Agrícola del Paraguay anunció una movilización de productores para el 17 de diciembre en Yguazú (Alto Paraná) contra el mal gasto público, el endeudamiento y una eventual suba de impuestos; el presidente Alliana respondió en X que no subirá impuestos.",
    "contexto": "El recorte se concentra en pasajes, viáticos y traslados (G. 741.562 millones, sobre todo de la Presidencia), además de mantenimiento, publicidad, consultorías y bonificaciones; los gastos reservados del presidente bajan a la mitad. Salud, IPS, Educación, Obras Públicas y la Diben quedaron fuera de los recortes, y US$ 95,1 millones se reasignaron a medicamentos, obras y educación. Como no se tocó la Fuente 20 (crédito público), el Gobierno sigue previendo endeudarse por US$ 469,9 millones más US$ 1.520,6 millones para pagar deudas con proveedores, explicó el ministro Óscar Lovera. Es un caso de reasignación del gasto público: cambia su composición más que su tamaño total, por eso el déficit no baja. El 13 de noviembre el ministro Oscar Lovera dijo a Diputados que la crisis de Ueno es un caso puntual y que espera mantener la emisión de bonos en el exterior: el plan prevé colocar G. 17,4 billones (US$ 2.708,7 millones), hasta 70 % más que en 2026, el 99 % en el mercado internacional (Última Hora). En la versión del Senado, Salud recibe unos G. 18 billones, de los cuales G. 6,3 billones (US$ 975 millones) son deudas pendientes con proveedores; Ovelar atribuyó parte del déficit a esas cuentas atrasadas con proveedores de medicamentos y empresas de obras (ABC Color, 27 nov). También se suman 30.000 adultos mayores a la pensión alimentaria (406.000 en total) y Tekoporã recibe G. 587.000 millones. Para el analista Jorge Garicoche, citado por ABC Color (26 nov), un déficit de 3,9 % «no es sostenible en el mediano plazo»: el proyecto incluye US$ 870 millones de «otros ingresos» que considera difíciles de concretar, y habría que conseguir unos US$ 2.500 millones en deuda, cerca de US$ 1.000 millones más si esos ingresos no llegan. El 30 de noviembre, el presidente de la UIP, Enrique Duarte, advirtió en ABC Color que el déficit puede volverse «una bola de nieve» y pidió focalizar los programas sociales y volver a la disciplina fiscal. El 30 de noviembre, el economista Rodrigo Ibarrola (Cadep) dijo a Última Hora que el endeudamiento previsto pasa de G. 13,9 a G. 23,74 billones y que la deuda subiría de 35 % a 38 % del PIB en un año; criticó que el MEF conserve la facultad de emitir hasta US$ 1.990 millones sin ratificación del Congreso y que la meta tributaria (G. 48,68 billones, +7,4 %) sea optimista. Jorge Garicoche (Mentu) señaló que el servicio de la deuda ya supera el presupuesto de Obras Públicas.",
    "datos": [
+    [
+     "54 votos",
+     "Diputados acepta la versión del Senado y sanciona el Presupuesto (2 dic)"
+    ],
+    [
+     "−US$ 80 M",
+     "Recorte a Hambre Cero en la versión sancionada, según La Nación"
+    ],
+    [
+     "G. 367.000 M",
+     "Transferidos del Mitic al MOPC"
+    ],
+    [
+     "17 dic",
+     "Movilización de productores en Yguazú contra el gasto y la deuda"
+    ],
     [
      "G. 165,3 bill.",
      "Presupuesto aprobado por el Senado (US$ 25.596 M; 26 nov)"
@@ -2597,8 +2493,8 @@
     ]
    ],
    "clave": [
-    "G. 165,3 bill.",
-    "Presupuesto 2027 aprobado por el Senado"
+    "Sancionado",
+    "Presupuesto 2027 de unos G. 165 billones, con déficit de 3,9 %"
    ],
    "fig": {
     "k": "macro",
@@ -2823,6 +2719,16 @@
      "Última Hora",
      "https://www.ultimahora.com/mas-deudas-y-dudas-sobre-los-ingresos-ponen-presion-al-pgn-2027-advierten-expertos",
      "2026-11-30"
+    ],
+    [
+     "La Nación",
+     "https://www.lanacion.com.py/negocios_edicion_impresa/2026/12/03/diputados-sancionan-el-pgn-2027-y-remiten-al-ejecutivo-para-estudio/",
+     "2026-12-03"
+    ],
+    [
+     "ABC Color",
+     "https://www.abc.com.py/economia/2026/12/03/pgn-2027-productores-preparan-movilizacion-contra-el-mal-gasto-publico-y-el-endeudamiento/",
+     "2026-12-03"
     ]
    ]
   },
@@ -3743,7 +3649,7 @@
   },
   {
    "id": "ueno-devolucion",
-   "fecha": "2026-11-30",
+   "fecha": "2026-12-02",
    "medio": "ABC Color",
    "url": "https://www.abc.com.py/economia/2026/11/04/bcp-designa-nuevo-presidente-interino-y-detalla-como-devolvera-la-plata-a-ahorristas-de-ueno/",
    "mas": [
@@ -3806,15 +3712,28 @@
      "Última Hora",
      "https://www.ultimahora.com/caso-ueno-plazo-de-resolucion-vence-esta-semana",
      "2026-11-30"
+    ],
+    [
+     "ABC Color",
+     "https://www.abc.com.py/economia/2026/12/02/bcp-recibio-ofertas-de-bancos-y-estima-que-el-viernes-empezaran-a-transferir-ahorros-y-creditos/",
+     "2026-12-02"
     ]
    ],
-   "titulo": "Ueno: tras el anticipo del fondo de garantía, el BCP traspasará depósitos de hasta G. 5.000 millones a otros bancos",
+   "titulo": "Ueno: el BCP recibió ofertas de bancos y prevé empezar a traspasar depósitos y créditos el viernes 4",
    "unidad": "micro",
    "tema": "2.10",
    "kc": "intervencion",
-   "resumen": "Con la Ley 7755/26, el fondo de garantía de depósitos (FGD) puede adelantar hasta G. 121.760.000 (40 salarios mínimos) por cliente de Ueno Bank. Según el BCP, citado por Última Hora, al vencer el plazo legal el 11 de noviembre el anticipo llegó al 100 % de los clientes: 1.812.348 personas, por G. 3,99 billones (unos US$ 644 millones). A 29.988 titulares de certificados de depósito (CDA) el dinero ya se transfirió, pero se libera después de validar sus datos en una plataforma del BCP; el resto, hasta 75 salarios mínimos, se pagará en las próximas semanas. Según ABC Color (16 nov), queda un remanente de poco más de G. 1 billón por cubrir y el lunes 16 vence el plazo del balance de exclusión; después se licitarán las carteras entre bancos y financieras, y lo obtenido servirá para pagar los 35 salarios mínimos que faltan hasta el tope de 75 (G. 228.300.000). El 20 de noviembre, tras reunirse con el presidente del BCP, Jorge Schreiner, el presidente Pedro Alliana aseguró que se devolverá el 100 % de los depósitos a la vista, a plazo y en CDA, según La Nación; el BCP detallaría el cronograma en los próximos días. El diario informó además que hay unos G. 9 billones (unos US$ 1.450 millones) en activos valuados para transferir a los bancos en lotes de US$ 60 a 80 millones, con 10 días para analizarlos. Según ABC Color (20 nov), la presidenta ejecutiva de Asoban, Liz Cramer, explicó que los depósitos de hasta 40 salarios mínimos ya fueron transferidos a los bancos, pero los ahorristas podrán usarlos cuando el BCP verifique a quién pertenecen y ordene el desbloqueo; los bancos ofrecen créditos para gastos diarios, que pueden incluir seis meses de gracia. El 26 de noviembre, el presidente del BCP, Jorge Schreiner, y los directores Pedro Acosta y Fernando Rivarola presentaron una nueva hoja de ruta, según La Nación y Última Hora: desde la semana siguiente, otros bancos asumirán los depósitos de unos 1.000 clientes (personas, mipymes y medianas empresas) con un tope inicial de G. 2.000 millones, ampliable a G. 5.000 millones, lo que alcanzaría a más del 99 % de los depositantes originales. Los bancos receptores reciben a cambio activos sanos de Ueno, sin un desembolso directo del FGD. Quedarían entre 100 y 160 grandes depositantes para una etapa posterior, y una ley de urgencia fijaría hasta 180 días para la liquidación, con metas cada 30 días. Según ABC Color (30 de noviembre), el balance de exclusión estaría listo el lunes 30 y, tras una licitación entre bancos, unos 1.100 clientes (incluidas mipymes) recibirían esta semana hasta G. 5.000 millones en otra entidad; los 160 mayores depositantes, sobre todo entidades públicas, quedan para después. El 30 de noviembre, el BCP extendió hasta el 18 de diciembre la exoneración de intereses moratorios y recargos para los deudores de Ueno, porque todavía no se definió el traspaso de las carteras de crédito; los canales para pagar esas deudas aún no están habilitados (ABC Color). El plazo para pagar el saldo del fondo de garantía vence el miércoles 2 de diciembre, y según Última Hora el BCP identificó G. 9,2 billones (unos US$ 1.500 millones) en activos para respaldar el traspaso de depósitos y créditos.",
+   "resumen": "Con la Ley 7755/26, el fondo de garantía de depósitos (FGD) puede adelantar hasta G. 121.760.000 (40 salarios mínimos) por cliente de Ueno Bank. Según el BCP, citado por Última Hora, al vencer el plazo legal el 11 de noviembre el anticipo llegó al 100 % de los clientes: 1.812.348 personas, por G. 3,99 billones (unos US$ 644 millones). A 29.988 titulares de certificados de depósito (CDA) el dinero ya se transfirió, pero se libera después de validar sus datos en una plataforma del BCP; el resto, hasta 75 salarios mínimos, se pagará en las próximas semanas. Según ABC Color (16 nov), queda un remanente de poco más de G. 1 billón por cubrir y el lunes 16 vence el plazo del balance de exclusión; después se licitarán las carteras entre bancos y financieras, y lo obtenido servirá para pagar los 35 salarios mínimos que faltan hasta el tope de 75 (G. 228.300.000). El 20 de noviembre, tras reunirse con el presidente del BCP, Jorge Schreiner, el presidente Pedro Alliana aseguró que se devolverá el 100 % de los depósitos a la vista, a plazo y en CDA, según La Nación; el BCP detallaría el cronograma en los próximos días. El diario informó además que hay unos G. 9 billones (unos US$ 1.450 millones) en activos valuados para transferir a los bancos en lotes de US$ 60 a 80 millones, con 10 días para analizarlos. Según ABC Color (20 nov), la presidenta ejecutiva de Asoban, Liz Cramer, explicó que los depósitos de hasta 40 salarios mínimos ya fueron transferidos a los bancos, pero los ahorristas podrán usarlos cuando el BCP verifique a quién pertenecen y ordene el desbloqueo; los bancos ofrecen créditos para gastos diarios, que pueden incluir seis meses de gracia. El 26 de noviembre, el presidente del BCP, Jorge Schreiner, y los directores Pedro Acosta y Fernando Rivarola presentaron una nueva hoja de ruta, según La Nación y Última Hora: desde la semana siguiente, otros bancos asumirán los depósitos de unos 1.000 clientes (personas, mipymes y medianas empresas) con un tope inicial de G. 2.000 millones, ampliable a G. 5.000 millones, lo que alcanzaría a más del 99 % de los depositantes originales. Los bancos receptores reciben a cambio activos sanos de Ueno, sin un desembolso directo del FGD. Quedarían entre 100 y 160 grandes depositantes para una etapa posterior, y una ley de urgencia fijaría hasta 180 días para la liquidación, con metas cada 30 días. Según ABC Color (30 de noviembre), el balance de exclusión estaría listo el lunes 30 y, tras una licitación entre bancos, unos 1.100 clientes (incluidas mipymes) recibirían esta semana hasta G. 5.000 millones en otra entidad; los 160 mayores depositantes, sobre todo entidades públicas, quedan para después. El 30 de noviembre, el BCP extendió hasta el 18 de diciembre la exoneración de intereses moratorios y recargos para los deudores de Ueno, porque todavía no se definió el traspaso de las carteras de crédito; los canales para pagar esas deudas aún no están habilitados (ABC Color). El plazo para pagar el saldo del fondo de garantía vence el miércoles 2 de diciembre, y según Última Hora el BCP identificó G. 9,2 billones (unos US$ 1.500 millones) en activos para respaldar el traspaso de depósitos y créditos. El 2 de diciembre venció el plazo para que los bancos ofertaran por las carteras de Ueno, licitadas en lotes de US$ 60 a 80 millones. Según el director del BCP Pedro Acosta, citado por ABC Color, el directorio analiza las ofertas el jueves 3 y, si son satisfactorias, el traspaso de activos y pasivos empezaría el viernes 4; de las ofertas dependerá si el tope por depositante es de G. 1.000 o de G. 5.000 millones. Si un banco compra la cartera de tarjetas, los clientes conservarían su límite, saldo y tasa; si no hay venta, el BCP habilitaría bocas de cobranza.",
    "contexto": "La garantía de depósitos protege a los ahorristas que no pueden saber cómo maneja un banco su dinero: el banco sabe mucho más que el cliente, un caso de información asimétrica. Pero también tiene un costo: si los bancos saben que el Estado cubrirá a sus clientes, pueden asumir más riesgos (riesgo moral). Por eso la garantía tiene un tope y viene acompañada de supervisión. Unos 280.000 clientes que solo tenían cuenta en Ueno recibirán cuentas temporales por 90 días en otros bancos. El BCP informó que Ueno tenía unos G. 14,5 billones en depósitos y que el FGD cubre hasta G. 4,5 billones, el 26 %; la próxima etapa es pasar activos y pasivos a otra entidad. El FGD ya desembolsó unos US$ 644 millones, dispone de unos US$ 900 millones y pasará a figurar entre los acreedores de Ueno (La Nación). Según Última Hora, Schreiner dijo que las tasas de los CDA traspasados podrían bajar de 12 % a 7 u 8 %: el ahorrista recupera su dinero, pero con un rendimiento menor. Los 30.000 cuotapartistas de los fondos mutuos de Ueno podrán rescatar hasta G. 30 millones por semana.",
    "datos": [
+    [
+     "4 dic",
+     "Fecha prevista para empezar el traspaso de depósitos y créditos"
+    ],
+    [
+     "US$ 60-80 M",
+     "Tamaño de los lotes de cartera de Ueno licitados"
+    ],
     [
      "G. 5.000 M",
      "Tope por cliente del traspaso a otros bancos (inicial: G. 2.000 M)"
@@ -4357,169 +4276,6 @@
      "Son proyecciones de un centro de estudios, no datos oficiales."
     ],
     "conclusion": "Crecer 3,5-4 % sigue siendo bueno para la región, pero la caída frente a 2026 muestra que la confianza también es un factor económico; la disciplina fiscal es la herramienta para cuidarla."
-   }
-  },
-  {
-   "id": "indice-hambre-2026",
-   "fecha": "2026-11-25",
-   "medio": "ABC Color",
-   "url": "https://www.abc.com.py/economia/2026/11/25/paraguay-entre-paises-de-menor-indice-de-hambre-de-america-latina-en-2026/",
-   "titulo": "Índice Global del Hambre: Paraguay queda en el grupo más bajo de América Latina",
-   "unidad": "global",
-   "tema": "4.8",
-   "kc": "bienestar",
-   "resumen": "Según el Índice Global del Hambre (GHI) 2026, publicado por ABC Color, Paraguay tiene menos de 5 puntos, en la categoría de hambre baja junto con Chile, Uruguay y Costa Rica. En 2000 tenía 12,8 puntos; en 2012, 6,9. La subalimentación afecta al 4,1 % de la población (2023-2025) y el retraso en el crecimiento infantil bajó de 18,5 % en 2000 a 3,2 %.",
-   "contexto": "El GHI es un indicador compuesto: combina subalimentación, retraso en el crecimiento infantil, emaciación infantil y mortalidad de menores de cinco años. Por eso mide algo distinto que el PIB por habitante o la pobreza monetaria: mira resultados de bienestar. El promedio mundial es 18,1 puntos y el de América Latina y el Caribe, 7,4; Brasil y Argentina tienen 5,5 y Bolivia 14,2. El artículo advierte que el índice usa sobre todo datos de 2021-2025 y que producir muchos alimentos no garantiza que todos los hogares puedan comprar una dieta adecuada. La noticia llega cuando el Presupuesto 2027 recorta fondos de Hambre Cero, el programa de alimentación escolar.",
-   "datos": [
-    [
-     "< 5",
-     "Puntaje de Paraguay en el GHI 2026 (hambre baja)"
-    ],
-    [
-     "12,8",
-     "Puntaje de Paraguay en 2000"
-    ],
-    [
-     "4,1 %",
-     "Población subalimentada (2023-2025)"
-    ],
-    [
-     "18,5 % → 3,2 %",
-     "Retraso en el crecimiento infantil, de 2000 al informe 2026"
-    ],
-    [
-     "7,4",
-     "Promedio de América Latina y el Caribe"
-    ],
-    [
-     "18,1",
-     "Promedio mundial (moderado)"
-    ],
-    [
-     "5,5",
-     "Brasil y Argentina"
-    ]
-   ],
-   "clave": [
-    "< 5",
-    "puntos: hambre baja"
-   ],
-   "fig": {
-    "k": "barras",
-    "u": "puntos GHI",
-    "rows": [
-     [
-      "Haití",
-      34.4
-     ],
-     [
-      "Guatemala",
-      18.3
-     ],
-     [
-      "Mundo",
-      18.1
-     ],
-     [
-      "Bolivia",
-      14.2
-     ],
-     [
-      "Am. Latina",
-      7.4
-     ],
-     [
-      "Perú",
-      6.5
-     ],
-     [
-      "Colombia",
-      6.1
-     ],
-     [
-      "Brasil",
-      5.5
-     ],
-     [
-      "Argentina",
-      5.5
-     ],
-     [
-      "Paraguay (2000)",
-      12.8,
-      1
-     ]
-    ]
-   },
-   "cap": "Puntaje del Índice Global del Hambre 2026 (más alto = más hambre). Paraguay está por debajo de 5 puntos, por eso no aparece con un valor exacto; la barra resaltada es su puntaje del año 2000.",
-   "pasos": [
-    "Crecen la producción y los ingresos de los hogares",
-    "Más familias acceden a alimentos y a servicios de salud",
-    "Bajan la subalimentación y el retraso del crecimiento infantil",
-    "El GHI de Paraguay cae de 12,8 a menos de 5 puntos",
-    "El desafío es sostenerlo en los hogares más vulnerables"
-   ],
-   "conceptos": [
-    [
-     "Indicador compuesto",
-     "Combina varias medidas en un solo número, como el IDH o el GHI."
-    ],
-    [
-     "Subalimentación",
-     "Consumo de calorías insuficiente de forma habitual."
-    ],
-    [
-     "Retraso del crecimiento",
-     "Niños con talla baja para su edad por mala nutrición prolongada."
-    ],
-    [
-     "Desarrollo económico",
-     "Mejora del bienestar y de las capacidades de las personas, no solo del ingreso."
-    ]
-   ],
-   "diagramas": [
-    "lorenz",
-    "politicas-oferta"
-   ],
-   "rel": [
-    "hambre-cero-recorte",
-    "pgn-suspendido"
-   ],
-   "pregunta": {
-    "q": "¿Por qué el Índice Global del Hambre es útil además del PIB por habitante?",
-    "opts": [
-     "Porque mide resultados de bienestar, como la nutrición infantil, que el ingreso promedio no muestra",
-     "Porque mide la inflación de los alimentos",
-     "Porque reemplaza a la pobreza monetaria",
-     "Porque solo usa datos de 2026"
-    ],
-    "ok": 0,
-    "fb": "El GHI es un indicador compuesto de resultados de bienestar (subalimentación, talla y mortalidad infantil). Un país puede crecer y tener hogares sin acceso a una dieta adecuada."
-   },
-   "evaluacion": {
-    "ganan": [
-     [
-      "Niños y hogares de bajos ingresos",
-      "La menor subalimentación y el menor retraso del crecimiento mejoran su salud y su capital humano."
-     ],
-     [
-      "La economía en el largo plazo",
-      "Una población mejor nutrida es más productiva."
-     ]
-    ],
-    "pierden": [
-     [
-      "Hogares vulnerables, si se recortan programas",
-      "El índice promedia: puede ocultar bolsones de hambre si se reducen ayudas como Hambre Cero."
-     ]
-    ],
-    "corto": "El dato no cambia de inmediato: usa información de 2021-2025, antes de la crisis de Ueno y de los recortes del Presupuesto 2027.",
-    "largo": "Mantener el avance depende del empleo, de la productividad y de que el gasto social llegue a quienes más lo necesitan.",
-    "supuestos": [
-     "Que las cifras oficiales de nutrición sean comparables entre países.",
-     "Que el empleo y los ingresos reales sigan creciendo."
-    ],
-    "conclusion": "Paraguay muestra un avance real en una dimensión clave del desarrollo, pero un indicador bajo no garantiza que todos los hogares accedan a alimentos; recortar programas de nutrición es un riesgo para sostenerlo."
    }
   },
   {
@@ -5074,7 +4830,7 @@
   },
   {
    "id": "indemnizacion-vazquez",
-   "fecha": "2026-12-01",
+   "fecha": "2026-12-03",
    "medio": "Última Hora",
    "url": "https://www.ultimahora.com/grupo-vazquez-ejecutivo-propone-ley-para-indemnizacion-parcial-de-g-15-millones-a-ex-trabajadores",
    "mas": [
@@ -5092,16 +4848,26 @@
      "Última Hora",
      "https://www.ultimahora.com/trabajadores-del-grupo-vazquez-senado-da-luz-verde-a-un-fondo-de-g-62-000-millones",
      "2026-12-01"
+    ],
+    [
+     "La Nación",
+     "https://www.lanacion.com.py/negocios_edicion_impresa/2026/12/03/grupo-vazquez-sancionan-proyecto-de-liquidacion/",
+     "2026-12-03"
+    ],
+    [
+     "Prensa Mercosur",
+     "https://prensamercosur.org/2026/12/03/paraguay-caso-ueno-diputados-sanciona-anticipos-de-hasta-g-152-millones-para-trabajadores/",
+     "2026-12-03"
     ]
    ],
-   "titulo": "El Senado aprueba adelantar hasta 5 salarios mínimos a 3.682 trabajadores del Grupo Vázquez",
+   "titulo": "Es ley: el Congreso sanciona el adelanto de hasta 5 salarios mínimos a 3.682 trabajadores del Grupo Vázquez",
    "unidad": "macro",
    "tema": "3.3",
    "kc": "equidad",
    "inst": [
     "ips"
    ],
-   "resumen": "El presidente Pedro Alliana anunció un proyecto de ley para adelantar a cada extrabajador de las empresas del Grupo Vázquez una indemnización parcial de hasta 5 salarios mínimos (G. 15.220.000). Según Última Hora, son casi 5.000 trabajadores y la medida costaría G. 62.000 millones (unos US$ 10 millones); Alliana dijo que el Estado luego cobrará a las empresas, pero no precisó de dónde saldrán los fondos. También se mantiene la cobertura del IPS hasta fin de año. El 30 de noviembre, la Comisión de Legislación del Senado estudió el proyecto; los extrabajadores pidieron duplicar el anticipo a G. 30 millones para unos 6.000 afectados, incluidos tercerizados y prestadores de servicios, y el Senado prevé tratarlo en sesión extraordinaria el martes 1 de diciembre, según Última Hora. El 1 de diciembre, el Senado aprobó la ley con cambios: el MEF podrá usar hasta G. 62.000 millones del Tesoro, en una cuenta especial, para pagar hasta cinco salarios mínimos (unos G. 15 millones) a 3.682 trabajadores de 29 empresas del grupo, una cifra depurada tras cruzar datos del BCP, el IPS, el Ministerio de Trabajo y la Fiscalía. El plazo para adherirse bajó a cinco días hábiles y el Estado intentará recuperar el dinero con los bienes del grupo; el proyecto vuelve a Diputados, según Última Hora.",
+   "resumen": "El presidente Pedro Alliana anunció un proyecto de ley para adelantar a cada extrabajador de las empresas del Grupo Vázquez una indemnización parcial de hasta 5 salarios mínimos (G. 15.220.000). Según Última Hora, son casi 5.000 trabajadores y la medida costaría G. 62.000 millones (unos US$ 10 millones); Alliana dijo que el Estado luego cobrará a las empresas, pero no precisó de dónde saldrán los fondos. También se mantiene la cobertura del IPS hasta fin de año. El 30 de noviembre, la Comisión de Legislación del Senado estudió el proyecto; los extrabajadores pidieron duplicar el anticipo a G. 30 millones para unos 6.000 afectados, incluidos tercerizados y prestadores de servicios, y el Senado prevé tratarlo en sesión extraordinaria el martes 1 de diciembre, según Última Hora. El 1 de diciembre, el Senado aprobó la ley con cambios: el MEF podrá usar hasta G. 62.000 millones del Tesoro, en una cuenta especial, para pagar hasta cinco salarios mínimos (unos G. 15 millones) a 3.682 trabajadores de 29 empresas del grupo, una cifra depurada tras cruzar datos del BCP, el IPS, el Ministerio de Trabajo y la Fiscalía. El plazo para adherirse bajó a cinco días hábiles y el Estado intentará recuperar el dinero con los bienes del grupo; el proyecto vuelve a Diputados, según Última Hora. El 2 de diciembre, Diputados aceptó el texto del Senado y sancionó la ley, que pasa al Ejecutivo para su promulgación o veto, según La Nación y Prensa Mercosur. El adelanto es voluntario, cubre salarios impagos, indemnización, aguinaldo, vacaciones y preaviso, no es una indemnización definitiva y el Estado lo recuperará con la liquidación de las empresas; la Procuraduría podrá demandar a los empleadores.",
    "contexto": "A tres semanas del cierre de las empresas ligadas a Ueno, los trabajadores no cobran sueldos ni liquidaciones y protestan a diario. Perder el ingreso de golpe reduce el consumo de esas familias, un efecto que se suma a la caída de ventas del comercio. El adelanto funciona como una transferencia temporal: sostiene el consumo y la equidad mientras se liquidan los bienes de las empresas. El riesgo es fiscal: si el Estado no logra recuperar el dinero, el costo termina en los contribuyentes. Un abogado laboralista citado por ABC Color calificó el proyecto de «parche».",
    "datos": [
     [
@@ -5130,8 +4896,8 @@
     ]
    ],
    "clave": [
-    "G. 15,2 M",
-    "adelanto por trabajador"
+    "G. 62.000 M",
+    "para adelantar a 3.682 trabajadores (ley sancionada)"
    ],
    "fig": {
     "k": "macro",
@@ -5379,114 +5145,6 @@
      "2026-11-24"
     ]
    ]
-  },
-  {
-   "id": "ue-auditoria-carne",
-   "fecha": "2026-11-24",
-   "medio": "ABC Color",
-   "url": "https://www.abc.com.py/negocios/abc-campo/2026/11/24/auditoria-de-la-union-europea-verifica-el-sistema-sanitario-de-paraguay-para-exportar-carne/",
-   "opinion": false,
-   "titulo": "La Unión Europea audita la sanidad animal de Paraguay para seguir comprando su carne",
-   "unidad": "global",
-   "tema": "4.2",
-   "kc": "interdependencia",
-   "sector": [
-    "agro"
-   ],
-   "resumen": "Una misión de la Dirección General de Salud y Seguridad Alimentaria (DG-SANTE) de la Unión Europea revisa en persona el sistema veterinario de Paraguay hasta el 3 de diciembre, según ABC Color. Es la primera auditoría de este tipo en casi siete años, según el presidente del Senacsa, José Carlos Martin: controla fiebre aftosa, identificación y registro del ganado, y visita estancias, el laboratorio central y frigoríficos como Frigochorti, en Boquerón. Además, Egipto extendió hasta el 31 de diciembre las habilitaciones vencidas de algunos frigoríficos y enviará técnicos para renovarlas.",
-   "contexto": "Para vender carne a la Unión Europea no alcanza con tener buen precio: el país exportador tiene que demostrar que cumple normas sanitarias estrictas. Estas reglas son barreras no arancelarias: no cobran un impuesto, pero si un país no las cumple, pierde el acceso al mercado. Para Paraguay, la carne bovina es uno de sus principales productos de exportación, así que mantener abiertos mercados exigentes como el europeo o el egipcio sostiene la demanda externa y el precio que reciben los ganaderos. Las auditorías también tienen un costo: controles, vacunación y trazabilidad que pagan el Estado y los productores.",
-   "datos": [
-    [
-     "Hasta 3 dic",
-     "Permanencia de la misión de la UE en Paraguay"
-    ],
-    [
-     "≈ 7 años",
-     "Desde la auditoría anterior de este tipo, según el Senacsa"
-    ],
-    [
-     "31 dic",
-     "Prórroga de Egipto para frigoríficos con habilitación vencida"
-    ]
-   ],
-   "clave": [
-    "≈ 7 años",
-    "desde la última auditoría sanitaria de la UE"
-   ],
-   "fig": {
-    "k": "exportaciones"
-   },
-   "cap": "Con libre comercio, el precio mundial (Pm) está por encima del precio interno: Paraguay produce más de lo que consume y exporta la diferencia. Si no aprueba la auditoría, pierde ese acceso y la cantidad exportada baja.",
-   "pasos": [
-    "La UE exige normas sanitarias para comprar carne",
-    "Envía auditores a revisar aftosa, trazabilidad y frigoríficos",
-    "Si Paraguay aprueba, mantiene el acceso a un mercado que paga bien",
-    "Se sostiene la demanda externa de carne y el ingreso de los ganaderos",
-    "Si no aprueba, la norma funciona como una barrera y caen las exportaciones"
-   ],
-   "conceptos": [
-    [
-     "Barrera no arancelaria",
-     "Restricción al comercio distinta de un impuesto: normas sanitarias, técnicas o administrativas."
-    ],
-    [
-     "Medida sanitaria",
-     "Regla para proteger la salud de personas y animales que los productos importados deben cumplir."
-    ],
-    [
-     "Trazabilidad",
-     "Poder seguir a cada animal o producto desde su origen hasta el consumidor."
-    ]
-   ],
-   "diagramas": [
-    "exportaciones",
-    "arancel"
-   ],
-   "rel": [
-    "faena-bovina-octubre",
-    "conacom-frigorificos",
-    "mercosur-ue"
-   ],
-   "pregunta": {
-    "q": "La UE exige que la carne cumpla normas sanitarias para entrar a su mercado. ¿Qué tipo de medida es?",
-    "opts": [
-     "Una barrera no arancelaria",
-     "Un arancel",
-     "Una cuota de importación",
-     "Un subsidio a la exportación"
-    ],
-    "ok": 0,
-    "fb": "No cobra un impuesto ni fija una cantidad: es una regla técnica que el producto debe cumplir. Por eso se la llama barrera no arancelaria (administrativa o sanitaria)."
-   },
-   "evaluacion": {
-    "ganan": [
-     [
-      "Frigoríficos exportadores",
-      "Si aprueban, mantienen el acceso a mercados que pagan buenos precios."
-     ],
-     [
-      "Consumidores europeos",
-      "Tienen más garantías sobre la sanidad de la carne importada."
-     ]
-    ],
-    "pierden": [
-     [
-      "Ganaderos y Estado (en costos)",
-      "Vacunación, registro y controles cuestan dinero y tiempo."
-     ],
-     [
-      "Frigoríficos que no cumplan",
-      "Pueden perder su habilitación, como ya ocurrió con algunas autorizaciones de Egipto que vencieron."
-     ]
-    ],
-    "corto": "Hasta el 3 de diciembre los auditores revisan el sistema; en diciembre llegan los técnicos de Egipto. Mientras tanto, las exportaciones siguen.",
-    "largo": "Aprobar estos controles da reputación sanitaria y puede abrir otros mercados exigentes; fallar podría cerrar destinos y bajar el precio que reciben los ganaderos.",
-    "supuestos": [
-     "Que la auditoría termine sin observaciones graves",
-     "Que la demanda europea y egipcia de carne se mantenga"
-    ],
-    "conclusion": "Las normas sanitarias encarecen la producción, pero también son la llave de los mercados que mejor pagan: para un exportador de carne, cumplirlas es una inversión más que un costo."
-   }
   },
   {
    "id": "pagos-bancard",
@@ -9324,6 +8982,452 @@
    "inst": [
     "bcp"
    ]
+  },
+  {
+   "id": "inflacion-nov",
+   "fecha": "2026-12-02",
+   "medio": "Última Hora",
+   "url": "https://www.ultimahora.com/la-suba-de-alimentos-y-servicios-elevo-la-inflacion-en-0-6",
+   "mas": [
+    [
+     "La Nación",
+     "https://www.lanacion.com.py/negocios/2026/12/02/inflacion-de-noviembre-cerro-en-06-presionada-por-subas-en-importados-frutas-y-hortalizas/",
+     "2026-12-02"
+    ],
+    [
+     "ABC Color",
+     "https://www.abc.com.py/negocios/2026/12/02/subas-en-alimentos-presionaron-inflacion-que-fue-del-06-en-noviembre/",
+     "2026-12-02"
+    ]
+   ],
+   "titulo": "La inflación de noviembre fue de 0,6 %: suben las verduras, la carne y los autos importados",
+   "unidad": "macro",
+   "tema": "3.4",
+   "kc": "cambio",
+   "inst": [
+    "bcp"
+   ],
+   "resumen": "Según el BCP, los precios subieron 0,6 % en noviembre, frente a 0,2 % un año antes, y cortaron cinco meses seguidos de inflación cero o negativa (ABC Color). La inflación de los últimos doce meses subió a 2,2 % (1,7 % en octubre; 4,1 % un año antes) y la acumulada del año llega a 2,4 %, frente a 3,4 % en 2025. Subieron sobre todo frutas y hortalizas (locote verde +39,3 %, tomate +23,9 %, según La Nación), la carne vacuna y los autos (+6,7 %); bajaron la cebolla, el cerdo, los quesos y los combustibles.",
+   "contexto": "Un 0,6 % en un mes parece mucho después de varios meses de precios quietos, pero la inflación interanual (2,2 %) sigue por debajo de la meta del BCP de 3,5 %, según ABC Color. Buena parte del alza viene de productos volátiles: las frutas y verduras subieron 6,2 % en el mes, y por eso el BCP mira también la inflación subyacente, que las excluye y subió 0,4 % (2,4 % interanual, según Última Hora). La carne sube por la demanda de fin de año, un shock de demanda típico de diciembre. Los medios no coinciden en el papel del dólar: ABC Color y Última Hora atribuyen la suba de los autos importados a la depreciación del guaraní, mientras La Nación habla de apreciación. Para el BCP, una inflación todavía baja le deja margen para mantener la tasa en 5,50 % mientras dura la crisis de Ueno.",
+   "datos": [
+    [
+     "0,6 %",
+     "Inflación de noviembre (0,2 % en noviembre de 2025)"
+    ],
+    [
+     "2,2 %",
+     "Inflación interanual (1,7 % en octubre; 4,1 % un año antes)"
+    ],
+    [
+     "2,4 %",
+     "Acumulada enero-noviembre (3,4 % en 2025)"
+    ],
+    [
+     "3,5 %",
+     "Meta de inflación del BCP"
+    ],
+    [
+     "+6,2 %",
+     "Frutas y hortalizas en el mes (−2 % interanual)"
+    ],
+    [
+     "0,4 %",
+     "Inflación subyacente del mes (2,4 % interanual)"
+    ],
+    [
+     "+39,3 %",
+     "Locote verde, el producto que más subió"
+    ],
+    [
+     "32,3 %",
+     "Parte de los productos de la canasta que subieron de precio"
+    ]
+   ],
+   "clave": [
+    "2,2 %",
+    "inflación interanual a noviembre, bajo la meta de 3,5 %"
+   ],
+   "fig": {
+    "k": "barras",
+    "u": "% de inflación interanual",
+    "rows": [
+     [
+      "Nov 2025",
+      4.1
+     ],
+     [
+      "Oct 2026",
+      1.7
+     ],
+     [
+      "Nov 2026",
+      2.2,
+      1
+     ],
+     [
+      "Meta BCP",
+      3.5
+     ]
+    ]
+   },
+   "cap": "Inflación interanual: 4,1 % en noviembre de 2025, 1,7 % en octubre de 2026 y 2,2 % en noviembre de 2026, todavía por debajo de la meta de 3,5 % del BCP (datos del BCP vía Última Hora y ABC Color).",
+   "pasos": [
+    "El clima y la estacionalidad encarecen frutas y verduras",
+    "Las fiestas aumentan la demanda de carne vacuna",
+    "Los autos y equipos importados suben de precio",
+    "El IPC sube 0,6 % en el mes y la interanual pasa a 2,2 %",
+    "Como sigue bajo la meta, el BCP no necesita subir la tasa"
+   ],
+   "conceptos": [
+    [
+     "IPC",
+     "Índice que mide el precio de una canasta de bienes y servicios que compran los hogares."
+    ],
+    [
+     "Inflación subyacente",
+     "Inflación sin los precios más volátiles (frutas y verduras), que muestra la tendencia."
+    ],
+    [
+     "Meta de inflación",
+     "Nivel de inflación que el banco central se compromete a buscar (3,5 % en Paraguay)."
+    ],
+    [
+     "Inflación por empuje de costos",
+     "Suba de precios por un aumento de costos o una caída de la oferta, como una mala cosecha."
+    ]
+   ],
+   "diagramas": [
+    "da-oa-da",
+    "politica-monetaria"
+   ],
+   "rel": [
+    "inflacion-oct",
+    "tpm-noviembre",
+    "el-nino-cosecha",
+    "dolar-6600"
+   ],
+   "pregunta": {
+    "q": "¿Por qué el BCP mira la inflación subyacente además del IPC general?",
+    "opts": [
+     "Porque excluye precios volátiles como frutas y verduras y muestra mejor la tendencia",
+     "Porque incluye solo los productos importados",
+     "Porque mide los salarios",
+     "Porque siempre es más alta que el IPC"
+    ],
+    "ok": 0,
+    "fb": "Las frutas y verduras suben y bajan por el clima; sin ellas se ve si la inflación de fondo está acelerando. En noviembre, el IPC subió 0,6 % y la subyacente 0,4 %."
+   },
+   "evaluacion": {
+    "ganan": [
+     [
+      "Productores de hortalizas y ganaderos",
+      "Venden a precios más altos en un mes de alta demanda."
+     ],
+     [
+      "Deudores en guaraníes",
+      "Una inflación algo mayor reduce un poco el valor real de sus deudas."
+     ]
+    ],
+    "pierden": [
+     [
+      "Hogares de ingresos bajos",
+      "Gastan una parte mayor de su ingreso en alimentos, que fueron lo que más subió."
+     ],
+     [
+      "Compradores de autos y equipos importados",
+      "Pagan más por bienes durables cuyo precio sigue al dólar."
+     ]
+    ],
+    "corto": "Es probable que los precios de las verduras se normalicen cuando mejore la oferta, mientras la carne sigue firme por las fiestas.",
+    "largo": "Si la interanual se mantiene entre 2 % y 3,5 %, el BCP conserva credibilidad y margen para bajar la tasa si la economía se enfría por la crisis de Ueno.",
+    "supuestos": [
+     "Que el alza venga de productos volátiles y no se contagie a otros precios",
+     "Que el dólar no tenga un salto fuerte",
+     "Que el clima no arruine la próxima cosecha"
+    ],
+    "conclusion": "El dato rompe la racha de precios planos pero no es una señal de alarma: la inflación sigue bajo la meta y gran parte del alza es estacional. Lo que hay que vigilar es si el dólar más caro empieza a trasladarse a más productos."
+   },
+   "sector": [
+    "agro"
+   ]
+  },
+  {
+   "id": "havan-inversion",
+   "fecha": "2026-12-02",
+   "medio": "ABC Color",
+   "url": "https://www.abc.com.py/economia/2026/12/02/gobierno-anuncia-inversion-brasilena-de-us260-millones-en-paraguay/",
+   "mas": [
+    [
+     "Prensa Mercosur",
+     "https://prensamercosur.org/2026/12/03/paraguay-cadena-brasilena-havan-invertira-usd-250-millones-para-abrir-hasta-ocho-megatiendas-en-paraguay/",
+     "2026-12-03"
+    ]
+   ],
+   "titulo": "La cadena brasileña Havan invertirá unos US$ 250 millones en megatiendas en Paraguay",
+   "unidad": "global",
+   "tema": "4.10",
+   "kc": "interdependencia",
+   "sector": [
+    "comercio"
+   ],
+   "mundo": [
+    "brasil"
+   ],
+   "resumen": "El 2 de diciembre, el vicepresidente Antonio Barrios anunció que Havan, una cadena brasileña de megatiendas, invertirá unos US$ 260 millones y generará unos 2.000 empleos directos, según ABC Color; su socio local, Andrés Gwynn, habló de US$ 250 millones y de 8 megatiendas de 30.000 m² en Central y en capitales departamentales. Havan tiene 203 tiendas y más de 4 millones de clientes en Brasil, y Paraguay será su primer país fuera de ese mercado. Prensa Mercosur menciona entre seis y ocho tiendas y venta financiada en cuotas sin intereses.",
+   "contexto": "Es inversión extranjera directa (IED): una empresa de otro país construye y opera negocios propios en Paraguay. Entra en la cuenta financiera de la balanza de pagos y suma a la demanda agregada por la inversión en obras y luego por el empleo. Llega en un momento delicado, con el consumo golpeado por la crisis de Ueno, por lo que el Gobierno la presenta como una señal de confianza. Para el comercio minorista local significa más competencia: precios más bajos y más opciones para los consumidores, pero presión sobre las tiendas pequeñas. Los montos y la cantidad de tiendas todavía no coinciden entre las fuentes, así que es un anuncio, no una obra en marcha.",
+   "datos": [
+    [
+     "US$ 250-260 M",
+     "Inversión anunciada (US$ 260 M según Barrios; US$ 250 M según el socio local)"
+    ],
+    [
+     "2.000",
+     "Empleos directos previstos"
+    ],
+    [
+     "8",
+     "Megatiendas de 30.000 m² según Andrés Gwynn (entre 6 y 8 según Prensa Mercosur)"
+    ],
+    [
+     "203",
+     "Tiendas de Havan en Brasil"
+    ],
+    [
+     "4 millones",
+     "Clientes de Havan en Brasil"
+    ],
+    [
+     "1.º",
+     "Paraguay sería su primer país fuera de Brasil"
+    ]
+   ],
+   "clave": [
+    "US$ 250 M",
+    "de inversión extranjera directa anunciada"
+   ],
+   "fig": {
+    "k": "macro",
+    "mueve": "D",
+    "dir": 1
+   },
+   "cap": "La inversión (I) es un componente de la demanda agregada: la construcción de las megatiendas desplaza la DA a la derecha, con más producción y empleo. A largo plazo, más capacidad comercial también puede mover la OALP.",
+   "pasos": [
+    "Havan decide expandirse fuera de Brasil",
+    "Invierte unos US$ 250 millones en Paraguay (IED)",
+    "Sube la inversión y la DA se desplaza a la derecha",
+    "Se crean unos 2.000 empleos directos",
+    "Más competencia en el comercio minorista: precios y opciones para el consumidor"
+   ],
+   "conceptos": [
+    [
+     "Inversión extranjera directa",
+     "Inversión de una empresa extranjera para crear o controlar negocios en otro país."
+    ],
+    [
+     "Cuenta financiera",
+     "Parte de la balanza de pagos que registra la IED y otros flujos de capital."
+    ],
+    [
+     "Empresa multinacional",
+     "Empresa que produce o vende en varios países."
+    ],
+    [
+     "Competencia",
+     "Más vendedores en un mercado tienden a bajar precios y a mejorar la oferta."
+    ]
+   ],
+   "diagramas": [
+    "da-oa-da",
+    "politicas-oferta"
+   ],
+   "rel": [
+    "consumo-cae",
+    "black-friday-cde",
+    "dende-2027"
+   ],
+   "pregunta": {
+    "q": "¿En qué parte de la balanza de pagos se registra la inversión de Havan cuando ingresa el capital?",
+    "opts": [
+     "En la cuenta financiera",
+     "En la balanza comercial",
+     "En la renta primaria",
+     "En la cuenta de capital como donación"
+    ],
+    "ok": 0,
+    "fb": "La IED es un flujo de capital: se registra en la cuenta financiera. Las ganancias que la empresa envíe luego a Brasil saldrán por la renta primaria de la cuenta corriente."
+   },
+   "evaluacion": {
+    "ganan": [
+     [
+      "Trabajadores",
+      "Unos 2.000 empleos directos, más los de la construcción."
+     ],
+     [
+      "Consumidores",
+      "Más oferta, competencia en precios y compras en cuotas sin intereses."
+     ]
+    ],
+    "pierden": [
+     [
+      "Comercios pequeños y medianos",
+      "Compiten con una cadena grande que compra en volumen y financia a sus clientes."
+     ],
+     [
+      "Balanza de pagos a futuro",
+      "Las ganancias que se envíen a Brasil saldrán como renta primaria."
+     ]
+    ],
+    "corto": "Mejora el clima de confianza y genera obras y empleo cuando el consumo está frenado.",
+    "largo": "Puede aumentar la productividad del comercio, pero también concentrar el mercado minorista y desplazar a comercios locales.",
+    "supuestos": [
+     "Que la inversión se concrete por el monto anunciado",
+     "Que el consumo se recupere tras la crisis de Ueno",
+     "Que la financiación en cuotas no aumente en exceso el endeudamiento de los hogares"
+    ],
+    "conclusion": "La IED es positiva para el empleo y la inversión, pero sus beneficios dependen de que se concrete y de cuánto reemplace a comercio local en lugar de sumar actividad nueva."
+   }
+  },
+  {
+   "id": "expectativas-empresariales-nov",
+   "fecha": "2026-12-02",
+   "medio": "Última Hora",
+   "url": "https://www.ultimahora.com/expectativas-empresariales-vuelven-a-zona-de-pesimismo-en-noviembre",
+   "titulo": "Las expectativas empresariales vuelven a terreno pesimista en noviembre",
+   "unidad": "macro",
+   "tema": "3.2",
+   "kc": "cambio",
+   "sector": [
+    "comercio"
+   ],
+   "resumen": "El Indicador de Expectativas Empresariales de la Cámara Nacional de Comercio y Servicios bajó a 49,73 puntos en noviembre, por debajo del umbral de 50 que separa el optimismo del pesimismo, después de tres meses por encima. Cayó 1,26 % frente a octubre y 1,72 % frente a un año antes. Solo el sector inmobiliario quedó sobre 50 (50,29); comercio marcó 49,43 y construcción 49,25, según Última Hora.",
+   "contexto": "Las expectativas de las empresas anticipan sus decisiones de inversión y contratación. Si esperan vender menos, posponen compras de maquinaria, reponen menos mercadería y contratan menos: eso reduce la inversión (I), un componente de la demanda agregada. El índice cayó en el mes del colapso de Ueno Bank, que congeló depósitos y frenó el consumo. En comercio, el indicador de ventas de los últimos tres meses bajó de 50 a 48,5. Es un dato de encuesta, no de producción, pero ayuda a anticipar el IMAEP de los próximos meses.",
+   "datos": [
+    [
+     "49,73",
+     "Indicador de Expectativas Empresariales de noviembre (umbral: 50)"
+    ],
+    [
+     "−1,26 %",
+     "Variación frente a octubre"
+    ],
+    [
+     "−1,72 %",
+     "Variación interanual"
+    ],
+    [
+     "50,29",
+     "Inmobiliario, el único sector sobre 50"
+    ],
+    [
+     "49,43",
+     "Comercio"
+    ],
+    [
+     "49,25",
+     "Construcción"
+    ]
+   ],
+   "clave": [
+    "49,73",
+    "puntos: las empresas pasan al pesimismo"
+   ],
+   "fig": {
+    "k": "barras",
+    "u": "puntos del índice (50 = neutro)",
+    "rows": [
+     [
+      "Inmobiliario",
+      50.29
+     ],
+     [
+      "Otros servicios",
+      49.86
+     ],
+     [
+      "Transporte",
+      49.79
+     ],
+     [
+      "Financiero",
+      49.67
+     ],
+     [
+      "Comercio",
+      49.43,
+      1
+     ],
+     [
+      "Construcción",
+      49.25
+     ]
+    ]
+   },
+   "cap": "Expectativas empresariales por sector en noviembre de 2026: solo el inmobiliario supera los 50 puntos (CNCSP vía Última Hora).",
+   "pasos": [
+    "Cae Ueno Bank y se congelan depósitos",
+    "Baja el consumo y las ventas",
+    "Las empresas esperan un futuro peor (índice bajo 50)",
+    "Posponen inversión y contrataciones",
+    "La DA crece menos o cae"
+   ],
+   "conceptos": [
+    [
+     "Expectativas empresariales",
+     "Lo que las empresas esperan de sus ventas y de la economía; influye en la inversión."
+    ],
+    [
+     "Inversión",
+     "Gasto de las empresas en bienes de capital; componente más volátil de la DA."
+    ],
+    [
+     "Indicador adelantado",
+     "Dato que anticipa hacia dónde irá la actividad económica."
+    ]
+   ],
+   "diagramas": [
+    "da-oa-da"
+   ],
+   "rel": [
+    "consumo-cae",
+    "pib-2025-71",
+    "havan-inversion"
+   ],
+   "pregunta": {
+    "q": "Si las empresas pasan al pesimismo, ¿qué curva se mueve primero y hacia dónde?",
+    "opts": [
+     "La DA, a la izquierda, porque cae la inversión",
+     "La OACP, a la derecha",
+     "La OALP, a la derecha",
+     "La DA, a la derecha, porque ahorran más"
+    ],
+    "ok": 0,
+    "fb": "Con peores expectativas, las empresas invierten menos; la inversión es parte de la DA, que se desplaza a la izquierda."
+   },
+   "evaluacion": {
+    "ganan": [
+     [
+      "Empresas con liquidez",
+      "Pueden comprar activos o ganar clientes mientras sus competidores se retraen."
+     ]
+    ],
+    "pierden": [
+     [
+      "Trabajadores",
+      "Si las empresas no contratan, el empleo crece menos."
+     ],
+     [
+      "Comercio y construcción",
+      "Son los sectores con expectativas más bajas."
+     ]
+    ],
+    "corto": "Menos inversión y reposición de mercadería en el cierre de año, justo cuando deberían crecer las ventas.",
+    "largo": "Si la confianza se recupera con la devolución de depósitos de Ueno, el efecto será pasajero; si no, la inversión puede frenarse en 2027.",
+    "supuestos": [
+     "Que la encuesta represente bien a las empresas",
+     "Que la devolución de depósitos de Ueno avance en diciembre"
+    ],
+    "conclusion": "El índice está apenas bajo 50: muestra cautela más que pesimismo profundo, pero confirma que la crisis de Ueno llegó a las decisiones de las empresas."
+   }
   }
  ],
  "historial": {
@@ -9442,6 +9546,10 @@
     [
      "2026-10-31",
      1.7
+    ],
+    [
+     "2026-11-30",
+     2.2
     ]
    ],
    "lee": "La franja muestra el rango meta del BCP (3,5 % ± 2). En 2026 la inflación se mantuvo en la parte baja del rango.",
@@ -9588,6 +9696,10 @@
     [
      "2026-11-30",
      6357.79
+    ],
+    [
+     "2026-12-02",
+     6352.21
     ]
    ],
    "lee": "El guaraní se apreció casi todo el año, se depreció con fuerza en la primera semana de noviembre por la crisis de Ueno Bank y empezó a recuperarse el 9 de noviembre.",
@@ -9877,11 +9989,11 @@
   },
   "2026-11-30": {
    "titulo": "Semana de traspasos: los depósitos de Ueno pasan a otros bancos",
-   "texto": "La semana empieza con el BCP esperando el balance de exclusión de Ueno para licitar sus activos sanos (unos G. 9,2 billones) y traspasar a otros bancos los depósitos de unos 1.100 clientes, mientras el saldo del fondo de garantía vence el miércoles 2. En Itaipú, el director interino Hugo Zárate dijo que firmó la habilitación de Ueno con el aval de sus asesores y ordenó dos auditorías. El Presupuesto 2027 sigue en Diputados y la UIP advierte que un déficit de 3,9 % del PIB puede volverse una bola de nieve. En el campo, El Niño trae lluvias en exceso que podrían atrasar la cosecha, y la maquinaria agrícola importada crece 27 % con el guaraní fuerte; el 3 y 4 de diciembre la cumbre del Mercosur discute el reparto de cuotas con la UE. El lunes 30, el BCP corrigió el crecimiento de 2025 a 7,1 %, el mayor desde 2013, y extendió hasta el 18 de diciembre el alivio a los deudores de Ueno; el Gobierno y los gremios lanzaron descuentos para reactivar el consumo, y un análisis internacional proyecta un dólar a G. 6.700 en 2027. El martes 1, S&P ratificó la nota BBB− de Paraguay, el Senado aprobó adelantar hasta cinco salarios mínimos a 3.682 trabajadores del Grupo Vázquez y el diésel bajó otros G. 300; la DNIT informó que la recaudación crece solo 1,3 % a noviembre, con la aduana en caída, y el Senacsa, que la carne exportada cae 24,5 % en toneladas pero solo 7,2 % en dólares.",
+   "texto": "La semana empieza con el BCP esperando el balance de exclusión de Ueno para licitar sus activos sanos (unos G. 9,2 billones) y traspasar a otros bancos los depósitos de unos 1.100 clientes, mientras el saldo del fondo de garantía vence el miércoles 2. En Itaipú, el director interino Hugo Zárate dijo que firmó la habilitación de Ueno con el aval de sus asesores y ordenó dos auditorías. El Presupuesto 2027 sigue en Diputados y la UIP advierte que un déficit de 3,9 % del PIB puede volverse una bola de nieve. En el campo, El Niño trae lluvias en exceso que podrían atrasar la cosecha, y la maquinaria agrícola importada crece 27 % con el guaraní fuerte; el 3 y 4 de diciembre la cumbre del Mercosur discute el reparto de cuotas con la UE. El lunes 30, el BCP corrigió el crecimiento de 2025 a 7,1 %, el mayor desde 2013, y extendió hasta el 18 de diciembre el alivio a los deudores de Ueno; el Gobierno y los gremios lanzaron descuentos para reactivar el consumo, y un análisis internacional proyecta un dólar a G. 6.700 en 2027. El martes 1, S&P ratificó la nota BBB− de Paraguay, el Senado aprobó adelantar hasta cinco salarios mínimos a 3.682 trabajadores del Grupo Vázquez y el diésel bajó otros G. 300; la DNIT informó que la recaudación crece solo 1,3 % a noviembre, con la aduana en caída, y el Senacsa, que la carne exportada cae 24,5 % en toneladas pero solo 7,2 % en dólares. El miércoles 2, el BCP recibió ofertas de bancos por las carteras de Ueno y quedó con su directorio completo; Diputados sancionó el Presupuesto 2027 y el adelanto a los trabajadores del Grupo Vázquez. La inflación de noviembre fue de 0,6 % (2,2 % interanual), las expectativas empresariales cayeron bajo 50 y la brasileña Havan anunció unos US$ 250 millones de inversión en megatiendas.",
    "claves": [
     "ueno-devolucion",
     "pgn-suspendido",
-    "pib-2025-71",
+    "inflacion-nov",
     "recaudacion-noviembre",
     "sp-calificacion"
    ]
@@ -9953,9 +10065,27 @@
      "fuente": "Última Hora",
      "url": "https://www.ultimahora.com/miguel-mora-renuncia-al-directorio-del-bcp-y-se-completara-el-recambio-de-la-cupula-tras-el-caso-ueno-bank",
      "nota": "Fue presidente interino hasta que asumió Schreiner."
+    },
+    {
+     "cargo": "Miembro del directorio",
+     "nombre": "Fernando Aníbal Escobar Espínola",
+     "estado": "En el cargo",
+     "desde": "2026-12-02",
+     "fuente": "La Nación",
+     "url": "https://www.lanacion.com.py/politica/2026/12/03/alliana-designa-a-dos-nuevos-directores-y-completa-el-directorio-del-bcp-tras-el-caso-ueno/",
+     "nota": "Designado por el decreto 7308 tras el acuerdo del Senado del 1 de diciembre; reemplaza a Liana Caballero (periodo 2026-2031)."
+    },
+    {
+     "cargo": "Miembro del directorio",
+     "nombre": "Gerardo Alfredo Ruiz Díaz Franco",
+     "estado": "En el cargo",
+     "desde": "2026-12-02",
+     "fuente": "La Nación",
+     "url": "https://www.lanacion.com.py/politica/2026/12/03/alliana-designa-a-dos-nuevos-directores-y-completa-el-directorio-del-bcp-tras-el-caso-ueno/",
+     "nota": "Designado por el decreto 7307 tras el acuerdo del Senado del 1 de diciembre; completa el mandato 2024-2029 de Miguel Mora."
     }
    ],
-   "autoridades_nota": "Por la crisis de Ueno Bank renunciaron el presidente Carlos Carvallo y los miembros Carmen Marín, Marco Aurelio González, Liana Caballero (10 de noviembre) y Miguel Mora (renuncia fechada el 9 y conocida el 11 de noviembre). Faltan dos directores, que debe proponer el presidente Pedro Alliana con acuerdo del Senado.",
+   "autoridades_nota": "Por la crisis de Ueno Bank renunciaron el presidente Carlos Carvallo y los miembros Carmen Marín, Marco Aurelio González, Liana Caballero (10 de noviembre) y Miguel Mora (renuncia fechada el 9 y conocida el 11 de noviembre). Con los decretos del 2 de diciembre, el directorio vuelve a estar completo: un presidente y cuatro directores, como manda la Ley 489/1995.",
    "cifras": [
     [
      "tpm",
@@ -10097,6 +10227,22 @@
     [
      "2026-11-30",
      "El BCP extiende hasta el 18 de diciembre la exoneración de intereses moratorios a los deudores de Ueno."
+    ],
+    [
+     "2026-12-01",
+     "El Senado da acuerdo a Fernando Escobar y Gerardo Ruiz Díaz como directores del BCP."
+    ],
+    [
+     "2026-12-02",
+     "Alliana firma los decretos 7307 y 7308: el directorio del BCP queda completo."
+    ],
+    [
+     "2026-12-02",
+     "Vence el plazo de ofertas de bancos por las carteras de Ueno; el traspaso empezaría el 4 de diciembre."
+    ],
+    [
+     "2026-12-02",
+     "El IPC de noviembre sube 0,6 %; la inflación interanual llega a 2,2 %."
     ]
    ],
    "enlaces": [
@@ -10321,6 +10467,10 @@
     [
      "2026-12-01",
      "El Senado aprueba que el MEF use hasta G. 62.000 millones del Tesoro para adelantar indemnizaciones a 3.682 trabajadores del Grupo Vázquez; vuelve a Diputados."
+    ],
+    [
+     "2026-12-02",
+     "Diputados sanciona el Presupuesto 2027 y lo envía al Ejecutivo para su promulgación."
     ]
    ],
    "enlaces": [
@@ -10631,6 +10781,10 @@
     [
      "2026-11-12",
      "El presidente del BCP afirma que los activos de Ueno ya superan lo adeudado a las cajas previsionales, entre ellas el IPS (US$ 516 millones)."
+    ],
+    [
+     "2026-12-02",
+     "El Congreso sanciona el adelanto de hasta 5 salarios mínimos a 3.682 extrabajadores del Grupo Vázquez."
     ]
    ],
    "enlaces": [
@@ -11074,6 +11228,15 @@
     "fuente": "Última Hora"
    },
    {
+    "f": "2026-12-04",
+    "t": "Empieza el traspaso de depósitos y créditos de Ueno",
+    "d": "Si las ofertas de los bancos son satisfactorias, el BCP prevé transferir activos y pasivos desde este día.",
+    "tipo": "BCP",
+    "tema": "2.10",
+    "url": "https://www.abc.com.py/economia/2026/12/02/bcp-recibio-ofertas-de-bancos-y-estima-que-el-viernes-empezaran-a-transferir-ahorros-y-creditos/",
+    "fuente": "ABC Color"
+   },
+   {
     "f": "2026-12-09",
     "t": "Brasil decide su tasa de interés (Copom)",
     "d": "El Banco Central de Brasil anuncia la Selic, hoy en 13,75 %. Lo que pase en Brasil afecta al comercio y al tipo de cambio de Paraguay.",
@@ -11108,6 +11271,15 @@
     "tema": "3.5",
     "url": "https://www.riotimesonline.com/chile-inflation-outlook-central-bank-next-steps-2026/",
     "fuente": "The Rio Times"
+   },
+   {
+    "f": "2026-12-17",
+    "t": "Movilización de productores contra el Presupuesto 2027",
+    "d": "La Coordinadora Agrícola protesta en Yguazú (Alto Paraná) contra el mal gasto público, el endeudamiento y una posible suba de impuestos.",
+    "tipo": "Congreso",
+    "tema": "3.6",
+    "url": "https://www.abc.com.py/economia/2026/12/03/pgn-2027-productores-preparan-movilizacion-contra-el-mal-gasto-publico-y-el-endeudamiento/",
+    "fuente": "ABC Color"
    },
    {
     "f": "2026-12-18",
@@ -12127,13 +12299,28 @@
      "2026-12-01",
      "S&P ratifica la nota BBB− de Paraguay pese a la crisis.",
      "sp-calificacion"
+    ],
+    [
+     "2026-12-02",
+     "Vence el plazo de ofertas por las carteras de Ueno; el traspaso empezaría el 4.",
+     "ueno-devolucion"
+    ],
+    [
+     "2026-12-02",
+     "El Congreso sanciona el adelanto a 3.682 trabajadores del Grupo Vázquez.",
+     "indemnizacion-vazquez"
+    ],
+    [
+     "2026-12-02",
+     "Alliana completa el directorio del BCP con dos nuevos directores.",
+     "ueno-devolucion"
     ]
    ]
   },
   {
    "id": "presupuesto-2027",
    "titulo": "El Presupuesto 2027",
-   "estado": "En Diputados",
+   "estado": "Sancionado; falta la promulgación",
    "dek": "Un presupuesto con un déficit de hasta 3,9 % del PIB, presentado por un gobierno y revisado por otro en medio de una crisis.",
    "aprender": [
     "Qué es el déficit fiscal y cómo se financia con deuda.",
@@ -12307,6 +12494,11 @@
      "2026-12-02",
      "ABC Color: entre letras del Tesoro y un préstamo del Banco Mundial, el Gobierno pide unos US$ 639 millones de deuda para cerrar 2026.",
      "letras-tesoro-600m"
+    ],
+    [
+     "2026-12-02",
+     "Diputados acepta la versión del Senado: el Presupuesto 2027 queda sancionado.",
+     "pgn-suspendido"
     ]
    ]
   },
@@ -15287,6 +15479,26 @@
     "link": "#itaipu",
     "fuente": "Última Hora",
     "url": "https://www.ultimahora.com/marco-riquelme-lidera-el-equipo-tecnico-de-negociacion-en-itaipu"
+   },
+   {
+    "n": "Fernando Escobar Espínola",
+    "cargo": "Director del BCP",
+    "tipo": "Autoridad",
+    "que": "Miembro titular del directorio del Banco Central desde diciembre de 2026, tras la crisis de Ueno.",
+    "estado": "En el cargo",
+    "link": "#inst/bcp",
+    "fuente": "La Nación",
+    "url": "https://www.lanacion.com.py/politica/2026/12/03/alliana-designa-a-dos-nuevos-directores-y-completa-el-directorio-del-bcp-tras-el-caso-ueno/"
+   },
+   {
+    "n": "Gerardo Ruiz Díaz Franco",
+    "cargo": "Director del BCP",
+    "tipo": "Autoridad",
+    "que": "Miembro titular del directorio del Banco Central desde diciembre de 2026; completa el mandato de Miguel Mora.",
+    "estado": "En el cargo",
+    "link": "#inst/bcp",
+    "fuente": "La Nación",
+    "url": "https://www.lanacion.com.py/politica/2026/12/03/alliana-designa-a-dos-nuevos-directores-y-completa-el-directorio-del-bcp-tras-el-caso-ueno/"
    }
   ],
   "instituciones": [
@@ -15591,7 +15803,7 @@
    "¿Es justo que el impuesto que más recauda sea el IVA? ¿Qué pasaría si se cobrara más impuesto a la renta?",
    "¿Por qué es difícil bajar los gastos rígidos?"
   ],
-  "nota": "El 12 de noviembre Diputados dio media sanción al Presupuesto 2027 y el 26 de noviembre el Senado lo aprobó con cambios en unos G. 165,3 billones (US$ 25.596 millones, déficit de 3,9 % del PIB), según ABC Color; ahora vuelve a Diputados. Los «100 guaraníes» todavía son el total del proyecto original (Gobierno central más entidades descentralizadas); el «resto del Gobierno central» es un cálculo propio: G. 87,9 billones menos Salud, Educación y Obras Públicas.",
+  "nota": "El 12 de noviembre Diputados dio media sanción al Presupuesto 2027 y el 26 de noviembre el Senado lo aprobó con cambios en unos G. 165,3 billones (US$ 25.596 millones, déficit de 3,9 % del PIB), según ABC Color; ahora vuelve a Diputados. Los «100 guaraníes» todavía son el total del proyecto original (Gobierno central más entidades descentralizadas); el «resto del Gobierno central» es un cálculo propio: G. 87,9 billones menos Salud, Educación y Obras Públicas. Actualización (3 dic 2026): el 2 de diciembre Diputados aceptó la versión del Senado y el Presupuesto 2027 quedó sancionado; falta la promulgación del Ejecutivo (La Nación).",
   "recomendado": {
    "intro": "¿Gasta Paraguay lo que se recomienda? Cada tarjeta compara el dato del país con la meta que fija una ley o un organismo internacional.",
    "areas": [
@@ -15790,8 +16002,8 @@
   }
  },
  "cambios": {
-  "fecha": "2026-12-02",
-  "hora": "10:19",
+  "fecha": "2026-12-03",
+  "hora": "06:50",
   "fuente": "Maxicambios (Asunción)",
   "url": "https://www.maxicambios.com.py/",
   "nota": "Precios de referencia de Maxicambios en Asunción, en guaraníes por cada unidad de moneda extranjera. Pueden variar entre casas de cambio, sucursales y a lo largo del día.",
@@ -15799,8 +16011,8 @@
    [
     "USD",
     "Dólar estadounidense",
-    5900,
-    6290
+    6000,
+    6350
    ],
    [
     "ARS",
@@ -15932,6 +16144,11 @@
      "2026-12-02",
      5900,
      6290
+    ],
+    [
+     "2026-12-03",
+     6000,
+     6350
     ]
    ],
    "ARS": [
@@ -16042,6 +16259,11 @@
     ],
     [
      "2026-12-02",
+     3.3,
+     3.8
+    ],
+    [
+     "2026-12-03",
      3.3,
      3.8
     ]
@@ -16156,6 +16378,11 @@
      "2026-12-02",
      1050,
      1150
+    ],
+    [
+     "2026-12-03",
+     1050,
+     1150
     ]
    ],
    "EUR": [
@@ -16266,6 +16493,11 @@
     ],
     [
      "2026-12-02",
+     6000,
+     6700
+    ],
+    [
+     "2026-12-03",
      6000,
      6700
     ]
@@ -16473,6 +16705,11 @@
     "Senado",
     "Aprobó con cambios el adelanto de hasta 5 salarios mínimos a 3.682 trabajadores del Grupo Vázquez",
     "indemnizacion-vazquez"
+   ],
+   [
+    "BCP (directorio completo)",
+    "Recibió ofertas de bancos por las carteras de Ueno y prevé empezar el traspaso el 4 de diciembre.",
+    "ueno-devolucion"
    ]
   ],
   "preguntas": [
@@ -18064,7 +18301,7 @@
     }
    }
   ],
-  "enlaces": "2026-12-02",
+  "enlaces": "2026-12-03",
   "reservas": "https://script.google.com/macros/s/AKfycbzXOrEyQdhJYrYTNBw5-G-DvkYBoUF6obGpfHGQMsS06-GmLXMW5z4EjEbcPj_3LqSouw/exec"
  }
 }

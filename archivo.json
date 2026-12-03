@@ -11856,5 +11856,406 @@
     "2026-11-24"
    ]
   ]
+ },
+ {
+  "id": "ue-auditoria-carne",
+  "fecha": "2026-11-24",
+  "medio": "ABC Color",
+  "url": "https://www.abc.com.py/negocios/abc-campo/2026/11/24/auditoria-de-la-union-europea-verifica-el-sistema-sanitario-de-paraguay-para-exportar-carne/",
+  "opinion": false,
+  "titulo": "La Unión Europea audita la sanidad animal de Paraguay para seguir comprando su carne",
+  "unidad": "global",
+  "tema": "4.2",
+  "kc": "interdependencia",
+  "sector": [
+   "agro"
+  ],
+  "resumen": "Una misión de la Dirección General de Salud y Seguridad Alimentaria (DG-SANTE) de la Unión Europea revisa en persona el sistema veterinario de Paraguay hasta el 3 de diciembre, según ABC Color. Es la primera auditoría de este tipo en casi siete años, según el presidente del Senacsa, José Carlos Martin: controla fiebre aftosa, identificación y registro del ganado, y visita estancias, el laboratorio central y frigoríficos como Frigochorti, en Boquerón. Además, Egipto extendió hasta el 31 de diciembre las habilitaciones vencidas de algunos frigoríficos y enviará técnicos para renovarlas.",
+  "contexto": "Para vender carne a la Unión Europea no alcanza con tener buen precio: el país exportador tiene que demostrar que cumple normas sanitarias estrictas. Estas reglas son barreras no arancelarias: no cobran un impuesto, pero si un país no las cumple, pierde el acceso al mercado. Para Paraguay, la carne bovina es uno de sus principales productos de exportación, así que mantener abiertos mercados exigentes como el europeo o el egipcio sostiene la demanda externa y el precio que reciben los ganaderos. Las auditorías también tienen un costo: controles, vacunación y trazabilidad que pagan el Estado y los productores.",
+  "datos": [
+   [
+    "Hasta 3 dic",
+    "Permanencia de la misión de la UE en Paraguay"
+   ],
+   [
+    "≈ 7 años",
+    "Desde la auditoría anterior de este tipo, según el Senacsa"
+   ],
+   [
+    "31 dic",
+    "Prórroga de Egipto para frigoríficos con habilitación vencida"
+   ]
+  ],
+  "clave": [
+   "≈ 7 años",
+   "desde la última auditoría sanitaria de la UE"
+  ],
+  "fig": {
+   "k": "exportaciones"
+  },
+  "cap": "Con libre comercio, el precio mundial (Pm) está por encima del precio interno: Paraguay produce más de lo que consume y exporta la diferencia. Si no aprueba la auditoría, pierde ese acceso y la cantidad exportada baja.",
+  "pasos": [
+   "La UE exige normas sanitarias para comprar carne",
+   "Envía auditores a revisar aftosa, trazabilidad y frigoríficos",
+   "Si Paraguay aprueba, mantiene el acceso a un mercado que paga bien",
+   "Se sostiene la demanda externa de carne y el ingreso de los ganaderos",
+   "Si no aprueba, la norma funciona como una barrera y caen las exportaciones"
+  ],
+  "conceptos": [
+   [
+    "Barrera no arancelaria",
+    "Restricción al comercio distinta de un impuesto: normas sanitarias, técnicas o administrativas."
+   ],
+   [
+    "Medida sanitaria",
+    "Regla para proteger la salud de personas y animales que los productos importados deben cumplir."
+   ],
+   [
+    "Trazabilidad",
+    "Poder seguir a cada animal o producto desde su origen hasta el consumidor."
+   ]
+  ],
+  "diagramas": [
+   "exportaciones",
+   "arancel"
+  ],
+  "rel": [
+   "faena-bovina-octubre",
+   "conacom-frigorificos",
+   "mercosur-ue"
+  ],
+  "pregunta": {
+   "q": "La UE exige que la carne cumpla normas sanitarias para entrar a su mercado. ¿Qué tipo de medida es?",
+   "opts": [
+    "Una barrera no arancelaria",
+    "Un arancel",
+    "Una cuota de importación",
+    "Un subsidio a la exportación"
+   ],
+   "ok": 0,
+   "fb": "No cobra un impuesto ni fija una cantidad: es una regla técnica que el producto debe cumplir. Por eso se la llama barrera no arancelaria (administrativa o sanitaria)."
+  },
+  "evaluacion": {
+   "ganan": [
+    [
+     "Frigoríficos exportadores",
+     "Si aprueban, mantienen el acceso a mercados que pagan buenos precios."
+    ],
+    [
+     "Consumidores europeos",
+     "Tienen más garantías sobre la sanidad de la carne importada."
+    ]
+   ],
+   "pierden": [
+    [
+     "Ganaderos y Estado (en costos)",
+     "Vacunación, registro y controles cuestan dinero y tiempo."
+    ],
+    [
+     "Frigoríficos que no cumplan",
+     "Pueden perder su habilitación, como ya ocurrió con algunas autorizaciones de Egipto que vencieron."
+    ]
+   ],
+   "corto": "Hasta el 3 de diciembre los auditores revisan el sistema; en diciembre llegan los técnicos de Egipto. Mientras tanto, las exportaciones siguen.",
+   "largo": "Aprobar estos controles da reputación sanitaria y puede abrir otros mercados exigentes; fallar podría cerrar destinos y bajar el precio que reciben los ganaderos.",
+   "supuestos": [
+    "Que la auditoría termine sin observaciones graves",
+    "Que la demanda europea y egipcia de carne se mantenga"
+   ],
+   "conclusion": "Las normas sanitarias encarecen la producción, pero también son la llave de los mercados que mejor pagan: para un exportador de carne, cumplirlas es una inversión más que un costo."
+  }
+ },
+ {
+  "id": "municipalidad-bonos",
+  "fecha": "2026-11-25",
+  "medio": "ABC Color",
+  "url": "https://www.abc.com.py/economia/2026/11/25/municipalidad-de-asuncion-deuda-por-emision-de-bonos-genera-intereses-altisimos/",
+  "mas": [
+   [
+    "5Días",
+    "https://5dias.com.py/article/municipalidad-de-asuncin-incumple-nuevamente-pago-de-intereses-por-g-15123-millones",
+    "2026-11-25"
+   ]
+  ],
+  "titulo": "La Municipalidad de Asunción vuelve a no pagar los intereses de sus bonos",
+  "unidad": "macro",
+  "tema": "3.6",
+  "kc": "intervencion",
+  "inst": [
+   "bolsa"
+  ],
+  "resumen": "La Bolsa de Valores de Asunción informó el 24 de noviembre que la Municipalidad de Asunción no pagó una cuota de G. 15.123 millones de intereses del bono G8, emitido por G. 360.000 millones, según ABC Color. Stephan Rasmussen, asesor de la intendenta Soledad Núñez, dijo que la comuna tiene unos US$ 400 millones de pasivos, que sus bonos pagan una tasa cercana a 17 % y que en 2026 generaron G. 123.000 millones de intereses.",
+  "contexto": "Un gobierno que se endeuda para pagar sueldos y no para obras no genera ingresos futuros con qué devolver la deuda. Según Rasmussen, cerca del 50 % de lo emitido se usó en gastos corrientes, algo que la Ley Orgánica Municipal prohíbe. Cuando un emisor no paga, los inversores exigen tasas más altas para volver a prestarle, y eso encarece toda su deuda: es la relación inversa entre el riesgo, el precio del bono y su rendimiento. La nueva administración busca pagar los intereses atrasados en marzo y reestructurar unos G. 200.000 millones vencidos. 5Días calculó la deuda total en más de US$ 290 millones entre capital e intereses.",
+  "datos": [
+   [
+    "G. 15.123 M",
+    "Cuota de intereses impaga del bono G8 (unos US$ 2,6 millones, según 5Días)"
+   ],
+   [
+    "G. 360.000 M",
+    "Monto del bono G8"
+   ],
+   [
+    "≈ 17 %",
+    "Tasa de interés de los bonos municipales"
+   ],
+   [
+    "G. 123.000 M",
+    "Intereses generados en 2026"
+   ],
+   [
+    "≈ 50 %",
+    "Parte de la emisión usada en gastos corrientes, según Rasmussen"
+   ],
+   [
+    "US$ 400 M",
+    "Pasivo total aproximado de la Municipalidad, según Rasmussen"
+   ]
+  ],
+  "clave": [
+   "≈ 17 %",
+   "de interés en los bonos de Asunción"
+  ],
+  "fig": {
+   "k": "bono",
+   "r": 16
+  },
+  "cap": "Precio de un bono según la tasa de interés: cuanto más riesgoso es el emisor, más alta la tasa que exigen los inversores y más bajo el precio del bono.",
+  "pasos": [
+   "La Municipalidad emite bonos a 10-12 años",
+   "Usa cerca de la mitad en gastos corrientes, no en obras",
+   "No genera ingresos para pagar y deja de pagar intereses",
+   "Los intereses vencidos se acumulan a una tasa de 17 %",
+   "Su deuda se encarece y tendrá que reestructurarla"
+  ],
+  "conceptos": [
+   [
+    "Bono",
+    "Título de deuda: el emisor recibe dinero y promete pagar intereses y devolver el capital."
+   ],
+   [
+    "Incumplimiento (default)",
+    "Cuando un deudor no paga a tiempo los intereses o el capital."
+   ],
+   [
+    "Gasto corriente",
+    "Gasto que se consume en el año (sueldos, servicios), a diferencia de la inversión."
+   ],
+   [
+    "Riesgo de crédito",
+    "Probabilidad de que un deudor no pague; sube la tasa que se le exige."
+   ]
+  ],
+  "diagramas": [
+   "bonos",
+   "politica-fiscal"
+  ],
+  "rel": [
+   "letras-tesoro-600m",
+   "bonos-embi"
+  ],
+  "pregunta": {
+   "q": "¿Por qué financiar sueldos con bonos a largo plazo es un problema?",
+   "opts": [
+    "Porque el gasto no genera ingresos futuros para pagar la deuda",
+    "Porque los bonos no pagan intereses",
+    "Porque los sueldos bajan la inflación",
+    "Porque la bolsa prohíbe los bonos municipales"
+   ],
+   "ok": 0,
+   "fb": "La deuda se justifica si financia inversiones que rinden en el futuro; el gasto corriente se consume y deja solo la deuda y sus intereses."
+  },
+  "evaluacion": {
+   "ganan": [
+    [
+     "Funcionarios municipales",
+     "Cobraron sueldos financiados con los bonos."
+    ]
+   ],
+   "pierden": [
+    [
+     "Inversores en bonos",
+     "No cobran a tiempo sus intereses y su bono vale menos."
+    ],
+    [
+     "Vecinos de Asunción",
+     "Las obras prometidas casi no existen y los intereses restan fondos a los servicios."
+    ],
+    [
+     "Otros emisores",
+     "La desconfianza puede subir las tasas en todo el mercado de valores."
+    ]
+   ],
+   "corto": "La Municipalidad busca pagar los intereses atrasados en marzo y prepara una reestructuración de unos G. 200.000 millones vencidos.",
+   "largo": "Sin orden en las cuentas, la comuna tendrá un acceso caro o nulo al crédito y menos dinero para obras.",
+   "supuestos": [
+    "Que se cumpla el acuerdo de pago de marzo",
+    "Que la recaudación de enero mejore la caja, como espera la comuna"
+   ],
+   "conclusion": "El caso muestra por qué la deuda pública debe financiar inversión y no gasto corriente: el costo lo pagan los inversores y los vecinos; una reestructuración ordenada y más transparencia son el camino menos dañino."
+  }
+ },
+ {
+  "id": "indice-hambre-2026",
+  "fecha": "2026-11-25",
+  "medio": "ABC Color",
+  "url": "https://www.abc.com.py/economia/2026/11/25/paraguay-entre-paises-de-menor-indice-de-hambre-de-america-latina-en-2026/",
+  "titulo": "Índice Global del Hambre: Paraguay queda en el grupo más bajo de América Latina",
+  "unidad": "global",
+  "tema": "4.8",
+  "kc": "bienestar",
+  "resumen": "Según el Índice Global del Hambre (GHI) 2026, publicado por ABC Color, Paraguay tiene menos de 5 puntos, en la categoría de hambre baja junto con Chile, Uruguay y Costa Rica. En 2000 tenía 12,8 puntos; en 2012, 6,9. La subalimentación afecta al 4,1 % de la población (2023-2025) y el retraso en el crecimiento infantil bajó de 18,5 % en 2000 a 3,2 %.",
+  "contexto": "El GHI es un indicador compuesto: combina subalimentación, retraso en el crecimiento infantil, emaciación infantil y mortalidad de menores de cinco años. Por eso mide algo distinto que el PIB por habitante o la pobreza monetaria: mira resultados de bienestar. El promedio mundial es 18,1 puntos y el de América Latina y el Caribe, 7,4; Brasil y Argentina tienen 5,5 y Bolivia 14,2. El artículo advierte que el índice usa sobre todo datos de 2021-2025 y que producir muchos alimentos no garantiza que todos los hogares puedan comprar una dieta adecuada. La noticia llega cuando el Presupuesto 2027 recorta fondos de Hambre Cero, el programa de alimentación escolar.",
+  "datos": [
+   [
+    "< 5",
+    "Puntaje de Paraguay en el GHI 2026 (hambre baja)"
+   ],
+   [
+    "12,8",
+    "Puntaje de Paraguay en 2000"
+   ],
+   [
+    "4,1 %",
+    "Población subalimentada (2023-2025)"
+   ],
+   [
+    "18,5 % → 3,2 %",
+    "Retraso en el crecimiento infantil, de 2000 al informe 2026"
+   ],
+   [
+    "7,4",
+    "Promedio de América Latina y el Caribe"
+   ],
+   [
+    "18,1",
+    "Promedio mundial (moderado)"
+   ],
+   [
+    "5,5",
+    "Brasil y Argentina"
+   ]
+  ],
+  "clave": [
+   "< 5",
+   "puntos: hambre baja"
+  ],
+  "fig": {
+   "k": "barras",
+   "u": "puntos GHI",
+   "rows": [
+    [
+     "Haití",
+     34.4
+    ],
+    [
+     "Guatemala",
+     18.3
+    ],
+    [
+     "Mundo",
+     18.1
+    ],
+    [
+     "Bolivia",
+     14.2
+    ],
+    [
+     "Am. Latina",
+     7.4
+    ],
+    [
+     "Perú",
+     6.5
+    ],
+    [
+     "Colombia",
+     6.1
+    ],
+    [
+     "Brasil",
+     5.5
+    ],
+    [
+     "Argentina",
+     5.5
+    ],
+    [
+     "Paraguay (2000)",
+     12.8,
+     1
+    ]
+   ]
+  },
+  "cap": "Puntaje del Índice Global del Hambre 2026 (más alto = más hambre). Paraguay está por debajo de 5 puntos, por eso no aparece con un valor exacto; la barra resaltada es su puntaje del año 2000.",
+  "pasos": [
+   "Crecen la producción y los ingresos de los hogares",
+   "Más familias acceden a alimentos y a servicios de salud",
+   "Bajan la subalimentación y el retraso del crecimiento infantil",
+   "El GHI de Paraguay cae de 12,8 a menos de 5 puntos",
+   "El desafío es sostenerlo en los hogares más vulnerables"
+  ],
+  "conceptos": [
+   [
+    "Indicador compuesto",
+    "Combina varias medidas en un solo número, como el IDH o el GHI."
+   ],
+   [
+    "Subalimentación",
+    "Consumo de calorías insuficiente de forma habitual."
+   ],
+   [
+    "Retraso del crecimiento",
+    "Niños con talla baja para su edad por mala nutrición prolongada."
+   ],
+   [
+    "Desarrollo económico",
+    "Mejora del bienestar y de las capacidades de las personas, no solo del ingreso."
+   ]
+  ],
+  "diagramas": [
+   "lorenz",
+   "politicas-oferta"
+  ],
+  "rel": [
+   "hambre-cero-recorte",
+   "pgn-suspendido"
+  ],
+  "pregunta": {
+   "q": "¿Por qué el Índice Global del Hambre es útil además del PIB por habitante?",
+   "opts": [
+    "Porque mide resultados de bienestar, como la nutrición infantil, que el ingreso promedio no muestra",
+    "Porque mide la inflación de los alimentos",
+    "Porque reemplaza a la pobreza monetaria",
+    "Porque solo usa datos de 2026"
+   ],
+   "ok": 0,
+   "fb": "El GHI es un indicador compuesto de resultados de bienestar (subalimentación, talla y mortalidad infantil). Un país puede crecer y tener hogares sin acceso a una dieta adecuada."
+  },
+  "evaluacion": {
+   "ganan": [
+    [
+     "Niños y hogares de bajos ingresos",
+     "La menor subalimentación y el menor retraso del crecimiento mejoran su salud y su capital humano."
+    ],
+    [
+     "La economía en el largo plazo",
+     "Una población mejor nutrida es más productiva."
+    ]
+   ],
+   "pierden": [
+    [
+     "Hogares vulnerables, si se recortan programas",
+     "El índice promedia: puede ocultar bolsones de hambre si se reducen ayudas como Hambre Cero."
+    ]
+   ],
+   "corto": "El dato no cambia de inmediato: usa información de 2021-2025, antes de la crisis de Ueno y de los recortes del Presupuesto 2027.",
+   "largo": "Mantener el avance depende del empleo, de la productividad y de que el gasto social llegue a quienes más lo necesitan.",
+   "supuestos": [
+    "Que las cifras oficiales de nutrición sean comparables entre países.",
+    "Que el empleo y los ingresos reales sigan creciendo."
+   ],
+   "conclusion": "Paraguay muestra un avance real en una dimensión clave del desarrollo, pero un indicador bajo no garantiza que todos los hogares accedan a alimentos; recortar programas de nutrición es un riesgo para sostenerlo."
+  }
  }
 ]
