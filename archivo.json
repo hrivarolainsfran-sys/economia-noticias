@@ -12257,5 +12257,385 @@
    ],
    "conclusion": "Paraguay muestra un avance real en una dimensión clave del desarrollo, pero un indicador bajo no garantiza que todos los hogares accedan a alimentos; recortar programas de nutrición es un riesgo para sostenerlo."
   }
+ },
+ {
+  "id": "soja-molienda-record",
+  "fecha": "2026-11-27",
+  "medio": "Revista Plus",
+  "url": "https://revistaplus.com.py/2026/11/27/exportaciones-del-complejo-soja-crecen-39-y-generan-us-4-633-millones-hasta-octubre/",
+  "mas": [
+   [
+    "La Nación",
+    "https://www.lanacion.com.py/negocios/2026/11/26/procesamiento-de-soja-supera-en-10-meses-a-todo-lo-registrado-en-2025/",
+    "2026-11-26"
+   ]
+  ],
+  "titulo": "Récord de soja industrializada: en 10 meses se molió más que en todo 2025",
+  "unidad": "global",
+  "tema": "4.10",
+  "kc": "cambio",
+  "sector": [
+   "agro",
+   "industria"
+  ],
+  "resumen": "Según la Cappro, las exportaciones del complejo soja sumaron US$ 4.632,64 millones hasta octubre, 39 % más que un año antes, y ya son el 41 % de todo lo exportado por Paraguay (Revista Plus, 27 nov). Los productos industrializados (harina y aceite) llegaron a US$ 1.315,77 millones (+24 %). La Nación informó que la molienda acumulada a octubre (3.356.500 toneladas) ya supera todo 2025.",
+  "contexto": "Moler la soja en el país en lugar de exportar el grano agrega valor: se crean empleos industriales y se venden productos más elaborados. Aun así, la parte industrializada bajó a 28 % del complejo (4 puntos menos que en 2025), porque la cosecha récord hizo crecer más la venta de grano. Brasil se consolida como segundo destino, con más de un millón de toneladas de grano y aceite, pero Revista Plus menciona congestión y demoras en los pasos fronterizos que suben los costos. Depender tanto de un solo producto (41 % de las exportaciones) expone al país a los cambios de precio y de clima: es la discusión sobre diversificación de la estructura productiva.",
+  "datos": [
+   [
+    "US$ 4.632,64 M",
+    "Exportaciones del complejo soja a octubre (+39 %)"
+   ],
+   [
+    "41 %",
+    "Peso de la soja en todas las exportaciones (+6 puntos)"
+   ],
+   [
+    "US$ 1.315,77 M",
+    "Exportaciones de soja industrializada (+24 %)"
+   ],
+   [
+    "28 %",
+    "Parte industrializada del complejo (4 puntos menos que en 2025)"
+   ],
+   [
+    "3.356.500 t",
+    "Soja molida a octubre: más que todo 2025 (La Nación)"
+   ],
+   [
+    "+29 %",
+    "Aumento del volumen exportado del complejo"
+   ]
+  ],
+  "clave": [
+   "41 %",
+   "de las exportaciones viene de la soja"
+  ],
+  "fig": {
+   "k": "barras",
+   "u": "US$ millones, a octubre de 2026",
+   "rows": [
+    [
+     "Complejo soja total",
+     4632.64
+    ],
+    [
+     "Productos industrializados",
+     1315.77,
+     1
+    ],
+    [
+     "Grano y otros (resto)",
+     3316.87
+    ]
+   ]
+  },
+  "cap": "Exportaciones del complejo soja a octubre de 2026 según la Cappro (Revista Plus): los productos industrializados son US$ 1.315,77 millones; el resto (calculado como diferencia) es sobre todo grano.",
+  "pasos": [
+   "Cosecha récord de soja y mejores precios internacionales",
+   "Las plantas muelen más y pasan el 84 % de su capacidad",
+   "Crecen las exportaciones de harina y aceite (+24 %)",
+   "Pero el grano crece más y la parte industrial baja a 28 %",
+   "La economía depende más de un solo producto"
+  ],
+  "conceptos": [
+   [
+    "Valor agregado",
+    "Lo que suma cada etapa de producción al valor de un bien."
+   ],
+   [
+    "Diversificación",
+    "Ampliar la variedad de lo que un país produce y exporta para reducir riesgos."
+   ],
+   [
+    "Dependencia de materias primas",
+    "Cuando las exportaciones se concentran en pocos productos primarios."
+   ],
+   [
+    "Términos de intercambio",
+    "Relación entre los precios de lo que se exporta y lo que se importa."
+   ]
+  ],
+  "diagramas": [
+   "exportaciones"
+  ],
+  "rel": [
+   "soja-record",
+   "exportaciones-rediex",
+   "maiz-exportaciones"
+  ],
+  "pregunta": {
+   "q": "La soja industrializada creció 24 %, pero su parte en el complejo bajó de 32 % a 28 %. ¿Por qué?",
+   "opts": [
+    "Porque las exportaciones de grano crecieron todavía más",
+    "Porque las plantas cerraron",
+    "Porque bajó el precio de la harina a cero",
+    "Porque Brasil dejó de comprar aceite"
+   ],
+   "ok": 0,
+   "fb": "Una parte puede crecer y aun así perder participación si el total crece más rápido: el complejo creció 39 % por la cosecha récord de grano."
+  },
+  "evaluacion": {
+   "ganan": [
+    [
+     "Industria aceitera",
+     "Usa más su capacidad instalada y vende más harina y aceite."
+    ],
+    [
+     "Productores de soja",
+     "Venden una cosecha récord con mejores precios."
+    ],
+    [
+     "El Estado",
+     "Más divisas y más actividad en la economía."
+    ]
+   ],
+   "pierden": [
+    [
+     "La diversificación",
+     "La economía depende más de un producto expuesto al clima y a los precios mundiales."
+    ],
+    [
+     "Transportistas y exportadores",
+     "Pagan sobrecostos por las demoras en la frontera con Brasil."
+    ]
+   ],
+   "corto": "Más divisas y actividad industrial en 2026; las plantas todavía tienen margen de capacidad.",
+   "largo": "Si se industrializa una parte mayor de la cosecha, Paraguay puede ganar más valor por tonelada; si no, sigue expuesto a los ciclos del precio de la soja.",
+   "supuestos": [
+    "Que los precios internacionales se mantengan",
+    "Que no haya sequía ni bajante en la próxima campaña",
+    "Que la Cappro y otras fuentes midan con la misma base"
+   ],
+   "conclusion": "El récord muestra que la industria agrega valor, pero la mayor parte sigue saliendo como grano; para reducir el riesgo, el país necesita industrializar más y diversificar fuera de la soja."
+  }
+ },
+ {
+  "id": "viviendas-bid-2030",
+  "fecha": "2026-11-27",
+  "medio": "ABC Color",
+  "url": "https://www.abc.com.py/economia/2026/11/27/paraguay-necesitaria-hacia-2030-unas-125000-viviendas-urbanas-adicionales/",
+  "opinion": false,
+  "titulo": "Paraguay necesitará unas 125.000 viviendas urbanas más hacia 2030, según el BID",
+  "unidad": "global",
+  "tema": "4.10",
+  "kc": "sostenibilidad",
+  "resumen": "Un estudio del BID sobre brechas de infraestructura, publicado por ABC Color, proyecta que la población de Paraguay pasará de 6,93 millones en 2024 a 7,41 millones en 2030 (+6,9 %), casi el doble que el promedio de América Latina (+3,8 %). Casi todo el aumento será urbano: las ciudades sumarían un 10,6 % de habitantes y harían falta unas 125.054 viviendas urbanas más (de 1.176.270 a 1.301.324), mientras las rurales bajarían en unas 6.557.",
+  "contexto": "Cuando la población urbana crece, aumenta la demanda de viviendas, agua, saneamiento, electricidad y transporte. Si la oferta de terrenos urbanizados e infraestructura no acompaña, suben los precios de la vivienda y los costos de los servicios, y se pierden parte de las ganancias de productividad que trae la urbanización. El estudio aclara que las 125.054 viviendas no son el déficit habitacional total: no incluyen las carencias actuales ni las casas de mala calidad o que hay que reponer. El BID estima que la región debería invertir US$ 1,596 billones en infraestructura entre 2025 y 2030, un 3,53 % del PIB por año. El artículo fue elaborado por MF Economía e Inversiones para ABC Color.",
+  "datos": [
+   [
+    "125.054",
+    "Viviendas urbanas adicionales que necesitaría Paraguay hacia 2030"
+   ],
+   [
+    "6,9 %",
+    "Crecimiento de la población de Paraguay 2024-2030 (América Latina: 3,8 %)"
+   ],
+   [
+    "10,6 %",
+    "Aumento de la población urbana de Paraguay 2024-2030"
+   ],
+   [
+    "63,5 % → 65,7 %",
+    "Parte de la población que vive en ciudades, 2024 y 2030"
+   ],
+   [
+    "3,53 % del PIB",
+    "Inversión anual en infraestructura que necesitaría la región (2025-2030)"
+   ]
+  ],
+  "clave": [
+   "125.054",
+   "viviendas urbanas más hacia 2030"
+  ],
+  "fig": {
+   "k": "mercado",
+   "mueve": "D",
+   "dir": 1
+  },
+  "cap": "Mercado de la vivienda urbana: el aumento de la población de las ciudades desplaza la demanda (D) a la derecha; si la oferta no crece, sube el precio de equilibrio.",
+  "pasos": [
+   "La población de Paraguay crece más rápido que la de la región",
+   "Casi todo el aumento ocurre en las ciudades",
+   "Sube la demanda de viviendas y de servicios urbanos",
+   "Si la oferta de suelo e infraestructura no acompaña, suben los precios",
+   "La inversión en infraestructura amplía la capacidad productiva (OALP)"
+  ],
+  "conceptos": [
+   [
+    "Urbanización",
+    "Paso de la población del campo a las ciudades."
+   ],
+   [
+    "Infraestructura",
+    "Capital físico básico: rutas, agua, saneamiento, energía y transporte."
+   ],
+   [
+    "Déficit habitacional",
+    "Viviendas que faltan o que no cumplen condiciones mínimas."
+   ],
+   [
+    "Política de oferta",
+    "Medida que aumenta la capacidad productiva de la economía y desplaza la OALP."
+   ]
+  ],
+  "diagramas": [
+   "oferta-demanda",
+   "politicas-oferta"
+  ],
+  "rel": [
+   "che-roga-pora",
+   "capadei-dolar"
+  ],
+  "pregunta": {
+   "q": "Si la población urbana crece 10,6 % y la oferta de viviendas no cambia, ¿qué pasa en el mercado de la vivienda?",
+   "opts": [
+    "La demanda se desplaza a la derecha y sube el precio de equilibrio",
+    "La oferta se desplaza a la derecha y baja el precio",
+    "La demanda se desplaza a la izquierda",
+    "No cambia nada: la vivienda es un bien inferior"
+   ],
+   "ok": 0,
+   "fb": "Más hogares en las ciudades significan más demanda a cada precio; con la oferta fija, el nuevo equilibrio tiene un precio y una cantidad mayores."
+  },
+  "evaluacion": {
+   "ganan": [
+    [
+     "Constructoras y fabricantes de materiales",
+     "Tendrán más demanda de viviendas e infraestructura."
+    ],
+    [
+     "Dueños de terrenos urbanos",
+     "Su suelo vale más si la demanda crece más rápido que la oferta."
+    ]
+   ],
+   "pierden": [
+    [
+     "Familias jóvenes y de bajos ingresos",
+     "Les costará más comprar o alquilar si los precios suben."
+    ],
+    [
+     "El Estado y los municipios",
+     "Necesitan más inversión en agua, saneamiento y transporte, con presupuestos ajustados."
+    ]
+   ],
+   "corto": "La demanda de viviendas sigue creciendo, pero la construcción depende del crédito y del tipo de cambio, que hoy frenan algunos proyectos.",
+   "largo": "Si la infraestructura acompaña, la urbanización puede subir la productividad y la OALP; si no, habrá más asentamientos precarios y servicios caros.",
+   "supuestos": [
+    "Que las proyecciones de población del BID se cumplan.",
+    "Que haya financiamiento para viviendas e infraestructura."
+   ],
+   "conclusion": "El crecimiento urbano es una oportunidad de desarrollo, pero solo si la oferta de viviendas e infraestructura crece al mismo ritmo; si no, el ajuste será por precios más altos."
+  }
+ },
+ {
+  "id": "gas-petropar-600",
+  "fecha": "2026-11-27",
+  "medio": "Última Hora",
+  "url": "https://www.ultimahora.com/gobierno-baja-g-600-el-kilo-de-gas-de-petropar-y-anuncia-posibles-reducciones-en-combustibles",
+  "titulo": "Petropar baja G. 600 el kilo de gas: la garrafa de 10 kilos cuesta G. 6.000 menos",
+  "unidad": "micro",
+  "tema": "2.3",
+  "kc": "intervencion",
+  "sector": [
+   "energia"
+  ],
+  "mundo": [
+   "petroleo"
+  ],
+  "resumen": "El presidente Pedro Alliana anunció el viernes 27 de noviembre que el gas ÑandeGas de la estatal Petropar baja G. 600 por kilo desde ese mismo día, así que la garrafa de 10 kilos cuesta G. 6.000 menos. Según Última Hora, Alliana dijo además que el Gobierno estudia bajar los precios de los combustibles y lo anunciaría el lunes o el martes siguiente.",
+  "contexto": "Alliana atribuyó la rebaja a tres causas: ajustes administrativos en Petropar, la baja del precio internacional del gas y el tipo de cambio. Las dos últimas son cambios en los costos: si el insumo importado cuesta menos en guaraníes, la oferta de gas en el mercado local se desplaza a la derecha y el precio puede bajar. Como Petropar es una empresa del Estado que compite con distribuidoras privadas, su precio también funciona como referencia para el resto del mercado. El gas es un bien básico para cocinar, así que la rebaja pesa más en el presupuesto de los hogares de menores ingresos. La medida llega cuando la crisis de Ueno frena el consumo y el Gobierno busca aliviar el costo de vida.",
+  "datos": [
+   [
+    "−G. 600",
+    "Baja del precio del kilo de gas de Petropar (desde el 27 nov)"
+   ],
+   [
+    "−G. 6.000",
+    "Ahorro por garrafa de 10 kilos"
+   ],
+   [
+    "3",
+    "Causas citadas: gestión de Petropar, precio internacional y tipo de cambio"
+   ]
+  ],
+  "clave": [
+   "−G. 600",
+   "menos por kilo de gas de Petropar"
+  ],
+  "fig": {
+   "k": "mercado",
+   "mueve": "O",
+   "dir": 1
+  },
+  "cap": "Mercado de gas: el gas importado cuesta menos y Petropar recorta costos, la oferta pasa de O₁ a O₂, el precio baja y la cantidad comprada sube.",
+  "pasos": [
+   "Baja el precio internacional del gas",
+   "Importarlo cuesta menos en guaraníes y Petropar reduce gastos",
+   "Baja el costo de llevar gas al mercado: la oferta se desplaza a la derecha",
+   "Petropar baja G. 600 el kilo y la garrafa cuesta G. 6.000 menos",
+   "Los hogares gastan menos en un bien básico"
+  ],
+  "conceptos": [
+   [
+    "Determinantes de la oferta",
+    "Factores distintos del precio, como el costo de los insumos, que desplazan la curva de oferta."
+   ],
+   [
+    "Empresa pública",
+    "Empresa del Estado que vende bienes o servicios, como Petropar."
+   ],
+   [
+    "Precio de referencia",
+    "Precio de un actor grande que el resto del mercado tiende a seguir."
+   ]
+  ],
+  "diagramas": [
+   "oferta-demanda"
+  ],
+  "rel": [
+   "isc-diesel",
+   "consumo-cae"
+  ],
+  "pregunta": {
+   "q": "Petropar baja el precio del gas porque el gas importado cuesta menos. ¿Qué pasa en el diagrama del mercado de gas?",
+   "opts": [
+    "La oferta se desplaza a la derecha: baja el precio y sube la cantidad",
+    "La demanda se desplaza a la izquierda: bajan el precio y la cantidad",
+    "La oferta se desplaza a la izquierda: sube el precio",
+    "No cambia ninguna curva: solo hay un movimiento por la demanda"
+   ],
+   "ok": 0,
+   "fb": "Un insumo más barato reduce los costos de producción: la oferta se desplaza a la derecha, el precio de equilibrio baja y la cantidad sube."
+  },
+  "evaluacion": {
+   "ganan": [
+    [
+     "Hogares que cocinan con gas",
+     "Pagan G. 6.000 menos por cada garrafa de 10 kilos."
+    ],
+    [
+     "Hogares de menores ingresos",
+     "El gas pesa más en su presupuesto, así que la rebaja los alivia proporcionalmente más."
+    ]
+   ],
+   "pierden": [
+    [
+     "Distribuidoras privadas de gas",
+     "Si siguen el precio de Petropar, sus márgenes se achican."
+    ],
+    [
+     "Petropar",
+     "Si la baja de costos no se mantiene, la empresa pública podría perder margen o necesitar apoyo del Estado."
+    ]
+   ],
+   "corto": "El precio más bajo alivia el costo de vida en plena caída del consumo y puede empujar a otras distribuidoras a bajar también.",
+   "largo": "Si el precio internacional o el dólar vuelven a subir, la rebaja podría revertirse; es sostenible solo si la baja de costos es duradera.",
+   "supuestos": [
+    "Que el precio internacional del gas se mantenga bajo.",
+    "Que el dólar no vuelva a subir con fuerza.",
+    "Que los ahorros administrativos de Petropar sean reales y duraderos."
+   ],
+   "conclusion": "La rebaja tiene base económica, porque bajaron los costos, y ayuda más a los hogares pobres; su duración depende de factores externos que el Gobierno no controla."
+  }
  }
 ]

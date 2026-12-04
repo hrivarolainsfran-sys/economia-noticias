@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-03",
+ "actualizado": "2026-12-04",
  "indicadores": [
   {
    "n": "Tasa del BCP",
@@ -392,6 +392,11 @@
     "2 dic",
     "Diputados sanciona el adelanto a trabajadores del Grupo Vázquez.",
     "indemnizacion-vazquez"
+   ],
+   [
+    "3 dic",
+    "El BCP confirma un déficit de US$ 1.900 millones en Ueno y empieza a traspasar depósitos.",
+    "ueno-devolucion"
    ]
   ],
   "lentes": [
@@ -410,6 +415,447 @@
   ]
  },
  "noticias": [
+  {
+   "id": "bancos-ganancias-oct",
+   "fecha": "2026-12-04",
+   "medio": "ABC Color",
+   "url": "https://www.abc.com.py/economia/2026/12/04/ganancias-de-bancos-cayeron-6-al-mes-de-octubre-ya-sin-ueno/",
+   "titulo": "Las ganancias de los bancos caen 6 % a octubre, ya sin Ueno en las cuentas",
+   "unidad": "micro",
+   "tema": "2.11",
+   "kc": "eficiencia",
+   "inst": [
+    "bcp"
+   ],
+   "resumen": "Según el boletín financiero del BCP citado por ABC Color, los bancos ganaron G. 4,43 billones (unos US$ 715 millones) entre enero y octubre de 2026, 6 % menos que los G. 4,70 billones del mismo periodo de 2025. La caída se explica sobre todo porque el consolidado ya no incluye a Ueno: solo en octubre las utilidades fueron de G. 625.267 millones, 33 % menos que en septiembre (G. 938.168 millones).",
+   "contexto": "El negocio bancario sigue activo: el margen de intermediación (lo que los bancos cobran por los préstamos menos lo que pagan por los depósitos) llegaba a 9,75 % en octubre. Según ABC Color, lo que frena las ganancias son los costos y las previsiones que los bancos apartan por posibles impagos. Además, cobraron G. 484.295 millones (unos US$ 80 millones) de intereses por los instrumentos de regulación monetaria (IRM) del BCP, un ingreso casi sin riesgo que creció 4 %. Las ganancias están muy concentradas: Continental (G. 1,15 billones) e Itaú (G. 1,12 billones) suman algo más de la mitad del total. Un margen amplio con pocas entidades grandes es un rasgo de oligopolio, aunque el margen también refleja el riesgo de crédito y los costos de prestar en una economía con mucha informalidad.",
+   "datos": [
+    [
+     "G. 4,43 billones",
+     "Ganancias de los bancos, enero-octubre 2026 (unos US$ 715 millones)"
+    ],
+    [
+     "−6 %",
+     "Frente a G. 4,70 billones en el mismo periodo de 2025"
+    ],
+    [
+     "−33 %",
+     "Ganancias de octubre frente a septiembre (sin Ueno en el consolidado)"
+    ],
+    [
+     "9,75 %",
+     "Margen de intermediación financiera a octubre"
+    ],
+    [
+     "G. 484.295 M",
+     "Intereses que el BCP pagó a los bancos por los IRM (+4 %)"
+    ],
+    [
+     "G. 1,15 billones",
+     "Ganancia de Continental, el banco que más ganó"
+    ]
+   ],
+   "clave": [
+    "−6 %",
+    "ganancias de los bancos a octubre, ya sin Ueno"
+   ],
+   "fig": {
+    "k": "barras",
+    "u": "billones de G., ganancia enero-octubre 2026",
+    "rows": [
+     [
+      "Continental",
+      1.15,
+      1
+     ],
+     [
+      "Itaú",
+      1.12,
+      1
+     ],
+     [
+      "GNB",
+      0.47
+     ],
+     [
+      "BNF",
+      0.43
+     ],
+     [
+      "Sudameris",
+      0.39
+     ],
+     [
+      "Familiar",
+      0.37
+     ],
+     [
+      "Atlas",
+      0.25
+     ]
+    ]
+   },
+   "cap": "Ganancias acumuladas de enero a octubre de 2026 de los siete bancos que más ganaron, en billones de guaraníes: los dos primeros suman algo más de la mitad del total del sistema (G. 4,43 billones). Datos del BCP vía ABC Color.",
+   "pasos": [
+    "Ueno entra en resolución y deja de sumarse al consolidado de los bancos",
+    "Las ganancias de octubre caen 33 % frente a septiembre",
+    "Los bancos apartan más previsiones por posibles impagos",
+    "El margen de intermediación sigue alto (9,75 %)",
+    "La ganancia acumulada cae 6 %, pero sigue concentrada en pocos bancos"
+   ],
+   "conceptos": [
+    [
+     "Margen de intermediación",
+     "Diferencia entre la tasa que cobra un banco por prestar y la que paga por los depósitos."
+    ],
+    [
+     "Oligopolio",
+     "Mercado con pocas empresas grandes, que tienen cierto poder para fijar precios."
+    ],
+    [
+     "Previsiones",
+     "Dinero que un banco aparta de sus ganancias para cubrir préstamos que quizá no se cobren."
+    ],
+    [
+     "IRM",
+     "Títulos que emite el BCP para retirar guaraníes de circulación; los bancos los compran y cobran intereses."
+    ]
+   ],
+   "diagramas": [
+    "monopolio",
+    "politica-monetaria"
+   ],
+   "rel": [
+    "ueno-devolucion",
+    "asoban-regulacion",
+    "ueno-intervencion"
+   ],
+   "pregunta": {
+    "q": "¿Qué es el margen de intermediación financiera?",
+    "opts": [
+     "La diferencia entre la tasa que cobran los bancos por los préstamos y la que pagan por los depósitos",
+     "La ganancia total de un banco en un año",
+     "El encaje legal que exige el BCP",
+     "La tasa de política monetaria"
+    ],
+    "ok": 0,
+    "fb": "A octubre de 2026 era 9,75 %. Un margen amplio puede reflejar riesgo de crédito y costos altos, pero también poca competencia entre bancos."
+   },
+   "evaluacion": {
+    "ganan": [
+     [
+      "Bancos grandes",
+      "Mantienen ganancias altas y pueden sumar clientes y depósitos que dejó Ueno."
+     ],
+     [
+      "Bancos que compran activos de Ueno",
+      "Reciben carteras sanas y clientes nuevos."
+     ]
+    ],
+    "pierden": [
+     [
+      "Familias y mipymes que piden crédito",
+      "Un margen alto significa préstamos caros."
+     ],
+     [
+      "Ahorristas",
+      "Reciben por sus depósitos mucho menos de lo que pagan los deudores."
+     ]
+    ],
+    "corto": "Las ganancias de 2026 probablemente cierren por debajo de las de 2025, porque Ueno estaba entre los seis bancos más rentables hasta septiembre (ABC Color) y los bancos siguen apartando previsiones.",
+    "largo": "Si la crisis concentra todavía más los depósitos en los bancos grandes, su poder de mercado puede crecer; más competencia (nuevos bancos, fintech, cooperativas) y una buena supervisión podrían bajar el margen.",
+    "supuestos": [
+     "Que la morosidad no suba mucho por la caída del consumo",
+     "Que el BCP mantenga la tasa y lo que paga por los IRM",
+     "Que no entren nuevos competidores al mercado"
+    ],
+    "conclusion": "La baja de las ganancias es sobre todo contable (salió Ueno) y no muestra una crisis del sistema. Lo interesante es evaluar si un margen de 9,75 % y tanta concentración reflejan riesgo real o falta de competencia."
+   }
+  },
+  {
+   "id": "itaipu-transferencias-nov",
+   "fecha": "2026-12-03",
+   "medio": "Última Hora",
+   "url": "https://www.ultimahora.com/itaipu-se-transfirieron-usd-419-millones-para-el-estado-paraguayo",
+   "titulo": "Itaipú transfirió US$ 419 millones al Estado entre enero y noviembre",
+   "unidad": "macro",
+   "tema": "3.6",
+   "kc": "interdependencia",
+   "inst": [
+    "mef"
+   ],
+   "sector": [
+    "energia"
+   ],
+   "mundo": [
+    "brasil"
+   ],
+   "resumen": "Según la Dirección Financiera de Itaipú, citada por Última Hora, el Estado paraguayo recibió unos US$ 419 millones de la binacional entre enero y noviembre de 2026 por las obligaciones del Anexo C del Tratado. El Tesoro cobró unos US$ 244 millones de royalties y US$ 124 millones por la energía cedida a Brasil, y la ANDE, US$ 51 millones de resarcimientos. Solo en noviembre entraron US$ 38 millones.",
+   "contexto": "Son ingresos no tributarios: el Estado los recibe por ser dueño de la mitad de la represa, no por cobrar impuestos. Una parte de los royalties financia el Presupuesto y otra la transfiere el MEF a gobernaciones y municipios; la compensación por la energía cedida va al Fondo Nacional de Alimentación Escolar (Fonae) y, en parte, a los gobiernos locales. Estos fondos pesan más en un año en que la recaudación de impuestos crece poco y el déficit fiscal es alto. Pero dependen de cuánto genere la represa y de lo que se negocie en el nuevo Anexo C con Brasil, mientras la tarifa acordada vence a fin de año.",
+   "datos": [
+    [
+     "US$ 419 M",
+     "Transferencias de Itaipú al Estado paraguayo, enero-noviembre 2026"
+    ],
+    [
+     "US$ 244 M",
+     "Royalties cobrados por el Tesoro"
+    ],
+    [
+     "US$ 124 M",
+     "Compensación por la energía cedida a Brasil"
+    ],
+    [
+     "US$ 51 M",
+     "Resarcimientos a la ANDE"
+    ],
+    [
+     "US$ 38 M",
+     "Total transferido solo en noviembre"
+    ]
+   ],
+   "clave": [
+    "US$ 419 M",
+    "de Itaipú al Estado en 11 meses"
+   ],
+   "fig": {
+    "k": "barras",
+    "u": "US$ millones, enero-noviembre 2026",
+    "rows": [
+     [
+      "Royalties",
+      244,
+      1
+     ],
+     [
+      "Energía cedida",
+      124
+     ],
+     [
+      "Resarcimientos ANDE",
+      51
+     ]
+    ]
+   },
+   "cap": "Cómo se reparten los US$ 419 millones que Itaipú transfirió al Estado paraguayo entre enero y noviembre de 2026: royalties, compensación por energía cedida y resarcimientos a la ANDE (Itaipú vía Última Hora).",
+   "pasos": [
+    "Itaipú genera y vende energía",
+    "El Anexo C fija pagos a los dos Estados dueños",
+    "Paraguay recibe royalties, compensación por cesión y resarcimientos",
+    "El MEF usa los fondos en el Presupuesto, en municipios y en el Fonae",
+    "Estos ingresos no tributarios ayudan a cubrir el déficit"
+   ],
+   "conceptos": [
+    [
+     "Ingresos no tributarios",
+     "Ingresos del Estado que no vienen de impuestos, como los royalties o las ganancias de empresas públicas."
+    ],
+    [
+     "Royalties",
+     "Pago al Estado por el uso de un recurso natural, en este caso el agua del río Paraná."
+    ],
+    [
+     "Energía cedida",
+     "Parte de la energía paraguaya de Itaipú que usa Brasil, a cambio de una compensación."
+    ],
+    [
+     "Anexo C",
+     "Parte del Tratado de Itaipú que fija las bases financieras y la tarifa."
+    ]
+   ],
+   "diagramas": [
+    "politica-fiscal"
+   ],
+   "rel": [
+    "itaipu-tarifa-2027",
+    "deficit-octubre",
+    "recaudacion-noviembre",
+    "itaipu-ueno-obras"
+   ],
+   "pregunta": {
+    "q": "¿Por qué los royalties de Itaipú son un ingreso no tributario?",
+    "opts": [
+     "Porque el Estado los recibe como dueño de un recurso y socio de la represa, no por cobrar impuestos",
+     "Porque los pagan los consumidores en su factura de luz como un impuesto",
+     "Porque son préstamos de Brasil",
+     "Porque los cobra la DNIT"
+    ],
+    "ok": 0,
+    "fb": "Los royalties son un pago por usar un recurso natural. Entre enero y noviembre de 2026 sumaron unos US$ 244 millones para el Tesoro."
+   },
+   "evaluacion": {
+    "ganan": [
+     [
+      "Gobernaciones y municipios",
+      "Reciben una parte de los royalties y de la compensación para gastos locales."
+     ],
+     [
+      "Escuelas (Fonae)",
+      "La compensación por la energía cedida financia la alimentación escolar."
+     ]
+    ],
+    "pierden": [
+     [
+      "ANDE",
+      "Recibe la parte más chica (US$ 51 millones) en un año en que tiene fondos atrapados en Ueno."
+     ],
+     [
+      "Contribuyentes, a futuro",
+      "Si estos fondos se usan en gasto corriente y luego caen, el Estado tendrá que recortar o cobrar más impuestos."
+     ]
+    ],
+    "corto": "Diciembre sumará otra transferencia que ayudará a cerrar las cuentas de 2026, en un año de recaudación débil.",
+    "largo": "El monto dependerá de cuánto genere la represa y de lo que Paraguay y Brasil negocien en el nuevo Anexo C.",
+    "supuestos": [
+     "Que la generación de la represa se mantenga (depende de las lluvias)",
+     "Que la negociación del Anexo C no reduzca los pagos",
+     "Que los fondos se usen en gasto productivo"
+    ],
+    "conclusion": "Los US$ 419 millones son un apoyo importante para las finanzas públicas, pero no reemplazan una recaudación sólida: dependen del clima y de una negociación binacional."
+   }
+  },
+  {
+   "id": "ueno-etapa-especial",
+   "fecha": "2026-12-03",
+   "medio": "Última Hora",
+   "url": "https://www.ultimahora.com/ejecutivo-propone-blindar-a-liquidador-de-ueno-y-emision-de-bonos-para-cubrir-perdidas",
+   "titulo": "Ueno: el Gobierno pide una «etapa especial» de liquidación y bonos de hasta US$ 47 millones para el fondo de garantía",
+   "unidad": "micro",
+   "tema": "2.10",
+   "kc": "intervencion",
+   "inst": [
+    "bcp",
+    "mef"
+   ],
+   "resumen": "El 2 de diciembre entró al Senado un proyecto del presidente Pedro Alliana que modifica la ley de garantía de depósitos (Ley 2334/03). Crea una «Etapa Especial» de 180 días, prorrogables otros 180, antes de la quiebra, a cargo de un liquidador que nombra el BCP; mientras dura, nadie puede demandar a la entidad ni embargar sus activos. Además autoriza bonos del Tesoro a diez años por hasta G. 300.000 millones (unos US$ 47 millones) para cubrir la pérdida neta del fondo de garantía (FGD), según Última Hora.",
+   "contexto": "El proyecto responde a una pregunta central: quién paga la caída de un banco privado. Su exposición de motivos dice que la pérdida debe recaer primero en el capital y en los acreedores que asumieron riesgo, no en los depósitos garantizados. Si el Estado cubre la pérdida con bonos, el costo pasa a los contribuyentes, y eso puede crear riesgo moral: si se espera un rescate, bancos y ahorristas vigilan menos el riesgo. Última Hora señala puntos débiles: el liquidador casi no puede ser llevado a juicio, un activo sin comprador puede ofrecerse al 90 % y luego al 75 % de su valor contable, y los deudores podrán pagar con créditos contra Ueno comprados con descuento. La Etapa Especial, además, quedaría para todas las entidades financieras, no solo para Ueno.",
+   "datos": [
+    [
+     "G. 300.000 M",
+     "Tope de los bonos del Tesoro a 10 años para la pérdida del FGD (unos US$ 47 M)"
+    ],
+    [
+     "180 + 180 días",
+     "Duración máxima de la Etapa Especial antes de la quiebra"
+    ],
+    [
+     "5,56 %",
+     "Índice de solvencia de Ueno al intervenirlo (mínimo legal: 12 %)"
+    ],
+    [
+     "US$ 2.836 M",
+     "Depósitos de Ueno a septiembre"
+    ],
+    [
+     "90 % / 75 %",
+     "Piso de la 2.ª y la 3.ª oferta por un activo, sobre su valor contable"
+    ],
+    [
+     "US$ 1.900 M",
+     "Déficit total de Ueno según el BCP (G. 12 billones, ABC Color)"
+    ]
+   ],
+   "clave": [
+    "US$ 47 M",
+    "en bonos del Tesoro para la pérdida del fondo de garantía"
+   ],
+   "fig": {
+    "k": "barras",
+    "u": "billones de G.",
+    "rows": [
+     [
+      "Activos transferibles",
+      9.5
+     ],
+     [
+      "Depósitos privados y previsionales",
+      8.9
+     ],
+     [
+      "Déficit total de Ueno",
+      12,
+      1
+     ]
+    ]
+   },
+   "cap": "Los activos sanos de Ueno (G. 9,5 billones) alcanzan para devolver los depósitos privados y de las cajas previsionales (G. 8,9 billones), pero el déficit total, sumando depósitos públicos y otros pasivos, llega a G. 12 billones (BCP vía ABC Color, 3 dic).",
+   "pasos": [
+    "Ueno queda insolvente (solvencia de 5,56 %, mínimo 12 %)",
+    "El FGD adelanta depósitos y puede no recuperar todo lo que pagó",
+    "El Gobierno propone vender los activos en una Etapa Especial, sin juicios",
+    "La pérdida que quede en el FGD se cubre con bonos del Tesoro",
+    "El costo pasa a los contribuyentes y surge el debate sobre el riesgo moral"
+   ],
+   "conceptos": [
+    [
+     "Riesgo moral",
+     "Cuando alguien protegido de las pérdidas toma más riesgo porque otro pagará si sale mal."
+    ],
+    [
+     "Información asimétrica",
+     "Una parte sabe más que otra: los ahorristas no conocen tan bien como los dueños el riesgo que toma un banco."
+    ],
+    [
+     "Fondo de garantía de depósitos",
+     "Fondo que devuelve los ahorros hasta un tope si un banco cae."
+    ],
+    [
+     "Bono del Tesoro",
+     "Deuda del Estado: recibe dinero hoy y lo devuelve con intereses en el plazo pactado."
+    ]
+   ],
+   "diagramas": [
+    "bonos",
+    "politica-fiscal"
+   ],
+   "rel": [
+    "ueno-devolucion",
+    "bonistas-ueno",
+    "ueno-deficit",
+    "asoban-regulacion"
+   ],
+   "pregunta": {
+    "q": "¿Por qué cubrir con dinero público la pérdida de un banco puede generar riesgo moral?",
+    "opts": [
+     "Porque si se espera un rescate, bancos y ahorristas vigilan menos el riesgo que toman",
+     "Porque siempre hace subir la inflación",
+     "Porque obliga a los bancos a bajar sus tasas",
+     "Porque elimina el fondo de garantía"
+    ],
+    "ok": 0,
+    "fb": "Es un problema de información asimétrica: si las pérdidas las paga otro, baja el incentivo a cuidarse. Por eso el proyecto dice que la pérdida debe recaer primero en el capital y en los acreedores que asumieron riesgo."
+   },
+   "evaluacion": {
+    "ganan": [
+     [
+      "Depositantes garantizados",
+      "Se asegura la devolución de sus ahorros y se evita el pánico."
+     ],
+     [
+      "Deudores y compradores con liquidez",
+      "Podrán comprar créditos contra Ueno con descuento y usarlos por su valor nominal."
+     ]
+    ],
+    "pierden": [
+     [
+      "Contribuyentes",
+      "Pagarían con bonos del Tesoro la pérdida del fondo de garantía."
+     ],
+     [
+      "Acreedores no garantizados",
+      "Bonistas y entidades públicas cobran al final y pueden recibir solo una parte."
+     ]
+    ],
+    "corto": "Las comisiones de Legislación, Hacienda y Cuentas del Senado deben dictaminar; mientras tanto, el BCP avanza con la primera licitación de activos y llama a una segunda el 9 de diciembre.",
+    "largo": "Si la Etapa Especial funciona, la resolución de bancos sería más rápida; sin controles claros, puede restar transparencia y debilitar la disciplina de mercado en todo el sistema.",
+    "supuestos": [
+     "Que la pérdida del FGD no supere el tope de G. 300.000 millones",
+     "Que el liquidador venda los activos a precios razonables",
+     "Que el Congreso agregue controles sobre el liquidador"
+    ],
+    "conclusion": "Proteger a los depositantes evita una corrida, pero trasladar pérdidas al Estado debilita la disciplina de mercado. El proyecto será mejor cuanto más clara sea la regla de que pierden primero los dueños y los acreedores que asumieron riesgo."
+   }
+  },
   {
    "id": "carne-exporta-menos",
    "fecha": "2026-12-01",
@@ -1818,157 +2264,6 @@
    }
   },
   {
-   "id": "soja-molienda-record",
-   "fecha": "2026-11-27",
-   "medio": "Revista Plus",
-   "url": "https://revistaplus.com.py/2026/11/27/exportaciones-del-complejo-soja-crecen-39-y-generan-us-4-633-millones-hasta-octubre/",
-   "mas": [
-    [
-     "La Nación",
-     "https://www.lanacion.com.py/negocios/2026/11/26/procesamiento-de-soja-supera-en-10-meses-a-todo-lo-registrado-en-2025/",
-     "2026-11-26"
-    ]
-   ],
-   "titulo": "Récord de soja industrializada: en 10 meses se molió más que en todo 2025",
-   "unidad": "global",
-   "tema": "4.10",
-   "kc": "cambio",
-   "sector": [
-    "agro",
-    "industria"
-   ],
-   "resumen": "Según la Cappro, las exportaciones del complejo soja sumaron US$ 4.632,64 millones hasta octubre, 39 % más que un año antes, y ya son el 41 % de todo lo exportado por Paraguay (Revista Plus, 27 nov). Los productos industrializados (harina y aceite) llegaron a US$ 1.315,77 millones (+24 %). La Nación informó que la molienda acumulada a octubre (3.356.500 toneladas) ya supera todo 2025.",
-   "contexto": "Moler la soja en el país en lugar de exportar el grano agrega valor: se crean empleos industriales y se venden productos más elaborados. Aun así, la parte industrializada bajó a 28 % del complejo (4 puntos menos que en 2025), porque la cosecha récord hizo crecer más la venta de grano. Brasil se consolida como segundo destino, con más de un millón de toneladas de grano y aceite, pero Revista Plus menciona congestión y demoras en los pasos fronterizos que suben los costos. Depender tanto de un solo producto (41 % de las exportaciones) expone al país a los cambios de precio y de clima: es la discusión sobre diversificación de la estructura productiva.",
-   "datos": [
-    [
-     "US$ 4.632,64 M",
-     "Exportaciones del complejo soja a octubre (+39 %)"
-    ],
-    [
-     "41 %",
-     "Peso de la soja en todas las exportaciones (+6 puntos)"
-    ],
-    [
-     "US$ 1.315,77 M",
-     "Exportaciones de soja industrializada (+24 %)"
-    ],
-    [
-     "28 %",
-     "Parte industrializada del complejo (4 puntos menos que en 2025)"
-    ],
-    [
-     "3.356.500 t",
-     "Soja molida a octubre: más que todo 2025 (La Nación)"
-    ],
-    [
-     "+29 %",
-     "Aumento del volumen exportado del complejo"
-    ]
-   ],
-   "clave": [
-    "41 %",
-    "de las exportaciones viene de la soja"
-   ],
-   "fig": {
-    "k": "barras",
-    "u": "US$ millones, a octubre de 2026",
-    "rows": [
-     [
-      "Complejo soja total",
-      4632.64
-     ],
-     [
-      "Productos industrializados",
-      1315.77,
-      1
-     ],
-     [
-      "Grano y otros (resto)",
-      3316.87
-     ]
-    ]
-   },
-   "cap": "Exportaciones del complejo soja a octubre de 2026 según la Cappro (Revista Plus): los productos industrializados son US$ 1.315,77 millones; el resto (calculado como diferencia) es sobre todo grano.",
-   "pasos": [
-    "Cosecha récord de soja y mejores precios internacionales",
-    "Las plantas muelen más y pasan el 84 % de su capacidad",
-    "Crecen las exportaciones de harina y aceite (+24 %)",
-    "Pero el grano crece más y la parte industrial baja a 28 %",
-    "La economía depende más de un solo producto"
-   ],
-   "conceptos": [
-    [
-     "Valor agregado",
-     "Lo que suma cada etapa de producción al valor de un bien."
-    ],
-    [
-     "Diversificación",
-     "Ampliar la variedad de lo que un país produce y exporta para reducir riesgos."
-    ],
-    [
-     "Dependencia de materias primas",
-     "Cuando las exportaciones se concentran en pocos productos primarios."
-    ],
-    [
-     "Términos de intercambio",
-     "Relación entre los precios de lo que se exporta y lo que se importa."
-    ]
-   ],
-   "diagramas": [
-    "exportaciones"
-   ],
-   "rel": [
-    "soja-record",
-    "exportaciones-rediex",
-    "maiz-exportaciones"
-   ],
-   "pregunta": {
-    "q": "La soja industrializada creció 24 %, pero su parte en el complejo bajó de 32 % a 28 %. ¿Por qué?",
-    "opts": [
-     "Porque las exportaciones de grano crecieron todavía más",
-     "Porque las plantas cerraron",
-     "Porque bajó el precio de la harina a cero",
-     "Porque Brasil dejó de comprar aceite"
-    ],
-    "ok": 0,
-    "fb": "Una parte puede crecer y aun así perder participación si el total crece más rápido: el complejo creció 39 % por la cosecha récord de grano."
-   },
-   "evaluacion": {
-    "ganan": [
-     [
-      "Industria aceitera",
-      "Usa más su capacidad instalada y vende más harina y aceite."
-     ],
-     [
-      "Productores de soja",
-      "Venden una cosecha récord con mejores precios."
-     ],
-     [
-      "El Estado",
-      "Más divisas y más actividad en la economía."
-     ]
-    ],
-    "pierden": [
-     [
-      "La diversificación",
-      "La economía depende más de un producto expuesto al clima y a los precios mundiales."
-     ],
-     [
-      "Transportistas y exportadores",
-      "Pagan sobrecostos por las demoras en la frontera con Brasil."
-     ]
-    ],
-    "corto": "Más divisas y actividad industrial en 2026; las plantas todavía tienen margen de capacidad.",
-    "largo": "Si se industrializa una parte mayor de la cosecha, Paraguay puede ganar más valor por tonelada; si no, sigue expuesto a los ciclos del precio de la soja.",
-    "supuestos": [
-     "Que los precios internacionales se mantengan",
-     "Que no haya sequía ni bajante en la próxima campaña",
-     "Que la Cappro y otras fuentes midan con la misma base"
-    ],
-    "conclusion": "El récord muestra que la industria agrega valor, pero la mayor parte sigue saliendo como grano; para reducir el riesgo, el país necesita industrializar más y diversificar fuera de la soja."
-   }
-  },
-  {
    "id": "dragado-puertos",
    "fecha": "2026-11-28",
    "medio": "La Nación",
@@ -2261,124 +2556,6 @@
      "2026-11-28"
     ]
    ]
-  },
-  {
-   "id": "viviendas-bid-2030",
-   "fecha": "2026-11-27",
-   "medio": "ABC Color",
-   "url": "https://www.abc.com.py/economia/2026/11/27/paraguay-necesitaria-hacia-2030-unas-125000-viviendas-urbanas-adicionales/",
-   "opinion": false,
-   "titulo": "Paraguay necesitará unas 125.000 viviendas urbanas más hacia 2030, según el BID",
-   "unidad": "global",
-   "tema": "4.10",
-   "kc": "sostenibilidad",
-   "resumen": "Un estudio del BID sobre brechas de infraestructura, publicado por ABC Color, proyecta que la población de Paraguay pasará de 6,93 millones en 2024 a 7,41 millones en 2030 (+6,9 %), casi el doble que el promedio de América Latina (+3,8 %). Casi todo el aumento será urbano: las ciudades sumarían un 10,6 % de habitantes y harían falta unas 125.054 viviendas urbanas más (de 1.176.270 a 1.301.324), mientras las rurales bajarían en unas 6.557.",
-   "contexto": "Cuando la población urbana crece, aumenta la demanda de viviendas, agua, saneamiento, electricidad y transporte. Si la oferta de terrenos urbanizados e infraestructura no acompaña, suben los precios de la vivienda y los costos de los servicios, y se pierden parte de las ganancias de productividad que trae la urbanización. El estudio aclara que las 125.054 viviendas no son el déficit habitacional total: no incluyen las carencias actuales ni las casas de mala calidad o que hay que reponer. El BID estima que la región debería invertir US$ 1,596 billones en infraestructura entre 2025 y 2030, un 3,53 % del PIB por año. El artículo fue elaborado por MF Economía e Inversiones para ABC Color.",
-   "datos": [
-    [
-     "125.054",
-     "Viviendas urbanas adicionales que necesitaría Paraguay hacia 2030"
-    ],
-    [
-     "6,9 %",
-     "Crecimiento de la población de Paraguay 2024-2030 (América Latina: 3,8 %)"
-    ],
-    [
-     "10,6 %",
-     "Aumento de la población urbana de Paraguay 2024-2030"
-    ],
-    [
-     "63,5 % → 65,7 %",
-     "Parte de la población que vive en ciudades, 2024 y 2030"
-    ],
-    [
-     "3,53 % del PIB",
-     "Inversión anual en infraestructura que necesitaría la región (2025-2030)"
-    ]
-   ],
-   "clave": [
-    "125.054",
-    "viviendas urbanas más hacia 2030"
-   ],
-   "fig": {
-    "k": "mercado",
-    "mueve": "D",
-    "dir": 1
-   },
-   "cap": "Mercado de la vivienda urbana: el aumento de la población de las ciudades desplaza la demanda (D) a la derecha; si la oferta no crece, sube el precio de equilibrio.",
-   "pasos": [
-    "La población de Paraguay crece más rápido que la de la región",
-    "Casi todo el aumento ocurre en las ciudades",
-    "Sube la demanda de viviendas y de servicios urbanos",
-    "Si la oferta de suelo e infraestructura no acompaña, suben los precios",
-    "La inversión en infraestructura amplía la capacidad productiva (OALP)"
-   ],
-   "conceptos": [
-    [
-     "Urbanización",
-     "Paso de la población del campo a las ciudades."
-    ],
-    [
-     "Infraestructura",
-     "Capital físico básico: rutas, agua, saneamiento, energía y transporte."
-    ],
-    [
-     "Déficit habitacional",
-     "Viviendas que faltan o que no cumplen condiciones mínimas."
-    ],
-    [
-     "Política de oferta",
-     "Medida que aumenta la capacidad productiva de la economía y desplaza la OALP."
-    ]
-   ],
-   "diagramas": [
-    "oferta-demanda",
-    "politicas-oferta"
-   ],
-   "rel": [
-    "che-roga-pora",
-    "capadei-dolar"
-   ],
-   "pregunta": {
-    "q": "Si la población urbana crece 10,6 % y la oferta de viviendas no cambia, ¿qué pasa en el mercado de la vivienda?",
-    "opts": [
-     "La demanda se desplaza a la derecha y sube el precio de equilibrio",
-     "La oferta se desplaza a la derecha y baja el precio",
-     "La demanda se desplaza a la izquierda",
-     "No cambia nada: la vivienda es un bien inferior"
-    ],
-    "ok": 0,
-    "fb": "Más hogares en las ciudades significan más demanda a cada precio; con la oferta fija, el nuevo equilibrio tiene un precio y una cantidad mayores."
-   },
-   "evaluacion": {
-    "ganan": [
-     [
-      "Constructoras y fabricantes de materiales",
-      "Tendrán más demanda de viviendas e infraestructura."
-     ],
-     [
-      "Dueños de terrenos urbanos",
-      "Su suelo vale más si la demanda crece más rápido que la oferta."
-     ]
-    ],
-    "pierden": [
-     [
-      "Familias jóvenes y de bajos ingresos",
-      "Les costará más comprar o alquilar si los precios suben."
-     ],
-     [
-      "El Estado y los municipios",
-      "Necesitan más inversión en agua, saneamiento y transporte, con presupuestos ajustados."
-     ]
-    ],
-    "corto": "La demanda de viviendas sigue creciendo, pero la construcción depende del crédito y del tipo de cambio, que hoy frenan algunos proyectos.",
-    "largo": "Si la infraestructura acompaña, la urbanización puede subir la productividad y la OALP; si no, habrá más asentamientos precarios y servicios caros.",
-    "supuestos": [
-     "Que las proyecciones de población del BID se cumplan.",
-     "Que haya financiamiento para viviendas e infraestructura."
-    ],
-    "conclusion": "El crecimiento urbano es una oportunidad de desarrollo, pero solo si la oferta de viviendas e infraestructura crece al mismo ritmo; si no, el ajuste será por precios más altos."
-   }
   },
   {
    "id": "pgn-suspendido",
@@ -2733,117 +2910,6 @@
    ]
   },
   {
-   "id": "gas-petropar-600",
-   "fecha": "2026-11-27",
-   "medio": "Última Hora",
-   "url": "https://www.ultimahora.com/gobierno-baja-g-600-el-kilo-de-gas-de-petropar-y-anuncia-posibles-reducciones-en-combustibles",
-   "titulo": "Petropar baja G. 600 el kilo de gas: la garrafa de 10 kilos cuesta G. 6.000 menos",
-   "unidad": "micro",
-   "tema": "2.3",
-   "kc": "intervencion",
-   "sector": [
-    "energia"
-   ],
-   "mundo": [
-    "petroleo"
-   ],
-   "resumen": "El presidente Pedro Alliana anunció el viernes 27 de noviembre que el gas ÑandeGas de la estatal Petropar baja G. 600 por kilo desde ese mismo día, así que la garrafa de 10 kilos cuesta G. 6.000 menos. Según Última Hora, Alliana dijo además que el Gobierno estudia bajar los precios de los combustibles y lo anunciaría el lunes o el martes siguiente.",
-   "contexto": "Alliana atribuyó la rebaja a tres causas: ajustes administrativos en Petropar, la baja del precio internacional del gas y el tipo de cambio. Las dos últimas son cambios en los costos: si el insumo importado cuesta menos en guaraníes, la oferta de gas en el mercado local se desplaza a la derecha y el precio puede bajar. Como Petropar es una empresa del Estado que compite con distribuidoras privadas, su precio también funciona como referencia para el resto del mercado. El gas es un bien básico para cocinar, así que la rebaja pesa más en el presupuesto de los hogares de menores ingresos. La medida llega cuando la crisis de Ueno frena el consumo y el Gobierno busca aliviar el costo de vida.",
-   "datos": [
-    [
-     "−G. 600",
-     "Baja del precio del kilo de gas de Petropar (desde el 27 nov)"
-    ],
-    [
-     "−G. 6.000",
-     "Ahorro por garrafa de 10 kilos"
-    ],
-    [
-     "3",
-     "Causas citadas: gestión de Petropar, precio internacional y tipo de cambio"
-    ]
-   ],
-   "clave": [
-    "−G. 600",
-    "menos por kilo de gas de Petropar"
-   ],
-   "fig": {
-    "k": "mercado",
-    "mueve": "O",
-    "dir": 1
-   },
-   "cap": "Mercado de gas: el gas importado cuesta menos y Petropar recorta costos, la oferta pasa de O₁ a O₂, el precio baja y la cantidad comprada sube.",
-   "pasos": [
-    "Baja el precio internacional del gas",
-    "Importarlo cuesta menos en guaraníes y Petropar reduce gastos",
-    "Baja el costo de llevar gas al mercado: la oferta se desplaza a la derecha",
-    "Petropar baja G. 600 el kilo y la garrafa cuesta G. 6.000 menos",
-    "Los hogares gastan menos en un bien básico"
-   ],
-   "conceptos": [
-    [
-     "Determinantes de la oferta",
-     "Factores distintos del precio, como el costo de los insumos, que desplazan la curva de oferta."
-    ],
-    [
-     "Empresa pública",
-     "Empresa del Estado que vende bienes o servicios, como Petropar."
-    ],
-    [
-     "Precio de referencia",
-     "Precio de un actor grande que el resto del mercado tiende a seguir."
-    ]
-   ],
-   "diagramas": [
-    "oferta-demanda"
-   ],
-   "rel": [
-    "isc-diesel",
-    "consumo-cae"
-   ],
-   "pregunta": {
-    "q": "Petropar baja el precio del gas porque el gas importado cuesta menos. ¿Qué pasa en el diagrama del mercado de gas?",
-    "opts": [
-     "La oferta se desplaza a la derecha: baja el precio y sube la cantidad",
-     "La demanda se desplaza a la izquierda: bajan el precio y la cantidad",
-     "La oferta se desplaza a la izquierda: sube el precio",
-     "No cambia ninguna curva: solo hay un movimiento por la demanda"
-    ],
-    "ok": 0,
-    "fb": "Un insumo más barato reduce los costos de producción: la oferta se desplaza a la derecha, el precio de equilibrio baja y la cantidad sube."
-   },
-   "evaluacion": {
-    "ganan": [
-     [
-      "Hogares que cocinan con gas",
-      "Pagan G. 6.000 menos por cada garrafa de 10 kilos."
-     ],
-     [
-      "Hogares de menores ingresos",
-      "El gas pesa más en su presupuesto, así que la rebaja los alivia proporcionalmente más."
-     ]
-    ],
-    "pierden": [
-     [
-      "Distribuidoras privadas de gas",
-      "Si siguen el precio de Petropar, sus márgenes se achican."
-     ],
-     [
-      "Petropar",
-      "Si la baja de costos no se mantiene, la empresa pública podría perder margen o necesitar apoyo del Estado."
-     ]
-    ],
-    "corto": "El precio más bajo alivia el costo de vida en plena caída del consumo y puede empujar a otras distribuidoras a bajar también.",
-    "largo": "Si el precio internacional o el dólar vuelven a subir, la rebaja podría revertirse; es sostenible solo si la baja de costos es duradera.",
-    "supuestos": [
-     "Que el precio internacional del gas se mantenga bajo.",
-     "Que el dólar no vuelva a subir con fuerza.",
-     "Que los ahorros administrativos de Petropar sean reales y duraderos."
-    ],
-    "conclusion": "La rebaja tiene base económica, porque bajaron los costos, y ayuda más a los hogares pobres; su duración depende de factores externos que el Gobierno no controla."
-   }
-  },
-  {
    "id": "tasa-usuraria-diciembre",
    "fecha": "2026-11-27",
    "medio": "ABC Color",
@@ -2999,7 +3065,7 @@
   },
   {
    "id": "cupos-ue-mercosur",
-   "fecha": "2026-11-29",
+   "fecha": "2026-12-04",
    "medio": "ABC Color",
    "url": "https://www.abc.com.py/economia/2026/11/27/tras-visita-de-milei-paraguay-pone-en-la-mesa-su-reclamo-por-cuotas-de-exportacion-a-europa/",
    "titulo": "Paraguay pide un cupo fijo de carne sin arancel para la Unión Europea dentro del Mercosur",
@@ -3014,7 +3080,7 @@
     "argentina",
     "brasil"
    ],
-   "resumen": "Tras la visita de Javier Milei, el viceministro de Comercio Alberto Sborovsky dijo a ABC Color que Paraguay reclama cupos fijos dentro del Mercosur para exportar sin arancel a la Unión Europea, sobre todo carne bovina, y después arroz y etanol. Hoy rige el sistema «primero llegado, primero servido», que según el viceministro favorece a Brasil; Paraguay pide alrededor de 25 % y el tema se discutirá en la cumbre del Mercosur de principios de diciembre en Uruguay.",
+   "resumen": "Tras la visita de Javier Milei, el viceministro de Comercio Alberto Sborovsky dijo a ABC Color que Paraguay reclama cupos fijos dentro del Mercosur para exportar sin arancel a la Unión Europea, sobre todo carne bovina, y después arroz y etanol. Hoy rige el sistema «primero llegado, primero servido», que según el viceministro favorece a Brasil; Paraguay pide alrededor de 25 % y el tema se discutirá en la cumbre del Mercosur de principios de diciembre en Uruguay. El 4 de diciembre, la 69.ª Cumbre del Mercosur en Montevideo discute el reparto. Paraguay mantiene su pedido de 25 % para cada socio: el ministro de Industria y Comercio, Marco Riquelme, sostiene que no se lo puede evaluar solo por su historia exportadora. Según el investigador del Cadep Gustavo Rojas, citado por ABC Color, el sistema de «primero llegado» favorece a las economías más grandes, como Brasil y Argentina, y la definición podría extenderse hasta septiembre de 2027.",
    "contexto": "El acuerdo Mercosur-Unión Europea da cuotas: una cantidad de producto que entra a Europa sin arancel; lo que pasa de esa cantidad paga el arancel normal. El bloque reparte esas cuotas entre sus miembros con el sistema SACME. Argentina, Brasil y Uruguay proponen repartirlas según una división pareja y el historial de exportaciones, criterio que según Sborovsky castiga a Paraguay porque exporta a Europa hace menos tiempo. Paraguay propone que lo que un país no use vuelva a repartirse. Es un caso de integración económica: un mercado común negocia como bloque con terceros, pero sus miembros siguen compitiendo entre sí. Según ABC Color (29 de noviembre), el tema vuelve a la cumbre del Mercosur del 3 y 4 de diciembre en Montevideo; el ministro Marco Riquelme insiste en el 25 % por país y, mientras no haya acuerdo, rige el sistema de «primero en llegar».",
    "datos": [
     [
@@ -3036,6 +3102,14 @@
     [
      "11.000 t",
      "Cupo de carne bovina habilitado para el primer periodo de 2026 (de 99.000 t anuales)"
+    ],
+    [
+     "4 dic",
+     "69.ª Cumbre del Mercosur, en Montevideo"
+    ],
+    [
+     "sep. 2027",
+     "Hasta cuándo podría extenderse la definición del reparto, según el Cadep"
     ]
    ],
    "clave": [
@@ -3126,6 +3200,11 @@
      "ABC Color",
      "https://www.abc.com.py/economia/2026/11/29/cuotas-del-mercosur-ue-paraguay-reivindica-su-potencia-productiva-en-reclamo-de-un-reparto-equitativo/",
      "2026-11-29"
+    ],
+    [
+     "ABC Color",
+     "https://www.abc.com.py/economia/2026/12/04/cumbre-del-mercosur-socios-buscaran-definir-el-reparto-de-cuotas-de-exportacion-a-la-ue/",
+     "2026-12-04"
     ]
    ]
   },
@@ -3649,7 +3728,7 @@
   },
   {
    "id": "ueno-devolucion",
-   "fecha": "2026-12-02",
+   "fecha": "2026-12-03",
    "medio": "ABC Color",
    "url": "https://www.abc.com.py/economia/2026/11/04/bcp-designa-nuevo-presidente-interino-y-detalla-como-devolvera-la-plata-a-ahorristas-de-ueno/",
    "mas": [
@@ -3717,18 +3796,48 @@
      "ABC Color",
      "https://www.abc.com.py/economia/2026/12/02/bcp-recibio-ofertas-de-bancos-y-estima-que-el-viernes-empezaran-a-transferir-ahorros-y-creditos/",
      "2026-12-02"
+    ],
+    [
+     "ABC Color",
+     "https://www.abc.com.py/economia/2026/12/03/bcp-confirma-que-ueno-deja-un-agujero-de-us-1900-millones-y-manana-empieza-a-transferir-recursos-a-otros-bancos/",
+     "2026-12-03"
+    ],
+    [
+     "La Nación",
+     "https://www.lanacion.com.py/negocios/2026/12/03/caso-ueno-bank-bcp-confirma-deficit-de-usd-1900-millones-y-aplica-transferencia-de-activos/",
+     "2026-12-03"
     ]
    ],
-   "titulo": "Ueno: el BCP recibió ofertas de bancos y prevé empezar a traspasar depósitos y créditos el viernes 4",
+   "titulo": "Ueno: el BCP confirma un agujero de US$ 1.900 millones y empieza a traspasar depósitos a otros bancos",
    "unidad": "micro",
    "tema": "2.10",
    "kc": "intervencion",
-   "resumen": "Con la Ley 7755/26, el fondo de garantía de depósitos (FGD) puede adelantar hasta G. 121.760.000 (40 salarios mínimos) por cliente de Ueno Bank. Según el BCP, citado por Última Hora, al vencer el plazo legal el 11 de noviembre el anticipo llegó al 100 % de los clientes: 1.812.348 personas, por G. 3,99 billones (unos US$ 644 millones). A 29.988 titulares de certificados de depósito (CDA) el dinero ya se transfirió, pero se libera después de validar sus datos en una plataforma del BCP; el resto, hasta 75 salarios mínimos, se pagará en las próximas semanas. Según ABC Color (16 nov), queda un remanente de poco más de G. 1 billón por cubrir y el lunes 16 vence el plazo del balance de exclusión; después se licitarán las carteras entre bancos y financieras, y lo obtenido servirá para pagar los 35 salarios mínimos que faltan hasta el tope de 75 (G. 228.300.000). El 20 de noviembre, tras reunirse con el presidente del BCP, Jorge Schreiner, el presidente Pedro Alliana aseguró que se devolverá el 100 % de los depósitos a la vista, a plazo y en CDA, según La Nación; el BCP detallaría el cronograma en los próximos días. El diario informó además que hay unos G. 9 billones (unos US$ 1.450 millones) en activos valuados para transferir a los bancos en lotes de US$ 60 a 80 millones, con 10 días para analizarlos. Según ABC Color (20 nov), la presidenta ejecutiva de Asoban, Liz Cramer, explicó que los depósitos de hasta 40 salarios mínimos ya fueron transferidos a los bancos, pero los ahorristas podrán usarlos cuando el BCP verifique a quién pertenecen y ordene el desbloqueo; los bancos ofrecen créditos para gastos diarios, que pueden incluir seis meses de gracia. El 26 de noviembre, el presidente del BCP, Jorge Schreiner, y los directores Pedro Acosta y Fernando Rivarola presentaron una nueva hoja de ruta, según La Nación y Última Hora: desde la semana siguiente, otros bancos asumirán los depósitos de unos 1.000 clientes (personas, mipymes y medianas empresas) con un tope inicial de G. 2.000 millones, ampliable a G. 5.000 millones, lo que alcanzaría a más del 99 % de los depositantes originales. Los bancos receptores reciben a cambio activos sanos de Ueno, sin un desembolso directo del FGD. Quedarían entre 100 y 160 grandes depositantes para una etapa posterior, y una ley de urgencia fijaría hasta 180 días para la liquidación, con metas cada 30 días. Según ABC Color (30 de noviembre), el balance de exclusión estaría listo el lunes 30 y, tras una licitación entre bancos, unos 1.100 clientes (incluidas mipymes) recibirían esta semana hasta G. 5.000 millones en otra entidad; los 160 mayores depositantes, sobre todo entidades públicas, quedan para después. El 30 de noviembre, el BCP extendió hasta el 18 de diciembre la exoneración de intereses moratorios y recargos para los deudores de Ueno, porque todavía no se definió el traspaso de las carteras de crédito; los canales para pagar esas deudas aún no están habilitados (ABC Color). El plazo para pagar el saldo del fondo de garantía vence el miércoles 2 de diciembre, y según Última Hora el BCP identificó G. 9,2 billones (unos US$ 1.500 millones) en activos para respaldar el traspaso de depósitos y créditos. El 2 de diciembre venció el plazo para que los bancos ofertaran por las carteras de Ueno, licitadas en lotes de US$ 60 a 80 millones. Según el director del BCP Pedro Acosta, citado por ABC Color, el directorio analiza las ofertas el jueves 3 y, si son satisfactorias, el traspaso de activos y pasivos empezaría el viernes 4; de las ofertas dependerá si el tope por depositante es de G. 1.000 o de G. 5.000 millones. Si un banco compra la cartera de tarjetas, los clientes conservarían su límite, saldo y tasa; si no hay venta, el BCP habilitaría bocas de cobranza.",
+   "resumen": "Con la Ley 7755/26, el fondo de garantía de depósitos (FGD) puede adelantar hasta G. 121.760.000 (40 salarios mínimos) por cliente de Ueno Bank. Según el BCP, citado por Última Hora, al vencer el plazo legal el 11 de noviembre el anticipo llegó al 100 % de los clientes: 1.812.348 personas, por G. 3,99 billones (unos US$ 644 millones). A 29.988 titulares de certificados de depósito (CDA) el dinero ya se transfirió, pero se libera después de validar sus datos en una plataforma del BCP; el resto, hasta 75 salarios mínimos, se pagará en las próximas semanas. Según ABC Color (16 nov), queda un remanente de poco más de G. 1 billón por cubrir y el lunes 16 vence el plazo del balance de exclusión; después se licitarán las carteras entre bancos y financieras, y lo obtenido servirá para pagar los 35 salarios mínimos que faltan hasta el tope de 75 (G. 228.300.000). El 20 de noviembre, tras reunirse con el presidente del BCP, Jorge Schreiner, el presidente Pedro Alliana aseguró que se devolverá el 100 % de los depósitos a la vista, a plazo y en CDA, según La Nación; el BCP detallaría el cronograma en los próximos días. El diario informó además que hay unos G. 9 billones (unos US$ 1.450 millones) en activos valuados para transferir a los bancos en lotes de US$ 60 a 80 millones, con 10 días para analizarlos. Según ABC Color (20 nov), la presidenta ejecutiva de Asoban, Liz Cramer, explicó que los depósitos de hasta 40 salarios mínimos ya fueron transferidos a los bancos, pero los ahorristas podrán usarlos cuando el BCP verifique a quién pertenecen y ordene el desbloqueo; los bancos ofrecen créditos para gastos diarios, que pueden incluir seis meses de gracia. El 26 de noviembre, el presidente del BCP, Jorge Schreiner, y los directores Pedro Acosta y Fernando Rivarola presentaron una nueva hoja de ruta, según La Nación y Última Hora: desde la semana siguiente, otros bancos asumirán los depósitos de unos 1.000 clientes (personas, mipymes y medianas empresas) con un tope inicial de G. 2.000 millones, ampliable a G. 5.000 millones, lo que alcanzaría a más del 99 % de los depositantes originales. Los bancos receptores reciben a cambio activos sanos de Ueno, sin un desembolso directo del FGD. Quedarían entre 100 y 160 grandes depositantes para una etapa posterior, y una ley de urgencia fijaría hasta 180 días para la liquidación, con metas cada 30 días. Según ABC Color (30 de noviembre), el balance de exclusión estaría listo el lunes 30 y, tras una licitación entre bancos, unos 1.100 clientes (incluidas mipymes) recibirían esta semana hasta G. 5.000 millones en otra entidad; los 160 mayores depositantes, sobre todo entidades públicas, quedan para después. El 30 de noviembre, el BCP extendió hasta el 18 de diciembre la exoneración de intereses moratorios y recargos para los deudores de Ueno, porque todavía no se definió el traspaso de las carteras de crédito; los canales para pagar esas deudas aún no están habilitados (ABC Color). El plazo para pagar el saldo del fondo de garantía vence el miércoles 2 de diciembre, y según Última Hora el BCP identificó G. 9,2 billones (unos US$ 1.500 millones) en activos para respaldar el traspaso de depósitos y créditos. El 2 de diciembre venció el plazo para que los bancos ofertaran por las carteras de Ueno, licitadas en lotes de US$ 60 a 80 millones. Según el director del BCP Pedro Acosta, citado por ABC Color, el directorio analiza las ofertas el jueves 3 y, si son satisfactorias, el traspaso de activos y pasivos empezaría el viernes 4; de las ofertas dependerá si el tope por depositante es de G. 1.000 o de G. 5.000 millones. Si un banco compra la cartera de tarjetas, los clientes conservarían su límite, saldo y tasa; si no hay venta, el BCP habilitaría bocas de cobranza. El 3 de diciembre, el BCP confirmó que los activos transferibles de Ueno suman G. 9,5 billones (unos US$ 1.500 millones), suficientes para cubrir G. 8,9 billones de depósitos del sector privado (G. 5,8 billones) y de las cajas previsionales (G. 3,1 billones), según ABC Color. Los bancos ofertaron US$ 279 millones en la primera licitación: desde el viernes 4 se transfieren depósitos de hasta G. 250 millones más por persona (unos G. 370 millones con el anticipo), y el miércoles 9 se llama a una segunda licitación por lotes para llegar a G. 5.000 millones. Sumando los depósitos públicos sin cubrir (G. 1,6 billones) y otros pasivos (G. 10,4 billones), el déficit total es de G. 12 billones, unos US$ 1.900 millones.",
    "contexto": "La garantía de depósitos protege a los ahorristas que no pueden saber cómo maneja un banco su dinero: el banco sabe mucho más que el cliente, un caso de información asimétrica. Pero también tiene un costo: si los bancos saben que el Estado cubrirá a sus clientes, pueden asumir más riesgos (riesgo moral). Por eso la garantía tiene un tope y viene acompañada de supervisión. Unos 280.000 clientes que solo tenían cuenta en Ueno recibirán cuentas temporales por 90 días en otros bancos. El BCP informó que Ueno tenía unos G. 14,5 billones en depósitos y que el FGD cubre hasta G. 4,5 billones, el 26 %; la próxima etapa es pasar activos y pasivos a otra entidad. El FGD ya desembolsó unos US$ 644 millones, dispone de unos US$ 900 millones y pasará a figurar entre los acreedores de Ueno (La Nación). Según Última Hora, Schreiner dijo que las tasas de los CDA traspasados podrían bajar de 12 % a 7 u 8 %: el ahorrista recupera su dinero, pero con un rendimiento menor. Los 30.000 cuotapartistas de los fondos mutuos de Ueno podrán rescatar hasta G. 30 millones por semana.",
    "datos": [
     [
+     "US$ 1.900 M",
+     "Déficit total de Ueno según el BCP (G. 12 billones)"
+    ],
+    [
+     "G. 9,5 billones",
+     "Activos transferibles, frente a G. 8,9 billones de depósitos privados y previsionales"
+    ],
+    [
+     "US$ 279 M",
+     "Ofertas de los bancos en la primera licitación"
+    ],
+    [
+     "G. 370 M",
+     "Depósito por persona cubierto tras la 1.ª licitación (con el anticipo)"
+    ],
+    [
+     "9 dic",
+     "Segunda licitación por lotes, para llegar a G. 5.000 M por cliente"
+    ],
+    [
      "4 dic",
-     "Fecha prevista para empezar el traspaso de depósitos y créditos"
+     "Empieza el traspaso de depósitos y créditos a otros bancos"
     ],
     [
      "US$ 60-80 M",
@@ -3792,8 +3901,8 @@
     ]
    ],
    "clave": [
-    "G. 5.000 M",
-    "tope del traspaso de depósitos por cliente"
+    "US$ 1.900 M",
+    "déficit total de Ueno, según el BCP"
    ],
    "fig": {
     "k": "barras",
@@ -4147,14 +4256,14 @@
   },
   {
    "id": "dende-2027",
-   "fecha": "2026-11-26",
+   "fecha": "2026-12-04",
    "medio": "ABC Color",
    "url": "https://www.abc.com.py/economia/2026/11/26/en-medio-de-escenario-complejo-dende-proyecta-que-pib-crecera-por-debajo-de-4-en-2027/",
    "titulo": "Dende prevé que la economía crecerá menos de 4 % en 2027",
    "unidad": "macro",
    "tema": "3.3",
    "kc": "cambio",
-   "resumen": "En su encuentro «Perspectivas 2027», Desarrollo en Democracia (Dende) proyectó que el PIB de Paraguay crecerá entre 4,4 % y 5 % en 2026 y entre 3,5 % y 4 % en 2027, según ABC Color. El exministro de Hacienda César Barreto estimó que el dólar cerraría 2026 entre G. 6.250 y G. 6.450, y 2027 entre G. 6.350 y G. 6.550.",
+   "resumen": "En su encuentro «Perspectivas 2027», Desarrollo en Democracia (Dende) proyectó que el PIB de Paraguay crecerá entre 4,4 % y 5 % en 2026 y entre 3,5 % y 4 % en 2027, según ABC Color. El exministro de Hacienda César Barreto estimó que el dólar cerraría 2026 entre G. 6.250 y G. 6.450, y 2027 entre G. 6.350 y G. 6.550. En el último programa de su ciclo en ABC TV (ABC Color, 4 dic), Alberto Acosta y César Barreto ratificaron un crecimiento de 3,5 % a 4 % para 2027, con una inflación cerca de la meta de 3,5 % y un dólar entre G. 6.450 y G. 6.500. Según ellos, el campo y la industria sostuvieron 2026: cosecha récord de soja de 12,6 millones de toneladas, exportaciones de maquila cerca de 30 % mayores, unos US$ 1.000 millones de inversión extranjera directa neta y unos US$ 120 millones mensuales de remesas. Barreto estimó que la incertidumbre política subió el riesgo país entre 30 y 40 puntos básicos desde noviembre.",
    "contexto": "Es una de las primeras proyecciones para 2027 después de la crisis de Ueno, y anticipa una desaceleración: la economía seguiría creciendo, pero más lento. Barreto dijo que el impacto de Ueno sobre el sistema financiero será limitado, pero que el golpe a la confianza será importante; cuando hogares y empresas confían menos, consumen e invierten menos y la demanda agregada crece más despacio. También recomendó disciplina fiscal para conservar el grado de inversión, en un momento en que el Presupuesto 2027 prevé un déficit de 3,9 % del PIB. La proyección de un dólar algo más caro refleja el cambio de tendencia del tipo de cambio desde la caída de Ueno.",
    "datos": [
     [
@@ -4172,6 +4281,22 @@
     [
      "G. 6.350-6.550",
      "Dólar al cierre de 2027, según César Barreto"
+    ],
+    [
+     "12,6 M t",
+     "Cosecha récord de soja en 2026, según Dende"
+    ],
+    [
+     "≈30 %",
+     "Crecimiento de las exportaciones de maquila, según Dende"
+    ],
+    [
+     "G. 6.450-6.500",
+     "Dólar previsto para 2027 (el rango del Presupuesto)"
+    ],
+    [
+     "+30-40 pb",
+     "Suba del riesgo país por la incertidumbre política, según Barreto"
     ]
    ],
    "clave": [
@@ -4276,7 +4401,14 @@
      "Son proyecciones de un centro de estudios, no datos oficiales."
     ],
     "conclusion": "Crecer 3,5-4 % sigue siendo bueno para la región, pero la caída frente a 2026 muestra que la confianza también es un factor económico; la disciplina fiscal es la herramienta para cuidarla."
-   }
+   },
+   "mas": [
+    [
+     "ABC Color",
+     "https://www.abc.com.py/economia/2026/12/04/que-sectores-sostuvieron-la-economia-paraguaya-en-2026-y-cuanto-podria-crecer-en-2027/",
+     "2026-12-04"
+    ]
+   ]
   },
   {
    "id": "itaipu-tarifa-2027",
@@ -4858,16 +4990,21 @@
      "Prensa Mercosur",
      "https://prensamercosur.org/2026/12/03/paraguay-caso-ueno-diputados-sanciona-anticipos-de-hasta-g-152-millones-para-trabajadores/",
      "2026-12-03"
+    ],
+    [
+     "ABC Color",
+     "https://www.abc.com.py/economia/2026/12/03/alliana-promulga-ley-de-adelanto-salarial-para-exempleados-del-grupo-vazquez/",
+     "2026-12-03"
     ]
    ],
-   "titulo": "Es ley: el Congreso sanciona el adelanto de hasta 5 salarios mínimos a 3.682 trabajadores del Grupo Vázquez",
+   "titulo": "Promulgada: la Ley 7751 adelanta hasta 5 salarios mínimos a extrabajadores del Grupo Vázquez",
    "unidad": "macro",
    "tema": "3.3",
    "kc": "equidad",
    "inst": [
     "ips"
    ],
-   "resumen": "El presidente Pedro Alliana anunció un proyecto de ley para adelantar a cada extrabajador de las empresas del Grupo Vázquez una indemnización parcial de hasta 5 salarios mínimos (G. 15.220.000). Según Última Hora, son casi 5.000 trabajadores y la medida costaría G. 62.000 millones (unos US$ 10 millones); Alliana dijo que el Estado luego cobrará a las empresas, pero no precisó de dónde saldrán los fondos. También se mantiene la cobertura del IPS hasta fin de año. El 30 de noviembre, la Comisión de Legislación del Senado estudió el proyecto; los extrabajadores pidieron duplicar el anticipo a G. 30 millones para unos 6.000 afectados, incluidos tercerizados y prestadores de servicios, y el Senado prevé tratarlo en sesión extraordinaria el martes 1 de diciembre, según Última Hora. El 1 de diciembre, el Senado aprobó la ley con cambios: el MEF podrá usar hasta G. 62.000 millones del Tesoro, en una cuenta especial, para pagar hasta cinco salarios mínimos (unos G. 15 millones) a 3.682 trabajadores de 29 empresas del grupo, una cifra depurada tras cruzar datos del BCP, el IPS, el Ministerio de Trabajo y la Fiscalía. El plazo para adherirse bajó a cinco días hábiles y el Estado intentará recuperar el dinero con los bienes del grupo; el proyecto vuelve a Diputados, según Última Hora. El 2 de diciembre, Diputados aceptó el texto del Senado y sancionó la ley, que pasa al Ejecutivo para su promulgación o veto, según La Nación y Prensa Mercosur. El adelanto es voluntario, cubre salarios impagos, indemnización, aguinaldo, vacaciones y preaviso, no es una indemnización definitiva y el Estado lo recuperará con la liquidación de las empresas; la Procuraduría podrá demandar a los empleadores.",
+   "resumen": "El presidente Pedro Alliana anunció un proyecto de ley para adelantar a cada extrabajador de las empresas del Grupo Vázquez una indemnización parcial de hasta 5 salarios mínimos (G. 15.220.000). Según Última Hora, son casi 5.000 trabajadores y la medida costaría G. 62.000 millones (unos US$ 10 millones); Alliana dijo que el Estado luego cobrará a las empresas, pero no precisó de dónde saldrán los fondos. También se mantiene la cobertura del IPS hasta fin de año. El 30 de noviembre, la Comisión de Legislación del Senado estudió el proyecto; los extrabajadores pidieron duplicar el anticipo a G. 30 millones para unos 6.000 afectados, incluidos tercerizados y prestadores de servicios, y el Senado prevé tratarlo en sesión extraordinaria el martes 1 de diciembre, según Última Hora. El 1 de diciembre, el Senado aprobó la ley con cambios: el MEF podrá usar hasta G. 62.000 millones del Tesoro, en una cuenta especial, para pagar hasta cinco salarios mínimos (unos G. 15 millones) a 3.682 trabajadores de 29 empresas del grupo, una cifra depurada tras cruzar datos del BCP, el IPS, el Ministerio de Trabajo y la Fiscalía. El plazo para adherirse bajó a cinco días hábiles y el Estado intentará recuperar el dinero con los bienes del grupo; el proyecto vuelve a Diputados, según Última Hora. El 2 de diciembre, Diputados aceptó el texto del Senado y sancionó la ley, que pasa al Ejecutivo para su promulgación o veto, según La Nación y Prensa Mercosur. El adelanto es voluntario, cubre salarios impagos, indemnización, aguinaldo, vacaciones y preaviso, no es una indemnización definitiva y el Estado lo recuperará con la liquidación de las empresas; la Procuraduría podrá demandar a los empleadores. El 3 de diciembre, Alliana promulgó la Ley 7751. Según ABC Color, alcanza a unos 4.000 extrabajadores de empresas vinculadas que cerraron, el fondo de G. 62.000 millones sale íntegramente de recursos del Estado y los pagos se acreditan a través del Tesoro y del BNF.",
    "contexto": "A tres semanas del cierre de las empresas ligadas a Ueno, los trabajadores no cobran sueldos ni liquidaciones y protestan a diario. Perder el ingreso de golpe reduce el consumo de esas familias, un efecto que se suma a la caída de ventas del comercio. El adelanto funciona como una transferencia temporal: sostiene el consumo y la equidad mientras se liquidan los bienes de las empresas. El riesgo es fiscal: si el Estado no logra recuperar el dinero, el costo termina en los contribuyentes. Un abogado laboralista citado por ABC Color calificó el proyecto de «parche».",
    "datos": [
     [
@@ -4893,11 +5030,15 @@
     [
      "G. 30 M",
      "Anticipo que piden los extrabajadores (el doble del proyecto), para unos 6.000 afectados"
+    ],
+    [
+     "Ley 7751",
+     "Promulgada el 3 de diciembre de 2026"
     ]
    ],
    "clave": [
     "G. 62.000 M",
-    "para adelantar a 3.682 trabajadores (ley sancionada)"
+    "para adelantar salarios e indemnizaciones (Ley 7751)"
    ],
    "fig": {
     "k": "macro",
@@ -6997,14 +7138,14 @@
   },
   {
    "id": "isc-diesel",
-   "fecha": "2026-12-01",
+   "fecha": "2026-12-03",
    "medio": "Última Hora",
    "url": "https://www.ultimahora.com/experto-preve-mayores-bajas-en-el-precio-de-los-combustibles",
    "titulo": "El diésel baja otra vez: ya cuesta G. 600 menos por litro que antes de noviembre",
    "unidad": "micro",
    "tema": "2.8",
    "kc": "intervencion",
-   "resumen": "Un decreto del presidente Pedro Alliana redujo 50 % el impuesto selectivo al consumo (ISC) del diésel hasta el 31 de diciembre de 2026. Desde el 13 de noviembre Petropar bajó G. 300 por litro el diésel común y sus tres naftas, y los emblemas privados anunciaron que acompañarán la rebaja. Petropar dice que mantendrá los nuevos precios al menos hasta mediados o fines de enero de 2027. Los gremios de transporte consideran insuficiente la rebaja: reclaman G. 2.500 menos por litro y anunciaron una movilización por tiempo indefinido, según Última Hora. El 16 de noviembre seguía el paro con cierres intermitentes de rutas: más de 100 camioneros y volqueteros, según su vocero Miguel Sanabria, que calificó la rebaja de G. 300 como «una burla» y dio plazo al Gobierno hasta fin de semana. El 1 de diciembre, el presidente Alliana anunció una segunda rebaja de G. 300 por litro en los dos diésel de Petropar: el Mbareté pasa de G. 11.395 a G. 11.095 y el común queda en unos G. 8.685, según Última Hora. Con esto, el diésel acumula G. 600 menos por litro. Petropar dice que el diésel importado seguía por encima de US$ 1.100 por metro cúbico y que las rebajas se harán mientras lo permitan los precios internacionales y el dólar.",
+   "resumen": "Un decreto del presidente Pedro Alliana redujo 50 % el impuesto selectivo al consumo (ISC) del diésel hasta el 31 de diciembre de 2026. Desde el 13 de noviembre Petropar bajó G. 300 por litro el diésel común y sus tres naftas, y los emblemas privados anunciaron que acompañarán la rebaja. Petropar dice que mantendrá los nuevos precios al menos hasta mediados o fines de enero de 2027. Los gremios de transporte consideran insuficiente la rebaja: reclaman G. 2.500 menos por litro y anunciaron una movilización por tiempo indefinido, según Última Hora. El 16 de noviembre seguía el paro con cierres intermitentes de rutas: más de 100 camioneros y volqueteros, según su vocero Miguel Sanabria, que calificó la rebaja de G. 300 como «una burla» y dio plazo al Gobierno hasta fin de semana. El 1 de diciembre, el presidente Alliana anunció una segunda rebaja de G. 300 por litro en los dos diésel de Petropar: el Mbareté pasa de G. 11.395 a G. 11.095 y el común queda en unos G. 8.685, según Última Hora. Con esto, el diésel acumula G. 600 menos por litro. Petropar dice que el diésel importado seguía por encima de US$ 1.100 por metro cúbico y que las rebajas se harán mientras lo permitan los precios internacionales y el dólar. El 3 de diciembre, Copetrol y Petrobras se sumaron a Shell y bajaron su diésel común a unos G. 8.690 por litro, según Última Hora, que recuerda que en 2026 hubo seis subas y que el gasoil llegó a encarecerse más de 40 % en algunos casos. La Federación de Camioneros del Interior atribuye la última rebaja a la menor base imponible del ISC (de G. 3.777 a G. 1.888, con una alícuota de 18 %) y estima que eliminar el ISC del diésel común costaría unos US$ 40 millones al año. Además, Petropar aplica un descuento temporal de G. 500 por litro en sus naftas del 4 al 6 de diciembre en estaciones adheridas, sin que se aclarara cómo se financia (ABC Color).",
    "contexto": "Un impuesto indirecto como el ISC sube el costo de vender cada litro y desplaza la oferta hacia arriba; al reducirlo, la oferta baja y el precio cae. Según el especialista Victorio Oxilia Dávalos, la medida es una transferencia del bolsillo del MEF a los consumidores: el Estado recauda menos. En las naftas, la baja vino sobre todo del petróleo más barato; en el diésel, que volvió a subir en el mercado internacional, fue necesario recortar el impuesto. El experto advierte que, si los privados no trasladan la rebaja al precio, la transferencia iría a las empresas y no a los consumidores.",
    "datos": [
     [
@@ -7046,6 +7187,18 @@
     [
      "US$ 1.100/m³",
      "Precio del diésel importado, todavía alto según Petropar"
+    ],
+    [
+     "G. 8.690",
+     "Diésel común de Copetrol tras sumarse a la baja (3 dic)"
+    ],
+    [
+     "US$ 40 M",
+     "Costo fiscal anual de eliminar el ISC del diésel común, según los camioneros"
+    ],
+    [
+     "−G. 500",
+     "Descuento temporal en las naftas de Petropar, del 4 al 6 de diciembre"
     ]
    ],
    "clave": [
@@ -7155,6 +7308,16 @@
      "Última Hora",
      "https://www.ultimahora.com/gobierno-rebaja-g-300-por-litro-los-dos-tipos-de-diesel-de-petropar",
      "2026-12-01"
+    ],
+    [
+     "Última Hora",
+     "https://www.ultimahora.com/emblemas-privados-se-suman-a-la-baja-del-diesel-y-reducen-precios",
+     "2026-12-03"
+    ],
+    [
+     "ABC Color",
+     "https://www.abc.com.py/economia/2026/12/03/alliana-anuncia-reduccion-de-g-500-en-naftas-de-petropar-durante-este-fin-de-semana/",
+     "2026-12-03"
     ]
    ]
   },
@@ -9989,12 +10152,12 @@
   },
   "2026-11-30": {
    "titulo": "Semana de traspasos: los depósitos de Ueno pasan a otros bancos",
-   "texto": "La semana empieza con el BCP esperando el balance de exclusión de Ueno para licitar sus activos sanos (unos G. 9,2 billones) y traspasar a otros bancos los depósitos de unos 1.100 clientes, mientras el saldo del fondo de garantía vence el miércoles 2. En Itaipú, el director interino Hugo Zárate dijo que firmó la habilitación de Ueno con el aval de sus asesores y ordenó dos auditorías. El Presupuesto 2027 sigue en Diputados y la UIP advierte que un déficit de 3,9 % del PIB puede volverse una bola de nieve. En el campo, El Niño trae lluvias en exceso que podrían atrasar la cosecha, y la maquinaria agrícola importada crece 27 % con el guaraní fuerte; el 3 y 4 de diciembre la cumbre del Mercosur discute el reparto de cuotas con la UE. El lunes 30, el BCP corrigió el crecimiento de 2025 a 7,1 %, el mayor desde 2013, y extendió hasta el 18 de diciembre el alivio a los deudores de Ueno; el Gobierno y los gremios lanzaron descuentos para reactivar el consumo, y un análisis internacional proyecta un dólar a G. 6.700 en 2027. El martes 1, S&P ratificó la nota BBB− de Paraguay, el Senado aprobó adelantar hasta cinco salarios mínimos a 3.682 trabajadores del Grupo Vázquez y el diésel bajó otros G. 300; la DNIT informó que la recaudación crece solo 1,3 % a noviembre, con la aduana en caída, y el Senacsa, que la carne exportada cae 24,5 % en toneladas pero solo 7,2 % en dólares. El miércoles 2, el BCP recibió ofertas de bancos por las carteras de Ueno y quedó con su directorio completo; Diputados sancionó el Presupuesto 2027 y el adelanto a los trabajadores del Grupo Vázquez. La inflación de noviembre fue de 0,6 % (2,2 % interanual), las expectativas empresariales cayeron bajo 50 y la brasileña Havan anunció unos US$ 250 millones de inversión en megatiendas.",
+   "texto": "La semana empieza con el BCP esperando el balance de exclusión de Ueno para licitar sus activos sanos (unos G. 9,2 billones) y traspasar a otros bancos los depósitos de unos 1.100 clientes, mientras el saldo del fondo de garantía vence el miércoles 2. En Itaipú, el director interino Hugo Zárate dijo que firmó la habilitación de Ueno con el aval de sus asesores y ordenó dos auditorías. El Presupuesto 2027 sigue en Diputados y la UIP advierte que un déficit de 3,9 % del PIB puede volverse una bola de nieve. En el campo, El Niño trae lluvias en exceso que podrían atrasar la cosecha, y la maquinaria agrícola importada crece 27 % con el guaraní fuerte; el 3 y 4 de diciembre la cumbre del Mercosur discute el reparto de cuotas con la UE. El lunes 30, el BCP corrigió el crecimiento de 2025 a 7,1 %, el mayor desde 2013, y extendió hasta el 18 de diciembre el alivio a los deudores de Ueno; el Gobierno y los gremios lanzaron descuentos para reactivar el consumo, y un análisis internacional proyecta un dólar a G. 6.700 en 2027. El martes 1, S&P ratificó la nota BBB− de Paraguay, el Senado aprobó adelantar hasta cinco salarios mínimos a 3.682 trabajadores del Grupo Vázquez y el diésel bajó otros G. 300; la DNIT informó que la recaudación crece solo 1,3 % a noviembre, con la aduana en caída, y el Senacsa, que la carne exportada cae 24,5 % en toneladas pero solo 7,2 % en dólares. El miércoles 2, el BCP recibió ofertas de bancos por las carteras de Ueno y quedó con su directorio completo; Diputados sancionó el Presupuesto 2027 y el adelanto a los trabajadores del Grupo Vázquez. La inflación de noviembre fue de 0,6 % (2,2 % interanual), las expectativas empresariales cayeron bajo 50 y la brasileña Havan anunció unos US$ 250 millones de inversión en megatiendas. El jueves 3, el BCP confirmó un déficit de US$ 1.900 millones en Ueno y anunció el traspaso de depósitos desde el viernes 4; el Gobierno pidió al Senado bonos por hasta US$ 47 millones para la pérdida del fondo de garantía y Alliana promulgó el adelanto a los trabajadores del Grupo Vázquez. Itaipú informó US$ 419 millones transferidos al Estado en once meses, las ganancias de los bancos caen 6 % a octubre sin Ueno, el diésel privado también baja y el Mercosur discute en Montevideo el reparto de cuotas con la UE.",
    "claves": [
     "ueno-devolucion",
     "pgn-suspendido",
     "inflacion-nov",
-    "recaudacion-noviembre",
+    "ueno-etapa-especial",
     "sp-calificacion"
    ]
   }
@@ -10110,7 +10273,12 @@
      "Meta de inflación (rango de ± 2 puntos)"
     ]
    ],
-   "agenda": [],
+   "agenda": [
+    [
+     "2026-12-09",
+     "Segunda licitación por lotes de los activos de Ueno."
+    ]
+   ],
    "eventos": [
     [
      "2026-01",
@@ -10243,6 +10411,10 @@
     [
      "2026-12-02",
      "El IPC de noviembre sube 0,6 %; la inflación interanual llega a 2,2 %."
+    ],
+    [
+     "2026-12-03",
+     "El BCP confirma un déficit total de US$ 1.900 millones en Ueno; los bancos ofertan US$ 279 millones y el traspaso de depósitos empieza el 4 de diciembre."
     ]
    ],
    "enlaces": [
@@ -10471,6 +10643,14 @@
     [
      "2026-12-02",
      "Diputados sanciona el Presupuesto 2027 y lo envía al Ejecutivo para su promulgación."
+    ],
+    [
+     "2026-12-02",
+     "Ingresa al Senado el proyecto que crea una Etapa Especial de liquidación y autoriza bonos del Tesoro por hasta G. 300.000 millones para la pérdida del FGD."
+    ],
+    [
+     "2026-12-03",
+     "Alliana promulga la Ley 7751: hasta G. 62.000 millones del Tesoro para adelantar pagos a extrabajadores del Grupo Vázquez."
     ]
    ],
    "enlaces": [
@@ -11237,6 +11417,15 @@
     "fuente": "ABC Color"
    },
    {
+    "f": "2026-12-04",
+    "t": "69.ª Cumbre del Mercosur en Montevideo",
+    "d": "Se discute el reparto de las cuotas de exportación sin arancel a la Unión Europea; Paraguay pide 25 % para cada socio.",
+    "tipo": "Región",
+    "tema": "4.3",
+    "url": "https://www.abc.com.py/economia/2026/12/04/cumbre-del-mercosur-socios-buscaran-definir-el-reparto-de-cuotas-de-exportacion-a-la-ue/",
+    "fuente": "ABC Color"
+   },
+   {
     "f": "2026-12-09",
     "t": "Brasil decide su tasa de interés (Copom)",
     "d": "El Banco Central de Brasil anuncia la Selic, hoy en 13,75 %. Lo que pase en Brasil afecta al comercio y al tipo de cambio de Paraguay.",
@@ -11253,6 +11442,15 @@
     "tema": "4.5",
     "url": "https://www.infobae.com/estados-unidos/2026/10/28/la-reserva-federal-de-estados-unidos-mantuvo-sin-cambios-la-tasa-de-interes-de-referencia/",
     "fuente": "Infobae"
+   },
+   {
+    "f": "2026-12-09",
+    "t": "Segunda licitación de los activos de Ueno",
+    "d": "El BCP licita por lotes para cubrir depósitos de hasta G. 5.000 millones por cliente.",
+    "tipo": "BCP",
+    "tema": "3.5",
+    "url": "https://www.abc.com.py/economia/2026/12/03/bcp-confirma-que-ueno-deja-un-agujero-de-us-1900-millones-y-manana-empieza-a-transferir-recursos-a-otros-bancos/",
+    "fuente": "ABC Color"
    },
    {
     "f": "2026-12-10",
@@ -11981,7 +12179,9 @@
     "indemnizacion-vazquez",
     "bonistas-ueno",
     "itaipu-ueno-obras",
-    "fondos-mutuos-ueno"
+    "fondos-mutuos-ueno",
+    "ueno-etapa-especial",
+    "bancos-ganancias-oct"
    ],
    "hitos": [
     [
@@ -12314,6 +12514,26 @@
      "2026-12-02",
      "Alliana completa el directorio del BCP con dos nuevos directores.",
      "ueno-devolucion"
+    ],
+    [
+     "2026-12-02",
+     "Ingresa al Senado el proyecto de Etapa Especial de liquidación y bonos del Tesoro para el fondo de garantía.",
+     "ueno-etapa-especial"
+    ],
+    [
+     "2026-12-03",
+     "El BCP confirma un déficit de US$ 1.900 millones y recibe ofertas por US$ 279 millones; Alliana promulga la Ley 7751.",
+     "ueno-devolucion"
+    ],
+    [
+     "2026-12-04",
+     "Empieza el traspaso de depósitos y créditos de Ueno a otros bancos; las ganancias del sistema caen 6 % a octubre sin Ueno.",
+     "bancos-ganancias-oct"
+    ],
+    [
+     "2026-12-09",
+     "Segunda licitación de activos de Ueno por lotes.",
+     "ueno-devolucion"
     ]
    ]
   },
@@ -12644,7 +12864,8 @@
     "el-nino-cosecha",
     "pib-2025-71",
     "carne-exporta-menos",
-    "carne-porcina-mercados"
+    "carne-porcina-mercados",
+    "cupos-ue-mercosur"
    ],
    "hitos": [
     [
@@ -12736,6 +12957,11 @@
      "2026-12-02",
      "El MIC anuncia que Chile y Japón abrirán sus mercados a la carne de cerdo paraguaya en 2027.",
      "carne-porcina-mercados"
+    ],
+    [
+     "2026-12-04",
+     "La cumbre del Mercosur en Montevideo discute el reparto de cuotas con la UE; Paraguay pide 25 %.",
+     "cupos-ue-mercosur"
     ]
    ]
   }
@@ -13817,6 +14043,11 @@
     "US$ 462 M",
     "Lo que Itaipú transfirió al Estado paraguayo en 2025",
     "La Nación (5 ene 2026)"
+   ],
+   [
+    "US$ 419 M",
+    "Lo que Itaipú transfirió al Estado paraguayo de enero a noviembre de 2026",
+    "Última Hora (3 dic 2026)"
    ]
   ],
   "partes": [
@@ -14003,7 +14234,8 @@
    "ande-tarifa",
    "consumo-electrico",
    "uranio-ia",
-   "itaipu-ueno-obras"
+   "itaipu-ueno-obras",
+   "itaipu-transferencias-nov"
   ]
  },
  "miradas": [
@@ -16002,8 +16234,8 @@
   }
  },
  "cambios": {
-  "fecha": "2026-12-03",
-  "hora": "06:50",
+  "fecha": "2026-12-04",
+  "hora": "07:31",
   "fuente": "Maxicambios (Asunción)",
   "url": "https://www.maxicambios.com.py/",
   "nota": "Precios de referencia de Maxicambios en Asunción, en guaraníes por cada unidad de moneda extranjera. Pueden variar entre casas de cambio, sucursales y a lo largo del día.",
@@ -16011,14 +16243,14 @@
    [
     "USD",
     "Dólar estadounidense",
-    6000,
-    6350
+    5900,
+    6300
    ],
    [
     "ARS",
     "Peso argentino",
-    3.3,
-    3.8
+    3.4,
+    3.9
    ],
    [
     "BRL",
@@ -16149,6 +16381,11 @@
      "2026-12-03",
      6000,
      6350
+    ],
+    [
+     "2026-12-04",
+     5900,
+     6300
     ]
    ],
    "ARS": [
@@ -16266,6 +16503,11 @@
      "2026-12-03",
      3.3,
      3.8
+    ],
+    [
+     "2026-12-04",
+     3.4,
+     3.9
     ]
    ],
    "BRL": [
@@ -16381,6 +16623,11 @@
     ],
     [
      "2026-12-03",
+     1050,
+     1150
+    ],
+    [
+     "2026-12-04",
      1050,
      1150
     ]
@@ -16500,6 +16747,11 @@
      "2026-12-03",
      6000,
      6700
+    ],
+    [
+     "2026-12-04",
+     6000,
+     6700
     ]
    ]
   }
@@ -16510,14 +16762,19 @@
   "etiqueta": "Especial Ueno",
   "cifras": [
    [
-    "US$ 1.000–1.500 M",
-    "Déficit preliminar de Ueno, según el BCP",
-    "ueno-deficit"
+    "US$ 1.900 M",
+    "Déficit total de Ueno confirmado por el BCP (G. 12 billones)",
+    "ueno-devolucion"
    ],
    [
     "US$ 1.500 M",
     "Activos sanos verificados que se licitarán entre bancos",
     "ueno-deficit"
+   ],
+   [
+    "US$ 279 M",
+    "Ofertas de los bancos en la 1.ª licitación de activos de Ueno",
+    "ueno-devolucion"
    ],
    [
     "1.812.348",
@@ -16586,7 +16843,7 @@
    ],
    [
     "G. 15,2 M",
-    "Adelanto de indemnización propuesto por trabajador del Grupo Vázquez",
+    "Adelanto máximo por extrabajador del Grupo Vázquez (Ley 7751, promulgada)",
     "indemnizacion-vazquez"
    ],
    [
@@ -16598,6 +16855,11 @@
     "−7,94 %",
     "Pérdida del fondo mutuo Cash Dólares de Ueno AFPISA al rescatar",
     "fondos-mutuos-ueno"
+   ],
+   [
+    "G. 300.000 M",
+    "Tope de bonos del Tesoro para la pérdida del fondo de garantía (proyecto)",
+    "ueno-etapa-especial"
    ]
   ],
   "actores": [
@@ -18301,7 +18563,7 @@
     }
    }
   ],
-  "enlaces": "2026-12-03",
+  "enlaces": "2026-12-04",
   "reservas": "https://script.google.com/macros/s/AKfycbzXOrEyQdhJYrYTNBw5-G-DvkYBoUF6obGpfHGQMsS06-GmLXMW5z4EjEbcPj_3LqSouw/exec"
  }
 }
