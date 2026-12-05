@@ -1,5 +1,396 @@
 [
  {
+  "id": "el-nino-cosecha",
+  "fecha": "2026-11-28",
+  "medio": "Última Hora",
+  "url": "https://www.ultimahora.com/sector-productivo-se-prepara-ante-los-efectos-de-el-nino-y-preve-un-leve-atraso-en-la-cosecha",
+  "titulo": "El Niño trae lluvias en exceso: la cosecha de soja podría atrasarse",
+  "unidad": "micro",
+  "tema": "2.2",
+  "kc": "sostenibilidad",
+  "sector": [
+   "agro"
+  ],
+  "resumen": "Según el informe «Panorama económico de América Latina y el Caribe» del Banco Mundial, citado por Última Hora, Paraguay está entre los tres países más expuestos al fenómeno de El Niño, junto con Argentina y Ecuador, y el efecto podría subir precios. El fenómeno se extendería hasta marzo de 2027. Héctor Cristaldo, presidente de la UGP, dijo que las lluvias, tormentas y granizadas de noviembre complican el cuidado de los cultivos y que la cosecha de enero podría atrasarse unos días.",
+  "contexto": "La oferta agrícola depende de factores que el productor no controla, como el clima. El exceso de lluvia y los días sin sol retrasan el crecimiento de la soja, impiden que las máquinas entren al campo a curar las plantas y pueden bajar la calidad del grano, lo que obliga a los silos a usar secadores (un costo extra). En la ganadería, la APPEC advierte que el agua puede reducir la superficie de pastoreo y subir los costos de manejo. Como la soja y la carne son la base de las exportaciones, un golpe a la oferta agrícola se siente en toda la economía, justo cuando, según Cristaldo, está «bastante golpeada» por la crisis financiera. Por ahora la UGP no ajusta sus estimaciones de rendimiento.",
+  "datos": [
+   [
+    "Top 3",
+    "Paraguay, entre los países más afectados por El Niño en la región (Banco Mundial)"
+   ],
+   [
+    "Marzo 2027",
+    "Hasta cuándo se extendería El Niño"
+   ],
+   [
+    "Enero",
+    "Cuando empieza la cosecha de soja, que podría atrasarse unos días"
+   ]
+  ],
+  "clave": [
+   "Top 3",
+   "de los más golpeados por El Niño, según el Banco Mundial"
+  ],
+  "fig": {
+   "k": "mercado",
+   "mueve": "O",
+   "dir": -1
+  },
+  "cap": "Mercado de la soja: el exceso de lluvias sube los costos y puede bajar el rendimiento, así que la oferta (O) se desplaza a la izquierda; a igual demanda, baja la cantidad y sube el precio.",
+  "pasos": [
+   "El Niño trae lluvias por encima del promedio hasta marzo de 2027",
+   "Menos días de sol, campos encharcados y granizadas dañan cultivos",
+   "Suben los costos (secado, curas tardías, traslado de ganado) y se atrasa la cosecha",
+   "La curva de oferta agrícola se desplaza a la izquierda",
+   "Riesgo de precios más altos y menos exportaciones"
+  ],
+  "conceptos": [
+   [
+    "Determinantes de la oferta",
+    "Factores distintos del precio que mueven la curva de oferta, como el clima o los costos."
+   ],
+   [
+    "Shock de oferta",
+    "Un hecho inesperado que cambia de golpe la capacidad de producir."
+   ],
+   [
+    "Oferta inelástica a corto plazo",
+    "En el agro, la producción no se puede ajustar rápido después de sembrar."
+   ]
+  ],
+  "diagramas": [
+   "oferta-demanda",
+   "da-oa-da"
+  ],
+  "rel": [
+   "soja-molienda-record",
+   "exportaciones-rediex",
+   "dolar-agro"
+  ],
+  "pregunta": {
+   "q": "¿Qué le pasa a la curva de oferta de soja si las lluvias de El Niño bajan el rendimiento?",
+   "opts": [
+    "Se desplaza a la izquierda",
+    "Se desplaza a la derecha",
+    "Hay un movimiento a lo largo de la curva",
+    "La demanda se desplaza a la izquierda"
+   ],
+   "ok": 0,
+   "fb": "El clima es un determinante de la oferta, no el precio: si se puede producir menos a cada precio, toda la curva se mueve a la izquierda."
+  },
+  "evaluacion": {
+   "ganan": [
+    [
+     "Productores de otras regiones",
+     "Si baja la oferta paraguaya, pueden vender a mejor precio."
+    ],
+    [
+     "Proveedores de secado y logística",
+     "Los silos necesitan usar secadores y más servicios."
+    ]
+   ],
+   "pierden": [
+    [
+     "Productores de soja y ganaderos",
+     "Suben sus costos y puede bajar su cosecha."
+    ],
+    [
+     "Consumidores",
+     "Pueden pagar más por alimentos si cae la oferta."
+    ],
+    [
+     "La economía en general",
+     "Menos exportaciones agrícolas significan menos divisas y menos actividad."
+    ]
+   ],
+   "corto": "Atrasos de algunos días en la cosecha de enero, más costos de manejo y riesgo de daños puntuales por tormentas y granizo.",
+   "largo": "Si estos eventos se repiten, crece la necesidad de invertir en drenaje, caminos, seguros agrícolas y diversificar la economía.",
+   "supuestos": [
+    "Que las lluvias no sean más extremas de lo previsto",
+    "Que haya días de sol en enero y febrero",
+    "Que los precios internacionales de la soja no cambien mucho"
+   ],
+   "conclusion": "Por ahora es un riesgo moderado, porque el cultivo va bien encaminado, pero muestra lo expuesta que está la oferta de Paraguay al clima: un mal año agrícola se sumaría a la crisis financiera."
+  }
+ },
+ {
+  "id": "biodiesel-b100-fluvial",
+  "fecha": "2026-11-27",
+  "medio": "Última Hora",
+  "url": "https://www.ultimahora.com/mic-anuncia-regimen-especial-para-uso-de-biodiesel-puro-en-embarcaciones",
+  "mas": [
+   [
+    "ABC Color",
+    "https://www.abc.com.py/economia/2026/11/27/biodiesel-b100-mic-abre-una-oportunidad-para-abastecer-embarcaciones/",
+    "2026-11-27"
+   ]
+  ],
+  "titulo": "Los barcos de la hidrovía podrán cargar biodiésel paraguayo hecho con aceite de soja",
+  "unidad": "micro",
+  "tema": "2.8",
+  "kc": "sostenibilidad",
+  "sector": [
+   "energia",
+   "agro"
+  ],
+  "resumen": "El Ministerio de Industria y Comercio aprobó la Resolución 0908, que crea un régimen especial para vender biodiésel puro (B100) a las embarcaciones en muelles y atracaderos. Según Última Hora, solo los productores habilitados por el MIC podrán elaborarlo y venderlo, con controles de calidad, puestos de carga autorizados por dos años e informes mensuales.",
+  "contexto": "La hidrovía es el principal corredor del comercio exterior paraguayo y sus barcos usan sobre todo gasoil importado. El B100 se elabora principalmente con aceite de soja local, así que la medida suma demanda para la industria de la soja y reduce la dependencia de combustibles importados, según el MIC. Un biocombustible renovable puede generar menos costos externos que el gasoil fósil, por ejemplo menos emisiones. La norma no incluye un impuesto ni un subsidio: abre un mercado nuevo y fija reglas para evitar que el B100 se desvíe al mercado terrestre o se adultere. Su efecto dependerá de si el B100 es competitivo en precio frente al gasoil.",
+  "datos": [
+   [
+    "0908",
+    "Número de la resolución del MIC"
+   ],
+   [
+    "2 años",
+    "Vigencia de la habilitación de cada puesto de carga"
+   ],
+   [
+    "5",
+    "Formas permitidas de vender el B100 a las embarcaciones"
+   ],
+   [
+    "Días 1 a 10",
+    "Plazo de cada mes para informar volúmenes y origen al MIC"
+   ]
+  ],
+  "clave": [
+   "B100",
+   "biodiésel puro para los barcos de la hidrovía"
+  ],
+  "fig": {
+   "k": "externalidad",
+   "t": 0
+  },
+  "cap": "El gasoil fósil tiene costos externos: el costo social (CMS) está por encima del privado (CMP). Pasar a un combustible renovable puede achicar esa brecha sin poner un impuesto (t = 0).",
+  "pasos": [
+   "Los barcos de la hidrovía usan gasoil importado",
+   "El MIC habilita vender biodiésel B100 en los muelles",
+   "Las navieras pueden cambiar a un combustible hecho con soja local",
+   "Sube la demanda de aceite de soja y baja la importación de gasoil",
+   "Pueden bajar las emisiones si el B100 compite en precio"
+  ],
+  "conceptos": [
+   [
+    "Externalidad negativa",
+    "Costo que una actividad impone a terceros y que no se paga en el precio."
+   ],
+   [
+    "Biocombustible",
+    "Combustible renovable elaborado con materias primas vegetales o animales."
+   ],
+   [
+    "Regulación",
+    "Normas del Estado que fijan quién puede producir y vender y en qué condiciones."
+   ],
+   [
+    "Valor agregado",
+    "Transformar una materia prima, como la soja, en un producto de más valor."
+   ]
+  ],
+  "diagramas": [
+   "externalidad"
+  ],
+  "rel": [
+   "isc-diesel",
+   "soja-record"
+  ],
+  "pregunta": {
+   "q": "¿Qué tipo de política es la Resolución 0908 del MIC sobre el biodiésel?",
+   "opts": [
+    "Una regulación que abre un mercado y fija reglas, sin impuesto ni subsidio",
+    "Un impuesto pigouviano sobre el gasoil",
+    "Un subsidio directo a las navieras",
+    "Un precio máximo para el biodiésel"
+   ],
+   "ok": 0,
+   "fb": "La resolución define quién produce, cómo se vende y cómo se controla el B100. No cambia el precio con impuestos ni subsidios: es una regulación."
+  },
+  "evaluacion": {
+   "ganan": [
+    [
+     "Industria de la soja y productores de biodiésel",
+     "Tienen un mercado nuevo para el aceite de soja."
+    ],
+    [
+     "Sociedad en general",
+     "Si reemplaza al gasoil, puede bajar la contaminación y la importación de combustible."
+    ]
+   ],
+   "pierden": [
+    [
+     "Importadores y vendedores de gasoil",
+     "Pueden perder parte de la venta a las navieras."
+    ],
+    [
+     "Pequeños productores no habilitados",
+     "Solo los productores promovidos por el MIC pueden participar."
+    ]
+   ],
+   "corto": "El efecto será chico mientras se habilitan los puestos de carga y las navieras prueban el combustible.",
+   "largo": "Si el B100 compite en precio, puede crecer el uso de energía local y bajar la dependencia de combustibles importados.",
+   "supuestos": [
+    "Que el B100 sea competitivo en precio frente al gasoil.",
+    "Que los motores de los barcos puedan usarlo sin costos extra.",
+    "Que los controles eviten desvíos y adulteración."
+   ],
+   "conclusion": "Es una regulación que abre una opción más limpia y local sin costo fiscal directo; sin un precio competitivo o un incentivo, su impacto ambiental puede ser pequeño."
+  }
+ },
+ {
+  "id": "tasa-usuraria-diciembre",
+  "fecha": "2026-11-27",
+  "medio": "ABC Color",
+  "url": "https://www.abc.com.py/negocios/2026/11/27/tasa-usuraria-estos-son-limites-de-interes-para-credito-bancario-en-diciembre/",
+  "titulo": "Tasa usuraria: en diciembre los créditos en guaraníes no pueden pasar de 27,22 %",
+  "unidad": "micro",
+  "tema": "2.7",
+  "kc": "intervencion",
+  "inst": [
+   "bcp"
+  ],
+  "resumen": "La Superintendencia de Bancos del BCP fijó para diciembre los límites desde los cuales un interés es usurario: 27,22 % para créditos en guaraníes (27,20 % en noviembre) y 11,29 % en dólares (11,48 % en noviembre). Según ABC Color, las tasas promedio están muy por debajo: 15,58 % en guaraníes y cerca de 7,90 % en dólares.",
+  "contexto": "El tope se calcula cada mes: una tasa es usuraria cuando supera en 30 % el promedio de las tasas efectivas que cobran bancos y financieras en créditos de consumo, según el plazo y la moneda. Es un precio máximo para el «precio» del dinero, que es la tasa de interés. Como el promedio está muy por debajo del tope, para la mayoría de los créditos el límite no obliga; donde más puede pesar es en el consumo en guaraníes, cuya tasa ronda 21,20 %, más cerca del techo. Un precio máximo por debajo del equilibrio puede provocar escasez de crédito para los clientes más riesgosos, que terminarían en prestamistas informales. ABC Color recuerda que la tasa del BCP está en 5,50 % y que se espera que los recortes del año se trasladen poco a poco a las tasas del mercado.",
+  "datos": [
+   [
+    "27,22 %",
+    "Tope de interés en guaraníes para diciembre (noviembre: 27,20 %; hace un año: 27 %)"
+   ],
+   [
+    "11,29 %",
+    "Tope en dólares para diciembre (noviembre: 11,48 %)"
+   ],
+   [
+    "15,58 %",
+    "Tasa activa promedio en guaraníes"
+   ],
+   [
+    "7,90 %",
+    "Tasa activa promedio en dólares, aproximada"
+   ],
+   [
+    "21,20 %",
+    "Tasa promedio de créditos de consumo en guaraníes"
+   ],
+   [
+    "12,96 %",
+    "Tasa promedio de créditos comerciales"
+   ],
+   [
+    "9,34 %",
+    "Tasa promedio de créditos para vivienda"
+   ],
+   [
+    "30 %",
+    "Margen sobre el promedio del mercado desde el que una tasa es usuraria"
+   ]
+  ],
+  "clave": [
+   "27,22 %",
+   "tope de interés en guaraníes en diciembre"
+  ],
+  "fig": {
+   "k": "barras",
+   "u": "% anual",
+   "rows": [
+    [
+     "Tope usurario (Gs.)",
+     27.22,
+     1
+    ],
+    [
+     "Consumo",
+     21.2
+    ],
+    [
+     "Promedio (Gs.)",
+     15.58
+    ],
+    [
+     "Comercial",
+     12.96
+    ],
+    [
+     "Vivienda",
+     9.34
+    ]
+   ]
+  },
+  "cap": "Tasas de interés en guaraníes, según ABC Color: el tope de 27,22 % está muy por encima del promedio, así que hoy obliga poco; el consumo es el crédito más cercano al techo.",
+  "pasos": [
+   "La ley prohíbe cobrar intereses usurarios",
+   "El BCP calcula cada mes el promedio de las tasas de consumo",
+   "El tope es ese promedio más 30 %: 27,22 % en guaraníes",
+   "Si la tasa de equilibrio de un crédito supera el tope, hay escasez de ese crédito",
+   "Hoy las tasas promedio están por debajo, así que el tope casi no obliga"
+  ],
+  "conceptos": [
+   [
+    "Precio máximo",
+    "Precio legal más alto que se puede cobrar; si está por debajo del equilibrio, crea escasez."
+   ],
+   [
+    "Tasa usuraria",
+    "Interés que supera el límite legal fijado por el BCP."
+   ],
+   [
+    "Tasa de interés",
+    "Precio de pedir dinero prestado."
+   ],
+   [
+    "Tasa de política monetaria",
+    "Tasa de referencia del BCP que influye en el costo del dinero."
+   ]
+  ],
+  "diagramas": [
+   "oferta-demanda",
+   "politica-monetaria"
+  ],
+  "rel": [
+   "tpm-noviembre",
+   "eve-noviembre"
+  ],
+  "pregunta": {
+   "q": "El tope usurario en guaraníes es 27,22 % y la tasa promedio es 15,58 %. ¿Qué efecto tiene hoy el tope en la mayoría de los créditos?",
+   "opts": [
+    "Casi ninguno: el precio máximo está por encima del equilibrio",
+    "Crea una gran escasez de crédito",
+    "Hace subir las tasas hasta 27,22 %",
+    "Obliga a los bancos a prestar más"
+   ],
+   "ok": 0,
+   "fb": "Un precio máximo solo obliga cuando está por debajo del precio de equilibrio. Con tasas promedio de 15,58 %, el techo de 27,22 % no se toca en la mayoría de los créditos."
+  },
+  "evaluacion": {
+   "ganan": [
+    [
+     "Deudores de consumo",
+     "El tope los protege de tasas abusivas, sobre todo en tarjetas y préstamos personales."
+    ],
+    [
+     "Clientes con poco poder de negociación",
+     "Tienen un límite legal claro frente a bancos y financieras."
+    ]
+   ],
+   "pierden": [
+    [
+     "Clientes de alto riesgo",
+     "Si su tasa de equilibrio supera el tope, pueden quedarse sin crédito formal."
+    ],
+    [
+     "Financieras pequeñas",
+     "No pueden cobrar el riesgo real de algunos préstamos y prestan menos."
+    ]
+   ],
+   "corto": "Con las tasas promedio muy por debajo, el tope casi no cambia el mercado en diciembre.",
+   "largo": "Como el tope sigue al promedio, se ajusta solo; si las tasas de la TPM bajan, el techo también bajará y podría empezar a obligar en los créditos más riesgosos.",
+   "supuestos": [
+    "Que los bancos respeten el tope sin cobrar comisiones ocultas.",
+    "Que no haya un salto de riesgo tras la crisis de Ueno que suba las tasas de equilibrio."
+   ],
+   "conclusion": "El tope protege al consumidor sin crear escasez porque está lejos del promedio; su costo aparece solo en los créditos más riesgosos, que pueden irse al mercado informal."
+  }
+ },
+ {
   "id": "uranio-ia",
   "fecha": "2026-11-22",
   "medio": "Última Hora",
