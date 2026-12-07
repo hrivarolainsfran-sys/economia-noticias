@@ -407,6 +407,11 @@
     "5 dic",
     "Ueno aportó al fondo de garantía menos del 4 % de lo que costó el primer pago a sus ahorristas.",
     "fgd-cuota-fija"
+   ],
+   [
+    "7 dic",
+    "Grupo Vázquez acumula tres impagos de bonos; la custodia separada permitió ubicar los activos de los fondos de Ueno.",
+    "bonistas-ueno"
    ]
   ],
   "lentes": [
@@ -425,6 +430,453 @@
   ]
  },
  "noticias": [
+  {
+   "id": "financiamiento-2027",
+   "fecha": "2026-12-07",
+   "medio": "ABC Color",
+   "url": "https://www.abc.com.py/economia/2026/12/07/paraguay-necesitaria-us-4700-millones-de-financiamiento-en-2027-ante-deterioro-fiscal-afirma-economista/",
+   "opinion": false,
+   "titulo": "Un economista calcula que el Estado necesitará US$ 4.730 millones en 2027 y un déficit de 4,8 % del PIB",
+   "unidad": "macro",
+   "tema": "3.6",
+   "kc": "sostenibilidad",
+   "inst": [
+    "mef"
+   ],
+   "resumen": "Según un informe del economista Wildo González que publicó ABC Color, el déficit fiscal de 2027 llegaría a 4,8 % del PIB en su escenario central (entre 4,7 % y 5 %), por encima del 3,9 % que prevé el Presupuesto y más del triple del tope de 1,5 % de la Ley de Responsabilidad Fiscal. Sumando amortizaciones (US$ 1.100 millones) y vencimientos de bonos de corto plazo, el Estado necesitaría unos US$ 4.730 millones (7,2 % del PIB), de los que unos US$ 3.500 millones saldrían de bonos. La deuda pública quedaría entre 39 % y 43 % del PIB a fines de 2027, y entre 48 % y 50 % si el dólar volviera a los G. 7.546 de 2025.",
+   "contexto": "El informe dice que el problema es anterior a la crisis de Ueno: al 20 de noviembre la recaudación crecía 1,3 % (contra 8 % presupuestado) mientras el gasto subía 10,8 %, y el faltante de ingresos llegaba a unos G. 2,5 billones. Además, unos US$ 650 millones de gasto social que hoy paga Itaipú dejarían de estar disponibles en 2027; si el Tesoro los absorbe todos, el déficit llegaría a 5,5 % del PIB. Como cerca de 70 % de la deuda está en dólares, cada depreciación de 10 % del guaraní suma unos tres puntos a la deuda sobre el PIB: es el riesgo cambiario de endeudarse en moneda extranjera. El economista advierte que si el Estado coloca demasiados bonos en el mercado local empezaría a competir con las empresas por el crédito (efecto expulsión), y que un clima adverso podría llevar el PIB a −0,5 % y el déficit a 5,4 %.",
+   "datos": [
+    [
+     "4,8 % del PIB",
+     "Déficit fiscal 2027 en el escenario central del informe (rango 4,7 %-5 %)"
+    ],
+    [
+     "3,9 %",
+     "Déficit previsto en el Presupuesto 2027"
+    ],
+    [
+     "1,5 %",
+     "Tope de déficit de la Ley de Responsabilidad Fiscal"
+    ],
+    [
+     "US$ 4.730 M",
+     "Necesidades brutas de financiamiento 2027 (7,2 % del PIB)"
+    ],
+    [
+     "US$ 1.100 M",
+     "Amortizaciones de deuda estimadas para 2027"
+    ],
+    [
+     "G. 3,1 billones",
+     "Vencimientos de bonos del Tesoro de corto plazo en 2027"
+    ],
+    [
+     "+1,3 % vs +10,8 %",
+     "Recaudación del Tesoro y gasto, al 20 de noviembre de 2026"
+    ],
+    [
+     "≈ 70 %",
+     "Parte de la deuda pública en dólares"
+    ],
+    [
+     "39 %-43 % del PIB",
+     "Deuda pública proyectada a fines de 2027 (48 %-50 % con dólar a G. 7.546)"
+    ],
+    [
+     "3,1 %",
+     "Crecimiento proyectado para 2027 (potencial: 3,8 %)"
+    ]
+   ],
+   "clave": [
+    "US$ 4.730 M",
+    "que el Estado tendría que conseguir en 2027"
+   ],
+   "fig": {
+    "k": "barras",
+    "u": "% del PIB",
+    "rows": [
+     [
+      "Tope legal (LRF)",
+      1.5,
+      0
+     ],
+     [
+      "Presupuesto 2027",
+      3.9,
+      0
+     ],
+     [
+      "Escenario central",
+      4.8,
+      1
+     ],
+     [
+      "Con clima adverso",
+      5.4,
+      0
+     ],
+     [
+      "Si el Tesoro paga todo el gasto de Itaipú",
+      5.5,
+      0
+     ]
+    ]
+   },
+   "cap": "Déficit fiscal de 2027 según el informe de Wildo González: todos los escenarios superan el 3,9 % del Presupuesto y más que triplican el tope de 1,5 % de la ley.",
+   "pasos": [
+    "La recaudación crece mucho menos que el gasto en 2026",
+    "Itaipú deja de financiar parte del gasto social y el Tesoro tiene que absorberlo",
+    "El déficit sube y hay que pagar además los vencimientos de deuda",
+    "El Estado emite más bonos, en dólares y en guaraníes",
+    "Más deuda en dólares expone las cuentas al tipo de cambio; demasiada deuda local encarece el crédito para las empresas"
+   ],
+   "conceptos": [
+    [
+     "Déficit fiscal",
+     "Cuando el gasto del Estado supera sus ingresos en un año"
+    ],
+    [
+     "Necesidades de financiamiento",
+     "Déficit más los vencimientos de deuda que hay que pagar o renovar"
+    ],
+    [
+     "Efecto expulsión (crowding out)",
+     "El Estado se endeuda en el mercado local, sube la tasa y se reduce el crédito a las empresas"
+    ],
+    [
+     "Riesgo cambiario de la deuda",
+     "Si el guaraní se deprecia, la deuda en dólares pesa más medida en guaraníes y sobre el PIB"
+    ],
+    [
+     "Regla fiscal",
+     "Límite legal al déficit, como el 1,5 % del PIB de la Ley de Responsabilidad Fiscal"
+    ]
+   ],
+   "diagramas": [
+    "politica-fiscal",
+    "bonos",
+    "da-oa-oacp"
+   ],
+   "rel": [
+    "pgn-suspendido",
+    "deficit-octubre",
+    "isc-diesel"
+   ],
+   "pregunta": {
+    "q": "Según el informe, ¿por qué una depreciación del guaraní empeoraría la situación fiscal?",
+    "opts": [
+     "Porque cerca de 70 % de la deuda está en dólares y pesa más medida en guaraníes y sobre el PIB",
+     "Porque baja automáticamente la recaudación del IVA",
+     "Porque obliga al BCP a subir la tasa de interés",
+     "Porque reduce las exportaciones de soja"
+    ],
+    "ok": 0,
+    "fb": "Con deuda en dólares, cada 10 % de depreciación suma unos tres puntos a la relación deuda/PIB: el mismo monto en dólares equivale a más guaraníes."
+   },
+   "evaluacion": {
+    "ganan": [
+     [
+      "Inversores en bonos del Paraguay",
+      "Con más necesidad de financiamiento el Estado debe ofrecer tasas atractivas para colocar US$ 3.500 millones en bonos"
+     ],
+     [
+      "Proveedores y contratistas del Estado",
+      "Parte del déficit financia el pago de deudas atrasadas y obras del MOPC"
+     ]
+    ],
+    "pierden": [
+     [
+      "Contribuyentes futuros",
+      "Más deuda hoy significa más intereses y amortizaciones que pagar mañana"
+     ],
+     [
+      "Empresas que piden crédito",
+      "Si el Estado coloca demasiados bonos en el mercado local, compite por los mismos fondos y encarece el crédito"
+     ],
+     [
+      "Beneficiarios del gasto social de Itaipú",
+      "Unos US$ 650 millones dejarían de estar disponibles y el Estado decidirá qué programas sigue financiando"
+     ]
+    ],
+    "corto": "El Gobierno tendría que salir a emitir bonos temprano en 2027, antes de conocer la cosecha y la decisión de Fitch, con un déficit muy por encima de la regla fiscal.",
+    "largo": "Si los déficits altos se repiten, la deuda podría acercarse al 50 % del PIB, encarecer el financiamiento y poner en riesgo el grado de inversión; una consolidación creíble, en cambio, bajaría el riesgo país.",
+    "supuestos": [
+     "Son proyecciones de un economista privado, no cifras oficiales",
+     "El escenario central supone que el Tesoro absorbe un tercio del gasto social de Itaipú",
+     "Dependen del tipo de cambio, del clima y de la demanda de los inversores por bonos paraguayos"
+    ],
+    "conclusion": "El déficit puede ser útil para sostener la demanda agregada en una crisis, pero el informe muestra que el problema es estructural (gasto rígido, recaudación débil y fin de los fondos de Itaipú); sin una corrección, el costo recae en más deuda y más riesgo cambiario."
+   }
+  },
+  {
+   "id": "mopc-licitaciones",
+   "fecha": "2026-12-07",
+   "medio": "Última Hora",
+   "url": "https://www.ultimahora.com/mopc-adjudico-a-ofertas-mas-caras-en-7-de-9-lotes-licitados-en-los-anos-2024-y-2025",
+   "mas": [
+    [
+     "Última Hora",
+     "https://www.ultimahora.com/capaco-prefiere-saldar-deudas-y-asegurar-fondos-antes-de-lanzar-licitaciones-para-2027",
+     "2026-12-05"
+    ]
+   ],
+   "opinion": false,
+   "titulo": "El MOPC eligió ofertas más caras en 7 de 9 lotes de obras licitadas en 2024 y 2025",
+   "unidad": "macro",
+   "tema": "3.6",
+   "kc": "eficiencia",
+   "inst": [
+    "mef"
+   ],
+   "resumen": "Una revisión de Última Hora de las actas de la Dirección Nacional de Contrataciones Públicas (DNCP) encontró que el MOPC adjudicó cinco licitaciones en guaraníes por G. 1,67 billones, G. 356.323 millones (27,2 %) por encima de lo que el propio ministerio había estimado, y la ruta PY10 por US$ 132,3 millones frente a US$ 111,4 millones estimados (+18,8 %). En siete de los nueve lotes no ganó la oferta más barata: la diferencia suma G. 253.503 millones y US$ 5 millones, según cálculos del diario. Al mismo tiempo, la Cámara Paraguaya de la Construcción (Capaco) estima que el Estado debe unos US$ 202 a 203 millones a las constructoras y pide asegurar fondos antes de lanzar nuevas licitaciones en 2027.",
+   "contexto": "Las licitaciones existen para que el Estado compre al menor costo: si gana una oferta más cara sin justificación, el mismo gasto produce menos obras. Según Última Hora, la norma de la DNCP obliga a pedir un desglose de precio cuando una oferta supera en más de 10 % el precio de referencia, y en la página de la DNCP no aparece ninguna de esas justificaciones; en la ruta PY03 la ganadora quedó 81,4 % por encima del estimado. El diario aclara que parte del sobreprecio se explica porque los precios de referencia se calcularon bajos, pero eso no explica por qué se descartó a quien cobraba menos. A esto se suman los atrasos: según Capaco, cuando el Estado no paga un certificado, la empresa tiene que financiar salarios, materiales y combustible con fondos propios o con crédito, lo que encarece las obras futuras.",
+   "datos": [
+    [
+     "7 de 9",
+     "Lotes en los que no ganó la oferta más barata"
+    ],
+    [
+     "+27,2 %",
+     "Sobre el estimado del MOPC en cinco licitaciones en guaraníes (G. 356.323 M más)"
+    ],
+    [
+     "G. 1,67 billones",
+     "Monto adjudicado en esas cinco licitaciones"
+    ],
+    [
+     "+81,4 %",
+     "Ganadora de la ruta PY03 sobre el precio de referencia"
+    ],
+    [
+     "G. 253.503 M + US$ 5 M",
+     "Diferencia entre lo adjudicado y las ofertas más baratas (cálculo de Última Hora)"
+    ],
+    [
+     "+10 %",
+     "Umbral desde el cual la DNCP obliga a pedir justificación del precio en obras"
+    ],
+    [
+     "US$ 202-203 M",
+     "Deuda pendiente del Estado con constructoras a octubre de 2026, según Capaco"
+    ]
+   ],
+   "clave": [
+    "7 de 9",
+    "lotes adjudicados a una oferta que no era la más barata"
+   ],
+   "fig": {
+    "k": "barras",
+    "u": "% sobre el precio de referencia",
+    "rows": [
+     [
+      "PY04 lote 1",
+      7.7,
+      0
+     ],
+     [
+      "PY10 (en dólares)",
+      18.8,
+      0
+     ],
+     [
+      "Cinco licitaciones en guaraníes",
+      27.2,
+      0
+     ],
+     [
+      "PY03 (Canindeyú)",
+      81.4,
+      1
+     ]
+    ]
+   },
+   "cap": "Cuánto por encima de su propio precio de referencia adjudicó el MOPC algunas obras de 2024 y 2025, según las actas de la DNCP revisadas por Última Hora.",
+   "pasos": [
+    "El MOPC calcula un precio de referencia para cada obra",
+    "Las empresas presentan ofertas en la licitación",
+    "En 7 de 9 lotes gana una oferta más cara que la mínima, sin justificación publicada",
+    "El Estado gasta más por cada kilómetro de ruta: hay menos obras con el mismo presupuesto",
+    "Con atrasos de pago y sobrecostos, el gasto público rinde menos y el déficit crece"
+   ],
+   "conceptos": [
+    [
+     "Eficiencia del gasto público",
+     "Obtener la mayor cantidad de bienes públicos por cada guaraní gastado"
+    ],
+    [
+     "Licitación pública",
+     "Concurso en el que el Estado elige al proveedor, normalmente por precio y calidad"
+    ],
+    [
+     "Falla del gobierno",
+     "Cuando la intervención del Estado genera un resultado peor que el que se buscaba"
+    ],
+    [
+     "Atrasos con proveedores",
+     "Deudas del Estado con empresas que ya hicieron obras y no cobraron"
+    ]
+   ],
+   "diagramas": [
+    "politica-fiscal",
+    "da-oa-oacp"
+   ],
+   "rel": [
+    "financiamiento-2027",
+    "pgn-suspendido",
+    "deficit-octubre"
+   ],
+   "pregunta": {
+    "q": "Si el Estado paga 27 % más de lo estimado por las mismas obras, ¿qué pasa con el efecto del gasto público?",
+    "opts": [
+     "Con el mismo presupuesto se construyen menos obras y el gasto rinde menos",
+     "El multiplicador del gasto sube automáticamente",
+     "La oferta agregada de largo plazo crece más rápido",
+     "El déficit fiscal baja"
+    ],
+    "ok": 0,
+    "fb": "Pagar más por la misma obra es una pérdida de eficiencia: el mismo gasto produce menos infraestructura y menos crecimiento de la capacidad productiva."
+   },
+   "evaluacion": {
+    "ganan": [
+     [
+      "Empresas adjudicadas a precios más altos",
+      "Cobran más por las mismas obras que otras ofrecían más baratas"
+     ]
+    ],
+    "pierden": [
+     [
+      "Contribuyentes",
+      "Pagan G. 253.503 millones más que con las ofertas más baratas, según Última Hora"
+     ],
+     [
+      "Constructoras con certificados impagos",
+      "Según Capaco, financian salarios e insumos con fondos propios o crédito mientras esperan cobrar"
+     ],
+     [
+      "Usuarios de rutas y hospitales",
+      "Con el mismo dinero se hacen menos obras o se demoran"
+     ]
+    ],
+    "corto": "La revelación presiona a la DNCP y al MOPC a explicar las adjudicaciones, mientras las constructoras piden pagar las deudas antes de nuevas licitaciones.",
+    "largo": "Si el gasto en infraestructura se encarece sin control, la inversión pública desplaza menos la OALP de lo que podría y aumenta la presión sobre el déficit y la deuda.",
+    "supuestos": [
+     "Las cifras son cálculos de Última Hora sobre documentos de la DNCP",
+     "Parte del sobreprecio puede deberse a precios de referencia calculados bajos",
+     "Puede haber razones técnicas no publicadas para descartar ofertas"
+    ],
+    "conclusion": "La infraestructura es una política de oferta valiosa, pero su efecto depende de cuánto se paga por ella: licitaciones poco transparentes y atrasos de pago reducen la eficiencia del gasto justo cuando el déficit está en el límite."
+   }
+  },
+  {
+   "id": "cavapy-custodia",
+   "fecha": "2026-12-07",
+   "medio": "Última Hora",
+   "url": "https://www.ultimahora.com/adelanto-lunes-infraestructura-del-mercado-de-valores-permitio-identificar-activos-de-fondos-de-ueno-afirman",
+   "opinion": false,
+   "titulo": "Ueno: la custodia separada de la Caja de Valores permitió ubicar los activos de los fondos mutuos",
+   "unidad": "micro",
+   "tema": "2.10",
+   "kc": "intervencion",
+   "inst": [
+    "bolsa"
+   ],
+   "resumen": "El superintendente de Valores, Rodrigo Ruiz, y el presidente de la Caja de Valores del Paraguay (Cavapy), César Barreto, dijeron en una charla de la Superintendencia de Valores (SIV) que la infraestructura actual del mercado permitió verificar que existían las inversiones de los fondos mutuos de Ueno y a nombre de quién estaban, según Última Hora. La SIV comparó los informes diarios de la administradora de fondos con los registros de Cavapy. Ruiz lo contrastó con 2002, cuando los inversores de los fondos del Banco Alemán perdieron su dinero.",
+   "contexto": "En los mercados financieros el inversor sabe mucho menos que quien administra su dinero: es información asimétrica. Una forma de corregirla es separar funciones: la bolsa es donde se negocian los títulos y una entidad independiente, la Caja de Valores, registra y custodia quién es dueño de cada uno. Según Barreto, esa separación (antes la Bolsa hacía las dos cosas) funcionó en este caso, aunque reconoció que hubo afectados. Ambos señalaron como lecciones la necesidad de mecanismos de liquidez y de información estandarizada. La regulación no elimina el riesgo de invertir, pero reduce el riesgo de que los activos simplemente no existan.",
+   "datos": [
+    [
+     "2002",
+     "Año en que los inversores de fondos mutuos del Banco Alemán perdieron su dinero"
+    ],
+    [
+     "Cavapy",
+     "Entidad que registra y custodia los títulos, separada de la Bolsa donde se negocian"
+    ]
+   ],
+   "clave": [
+    "Custodia separada",
+    "la Caja de Valores certifica que las inversiones existen y quién es su dueño"
+   ],
+   "fig": {
+    "k": "mercado",
+    "mueve": "D",
+    "dir": 1
+   },
+   "cap": "Mercado de fondos de inversión: si los inversores confían en que sus activos están registrados y custodiados por un tercero, la demanda (D) se desplaza a la derecha; sin esa garantía, la desconfianza la achica.",
+   "pasos": [
+    "El administrador del fondo sabe más que el inversor sobre dónde está el dinero",
+    "Sin control externo, el inversor no puede verificar si los activos existen",
+    "La ley separa la negociación (Bolsa) de la custodia (Caja de Valores)",
+    "En la crisis de Ueno, la SIV cruzó los datos del fondo con los registros de Cavapy",
+    "Los inversores recuperan parte de su dinero y la confianza en el mercado sufre menos que en 2002"
+   ],
+   "conceptos": [
+    [
+     "Información asimétrica",
+     "Una de las partes de un intercambio sabe más que la otra"
+    ],
+    [
+     "Custodia de valores",
+     "Registro independiente de quién es dueño de cada título"
+    ],
+    [
+     "Fondo mutuo",
+     "Fondo que reúne el dinero de muchos inversores y lo invierte en varios activos"
+    ],
+    [
+     "Regulación",
+     "Normas del Estado para corregir fallas de mercado"
+    ]
+   ],
+   "diagramas": [
+    "oferta-demanda",
+    "bonos"
+   ],
+   "rel": [
+    "bonistas-ueno",
+    "fgd-cuota-fija",
+    "ueno-devolucion"
+   ],
+   "pregunta": {
+    "q": "¿Qué falla de mercado corrige principalmente una caja de valores independiente?",
+    "opts": [
+     "La información asimétrica entre el administrador del fondo y el inversor",
+     "Una externalidad negativa de la producción",
+     "El poder de monopolio de la Bolsa",
+     "La falta de bienes públicos"
+    ],
+    "ok": 0,
+    "fb": "La custodia independiente permite verificar que los activos existen y a quién pertenecen: reduce la ventaja de información del administrador."
+   },
+   "evaluacion": {
+    "ganan": [
+     [
+      "Inversores de los fondos mutuos de Ueno",
+      "Pudieron comprobar que sus activos existían y empezar a cobrar, a diferencia de 2002"
+     ],
+     [
+      "Mercado de valores",
+      "Una crisis sin pérdida total de activos protege la confianza en los fondos y en la bolsa"
+     ]
+    ],
+    "pierden": [
+     [
+      "Inversores afectados",
+      "Según Barreto hubo gente afectada: los fondos se rescataron con pérdidas de valor"
+     ],
+     [
+      "Entidades del mercado",
+      "Más controles y requisitos de información aumentan sus costos"
+     ]
+    ],
+    "corto": "Los fondos de Ueno siguen pagando rescates y la SIV gana argumentos para exigir más información estandarizada y mecanismos de liquidez.",
+    "largo": "Si la regulación se fortalece, el mercado de capitales puede crecer con más confianza; si no se corrigen los fallos de supervisión del grupo, la desconfianza puede frenar la inversión.",
+    "supuestos": [
+     "Es la opinión de las propias autoridades del mercado, citadas por Última Hora",
+     "La custodia prueba que los activos existen, no que valgan lo mismo"
+    ],
+    "conclusion": "La separación entre negociación y custodia mostró su valor como respuesta a la información asimétrica, pero el caso también deja claro que la regulación reduce el riesgo, no lo elimina."
+   }
+  },
   {
    "id": "fgd-cuota-fija",
    "fecha": "2026-12-05",
@@ -1825,136 +2277,6 @@
    }
   },
   {
-   "id": "carne-exporta-menos",
-   "fecha": "2026-12-01",
-   "medio": "Última Hora",
-   "url": "https://www.ultimahora.com/envios-del-sector-carnico-cayeron-hasta-24-5-en-un-ano-ante-menor-faena",
-   "opinion": false,
-   "titulo": "Se exporta 24,5 % menos carne, pero los dólares casi no caen: el precio subió",
-   "unidad": "micro",
-   "tema": "2.6",
-   "kc": "cambio",
-   "sector": [
-    "agro"
-   ],
-   "resumen": "Según el informe mensual del Senacsa, de enero a noviembre el sector cárnico vacuno exportó por US$ 1.955 millones, 7,2 % menos que los US$ 2.107,6 millones del mismo periodo de 2025. El volumen cayó mucho más: de 402.312 a 303.627 toneladas (−24,5 %). La faena bajó 23 % en el año, según el presidente del Senacsa, José Carlos Martin, citado por Última Hora.",
-   "contexto": "Si los ingresos caen 7 % mientras las toneladas caen casi 25 %, es porque el precio por tonelada subió con fuerza: la carne paraguaya se vende más cara. La causa está del lado de la oferta: hay menos ganado para faenar, y en el corto plazo la oferta de carne es muy inelástica, porque criar un novillo lleva años. Además, según Martin, con el guaraní fuerte los frigoríficos prefirieron vender más en el mercado local, donde reciben guaraníes. Chile sigue siendo el principal comprador (31 % del total) y Estados Unidos el segundo (19 %).",
-   "datos": [
-    [
-     "US$ 1.955 M",
-     "Exportaciones del sector cárnico vacuno, enero-noviembre 2026 (−7,2 %)"
-    ],
-    [
-     "303.627 t",
-     "Volumen exportado en el mismo periodo (−24,5 %)"
-    ],
-    [
-     "−23 %",
-     "Caída de la faena en el año, según el Senacsa"
-    ],
-    [
-     "−6,1 %",
-     "Caída del ingreso por carne bovina (−22,5 % en volumen)"
-    ],
-    [
-     "31 %",
-     "Participación de Chile, primer destino (US$ 570,4 millones)"
-    ],
-    [
-     "19 %",
-     "Participación de EE.UU. (US$ 359 millones)"
-    ]
-   ],
-   "clave": [
-    "−24,5 %",
-    "toneladas exportadas, con ingresos −7,2 %"
-   ],
-   "fig": {
-    "k": "mercado",
-    "mueve": "O",
-    "dir": -1
-   },
-   "cap": "Menos ganado para faenar: la oferta de carne se desplaza a la izquierda (O₁ a O₂). Como la oferta es inelástica en el corto plazo, el precio sube mucho y el ingreso cae menos que la cantidad.",
-   "pasos": [
-    "Hay menos ganado disponible y la faena cae 23 %",
-    "La oferta de carne se desplaza a la izquierda",
-    "El precio de la carne sube",
-    "Se exportan muchas menos toneladas",
-    "El ingreso en dólares cae poco porque cada tonelada vale más"
-   ],
-   "conceptos": [
-    [
-     "Elasticidad precio de la oferta (EPO)",
-     "Cuánto responde la cantidad ofrecida a un cambio del precio."
-    ],
-    [
-     "Oferta inelástica",
-     "La cantidad cambia poco ante el precio, por ejemplo porque producir lleva tiempo."
-    ],
-    [
-     "Ingreso por exportaciones",
-     "Precio por cantidad vendida al exterior."
-    ],
-    [
-     "Mercado interno",
-     "Ventas dentro del país, en guaraníes."
-    ]
-   ],
-   "diagramas": [
-    "oferta-demanda",
-    "exportaciones"
-   ],
-   "rel": [
-    "ue-auditoria-carne",
-    "cupos-ue-mercosur"
-   ],
-   "pregunta": {
-    "q": "Las toneladas exportadas cayeron 24,5 % y los ingresos solo 7,2 %. ¿Qué lo explica mejor?",
-    "opts": [
-     "Subió el precio por tonelada, porque la oferta se redujo",
-     "Bajó el precio, porque cayó la demanda mundial",
-     "El guaraní se depreció y los dólares valen más",
-     "Aumentó la elasticidad de la oferta"
-    ],
-    "ok": 0,
-    "fb": "Si el ingreso cae menos que la cantidad, el precio por tonelada subió: con menos ganado, la oferta se contrajo y el precio aumentó."
-   },
-   "evaluacion": {
-    "ganan": [
-     [
-      "Ganaderos con hacienda",
-      "Venden cada animal a precios históricos."
-     ],
-     [
-      "Consumidores de países compradores con poco abastecimiento local",
-      "Siguen recibiendo carne paraguaya, aunque más cara."
-     ]
-    ],
-    "pierden": [
-     [
-      "Consumidores paraguayos",
-      "La carne más cara pesa en la canasta básica."
-     ],
-     [
-      "Trabajadores de frigoríficos",
-      "Con 23 % menos faena hay menos horas y turnos."
-     ],
-     [
-      "Frigoríficos exportadores",
-      "Tienen capacidad ociosa y menos volumen para vender."
-     ]
-    ],
-    "corto": "La faena seguirá baja y el precio alto; el guaraní fuerte sigue empujando ventas al mercado local.",
-    "largo": "Los precios altos incentivan a retener vientres y ampliar el rodeo: en unos años la oferta será más elástica y la cantidad puede recuperarse.",
-    "supuestos": [
-     "Que la demanda externa (Chile, EE.UU., Israel, Taiwán) se mantenga firme.",
-     "Que no haya problemas sanitarios que cierren mercados.",
-     "Que el tipo de cambio no cambie bruscamente."
-    ],
-    "conclusion": "El caso muestra que el ingreso depende del precio y de la cantidad: una oferta inelástica protege los dólares en el corto plazo, pero no reemplaza la necesidad de producir más ganado."
-   }
-  },
-  {
    "id": "recaudacion-noviembre",
    "fecha": "2026-12-01",
    "medio": "Última Hora",
@@ -2504,127 +2826,6 @@
      "Que la cosecha y los precios de la soja sean normales."
     ],
     "conclusion": "Una proyección no es un pronóstico seguro: sirve para ver cómo se conectan tasas, comercio y capitales; para el BCP el desafío es cuidar la estabilidad sin encarecer el crédito."
-   }
-  },
-  {
-   "id": "pesca-veda-subsidio",
-   "fecha": "2026-11-30",
-   "medio": "ABC Color",
-   "url": "https://www.abc.com.py/economia/2026/11/30/pescadores-reciben-subsidio-por-veda-y-reclaman-cambios-en-la-ley/",
-   "opinion": false,
-   "titulo": "Veda pesquera: el MDS paga G. 1.350 millones de subsidio y los pescadores piden cambiar la ley",
-   "unidad": "micro",
-   "tema": "2.8",
-   "kc": "sostenibilidad",
-   "sector": [
-    "agro"
-   ],
-   "resumen": "El Ministerio de Desarrollo Social habilitó el pago de unos G. 1.350 millones como subsidio a los pescadores durante la veda 2026-2027, informó Agustín Segovia, de la Asociación de Pescadores Profesionales del Río Paraná, a ABC Color. Hay 831 trabajadores registrados y la veda dura entre 50 y 51 días. Los pescadores piden desde hace dos años cambiar la Ley de Pesca para que el subsidio llegue de verdad a quienes pescan y cumplen la veda.",
-   "contexto": "Los peces de un río son un recurso común: nadie puede impedir que otro pesque (no excluible), pero lo que pesca uno ya no lo puede pescar otro (rival). Por eso cada pescador tiende a pescar de más y el recurso se agota, la llamada tragedia de los comunes. La veda prohíbe pescar durante la época de reproducción para que la población de peces se recupere, y el subsidio compensa el ingreso que los pescadores pierden en esas semanas, lo que ayuda a que cumplan la norma. Según Segovia, 2026 fue un buen año para la pesca por la crecida de los ríos y la mayor presencia de peces, después de periodos de escasez. El problema que plantean los pescadores es de diseño: si el subsidio lo cobran personas que no pescan, se gasta dinero público sin proteger el recurso.",
-   "datos": [
-    [
-     "G. 1.350 M",
-     "Subsidio por la veda 2026-2027, pagado por el MDS"
-    ],
-    [
-     "831",
-     "Trabajadores pesqueros beneficiarios"
-    ],
-    [
-     "50-51 días",
-     "Duración de la veda"
-    ],
-    [
-     "30-40",
-     "Pescadores que ya podían cobrar con su tarjeta de débito al momento del acto"
-    ]
-   ],
-   "clave": [
-    "G. 1.350 M",
-    "Subsidio a pescadores durante la veda"
-   ],
-   "fig": {
-    "k": "externalidad",
-    "t": 0
-   },
-   "cap": "Sin veda, cada pescador solo mira su costo privado y pesca más de lo socialmente óptimo, porque no paga el costo de dejar menos peces para los demás. La veda y el subsidio buscan acercar la cantidad pescada al óptimo social.",
-   "pasos": [
-    "Los peces del río son un recurso común: rivales y no excluibles",
-    "Cada pescador tiende a pescar de más y el recurso se agota",
-    "El Estado impone una veda de unos 50 días en la época de reproducción",
-    "El MDS paga un subsidio para compensar el ingreso perdido",
-    "Si el subsidio llega a quienes no pescan, se gasta sin proteger el recurso"
-   ],
-   "conceptos": [
-    [
-     "Recurso común",
-     "Bien rival y no excluible, como los peces de un río."
-    ],
-    [
-     "Tragedia de los comunes",
-     "Sobreexplotación de un recurso común porque nadie tiene incentivo a cuidarlo."
-    ],
-    [
-     "Veda",
-     "Prohibición temporal de pescar o cazar para proteger la reproducción."
-    ],
-    [
-     "Subsidio",
-     "Pago del Estado a productores o personas; aquí compensa el ingreso perdido."
-    ],
-    [
-     "Sostenibilidad",
-     "Usar un recurso sin comprometer su disponibilidad futura."
-    ]
-   ],
-   "diagramas": [
-    "externalidad"
-   ],
-   "rel": [
-    "dragado-puertos",
-    "el-nino-cosecha",
-    "biodiesel-b100-fluvial"
-   ],
-   "pregunta": {
-    "q": "¿Por qué el Estado prohíbe pescar durante unas semanas al año en el río Paraná?",
-    "opts": [
-     "Porque los peces son un recurso común que tiende a sobreexplotarse",
-     "Porque los peces son un bien público puro",
-     "Para subir el precio del pescado a favor de los pescadores",
-     "Porque la pesca genera una externalidad positiva"
-    ],
-    "ok": 0,
-    "fb": "Los peces son rivales y no excluibles: cada pescador tiende a pescar de más y el recurso se agota. La veda limita la captura en la época de reproducción."
-   },
-   "evaluacion": {
-    "ganan": [
-     [
-      "Pescadores que cumplen la veda",
-      "Reciben un ingreso mientras no pueden trabajar."
-     ],
-     [
-      "Futuros pescadores y consumidores",
-      "Si la veda funciona, habrá más peces en los próximos años."
-     ]
-    ],
-    "pierden": [
-     [
-      "Contribuyentes",
-      "Financian G. 1.350 millones, que se desperdician si cobran personas que no pescan."
-     ],
-     [
-      "Pescadores no registrados",
-      "No pueden pescar durante la veda y no reciben el subsidio."
-     ]
-    ],
-    "corto": "Durante unos 50 días baja la oferta de pescado de río; los pescadores registrados cobran el subsidio.",
-    "largo": "Si la veda se cumple, la población de peces se recupera y la pesca es sostenible; si el subsidio está mal focalizado, pierde apoyo y la norma se cumple menos.",
-    "supuestos": [
-     "Que la veda se controle y se cumpla.",
-     "Que el registro de pescadores sea correcto.",
-     "Que el clima y el caudal de los ríos no cambien mucho la población de peces."
-    ],
-    "conclusion": "Combinar una prohibición con un subsidio es una forma razonable de cuidar un recurso común sin dejar sin ingreso a los pescadores, pero solo funciona si el pago está bien focalizado, que es justamente lo que reclama el sector."
    }
   },
   {
@@ -3299,7 +3500,7 @@
   },
   {
    "id": "bonistas-ueno",
-   "fecha": "2026-12-06",
+   "fecha": "2026-12-07",
    "medio": "Última Hora",
    "url": "https://www.ultimahora.com/bonistas-de-ueno-y-de-empresas-vinculadas-exigen-recuperar-usd-365-millones",
    "mas": [
@@ -3317,6 +3518,11 @@
      "ABC Color",
      "https://www.abc.com.py/economia/2026/12/06/caso-ueno-mas-de-1500-bonistas-buscan-proteger-sus-inversiones-con-intervencion-de-grupo-vazquez-e-itti-segun-informe/",
      "2026-12-06"
+    ],
+    [
+     "ABC Color",
+     "https://www.abc.com.py/economia/2026/12/07/caso-ueno-grupo-vazquez-registra-impagos-de-bonos-y-advierten-sobre-riesgo-de-pagos-preferenciales/",
+     "2026-12-07"
     ]
    ],
    "titulo": "Bonistas de Ueno reclaman US$ 365 millones; el BCP propone una ley para que también cobren",
@@ -3327,12 +3533,24 @@
     "bolsa",
     "bcp"
    ],
-   "resumen": "Unos 300 inversores organizados afirman que Ueno y sus firmas vinculadas emitieron unos US$ 365 millones en bonos: 30 % del banco y 70 % de empresas como Grupo Vázquez, itti, u Holding y Terravaz, según Última Hora. Temen que los activos de esas empresas se usen para devolver el 100 % a los ahorristas del banco. Según 5Días, itti tenía una deuda financiera de US$ 66 millones a junio y sus bonistas se reúnen el 10 de diciembre para decidir si reestructuran o exigen el pago anticipado. El 26 de noviembre, el presidente del BCP, Jorge Schreiner, anunció que el banco central envió al Poder Ejecutivo un proyecto de ley de urgencia que crea una liquidación extrajudicial de Ueno, según Última Hora: un liquidador designado por el BCP, por hasta 180 días prorrogables seis meses, podría hacer compensaciones y daciones en pago (cancelar deudas con inmuebles u otros bienes) y sumar a acreedores que no son depositantes, como los tenedores de bonos locales e internacionales. Según ABC Color (6 dic), los representantes de más de 1.500 tenedores de bonos de Grupo Vázquez e Itti pidieron a la Justicia intervenir ambas empresas para preservar su patrimonio: según la Caja de Valores al 17 de noviembre, sus bonos suman G. 679.346 millones y US$ 63.434.000 (Grupo Vázquez, G. 574.346 millones y US$ 44.664.000; Itti, G. 105.000 millones y US$ 18.770.000).",
+   "resumen": "Unos 300 inversores organizados afirman que Ueno y sus firmas vinculadas emitieron unos US$ 365 millones en bonos: 30 % del banco y 70 % de empresas como Grupo Vázquez, itti, u Holding y Terravaz, según Última Hora. Temen que los activos de esas empresas se usen para devolver el 100 % a los ahorristas del banco. Según 5Días, itti tenía una deuda financiera de US$ 66 millones a junio y sus bonistas se reúnen el 10 de diciembre para decidir si reestructuran o exigen el pago anticipado. El 26 de noviembre, el presidente del BCP, Jorge Schreiner, anunció que el banco central envió al Poder Ejecutivo un proyecto de ley de urgencia que crea una liquidación extrajudicial de Ueno, según Última Hora: un liquidador designado por el BCP, por hasta 180 días prorrogables seis meses, podría hacer compensaciones y daciones en pago (cancelar deudas con inmuebles u otros bienes) y sumar a acreedores que no son depositantes, como los tenedores de bonos locales e internacionales. Según ABC Color (6 dic), los representantes de más de 1.500 tenedores de bonos de Grupo Vázquez e Itti pidieron a la Justicia intervenir ambas empresas para preservar su patrimonio: según la Caja de Valores al 17 de noviembre, sus bonos suman G. 679.346 millones y US$ 63.434.000 (Grupo Vázquez, G. 574.346 millones y US$ 44.664.000; Itti, G. 105.000 millones y US$ 18.770.000). ABC Color (7 dic) informó que la Caja de Valores comunicó tres impagos de intereses de Grupo Vázquez en noviembre (en total G. 149.589.040 y US$ 12.315,27) y que, según FIX SCR, el grupo debía US$ 341 millones a junio sin contar Ueno, con US$ 71 millones de liquidez; FIX bajó su nota de A+py a Cpy. Itti, que obtenía 59 % de sus ingresos de Ueno, aún no registra impagos. Los representantes de los bonistas advierten que parte de los bonos está en manos de la propia emisora o de personas vinculadas (G. 84.045 millones, 14,6 % del capital en guaraníes de Grupo Vázquez) y piden que la Justicia autorice cualquier pago a vinculados.",
    "contexto": "Un depósito está protegido por el Fondo de Garantía (hasta 75 salarios mínimos); un bono no: quien lo compra asume el riesgo del emisor. Los afectados dicen que compraron confiando en calificaciones A o AA y en mensajes oficiales, y denuncian presión dentro del banco para convertir depósitos en bonos. Es un caso de información asimétrica: el emisor sabía más que el inversor sobre su situación. También muestra un riesgo moral: si el Estado rescata a todos, otros inversores podrían asumir riesgos excesivos en el futuro. Los bonistas piden separar los activos de cada empresa y una ley de resarcimiento. Según Schreiner, la ley vigente no deja al interventor hacer esas operaciones; con la nueva norma, solo los activos más difíciles de vender llegarían a la quiebra judicial, y quedarían poco más de 100 grandes clientes para negociar después del traspaso de unos 1.000 depositantes a otros bancos.",
    "datos": [
     [
      "G. 679.346 M + US$ 63,4 M",
      "Bonos de Grupo Vázquez e Itti en manos de más de 1.500 inversores (Cavapy, 17 nov)"
+    ],
+    [
+     "3 impagos",
+     "Pagos de intereses que Grupo Vázquez no hizo en noviembre (G. 149,6 M y US$ 12.315)"
+    ],
+    [
+     "A+py → Cpy",
+     "Calificación de Grupo Vázquez e Itti según FIX SCR"
+    ],
+    [
+     "14,6 %",
+     "Bonos en guaraníes de Grupo Vázquez en manos de vinculados (G. 84.045 M)"
     ],
     [
      "180 días",
@@ -3423,7 +3641,8 @@
     "ueno-deficit",
     "calificadoras-ueno",
     "cadiem-fondos",
-    "ips-ueno"
+    "ips-ueno",
+    "cavapy-custodia"
    ],
    "pregunta": {
     "q": "¿Por qué los bonistas de Ueno no tienen la misma protección que los ahorristas?",
@@ -4122,7 +4341,7 @@
   },
   {
    "id": "itaipu-ueno-obras",
-   "fecha": "2026-12-04",
+   "fecha": "2026-12-07",
    "medio": "Última Hora",
    "url": "https://www.ultimahora.com/itaipu-obras-paralizadas-por-retencion-de-fondos-en-ueno-y-aun-no-hay-un-plan-de-accion-definido",
    "titulo": "Itaipú tiene unos US$ 183 millones retenidos en Ueno y paraliza tres obras",
@@ -4132,7 +4351,7 @@
    "sector": [
     "energia"
    ],
-   "resumen": "Según Última Hora, el director paraguayo de Itaipú, Hugo Zárate Chávez, dijo que al cierre de Ueno la binacional tenía unos US$ 163 millones y G. 115.000 millones en el banco: en total, unos US$ 183 millones, el 18 % de las colocaciones de la entidad. El Parque Tecnológico Itaipú tenía además unos US$ 40 millones para proyectos del Gobierno. Por eso quedaron paralizadas tres obras: un tramo de ruta con el MOPC, un edificio en el Instituto Nacional del Cáncer y un proyecto de energía para inteligencia artificial con el MIC. Según sus estados financieros a junio, Itaipú tenía US$ 1.766,1 millones en caja y colocaciones; las colocaciones en Paraguay subieron de US$ 537,1 a US$ 778,1 millones en el semestre (de 32 % a 44 % del total), sin detallar en qué bancos (ABC Color, 4 dic).",
+   "resumen": "Según Última Hora, el director paraguayo de Itaipú, Hugo Zárate Chávez, dijo que al cierre de Ueno la binacional tenía unos US$ 163 millones y G. 115.000 millones en el banco: en total, unos US$ 183 millones, el 18 % de las colocaciones de la entidad. El Parque Tecnológico Itaipú tenía además unos US$ 40 millones para proyectos del Gobierno. Por eso quedaron paralizadas tres obras: un tramo de ruta con el MOPC, un edificio en el Instituto Nacional del Cáncer y un proyecto de energía para inteligencia artificial con el MIC. Según sus estados financieros a junio, Itaipú tenía US$ 1.766,1 millones en caja y colocaciones; las colocaciones en Paraguay subieron de US$ 537,1 a US$ 778,1 millones en el semestre (de 32 % a 44 % del total), sin detallar en qué bancos (ABC Color, 4 dic). Según ABC Color (7 dic), los estados financieros de Itaipú al 30 de junio muestran US$ 778,1 millones colocados en Paraguay y US$ 987,9 millones en Brasil, sin detallar en qué bancos. Las reglas internas piden depositar preferentemente en bancos oficiales; Ueno fue sumado como noveno banco en enero de 2025, cuando operaba como banco desde hacía unos 13 meses, aunque la norma exige cinco años de experiencia. Al 3 de noviembre Itaipú tenía en Ueno US$ 163,8 millones y G. 115.200 millones.",
    "contexto": "Itaipú financia obras públicas con sus «gastos sociales», así que sus fondos funcionan como inversión pública: si se congelan, ese gasto se frena y la demanda agregada recibe menos impulso. Zárate dijo que aún no hay un plan de contingencia definido: se estudia usar fondos de Itaipú en otros bancos y que la Fundación PTI los devuelva si se recuperan los de Ueno. Itaipú prevé presentar una denuncia penal contra el banco y sus directivos. Según el mismo diario, una resolución de enero de 2025, firmada por Zárate cuando era director técnico, había incorporado a Ueno a la lista de bancos donde Itaipú tiene cuentas. Con lo retenido de la ANDE, el golpe al sector energético podría superar US$ 300 millones, según el experto Victorio Oxilia. Según ABC Color (29 de noviembre), el director interino Hugo Zárate dijo que firmó con el aval de sus asesores la resolución de enero de 2025 que habilitó a Ueno, aunque la norma interna IP 02 pide cinco años de experiencia en el mercado, y ordenó dos auditorías internas binacionales.",
    "datos": [
     [
@@ -4150,6 +4369,10 @@
     [
      "3",
      "Obras paralizadas: ruta, Instituto del Cáncer y energía para IA"
+    ],
+    [
+     "US$ 778,1 M",
+     "Colocaciones de Itaipú en Paraguay al 30 de junio de 2026 (sin detalle por banco)"
     ]
    ],
    "clave": [
@@ -4242,6 +4465,11 @@
      "ABC Color",
      "https://www.abc.com.py/economia/2026/12/04/plata-de-itaipu-en-paraguay-salto-45-en-seis-meses-y-llega-a-us-778-millones/",
      "2026-12-04"
+    ],
+    [
+     "ABC Color",
+     "https://www.abc.com.py/economia/2026/12/07/itaipu-tiene-us-778-millones-en-paraguay-pero-su-balance-de-junio-no-decia-en-que-bancos/",
+     "2026-12-07"
     ]
    ]
   },
@@ -5442,159 +5670,6 @@
     ],
     "conclusion": "El shock de Ueno golpeó el consumo de forma clara pero acotada; el dato sirve como señal temprana, aunque no mide las compras en efectivo y puede exagerar la caída real del gasto."
    }
-  },
-  {
-   "id": "black-friday-cde",
-   "fecha": "2026-11-30",
-   "medio": "Última Hora",
-   "url": "https://www.ultimahora.com/black-friday-arranca-con-una-multitud-de-compradores-en-ciudad-del-este",
-   "opinion": false,
-   "titulo": "Black Friday en Ciudad del Este: habría movido US$ 350 millones, menos de lo esperado",
-   "unidad": "global",
-   "tema": "4.6",
-   "kc": "interdependencia",
-   "sector": [
-    "comercio"
-   ],
-   "mundo": [
-    "brasil"
-   ],
-   "resumen": "El Black Friday comenzó el 19 de noviembre en Ciudad del Este con largas filas de compradores, en su mayoría brasileños que cruzaron el Puente de la Amistad, según Última Hora. El intendente Daniel Pereira Mujica estimó que llegarán unas 500.000 personas a la región. Las tiendas ofrecen descuentos de hasta 50 % en televisores, notebooks y productos gaming; lo más buscado fueron celulares, consolas, perfumes y electrónicos. Al terminar, los comerciantes estimaron, según ABC Color, que los cuatro días movieron unos US$ 350 millones (US$ 300 millones el año pasado): las ventas crecieron entre 10 % y 15 %, por debajo del 30 % esperado, por la devaluación del real y la situación económica de Paraguay y Brasil. El 30 de noviembre, el viceministro de Comercio, Alberto Sborovsky, confirmó a ABC Color que el Black Friday movió más de US$ 350 millones solo en Ciudad del Este, que más de 74.000 personas cruzaron a pie el Puente de la Amistad el jueves y el viernes, y que las transacciones con tarjeta ya se estabilizaron y están algo por encima del año pasado.",
-   "contexto": "Cuando un turista extranjero compra en Paraguay, esa venta entra al país como una exportación de servicios (turismo y comercio de frontera) en la cuenta corriente. El comercio de Ciudad del Este depende mucho de la demanda brasileña y, por lo tanto, de la economía de Brasil y del tipo de cambio entre el real y el guaraní. La fiesta llega en un momento en que el consumo local cae por la crisis de Ueno, por lo que la demanda externa es un alivio para el comercio. La Municipalidad anunció G. 25.000 millones de inversión en el microcentro para 2027.",
-   "datos": [
-    [
-     "US$ 350 M",
-     "Movimiento estimado en los cuatro días (2025: US$ 300 M), según los comerciantes"
-    ],
-    [
-     "10–15 %",
-     "Aumento de las ventas frente a 2025 (se esperaba 30 %)"
-    ],
-    [
-     "30.000–44.000",
-     "Personas que cruzaron a pie el Puente de la Amistad por día, según la Receita Federal"
-    ],
-    [
-     "500.000",
-     "Visitantes esperados en la región, según el intendente"
-    ],
-    [
-     "50 %",
-     "Descuento máximo en televisores, notebooks y gaming (Nissei)"
-    ],
-    [
-     "US$ 9–699",
-     "Precio de las «cajas misteriosas»"
-    ],
-    [
-     "G. 25.000 M",
-     "Inversión municipal prevista en el microcentro para 2027"
-    ],
-    [
-     "74.000+",
-     "Personas que cruzaron a pie el Puente de la Amistad el jueves y viernes"
-    ]
-   ],
-   "clave": [
-    "US$ 350 M",
-    "movidos en cuatro días de Black Friday"
-   ],
-   "fig": {
-    "k": "macro",
-    "mueve": "D",
-    "dir": 1
-   },
-   "cap": "El gasto de los turistas brasileños aumenta las exportaciones netas (X − M), un componente de la DA: la curva DA se desplaza a la derecha, sobre todo en la economía de Alto Paraná.",
-   "pasos": [
-    "Las tiendas de Ciudad del Este bajan precios hasta 50 %",
-    "Miles de brasileños cruzan para comprar",
-    "Su gasto cuenta como exportación de servicios de Paraguay",
-    "Suben las exportaciones netas y la DA de la región",
-    "Ganan comercio, hoteles y transporte, en medio de una caída del consumo local"
-   ],
-   "conceptos": [
-    [
-     "Cuenta corriente",
-     "Parte de la balanza de pagos que registra comercio de bienes y servicios, ingresos y transferencias."
-    ],
-    [
-     "Exportación de servicios",
-     "Venta a no residentes, como el gasto de turistas extranjeros en el país."
-    ],
-    [
-     "Comercio de frontera",
-     "Compras que hacen los habitantes de un país en el país vecino por diferencias de precios."
-    ],
-    [
-     "Elasticidad precio de la demanda",
-     "Cuánto cambia la cantidad comprada ante un cambio de precio; los descuentos atraen más compradores si la demanda es elástica."
-    ]
-   ],
-   "diagramas": [
-    "da-oa-da",
-    "tipo-cambio"
-   ],
-   "rel": [
-    "consumo-cae",
-    "ventas-setiembre"
-   ],
-   "pregunta": {
-    "q": "Un turista brasileño compra un celular en Ciudad del Este. ¿Cómo se registra en la balanza de pagos de Paraguay?",
-    "opts": [
-     "Como un ingreso en la cuenta corriente (exportación)",
-     "Como una importación de Paraguay",
-     "En la cuenta financiera como inversión extranjera",
-     "No se registra porque es un consumidor"
-    ],
-    "ok": 0,
-    "fb": "El gasto de no residentes en el país es una exportación de servicios (viajes/turismo) y suma en la cuenta corriente."
-   },
-   "evaluacion": {
-    "ganan": [
-     [
-      "Comerciantes de Ciudad del Este",
-      "Venden más gracias a la demanda brasileña."
-     ],
-     [
-      "Hoteles, transporte y gastronomía",
-      "Reciben a cientos de miles de visitantes."
-     ],
-     [
-      "Municipalidad y Estado",
-      "Más actividad genera más impuestos."
-     ]
-    ],
-    "pierden": [
-     [
-      "Comercio de Brasil",
-      "Pierde ventas que se van a Paraguay."
-     ],
-     [
-      "Comercio de otras ciudades de Paraguay",
-      "Parte del consumo local se concentra en la frontera."
-     ]
-    ],
-    "corto": "Un impulso de ventas en pocos días, que alivia la caída del consumo causada por Ueno.",
-    "largo": "El modelo depende de que Paraguay mantenga precios competitivos frente a Brasil; un real débil o más controles en la frontera lo reducirían.",
-    "supuestos": [
-     "Que se cumpla la estimación de 500.000 visitantes",
-     "Que el real siga fuerte frente al guaraní",
-     "Que Brasil no endurezca los controles de compras"
-    ],
-    "conclusion": "El Black Friday muestra cómo la demanda externa sostiene una economía de frontera, pero también su dependencia de Brasil y del tipo de cambio."
-   },
-   "mas": [
-    [
-     "ABC Color",
-     "https://www.abc.com.py/este/2026/11/23/black-friday-de-ciudad-del-este-habria-movido-usd-350-millones-en-cuatro-dias/",
-     "2026-11-23"
-    ],
-    [
-     "ABC Color",
-     "https://www.abc.com.py/economia/2026/11/30/mas-de-us-350-millones-movio-el-black-friday-en-frontera-dice-viceministro-de-comercio/",
-     "2026-11-30"
-    ]
-   ]
   },
   {
    "id": "capadei-dolar",
@@ -10215,13 +10290,13 @@
   },
   "2026-12-07": {
    "titulo": "Después del rescate: quién paga la cuenta de Ueno",
-   "texto": "La semana arranca con la pregunta de quién paga el agujero de Ueno: Última Hora reveló que el banco aportó al fondo de garantía menos del 4 % de lo que costó el primer pago a sus ahorristas, porque la cuota es la misma para todos los bancos sin importar su riesgo. El FGD pide devolver anticipos cobrados por cuentas embargadas, más de 1.500 bonistas piden intervenir Grupo Vázquez e Itti y en el Senado vuelve el debate de llevar los fondos públicos al BNF. El Gobierno llevó a 0 % el impuesto al diésel hasta fin de año, con un costo fiscal de unos US$ 16 millones, mientras el Foro Multisectorial advierte sobre la deuda del Presupuesto 2027. En energía, Itaipú gastó US$ 684 millones en programas socioambientales en seis meses antes de la negociación del Anexo C del 16 de diciembre, y la mezcla de biodiésel sube a 8 % en 2027; la Conacom aprobó la fusión de Farmacenter y Catedral.",
+   "texto": "La semana arranca con la pregunta de quién paga el agujero de Ueno: Última Hora reveló que el banco aportó al fondo de garantía menos del 4 % de lo que costó el primer pago a sus ahorristas, porque la cuota es la misma para todos los bancos sin importar su riesgo. El FGD pide devolver anticipos cobrados por cuentas embargadas, más de 1.500 bonistas piden intervenir Grupo Vázquez e Itti y en el Senado vuelve el debate de llevar los fondos públicos al BNF. El Gobierno llevó a 0 % el impuesto al diésel hasta fin de año, con un costo fiscal de unos US$ 16 millones, mientras el Foro Multisectorial advierte sobre la deuda del Presupuesto 2027. En energía, Itaipú gastó US$ 684 millones en programas socioambientales en seis meses antes de la negociación del Anexo C del 16 de diciembre, y la mezcla de biodiésel sube a 8 % en 2027; la Conacom aprobó la fusión de Farmacenter y Catedral. El lunes, un informe del economista Wildo González proyectó un déficit de 4,8 % del PIB para 2027 y necesidades de financiamiento de US$ 4.730 millones, y Última Hora mostró que el MOPC adjudicó 7 de 9 lotes de obras a ofertas que no eran las más baratas.",
    "claves": [
     "fgd-cuota-fija",
+    "financiamiento-2027",
     "isc-diesel",
-    "itaipu-socioambientales",
-    "biocombustibles-mezcla",
-    "farmacias-fusion"
+    "mopc-licitaciones",
+    "itaipu-socioambientales"
    ]
   }
  },
@@ -10722,6 +10797,10 @@
     [
      "2026-12-03",
      "Alliana promulga la Ley 7751: hasta G. 62.000 millones del Tesoro para adelantar pagos a extrabajadores del Grupo Vázquez."
+    ],
+    [
+     "2026-12-07",
+     "Un informe de Wildo González (ABC Color) estima un déficit de 4,8 % del PIB en 2027 y necesidades de financiamiento de US$ 4.730 millones; Capaco calcula en US$ 202-203 millones la deuda con constructoras."
     ]
    ],
    "enlaces": [
@@ -11304,6 +11383,10 @@
    [
     "2026-12-04",
     "Representantes de más de 1.500 bonistas de Grupo Vázquez e Itti (G. 679.346 M y US$ 63,4 M en bonos, según Cavapy) piden su intervención judicial (ABC Color)."
+   ],
+   [
+    "2026-12-07",
+    "La Caja de Valores comunica tres impagos de intereses de Grupo Vázquez en noviembre; FIX baja su calificación y la de Itti a Cpy (ABC Color)."
    ]
   ],
   "ib": [
@@ -12288,7 +12371,8 @@
     "ueno-etapa-especial",
     "bancos-ganancias-oct",
     "ips-fondo-renta",
-    "fgd-cuota-fija"
+    "fgd-cuota-fija",
+    "cavapy-custodia"
    ],
    "hitos": [
     [
@@ -12653,6 +12737,11 @@
      "bonistas-ueno"
     ],
     [
+     "2026-12-07",
+     "Grupo Vázquez registra tres impagos de intereses de bonos en noviembre; la SIV y Cavapy dicen que la custodia separada permitió ubicar los activos de los fondos de Ueno.",
+     "bonistas-ueno"
+    ],
+    [
      "2026-12-09",
      "Segunda licitación de activos de Ueno por lotes.",
      "ueno-devolucion"
@@ -12684,7 +12773,9 @@
     "gremios-pgn-recorte",
     "vialeras-300m",
     "letras-tesoro-600m",
-    "recaudacion-noviembre"
+    "recaudacion-noviembre",
+    "financiamiento-2027",
+    "mopc-licitaciones"
    ],
    "hitos": [
     [
@@ -12851,6 +12942,11 @@
      "2026-12-06",
      "El Foro Multisectorial ve difícil un veto y advierte un «efecto bola de nieve» de la deuda con un déficit de 3,9 % del PIB.",
      "pgn-suspendido"
+    ],
+    [
+     "2026-12-07",
+     "Un informe de Wildo González (ABC Color) proyecta un déficit de 4,8 % del PIB en 2027 y necesidades de financiamiento de US$ 4.730 millones.",
+     "financiamiento-2027"
     ]
    ]
   },
@@ -16458,7 +16554,7 @@
  },
  "cambios": {
   "fecha": "2026-12-07",
-  "hora": "01:51",
+  "hora": "11:55",
   "fuente": "Maxicambios (Asunción)",
   "url": "https://www.maxicambios.com.py/",
   "nota": "Precios de referencia de Maxicambios en Asunción, en guaraníes por cada unidad de moneda extranjera. Pueden variar entre casas de cambio, sucursales y a lo largo del día.",
@@ -17128,6 +17224,11 @@
     "< 4 %",
     "Parte del primer pago del fondo de garantía cubierta por los aportes de Ueno (≈ US$ 25 M de ≈ US$ 650 M)",
     "fgd-cuota-fija"
+   ],
+   [
+    "3",
+    "Impagos de intereses de bonos de Grupo Vázquez en noviembre",
+    "bonistas-ueno"
    ]
   ],
   "actores": [
@@ -17240,6 +17341,11 @@
     "BCP (directorio completo)",
     "Recibió ofertas de bancos por las carteras de Ueno y prevé empezar el traspaso el 4 de diciembre.",
     "ueno-devolucion"
+   ],
+   [
+    "Caja de Valores (Cavapy) y SIV",
+    "Verificaron que existían los activos de los fondos mutuos de Ueno",
+    "cavapy-custodia"
    ]
   ],
   "preguntas": [

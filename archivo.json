@@ -13649,5 +13649,409 @@
    ],
    "conclusion": "El 7,1 % es un buen dato de producción, pero el PIB no muestra cómo se reparte: las ganancias crecieron más que los salarios y buena parte del salto se explica por la recuperación del agro tras años malos."
   }
+ },
+ {
+  "id": "pesca-veda-subsidio",
+  "fecha": "2026-11-30",
+  "medio": "ABC Color",
+  "url": "https://www.abc.com.py/economia/2026/11/30/pescadores-reciben-subsidio-por-veda-y-reclaman-cambios-en-la-ley/",
+  "opinion": false,
+  "titulo": "Veda pesquera: el MDS paga G. 1.350 millones de subsidio y los pescadores piden cambiar la ley",
+  "unidad": "micro",
+  "tema": "2.8",
+  "kc": "sostenibilidad",
+  "sector": [
+   "agro"
+  ],
+  "resumen": "El Ministerio de Desarrollo Social habilitó el pago de unos G. 1.350 millones como subsidio a los pescadores durante la veda 2026-2027, informó Agustín Segovia, de la Asociación de Pescadores Profesionales del Río Paraná, a ABC Color. Hay 831 trabajadores registrados y la veda dura entre 50 y 51 días. Los pescadores piden desde hace dos años cambiar la Ley de Pesca para que el subsidio llegue de verdad a quienes pescan y cumplen la veda.",
+  "contexto": "Los peces de un río son un recurso común: nadie puede impedir que otro pesque (no excluible), pero lo que pesca uno ya no lo puede pescar otro (rival). Por eso cada pescador tiende a pescar de más y el recurso se agota, la llamada tragedia de los comunes. La veda prohíbe pescar durante la época de reproducción para que la población de peces se recupere, y el subsidio compensa el ingreso que los pescadores pierden en esas semanas, lo que ayuda a que cumplan la norma. Según Segovia, 2026 fue un buen año para la pesca por la crecida de los ríos y la mayor presencia de peces, después de periodos de escasez. El problema que plantean los pescadores es de diseño: si el subsidio lo cobran personas que no pescan, se gasta dinero público sin proteger el recurso.",
+  "datos": [
+   [
+    "G. 1.350 M",
+    "Subsidio por la veda 2026-2027, pagado por el MDS"
+   ],
+   [
+    "831",
+    "Trabajadores pesqueros beneficiarios"
+   ],
+   [
+    "50-51 días",
+    "Duración de la veda"
+   ],
+   [
+    "30-40",
+    "Pescadores que ya podían cobrar con su tarjeta de débito al momento del acto"
+   ]
+  ],
+  "clave": [
+   "G. 1.350 M",
+   "Subsidio a pescadores durante la veda"
+  ],
+  "fig": {
+   "k": "externalidad",
+   "t": 0
+  },
+  "cap": "Sin veda, cada pescador solo mira su costo privado y pesca más de lo socialmente óptimo, porque no paga el costo de dejar menos peces para los demás. La veda y el subsidio buscan acercar la cantidad pescada al óptimo social.",
+  "pasos": [
+   "Los peces del río son un recurso común: rivales y no excluibles",
+   "Cada pescador tiende a pescar de más y el recurso se agota",
+   "El Estado impone una veda de unos 50 días en la época de reproducción",
+   "El MDS paga un subsidio para compensar el ingreso perdido",
+   "Si el subsidio llega a quienes no pescan, se gasta sin proteger el recurso"
+  ],
+  "conceptos": [
+   [
+    "Recurso común",
+    "Bien rival y no excluible, como los peces de un río."
+   ],
+   [
+    "Tragedia de los comunes",
+    "Sobreexplotación de un recurso común porque nadie tiene incentivo a cuidarlo."
+   ],
+   [
+    "Veda",
+    "Prohibición temporal de pescar o cazar para proteger la reproducción."
+   ],
+   [
+    "Subsidio",
+    "Pago del Estado a productores o personas; aquí compensa el ingreso perdido."
+   ],
+   [
+    "Sostenibilidad",
+    "Usar un recurso sin comprometer su disponibilidad futura."
+   ]
+  ],
+  "diagramas": [
+   "externalidad"
+  ],
+  "rel": [
+   "dragado-puertos",
+   "el-nino-cosecha",
+   "biodiesel-b100-fluvial"
+  ],
+  "pregunta": {
+   "q": "¿Por qué el Estado prohíbe pescar durante unas semanas al año en el río Paraná?",
+   "opts": [
+    "Porque los peces son un recurso común que tiende a sobreexplotarse",
+    "Porque los peces son un bien público puro",
+    "Para subir el precio del pescado a favor de los pescadores",
+    "Porque la pesca genera una externalidad positiva"
+   ],
+   "ok": 0,
+   "fb": "Los peces son rivales y no excluibles: cada pescador tiende a pescar de más y el recurso se agota. La veda limita la captura en la época de reproducción."
+  },
+  "evaluacion": {
+   "ganan": [
+    [
+     "Pescadores que cumplen la veda",
+     "Reciben un ingreso mientras no pueden trabajar."
+    ],
+    [
+     "Futuros pescadores y consumidores",
+     "Si la veda funciona, habrá más peces en los próximos años."
+    ]
+   ],
+   "pierden": [
+    [
+     "Contribuyentes",
+     "Financian G. 1.350 millones, que se desperdician si cobran personas que no pescan."
+    ],
+    [
+     "Pescadores no registrados",
+     "No pueden pescar durante la veda y no reciben el subsidio."
+    ]
+   ],
+   "corto": "Durante unos 50 días baja la oferta de pescado de río; los pescadores registrados cobran el subsidio.",
+   "largo": "Si la veda se cumple, la población de peces se recupera y la pesca es sostenible; si el subsidio está mal focalizado, pierde apoyo y la norma se cumple menos.",
+   "supuestos": [
+    "Que la veda se controle y se cumpla.",
+    "Que el registro de pescadores sea correcto.",
+    "Que el clima y el caudal de los ríos no cambien mucho la población de peces."
+   ],
+   "conclusion": "Combinar una prohibición con un subsidio es una forma razonable de cuidar un recurso común sin dejar sin ingreso a los pescadores, pero solo funciona si el pago está bien focalizado, que es justamente lo que reclama el sector."
+  }
+ },
+ {
+  "id": "black-friday-cde",
+  "fecha": "2026-11-30",
+  "medio": "Última Hora",
+  "url": "https://www.ultimahora.com/black-friday-arranca-con-una-multitud-de-compradores-en-ciudad-del-este",
+  "opinion": false,
+  "titulo": "Black Friday en Ciudad del Este: habría movido US$ 350 millones, menos de lo esperado",
+  "unidad": "global",
+  "tema": "4.6",
+  "kc": "interdependencia",
+  "sector": [
+   "comercio"
+  ],
+  "mundo": [
+   "brasil"
+  ],
+  "resumen": "El Black Friday comenzó el 19 de noviembre en Ciudad del Este con largas filas de compradores, en su mayoría brasileños que cruzaron el Puente de la Amistad, según Última Hora. El intendente Daniel Pereira Mujica estimó que llegarán unas 500.000 personas a la región. Las tiendas ofrecen descuentos de hasta 50 % en televisores, notebooks y productos gaming; lo más buscado fueron celulares, consolas, perfumes y electrónicos. Al terminar, los comerciantes estimaron, según ABC Color, que los cuatro días movieron unos US$ 350 millones (US$ 300 millones el año pasado): las ventas crecieron entre 10 % y 15 %, por debajo del 30 % esperado, por la devaluación del real y la situación económica de Paraguay y Brasil. El 30 de noviembre, el viceministro de Comercio, Alberto Sborovsky, confirmó a ABC Color que el Black Friday movió más de US$ 350 millones solo en Ciudad del Este, que más de 74.000 personas cruzaron a pie el Puente de la Amistad el jueves y el viernes, y que las transacciones con tarjeta ya se estabilizaron y están algo por encima del año pasado.",
+  "contexto": "Cuando un turista extranjero compra en Paraguay, esa venta entra al país como una exportación de servicios (turismo y comercio de frontera) en la cuenta corriente. El comercio de Ciudad del Este depende mucho de la demanda brasileña y, por lo tanto, de la economía de Brasil y del tipo de cambio entre el real y el guaraní. La fiesta llega en un momento en que el consumo local cae por la crisis de Ueno, por lo que la demanda externa es un alivio para el comercio. La Municipalidad anunció G. 25.000 millones de inversión en el microcentro para 2027.",
+  "datos": [
+   [
+    "US$ 350 M",
+    "Movimiento estimado en los cuatro días (2025: US$ 300 M), según los comerciantes"
+   ],
+   [
+    "10–15 %",
+    "Aumento de las ventas frente a 2025 (se esperaba 30 %)"
+   ],
+   [
+    "30.000–44.000",
+    "Personas que cruzaron a pie el Puente de la Amistad por día, según la Receita Federal"
+   ],
+   [
+    "500.000",
+    "Visitantes esperados en la región, según el intendente"
+   ],
+   [
+    "50 %",
+    "Descuento máximo en televisores, notebooks y gaming (Nissei)"
+   ],
+   [
+    "US$ 9–699",
+    "Precio de las «cajas misteriosas»"
+   ],
+   [
+    "G. 25.000 M",
+    "Inversión municipal prevista en el microcentro para 2027"
+   ],
+   [
+    "74.000+",
+    "Personas que cruzaron a pie el Puente de la Amistad el jueves y viernes"
+   ]
+  ],
+  "clave": [
+   "US$ 350 M",
+   "movidos en cuatro días de Black Friday"
+  ],
+  "fig": {
+   "k": "macro",
+   "mueve": "D",
+   "dir": 1
+  },
+  "cap": "El gasto de los turistas brasileños aumenta las exportaciones netas (X − M), un componente de la DA: la curva DA se desplaza a la derecha, sobre todo en la economía de Alto Paraná.",
+  "pasos": [
+   "Las tiendas de Ciudad del Este bajan precios hasta 50 %",
+   "Miles de brasileños cruzan para comprar",
+   "Su gasto cuenta como exportación de servicios de Paraguay",
+   "Suben las exportaciones netas y la DA de la región",
+   "Ganan comercio, hoteles y transporte, en medio de una caída del consumo local"
+  ],
+  "conceptos": [
+   [
+    "Cuenta corriente",
+    "Parte de la balanza de pagos que registra comercio de bienes y servicios, ingresos y transferencias."
+   ],
+   [
+    "Exportación de servicios",
+    "Venta a no residentes, como el gasto de turistas extranjeros en el país."
+   ],
+   [
+    "Comercio de frontera",
+    "Compras que hacen los habitantes de un país en el país vecino por diferencias de precios."
+   ],
+   [
+    "Elasticidad precio de la demanda",
+    "Cuánto cambia la cantidad comprada ante un cambio de precio; los descuentos atraen más compradores si la demanda es elástica."
+   ]
+  ],
+  "diagramas": [
+   "da-oa-da",
+   "tipo-cambio"
+  ],
+  "rel": [
+   "consumo-cae",
+   "ventas-setiembre"
+  ],
+  "pregunta": {
+   "q": "Un turista brasileño compra un celular en Ciudad del Este. ¿Cómo se registra en la balanza de pagos de Paraguay?",
+   "opts": [
+    "Como un ingreso en la cuenta corriente (exportación)",
+    "Como una importación de Paraguay",
+    "En la cuenta financiera como inversión extranjera",
+    "No se registra porque es un consumidor"
+   ],
+   "ok": 0,
+   "fb": "El gasto de no residentes en el país es una exportación de servicios (viajes/turismo) y suma en la cuenta corriente."
+  },
+  "evaluacion": {
+   "ganan": [
+    [
+     "Comerciantes de Ciudad del Este",
+     "Venden más gracias a la demanda brasileña."
+    ],
+    [
+     "Hoteles, transporte y gastronomía",
+     "Reciben a cientos de miles de visitantes."
+    ],
+    [
+     "Municipalidad y Estado",
+     "Más actividad genera más impuestos."
+    ]
+   ],
+   "pierden": [
+    [
+     "Comercio de Brasil",
+     "Pierde ventas que se van a Paraguay."
+    ],
+    [
+     "Comercio de otras ciudades de Paraguay",
+     "Parte del consumo local se concentra en la frontera."
+    ]
+   ],
+   "corto": "Un impulso de ventas en pocos días, que alivia la caída del consumo causada por Ueno.",
+   "largo": "El modelo depende de que Paraguay mantenga precios competitivos frente a Brasil; un real débil o más controles en la frontera lo reducirían.",
+   "supuestos": [
+    "Que se cumpla la estimación de 500.000 visitantes",
+    "Que el real siga fuerte frente al guaraní",
+    "Que Brasil no endurezca los controles de compras"
+   ],
+   "conclusion": "El Black Friday muestra cómo la demanda externa sostiene una economía de frontera, pero también su dependencia de Brasil y del tipo de cambio."
+  },
+  "mas": [
+   [
+    "ABC Color",
+    "https://www.abc.com.py/este/2026/11/23/black-friday-de-ciudad-del-este-habria-movido-usd-350-millones-en-cuatro-dias/",
+    "2026-11-23"
+   ],
+   [
+    "ABC Color",
+    "https://www.abc.com.py/economia/2026/11/30/mas-de-us-350-millones-movio-el-black-friday-en-frontera-dice-viceministro-de-comercio/",
+    "2026-11-30"
+   ]
+  ]
+ },
+ {
+  "id": "carne-exporta-menos",
+  "fecha": "2026-12-01",
+  "medio": "Última Hora",
+  "url": "https://www.ultimahora.com/envios-del-sector-carnico-cayeron-hasta-24-5-en-un-ano-ante-menor-faena",
+  "opinion": false,
+  "titulo": "Se exporta 24,5 % menos carne, pero los dólares casi no caen: el precio subió",
+  "unidad": "micro",
+  "tema": "2.6",
+  "kc": "cambio",
+  "sector": [
+   "agro"
+  ],
+  "resumen": "Según el informe mensual del Senacsa, de enero a noviembre el sector cárnico vacuno exportó por US$ 1.955 millones, 7,2 % menos que los US$ 2.107,6 millones del mismo periodo de 2025. El volumen cayó mucho más: de 402.312 a 303.627 toneladas (−24,5 %). La faena bajó 23 % en el año, según el presidente del Senacsa, José Carlos Martin, citado por Última Hora.",
+  "contexto": "Si los ingresos caen 7 % mientras las toneladas caen casi 25 %, es porque el precio por tonelada subió con fuerza: la carne paraguaya se vende más cara. La causa está del lado de la oferta: hay menos ganado para faenar, y en el corto plazo la oferta de carne es muy inelástica, porque criar un novillo lleva años. Además, según Martin, con el guaraní fuerte los frigoríficos prefirieron vender más en el mercado local, donde reciben guaraníes. Chile sigue siendo el principal comprador (31 % del total) y Estados Unidos el segundo (19 %).",
+  "datos": [
+   [
+    "US$ 1.955 M",
+    "Exportaciones del sector cárnico vacuno, enero-noviembre 2026 (−7,2 %)"
+   ],
+   [
+    "303.627 t",
+    "Volumen exportado en el mismo periodo (−24,5 %)"
+   ],
+   [
+    "−23 %",
+    "Caída de la faena en el año, según el Senacsa"
+   ],
+   [
+    "−6,1 %",
+    "Caída del ingreso por carne bovina (−22,5 % en volumen)"
+   ],
+   [
+    "31 %",
+    "Participación de Chile, primer destino (US$ 570,4 millones)"
+   ],
+   [
+    "19 %",
+    "Participación de EE.UU. (US$ 359 millones)"
+   ]
+  ],
+  "clave": [
+   "−24,5 %",
+   "toneladas exportadas, con ingresos −7,2 %"
+  ],
+  "fig": {
+   "k": "mercado",
+   "mueve": "O",
+   "dir": -1
+  },
+  "cap": "Menos ganado para faenar: la oferta de carne se desplaza a la izquierda (O₁ a O₂). Como la oferta es inelástica en el corto plazo, el precio sube mucho y el ingreso cae menos que la cantidad.",
+  "pasos": [
+   "Hay menos ganado disponible y la faena cae 23 %",
+   "La oferta de carne se desplaza a la izquierda",
+   "El precio de la carne sube",
+   "Se exportan muchas menos toneladas",
+   "El ingreso en dólares cae poco porque cada tonelada vale más"
+  ],
+  "conceptos": [
+   [
+    "Elasticidad precio de la oferta (EPO)",
+    "Cuánto responde la cantidad ofrecida a un cambio del precio."
+   ],
+   [
+    "Oferta inelástica",
+    "La cantidad cambia poco ante el precio, por ejemplo porque producir lleva tiempo."
+   ],
+   [
+    "Ingreso por exportaciones",
+    "Precio por cantidad vendida al exterior."
+   ],
+   [
+    "Mercado interno",
+    "Ventas dentro del país, en guaraníes."
+   ]
+  ],
+  "diagramas": [
+   "oferta-demanda",
+   "exportaciones"
+  ],
+  "rel": [
+   "ue-auditoria-carne",
+   "cupos-ue-mercosur"
+  ],
+  "pregunta": {
+   "q": "Las toneladas exportadas cayeron 24,5 % y los ingresos solo 7,2 %. ¿Qué lo explica mejor?",
+   "opts": [
+    "Subió el precio por tonelada, porque la oferta se redujo",
+    "Bajó el precio, porque cayó la demanda mundial",
+    "El guaraní se depreció y los dólares valen más",
+    "Aumentó la elasticidad de la oferta"
+   ],
+   "ok": 0,
+   "fb": "Si el ingreso cae menos que la cantidad, el precio por tonelada subió: con menos ganado, la oferta se contrajo y el precio aumentó."
+  },
+  "evaluacion": {
+   "ganan": [
+    [
+     "Ganaderos con hacienda",
+     "Venden cada animal a precios históricos."
+    ],
+    [
+     "Consumidores de países compradores con poco abastecimiento local",
+     "Siguen recibiendo carne paraguaya, aunque más cara."
+    ]
+   ],
+   "pierden": [
+    [
+     "Consumidores paraguayos",
+     "La carne más cara pesa en la canasta básica."
+    ],
+    [
+     "Trabajadores de frigoríficos",
+     "Con 23 % menos faena hay menos horas y turnos."
+    ],
+    [
+     "Frigoríficos exportadores",
+     "Tienen capacidad ociosa y menos volumen para vender."
+    ]
+   ],
+   "corto": "La faena seguirá baja y el precio alto; el guaraní fuerte sigue empujando ventas al mercado local.",
+   "largo": "Los precios altos incentivan a retener vientres y ampliar el rodeo: en unos años la oferta será más elástica y la cantidad puede recuperarse.",
+   "supuestos": [
+    "Que la demanda externa (Chile, EE.UU., Israel, Taiwán) se mantenga firme.",
+    "Que no haya problemas sanitarios que cierren mercados.",
+    "Que el tipo de cambio no cambie bruscamente."
+   ],
+   "conclusion": "El caso muestra que el ingreso depende del precio y de la cantidad: una oferta inelástica protege los dólares en el corto plazo, pero no reemplaza la necesidad de producir más ganado."
+  }
  }
 ]
