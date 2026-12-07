@@ -13028,5 +13028,626 @@
    ],
    "conclusion": "La rebaja tiene base económica, porque bajaron los costos, y ayuda más a los hogares pobres; su duración depende de factores externos que el Gobierno no controla."
   }
+ },
+ {
+  "id": "dragado-puertos",
+  "fecha": "2026-11-28",
+  "medio": "La Nación",
+  "url": "https://www.lanacion.com.py/negocios/2026/11/28/dejar-de-depender-del-clima-sector-portuario-pide-un-plan-de-dragado-continuo/",
+  "mas": [
+   [
+    "La Nación",
+    "https://www.lanacion.com.py/negocios/2026/11/28/baruja-apunta-a-control-mas-ferreo-en-pesaje-para-mejorar-la-calidad-de-rutas/",
+    "2026-11-28"
+   ]
+  ],
+  "titulo": "Los puertos privados piden un plan permanente de dragado de los ríos",
+  "unidad": "micro",
+  "tema": "2.9",
+  "kc": "eficiencia",
+  "sector": [
+   "comercio",
+   "agro"
+  ],
+  "resumen": "La Cámara Paraguaya de Terminales y Puertos Privados (CATERPPA) pidió un programa permanente de dragado para que la navegabilidad de los ríos no dependa del clima, según La Nación del 28 de noviembre. Su presidente, Roberto Frigola Pecci, contó que en el último trimestre varios puertos del río Paraná vieron afectadas sus operaciones, y que con una cosecha récord de 12,6 millones de toneladas de soja el sector necesita previsibilidad. El mismo día, el ministro de Obras Públicas, Juan Carlos Baruja, propuso controlar más el peso de los camiones y sumar peajes para mantener las rutas.",
+  "contexto": "Un canal navegable se parece a un bien público: cuando está dragado, lo usan todas las barcazas y es difícil cobrarle a cada una (no exclusión), y que pase un barco no impide que pase otro (no rivalidad, hasta que hay congestión). Por eso ninguna empresa privada tiene incentivo a dragar sola: todos esperan que lo haga otro (el problema del polizón), y el mercado ofrece menos de lo que la sociedad necesita. El gremio pide además un plan maestro de la hidrovía acordado entre los países, mejores accesos a las terminales y costos logísticos competitivos. Las rutas tienen un problema parecido: los camiones con sobrepeso las dañan y el costo lo paga toda la sociedad, por eso Baruja plantea controles de peso y peajes.",
+  "datos": [
+   [
+    "12,6 M t",
+    "Cosecha récord de soja de esta campaña, según CATERPPA"
+   ],
+   [
+    "400.000",
+    "Personas que beneficiará la ruta de hormigón Pozo Colorado-Concepción, según el MOPC"
+   ]
+  ],
+  "clave": [
+   "12,6 M t",
+   "de soja que dependen de ríos navegables"
+  ],
+  "fig": {
+   "k": "oalp",
+   "s": 25
+  },
+  "cap": "Política de oferta: invertir en infraestructura (dragado, rutas) baja los costos logísticos y desplaza la OALP a la derecha.",
+  "pasos": [
+   "El dragado beneficia a todas las barcazas, paguen o no",
+   "Ninguna empresa quiere pagar sola: problema del polizón",
+   "El mercado ofrece poco dragado y los ríos dependen del clima",
+   "Con bajantes o crecidas, los puertos frenan y suben los fletes",
+   "El gremio pide que el Estado lo provea de forma permanente"
+  ],
+  "conceptos": [
+   [
+    "Bien público",
+    "Bien no rival y no excluible: el mercado lo ofrece en cantidad insuficiente o no lo ofrece."
+   ],
+   [
+    "Problema del polizón",
+    "Cuando alguien se beneficia de un bien sin pagar por él."
+   ],
+   [
+    "Infraestructura",
+    "Capital físico básico (rutas, puertos, canales) que baja los costos de producir y comerciar."
+   ],
+   [
+    "Política de oferta intervencionista",
+    "Inversión pública que aumenta la capacidad productiva de la economía."
+   ]
+  ],
+  "diagramas": [
+   "politicas-oferta",
+   "externalidad"
+  ],
+  "rel": [
+   "soja-molienda-record",
+   "biodiesel-b100-fluvial",
+   "maiz-exportaciones"
+  ],
+  "pregunta": {
+   "q": "¿Por qué una empresa privada no draga el río por su cuenta, aunque lo necesite?",
+   "opts": [
+    "Porque no puede impedir que otras barcazas usen el canal sin pagar",
+    "Porque el dragado es un bien inferior",
+    "Porque la demanda de dragado es perfectamente elástica",
+    "Porque el Estado prohíbe dragar"
+   ],
+   "ok": 0,
+   "fb": "El canal dragado es no excluible: quien no pagó también lo usa. Ese problema del polizón hace que el mercado lo provea poco."
+  },
+  "evaluacion": {
+   "ganan": [
+    [
+     "Exportadores de granos y carne",
+     "Ríos navegables todo el año bajan los fletes y el riesgo de parar."
+    ],
+    [
+     "Puertos privados",
+     "Pueden operar sin interrupciones por bajantes o crecidas."
+    ]
+   ],
+   "pierden": [
+    [
+     "El Estado",
+     "Tiene que financiar el dragado con impuestos o deuda, en un año de déficit alto."
+    ],
+    [
+     "Transportistas con sobrepeso",
+     "Pagarían más controles y peajes en las rutas."
+    ]
+   ],
+   "corto": "Mientras no haya un plan permanente, los puertos seguirán expuestos a interrupciones por el clima.",
+   "largo": "Un dragado continuo y un plan regional de la hidrovía bajarían los costos logísticos y harían más competitivas las exportaciones.",
+   "supuestos": [
+    "Que el Estado tenga fondos para un contrato permanente",
+    "Que los países de la hidrovía coordinen el plan",
+    "Que el beneficio supere el costo del dragado"
+   ],
+   "conclusion": "El dragado es un caso típico de bien público que el mercado no provee solo; tiene sentido que el Estado lo financie, quizás con un peaje a los usuarios, pero en plena estrechez fiscal tendrá que competir con otros gastos."
+  }
+ },
+ {
+  "id": "informalidad-bid",
+  "fecha": "2026-11-28",
+  "medio": "ABC Color",
+  "url": "https://www.abc.com.py/negocios/2026/11/10/indice-bid-hay-empleo-e-ingresos-suficientes-pero-la-informalidad-sobra/",
+  "titulo": "Informalidad: baja a 56,8 %, pero hay más trabajadores informales que hace un año",
+  "unidad": "macro",
+  "tema": "3.3",
+  "kc": "equidad",
+  "inst": [
+   "ine"
+  ],
+  "resumen": "Según datos del INE publicados por ABC Color el 28 de noviembre, la informalidad entre los ocupados no agropecuarios bajó a 56,8 % en el tercer trimestre de 2026 (58,2 % un año antes), pero la cantidad de trabajadores informales subió a 1.635.622 sobre 2.880.049 ocupados no agropecuarios. El desempleo bajó de 4,9 % a 4,1 % y hay 3.290.206 ocupados, 66.149 más que un año antes. Antes, en el Índice de Mejores Trabajos 2026 del BID (ABC Color, 10 nov), Paraguay quedó 7.º de 17 con 59,8 puntos: 3.º en cantidad de empleo (80 puntos), pero 10.º en calidad (39,4) y 12.º de 15 en formalidad (20,1).",
+  "contexto": "La tasa baja porque el empleo formal crece más rápido, no porque haya menos informales: es la diferencia entre una proporción y un número absoluto. Según el INE, en 2025 la informalidad llegaba a 81,7 % en la construcción, a 73,5 % en las microempresas y a 79,8 % entre quienes ganan menos de un salario mínimo; entre quienes tienen 13 a 18 años de estudio baja a 36,5 %. Además, la mitad (50,7 %) de los 551.193 asalariados privados informales trabaja en empresas formales. Un estudio del BID citado por ABC Color atribuye la informalidad a la baja productividad, los costos de contratar formalmente y la complejidad de las normas. Los informales no aportan a la jubilación ni tienen seguro, y el Estado recauda menos: por eso un desempleo bajo no alcanza para medir la salud del mercado laboral.",
+  "datos": [
+   [
+    "56,8 %",
+    "Informalidad de ocupados no agropecuarios (INE, 3.er trim. 2026; un año antes: 58,2 %)"
+   ],
+   [
+    "1.635.622",
+    "Trabajadores informales no agropecuarios (3.er trim. 2026)"
+   ],
+   [
+    "4,1 %",
+    "Desempleo del 3.er trimestre (un año antes: 4,9 %)"
+   ],
+   [
+    "73,5 %",
+    "Informalidad en microempresas (2025)"
+   ],
+   [
+    "81,7 %",
+    "Informalidad en la construcción (2025)"
+   ],
+   [
+    "88,3 %",
+    "Ocupados no agropecuarios pobres con empleo informal (2025)"
+   ],
+   [
+    "7.º de 17",
+    "Puesto de Paraguay en el índice laboral del BID (59,8 puntos)"
+   ],
+   [
+    "20,1",
+    "Puntaje en formalidad del BID (12.º de 15)"
+   ]
+  ],
+  "clave": [
+   "56,8 %",
+   "de los ocupados no agropecuarios es informal"
+  ],
+  "fig": {
+   "k": "barras",
+   "u": "% informal (2025)",
+   "rows": [
+    [
+     "Sin instrucción",
+     90.1
+    ],
+    [
+     "Construcción",
+     81.7,
+     1
+    ],
+    [
+     "Menos de 1 salario mínimo",
+     79.8
+    ],
+    [
+     "Microempresas",
+     73.5
+    ],
+    [
+     "Comercio, restaurantes y hoteles",
+     63.9
+    ],
+    [
+     "13 a 18 años de estudio",
+     36.5
+    ],
+    [
+     "3 salarios mínimos o más",
+     26.2
+    ]
+   ]
+  },
+  "cap": "Informalidad de los ocupados no agropecuarios según grupo, INE 2025 vía ABC Color: es mucho mayor con menos estudio, menos ingresos y en empresas chicas.",
+  "pasos": [
+   "La economía crea empleo, sobre todo en comercio y servicios",
+   "El empleo formal crece más rápido y la tasa de informalidad baja a 56,8 %",
+   "Pero el número de informales sigue subiendo",
+   "Sin aportes ni seguro, su productividad e ingresos quedan bajos",
+   "El Estado recauda menos y la pobreza persiste"
+  ],
+  "conceptos": [
+   [
+    "Tasa de informalidad",
+    "Porcentaje de los ocupados que trabaja sin registro ni seguridad social."
+   ],
+   [
+    "Empleo informal",
+    "Trabajo sin registro, sin aportes a la seguridad social ni protección laboral."
+   ],
+   [
+    "Calidad del empleo",
+    "Si el trabajo es formal y paga lo suficiente para salir de la pobreza."
+   ],
+   [
+    "Barreras al desarrollo",
+    "Factores que impiden que el crecimiento mejore el bienestar de toda la población."
+   ],
+   [
+    "Productividad",
+    "Producción por trabajador; sube con capital, capacitación y tecnología."
+   ]
+  ],
+  "diagramas": [
+   "politicas-oferta"
+  ],
+  "rel": [
+   "desempleo-41",
+   "consumo-cae",
+   "indice-miseria"
+  ],
+  "pregunta": {
+   "q": "La tasa de informalidad bajó de 58,2 % a 56,8 %, pero hay más trabajadores informales. ¿Cómo es posible?",
+   "opts": [
+    "Porque el empleo total creció y el formal creció más rápido",
+    "Porque el INE cambió la definición de desempleo",
+    "Porque bajó la población ocupada",
+    "Porque los informales pasaron a estar desempleados"
+   ],
+   "ok": 0,
+   "fb": "Una proporción puede bajar aunque el número suba si el total crece más: el empleo formal creció más rápido que el informal."
+  },
+  "evaluacion": {
+   "ganan": [
+    [
+     "Trabajadores con empleo",
+     "Paraguay tiene alta participación y ocupación: 3.º en la región en cantidad de empleo."
+    ],
+    [
+     "Microempresas informales",
+     "Evitan costos de registro, impuestos y aportes en el corto plazo."
+    ]
+   ],
+   "pierden": [
+    [
+     "Trabajadores informales",
+     "No tienen jubilación, seguro médico ni protección ante despidos."
+    ],
+    [
+     "IPS y el Estado",
+     "Menos aportantes y menos recaudación para financiar servicios."
+    ],
+    [
+     "Mujeres",
+     "Su puntaje de formalidad (17,1) es menor que el de los hombres (23,2)."
+    ]
+   ],
+   "corto": "La informalidad baja lentamente como proporción, pero sigue creciendo en número; la crisis de Ueno puede frenar la creación de empleo formal.",
+   "largo": "Si se reducen los costos de formalizarse y se mejora la capacitación, puede subir la productividad y la cobertura de jubilaciones.",
+   "supuestos": [
+    "Que los datos del BID sean comparables entre países",
+    "Que formalizarse no sea demasiado caro para las microempresas"
+   ],
+   "conclusion": "La baja de la tasa es una buena señal, pero con 1,6 millones de informales el mercado laboral sigue siendo una barrera al desarrollo; hace falta abaratar la formalización y mejorar la educación."
+  },
+  "mas": [
+   [
+    "ABC Color",
+    "https://www.abc.com.py/economia/2026/11/28/la-informalidad-laboral-afecta-al-568-de-los-ocupados-en-paraguay/",
+    "2026-11-28"
+   ]
+  ]
+ },
+ {
+  "id": "maquinaria-agricola-27",
+  "fecha": "2026-11-29",
+  "medio": "Última Hora",
+  "url": "https://www.ultimahora.com/importaciones-de-maquinarias-agricolas-crecieron-27-en-10-meses",
+  "titulo": "Las importaciones de maquinaria agrícola crecen 27 % con el guaraní fuerte",
+  "unidad": "macro",
+  "tema": "3.2",
+  "kc": "cambio",
+  "sector": [
+   "agro",
+   "comercio"
+  ],
+  "mundo": [
+   "petroleo"
+  ],
+  "resumen": "Entre enero y octubre de 2026 entraron maquinarias agrícolas por US$ 293,1 millones, según la Capeco citada por Última Hora. Los tractores lideran: 1.869 unidades por US$ 132 millones, 48 % más unidades que en 2025. Las cosechadoras fueron la única categoría que bajó (−16 % en unidades).",
+  "contexto": "Comprar tractores, sembradoras o pulverizadoras es inversión: el componente de la demanda agregada que además aumenta la capacidad de producir del país. La Capeco cree que el aumento se explica en parte por la apreciación del guaraní, que abarató en moneda local los equipos importados. Es un ejemplo de cómo el tipo de cambio afecta las decisiones de inversión. El mismo informe muestra que el petróleo Brent promedió US$ 89,7 por barril en diez meses, 29,6 % más que un año antes, y que el gasoil importado costó en promedio US$ 1 por litro, frente a US$ 0,6 en 2025: un costo más alto para el campo.",
+  "datos": [
+   [
+    "US$ 293,1 M",
+    "Importación de maquinaria agrícola, enero-octubre de 2026"
+   ],
+   [
+    "1.869",
+    "Tractores importados (US$ 132 M), 48 % más unidades"
+   ],
+   [
+    "US$ 54,9 M",
+    "Pulverizadoras (390 unidades, 23,8 % más)"
+   ],
+   [
+    "−16 %",
+    "Cosechadoras: 273 unidades, la única categoría que bajó"
+   ],
+   [
+    "US$ 89,7",
+    "Precio promedio del Brent en 10 meses (+29,6 %)"
+   ]
+  ],
+  "clave": [
+   "+27 %",
+   "de maquinaria agrícola importada en 10 meses"
+  ],
+  "fig": {
+   "k": "oalp",
+   "s": 20
+  },
+  "cap": "Más maquinaria es más inversión: a corto plazo sube la demanda agregada y, a largo plazo, crece la capacidad productiva, lo que desplaza la OALP a la derecha.",
+  "pasos": [
+   "El guaraní se aprecia frente al dólar",
+   "Los equipos importados cuestan menos guaraníes",
+   "Los productores invierten en tractores, pulverizadoras y sembradoras",
+   "Sube la inversión (I), un componente de la DA",
+   "Con más capital, crece la capacidad productiva (OALP a la derecha)"
+  ],
+  "conceptos": [
+   [
+    "Inversión",
+    "Gasto de las empresas en bienes de capital, como maquinaria, que sirven para producir otros bienes."
+   ],
+   [
+    "Bienes de capital",
+    "Bienes que se usan para producir, no para consumir."
+   ],
+   [
+    "Apreciación",
+    "Cuando la moneda local gana valor y lo importado se vuelve más barato."
+   ]
+  ],
+  "diagramas": [
+   "da-oa-oacp",
+   "tipo-cambio"
+  ],
+  "rel": [
+   "dolar-agro",
+   "soja-molienda-record",
+   "el-nino-cosecha"
+  ],
+  "pregunta": {
+   "q": "¿Por qué la compra de tractores importados puede desplazar la OALP a la derecha?",
+   "opts": [
+    "Porque aumenta el capital y la capacidad de producir",
+    "Porque baja los precios de los alimentos de inmediato",
+    "Porque reduce las importaciones",
+    "Porque aumenta el consumo de los hogares"
+   ],
+   "ok": 0,
+   "fb": "La inversión en bienes de capital aumenta la cantidad y calidad de los factores de producción, así que crece la producción potencial."
+  },
+  "evaluacion": {
+   "ganan": [
+    [
+     "Productores agrícolas",
+     "Equipan su campo a menor costo en guaraníes."
+    ],
+    [
+     "Importadores de maquinaria",
+     "Venden más unidades."
+    ]
+   ],
+   "pierden": [
+    [
+     "Fabricantes locales de equipos",
+     "Compiten con importados más baratos."
+    ],
+    [
+     "Balanza comercial",
+     "Más importaciones restan a las exportaciones netas a corto plazo."
+    ]
+   ],
+   "corto": "La inversión aumenta la DA, aunque parte del gasto se va al exterior como importaciones.",
+   "largo": "Más maquinaria puede subir la productividad y la cosecha, y con ella las exportaciones futuras.",
+   "supuestos": [
+    "Que el aumento se deba en parte al tipo de cambio, como estima la Capeco",
+    "Que la maquinaria se use de forma eficiente",
+    "Que el clima y los precios permitan rentabilizarla"
+   ],
+   "conclusion": "Es una buena señal para la capacidad productiva del agro, aunque depende de un tipo de cambio que ya cambió con la crisis de noviembre y de cosechas que El Niño puede afectar."
+  }
+ },
+ {
+  "id": "pib-2025-71",
+  "fecha": "2026-11-30",
+  "medio": "Última Hora",
+  "url": "https://www.ultimahora.com/pib-crecio-un-7-1-en-2025-segun-el-bcp",
+  "mas": [
+   [
+    "La Nación",
+    "https://www.lanacion.com.py/negocios/2026/11/30/paraguay-crecio-71-en-2025-la-mayor-expansion-desde-el-2013/",
+    "2026-11-30"
+   ],
+   [
+    "ABC Color",
+    "https://www.abc.com.py/economia/2026/12/01/bcp-actualizo-datos-del-pib-y-confirmo-crecimiento-del-71-en-el-2025/",
+    "2026-12-01"
+   ],
+   [
+    "Prensa Mercosur",
+    "https://prensamercosur.org/2026/12/01/paraguay-el-pib-crecio-71-en-2025-con-expansion-en-casi-todos-los-sectores-de-la-economia/",
+    "2026-12-01"
+   ]
+  ],
+  "opinion": false,
+  "titulo": "El BCP corrige el PIB de 2025: creció 7,1 %, el mayor salto desde 2013",
+  "unidad": "macro",
+  "tema": "3.1",
+  "kc": "cambio",
+  "inst": [
+   "bcp"
+  ],
+  "sector": [
+   "agro",
+   "energia",
+   "industria"
+  ],
+  "resumen": "Con sus Cuentas Nacionales Anuales, el BCP elevó el crecimiento real de 2025 de 6,6 % a 7,1 %, la cifra más alta desde 2013 (8,3 %) y más del doble del promedio de la última década (3,2 %). En valores corrientes, el PIB llegó a G. 370,98 billones, 9,7 % más que en 2024. Por el lado del gasto, la inversión (formación bruta de capital, +17,6 %) y el consumo privado (+5,8 %) explicaron casi todo el crecimiento, mientras que las importaciones (+8,0 %) crecieron más que las exportaciones (+5,7 %).",
+  "contexto": "Según La Nación, la corrección se debe sobre todo a que el MAG revisó al alza sus estimaciones de cosecha: la agricultura creció 13,3 % (antes se calculaba 10,5 %), con maíz, caña de azúcar, soja y canola. Electricidad y agua subió 10,1 % porque el río recuperó caudal y las binacionales generaron más; la industria creció 6,2 %, empujada por la elaboración de aceites (+26,2 %), y los servicios 6,7 %, con hoteles y restaurantes (+13,7 %) y transporte (+12,3 %) al frente. Última Hora destaca dos datos útiles para medir la economía: el Ingreso Nacional Bruto (G. 356,76 billones) es menor que el PIB porque Paraguay paga más rentas al exterior de las que recibe, y las ganancias empresariales (excedente bruto de explotación, +11,0 %) crecieron más que los salarios (+8,4 %). ABC Color advierte que, pese a las buenas cifras, para muchos ciudadanos ese crecimiento «no llega», y que parte del salto es un efecto estadístico de recuperación del agro y la energía tras años malos.",
+  "datos": [
+   [
+    "7,1 %",
+    "Crecimiento real del PIB en 2025 (antes: 6,6 %)"
+   ],
+   [
+    "G. 370,98 bill.",
+    "PIB nominal de 2025 (+9,7 % en valores corrientes)"
+   ],
+   [
+    "3,2 %",
+    "Crecimiento promedio de los últimos diez años"
+   ],
+   [
+    "+13,3 %",
+    "Agricultura (maíz, arroz, trigo y algodón)"
+   ],
+   [
+    "+17,6 %",
+    "Formación bruta de capital: aportó 4,2 puntos al crecimiento"
+   ],
+   [
+    "+5,8 %",
+    "Consumo privado: aportó 3,8 puntos"
+   ],
+   [
+    "−0,4 %",
+    "Consumo público"
+   ],
+   [
+    "−0,9 pp",
+    "Aporte de las exportaciones netas (importaciones +8,0 %, exportaciones +5,7 %)"
+   ],
+   [
+    "G. 356,76 bill.",
+    "Ingreso Nacional Bruto, menor que el PIB por el pago neto de rentas al exterior"
+   ],
+   [
+    "+11,0 % / +8,4 %",
+    "Ganancias empresariales frente a remuneraciones de los trabajadores"
+   ]
+  ],
+  "clave": [
+   "7,1 %",
+   "Crecimiento del PIB en 2025, el mayor desde 2013"
+  ],
+  "fig": {
+   "k": "barras",
+   "u": "% de crecimiento real en 2025",
+   "rows": [
+    [
+     "Agricultura",
+     13.3,
+     1
+    ],
+    [
+     "Electricidad y agua",
+     10.1
+    ],
+    [
+     "Servicios",
+     6.7
+    ],
+    [
+     "Industria",
+     6.2
+    ],
+    [
+     "Construcción",
+     5.8
+    ],
+    [
+     "Ganadería",
+     5.6
+    ],
+    [
+     "PIB total",
+     7.1,
+     1
+    ]
+   ]
+  },
+  "cap": "Crecimiento real de cada sector en 2025, según las Cuentas Nacionales Anuales del BCP: la agricultura y la energía crecieron mucho más que el PIB total (7,1 %).",
+  "pasos": [
+   "El MAG corrige al alza sus datos de cosecha de 2025",
+   "El BCP recalcula el valor agregado de la agricultura: 13,3 %",
+   "Más generación en las binacionales y más inversión empujan el resto",
+   "El PIB real de 2025 pasa de 6,6 % a 7,1 %",
+   "Las importaciones crecen más que las exportaciones y restan 0,9 puntos"
+  ],
+  "conceptos": [
+   [
+    "PIB real",
+    "Valor de la producción a precios constantes: mide cuánto más se produjo, sin el efecto de los precios."
+   ],
+   [
+    "PIB nominal",
+    "Valor de la producción a precios corrientes; aquí creció 9,7 % porque también subieron los precios."
+   ],
+   [
+    "Método del gasto",
+    "PIB = C + I + G + (X − M)."
+   ],
+   [
+    "Ingreso Nacional Bruto (INB)",
+    "PIB más las rentas recibidas del exterior menos las pagadas al exterior."
+   ],
+   [
+    "Efecto estadístico (de base)",
+    "Una tasa alta que se explica en parte porque el año anterior fue malo."
+   ]
+  ],
+  "diagramas": [
+   "da-oa-da",
+   "da-oa-oacp"
+  ],
+  "rel": [
+   "dende-2027",
+   "itau-proyeccion",
+   "soja-molienda-record",
+   "maquinaria-agricola-27",
+   "el-nino-cosecha"
+  ],
+  "pregunta": {
+   "q": "En 2025 el PIB nominal de Paraguay creció 9,7 % y el PIB real 7,1 %. ¿Qué explica la diferencia?",
+   "opts": [
+    "Que también subieron los precios de lo producido",
+    "Que el país pagó rentas al exterior",
+    "Que las importaciones crecieron más que las exportaciones",
+    "Que el consumo público cayó 0,4 %"
+   ],
+   "ok": 0,
+   "fb": "El PIB nominal mide la producción a precios corrientes; el real, a precios constantes. La brecha entre ambos refleja el aumento de los precios (el deflactor del PIB)."
+  },
+  "evaluacion": {
+   "ganan": [
+    [
+     "Productores agrícolas",
+     "La cosecha de maíz, arroz, trigo y algodón se recuperó y la agricultura creció 13,3 %."
+    ],
+    [
+     "Empresas",
+     "El excedente bruto de explotación subió 11,0 %, más que las remuneraciones."
+    ],
+    [
+     "Estado (calificación y deuda)",
+     "Un PIB más grande baja la deuda como porcentaje del PIB y mejora la imagen ante inversores."
+    ]
+   ],
+   "pierden": [
+    [
+     "Trabajadores, en términos relativos",
+     "Las remuneraciones crecieron 8,4 %, menos que las ganancias: su parte del ingreso cae."
+    ],
+    [
+     "Industria del azúcar y del calzado",
+     "La producción de azúcar cayó 25,3 % y la de cuero y calzado 2,5 %."
+    ]
+   ],
+   "corto": "La revisión mejora los indicadores que se calculan sobre el PIB (deuda, déficit, presión tributaria), pero no cambia la situación de 2026, marcada por la crisis de Ueno.",
+   "largo": "Un crecimiento basado en la inversión (+17,6 %) amplía la capacidad productiva (OALP a la derecha); si depende del clima y de la soja, puede volver a caer en un año de sequía o de El Niño.",
+   "supuestos": [
+    "Que los datos del MAG y del BCP sean fiables.",
+    "Que la inversión de 2025 se mantenga y no haya sido algo puntual.",
+    "Que no cuente la economía informal que el PIB no mide bien."
+   ],
+   "conclusion": "El 7,1 % es un buen dato de producción, pero el PIB no muestra cómo se reparte: las ganancias crecieron más que los salarios y buena parte del salto se explica por la recuperación del agro tras años malos."
+  }
  }
 ]
