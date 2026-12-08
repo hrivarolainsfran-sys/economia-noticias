@@ -14053,5 +14053,586 @@
    ],
    "conclusion": "El caso muestra que el ingreso depende del precio y de la cantidad: una oferta inelástica protege los dólares en el corto plazo, pero no reemplaza la necesidad de producir más ganado."
   }
+ },
+ {
+  "id": "recaudacion-noviembre",
+  "fecha": "2026-12-01",
+  "medio": "Última Hora",
+  "url": "https://www.ultimahora.com/caso-ueno-tuvo-impacto-minimo-en-recaudacion-de-noviembre-pero-sigue-caida-en-aduanas",
+  "opinion": false,
+  "titulo": "Recaudación a noviembre: sube 1,3 %, con impuestos internos en alza y la aduana en caída",
+  "unidad": "macro",
+  "tema": "3.6",
+  "kc": "intervencion",
+  "inst": [
+   "dnit",
+   "mef"
+  ],
+  "resumen": "La DNIT informó que de enero a noviembre recaudó G. 39,7 billones, 1,3 % más que en el mismo periodo de 2025. En noviembre, los impuestos internos sumaron G. 2,4 billones (+4,4 %), mientras que la aduana cayó 8,2 % en el mes y 9,8 % en el acumulado del año. Según el titular de la DNIT, Óscar Orué, Ueno afectó la primera quincena, pero luego los pagos se normalizaron.",
+  "contexto": "La aduana cobra sobre el valor en dólares de lo importado: con un guaraní más fuerte, el mismo cargamento equivale a menos guaraníes y se recauda menos. A eso se suma la rebaja del 50 % del impuesto al diésel. Los impuestos internos crecen sobre todo por el IRE y el impuesto a los dividendos, en especial de la banca, la electricidad y la construcción. Con ingresos que crecen mucho menos de lo previsto en el Presupuesto, el Gobierno pidió más de US$ 600 millones de deuda para cerrar el año.",
+  "datos": [
+   [
+    "G. 39,7 billones",
+    "Recaudación de la DNIT, enero-noviembre 2026 (+1,3 %)"
+   ],
+   [
+    "+4,4 %",
+    "Impuestos internos en noviembre (G. 2,4 billones)"
+   ],
+   [
+    "+9,4 %",
+    "Impuestos internos acumulados en el año"
+   ],
+   [
+    "−8,2 %",
+    "Recaudación aduanera en noviembre"
+   ],
+   [
+    "−9,8 %",
+    "Aduana acumulada a noviembre (G. 14,7 billones)"
+   ],
+   [
+    "5 % del PIB",
+    "Crecimiento de los ingresos que proyecta la DNIT para fin de año"
+   ]
+  ],
+  "clave": [
+   "+1,3 %",
+   "recaudación acumulada a noviembre"
+  ],
+  "fig": {
+   "k": "barras",
+   "u": "%",
+   "rows": [
+    [
+     "Impuestos internos (nov.)",
+     4.4,
+     0
+    ],
+    [
+     "Internos acumulados",
+     9.4,
+     0
+    ],
+    [
+     "Total acumulado",
+     1.3,
+     1
+    ],
+    [
+     "Aduana (nov.)",
+     -8.2,
+     0
+    ],
+    [
+     "Aduana acumulada",
+     -9.8,
+     0
+    ]
+   ]
+  },
+  "cap": "Variación frente a 2025: los impuestos internos crecen, pero la caída de la aduana (guaraní fuerte y rebaja del ISC al diésel) deja el total casi estancado.",
+  "pasos": [
+   "El guaraní se aprecia frente al dólar",
+   "Las importaciones valen menos guaraníes en la aduana",
+   "Además se rebaja a la mitad el ISC del diésel",
+   "La recaudación aduanera cae 9,8 % en el año",
+   "El total apenas crece y el Gobierno se endeuda para cerrar 2026"
+  ],
+  "conceptos": [
+   [
+    "Ingresos tributarios",
+    "Lo que el Estado recauda con impuestos; financia el gasto público."
+   ],
+   [
+    "Impuesto indirecto",
+    "Grava el consumo o las importaciones, como el IVA o el ISC."
+   ],
+   [
+    "Déficit fiscal",
+    "Cuando el gasto público supera los ingresos."
+   ],
+   [
+    "Estabilizador automático",
+    "Recaudación que cae sola cuando se enfría la actividad."
+   ]
+  ],
+  "diagramas": [
+   "politica-fiscal",
+   "tipo-cambio"
+  ],
+  "rel": [
+   "letras-tesoro-600m",
+   "deficit-octubre",
+   "isc-diesel",
+   "dnit-ueno"
+  ],
+  "pregunta": {
+   "q": "¿Por qué un guaraní más fuerte reduce la recaudación de la aduana?",
+   "opts": [
+    "Porque las importaciones valen menos guaraníes y el impuesto se calcula sobre ese valor",
+    "Porque suben los aranceles",
+    "Porque se importa menos por la depreciación",
+    "Porque baja el IRE de los bancos"
+   ],
+   "ok": 0,
+   "fb": "Los tributos de aduana se calculan sobre el valor en guaraníes de lo importado; si el dólar baja, el mismo bien paga menos."
+  },
+  "evaluacion": {
+   "ganan": [
+    [
+     "Importadores y consumidores",
+     "Pagan menos impuestos en guaraníes por los bienes importados y el diésel."
+    ],
+    [
+     "Transportistas",
+     "Se benefician de la rebaja del ISC al diésel."
+    ]
+   ],
+   "pierden": [
+    [
+     "El Estado",
+     "Recauda menos de lo presupuestado y tiene que endeudarse."
+    ],
+    [
+     "Proveedores y beneficiarios del gasto",
+     "Corren el riesgo de atrasos en los pagos."
+    ]
+   ],
+   "corto": "La DNIT espera que diciembre, el mes de más compras, mejore la recaudación; el déficit se cubre con letras del Tesoro y préstamos.",
+   "largo": "Si la recaudación depende mucho de la aduana y del tipo de cambio, las cuentas públicas quedan expuestas a los vaivenes del dólar; ampliar la base de impuestos internos da más estabilidad.",
+   "supuestos": [
+    "Que el consumo de diciembre no caiga por la crisis de Ueno.",
+    "Que el guaraní no siga apreciándose.",
+    "Que la rebaja del ISC termine el 31 de diciembre."
+   ],
+   "conclusion": "Los impuestos internos muestran que la economía sigue creciendo, pero la caída de la aduana y las rebajas de impuestos dejan al fisco con poco margen; el desafío es no cerrar el año con más deuda de corto plazo."
+  }
+ },
+ {
+  "id": "dolar-6700-2027",
+  "fecha": "2026-12-01",
+  "medio": "ABC Color",
+  "url": "https://www.abc.com.py/economia/2026/12/01/proyectan-una-cotizacion-de-g-6700-segun-exportaciones-y-flujos-de-capital/",
+  "mas": [
+   [
+    "La Nación",
+    "https://www.lanacion.com.py/negocios/2026/11/30/el-dolar-arranca-la-semana-a-la-baja-y-se-ubica-por-debajo-de-los-g-6300/",
+    "2026-11-30"
+   ]
+  ],
+  "opinion": false,
+  "titulo": "Proyectan un dólar a G. 6.700 en 2027: dependerá de la Fed, la soja y los capitales",
+  "unidad": "global",
+  "tema": "4.5",
+  "kc": "interdependencia",
+  "mundo": [
+   "eeuu",
+   "brasil",
+   "argentina"
+  ],
+  "resumen": "ABC Color recoge un análisis de Bloomberg Línea, con estimaciones de UBS Global Wealth Management y Greyhound Trading, según el cual el guaraní podría depreciarse hasta unos G. 6.700 por dólar en 2027; el diario aclara que es un escenario probable, no una certeza. Para Brasil, UBS proyecta R$ 5,50 por dólar en el primer trimestre y R$ 5,80 a fin de año, y en Argentina el mercado espera entre ARS 1.950 y 2.000 de promedio. Por ahora el dólar baja: el 30 de noviembre cotizaba G. 6.120 a la compra y G. 6.280 a la venta en las casas de cambio, y el promedio interbancario fue G. 6.357,79, según La Nación.",
+  "contexto": "El análisis señala tres factores para Paraguay: las exportaciones agrícolas, los ingresos de las binacionales y la entrada de capitales por la deuda pública emitida en guaraníes en el exterior. Si la Reserva Federal sube sus tasas y el BCP no lo acompaña, la diferencia de tasas se achica, los activos en guaraníes atraen menos y aumenta la demanda de dólares. En cambio, mejores precios de la soja traerían más dólares al país y frenarían la depreciación. ABC Color advierte que hay que distinguir los dólares que vienen de la producción de los que vienen de operaciones financieras, que son menos estables. Un real o un peso argentino que se deprecien más que el guaraní abaratan los productos de Brasil y Argentina y restan competitividad a los productores paraguayos.",
+  "datos": [
+   [
+    "G. 6.700",
+    "Dólar proyectado para 2027 (escenario de UBS y Greyhound Trading, vía Bloomberg Línea)"
+   ],
+   [
+    "G. 6.120 / 6.280",
+    "Compra y venta minorista el 30 de noviembre (La Nación)"
+   ],
+   [
+    "G. 6.357,79",
+    "Promedio interbancario del 30 de noviembre, según el BCP (La Nación)"
+   ],
+   [
+    "G. 6.255 / 6.100",
+    "Dólar previsto para fin de 2026 por analistas locales y por Itaú"
+   ],
+   [
+    "R$ 5,50 → 5,80",
+    "Real por dólar proyectado por UBS para 2027"
+   ],
+   [
+    "ARS 1.950-2.000",
+    "Peso argentino por dólar, promedio esperado para 2027"
+   ]
+  ],
+  "clave": [
+   "G. 6.700",
+   "Dólar proyectado para 2027"
+  ],
+  "fig": {
+   "k": "divisas",
+   "mueve": "D",
+   "dir": -1
+  },
+  "cap": "Si la Fed sube su tasa y la del BCP no cambia, invertir en guaraníes atrae menos: cae la demanda de guaraníes (D₁ a D₂) y el guaraní se deprecia (el dólar sube hacia G. 6.700).",
+  "pasos": [
+   "La Fed podría subir su tasa de interés",
+   "Se achica la diferencia entre las tasas de Paraguay y EE.UU.",
+   "Los inversores compran menos activos en guaraníes",
+   "Cae la demanda de guaraníes y el guaraní se deprecia",
+   "Mejores precios de la soja podrían compensar con más dólares"
+  ],
+  "conceptos": [
+   [
+    "Depreciación",
+    "Pérdida de valor de una moneda flotante frente a otra."
+   ],
+   [
+    "Diferencial de tasas",
+    "Diferencia entre la tasa de interés local y la de otro país; atrae o espanta capitales."
+   ],
+   [
+    "Flujos de capital",
+    "Dinero que entra o sale del país para invertir en activos financieros."
+   ],
+   [
+    "Tipo de cambio flotante",
+    "Lo fijan la oferta y la demanda de divisas, con intervenciones ocasionales del banco central."
+   ]
+  ],
+  "diagramas": [
+   "tipo-cambio",
+   "politica-monetaria"
+  ],
+  "rel": [
+   "dolar-agro",
+   "dolar-6600",
+   "guarani-cae",
+   "maquinaria-agricola-27",
+   "bcp-cambiaria"
+  ],
+  "pregunta": {
+   "q": "Si la Reserva Federal sube su tasa y el BCP mantiene la suya, ¿qué le pasaría al guaraní, todo lo demás igual?",
+   "opts": [
+    "Se depreciaría, porque cae la demanda de activos en guaraníes",
+    "Se apreciaría, porque llegan más capitales",
+    "No cambiaría, porque el tipo de cambio es fijo",
+    "Se apreciaría, porque suben las importaciones"
+   ],
+   "ok": 0,
+   "fb": "Con menos diferencia de tasas, invertir en guaraníes rinde menos en comparación: baja la demanda de guaraníes y sube el dólar."
+  },
+  "evaluacion": {
+   "ganan": [
+    [
+     "Exportadores",
+     "Recibirían más guaraníes por cada dólar vendido."
+    ],
+    [
+     "Producción local que compite con importaciones",
+     "Lo importado se encarece en guaraníes."
+    ]
+   ],
+   "pierden": [
+    [
+     "Importadores y consumidores",
+     "Pagan más por bienes importados, lo que puede subir la inflación."
+    ],
+    [
+     "Hogares y empresas con deudas en dólares",
+     "Su deuda pesa más si ganan en guaraníes."
+    ]
+   ],
+   "corto": "Hoy el dólar baja hacia G. 6.300 tras el pico de la crisis de Ueno; la proyección habla de 2027.",
+   "largo": "El tipo de cambio dependerá de la tasa de la Fed, del precio de la soja y de que sigan entrando capitales por la deuda pública; los dólares financieros son menos estables que los de la producción.",
+   "supuestos": [
+    "Que la Fed suba sus tasas.",
+    "Que el BCP no acompañe con su tasa.",
+    "Que la cosecha y los precios de la soja sean normales."
+   ],
+   "conclusion": "Una proyección no es un pronóstico seguro: sirve para ver cómo se conectan tasas, comercio y capitales; para el BCP el desafío es cuidar la estabilidad sin encarecer el crédito."
+  }
+ },
+ {
+  "id": "carne-porcina-mercados",
+  "fecha": "2026-12-02",
+  "medio": "La Nación",
+  "url": "https://www.lanacion.com.py/negocios/2026/12/02/anuncian-apertura-de-mercados-de-chile-y-japon-para-la-carne-porcina-paraguaya/",
+  "opinion": false,
+  "titulo": "Chile y Japón abrirán sus mercados a la carne de cerdo paraguaya en 2027",
+  "unidad": "global",
+  "tema": "4.1",
+  "kc": "interdependencia",
+  "sector": [
+   "agro",
+   "industria"
+  ],
+  "resumen": "El ministro de Industria y Comercio, Marco Riquelme, anunció en la Expo Agrodinámica que el año que viene Chile y Japón habilitarán la carne porcina paraguaya, por primera vez. Hasta octubre se exportaron más de 16.000 toneladas de cerdo por más de US$ 43 millones, según el Senacsa citado por La Nación. Taiwán compra el 85 % del valor.",
+  "contexto": "Abrir un mercado no es bajar un arancel: es superar barreras sanitarias que cada país exige antes de comprar carne. Hoy las exportaciones de cerdo dependen casi de un solo comprador (Taiwán), y sumar destinos reduce ese riesgo. Con más demanda externa, los productores pueden crecer y aprovechar economías de escala; La Nación menciona que el grupo español Costa comprometió una inversión de US$ 300 millones en el rubro. Es un ejemplo de cómo el comercio internacional permite especializarse y vender a precios mundiales.",
+  "datos": [
+   [
+    "16.000 t",
+    "Carne porcina exportada a octubre de 2026"
+   ],
+   [
+    "US$ 43 M",
+    "Ingresos por esas exportaciones"
+   ],
+   [
+    "85 %",
+    "Participación de Taiwán en el valor exportado (12.497 t)"
+   ],
+   [
+    "US$ 4,4 M",
+    "Exportaciones a Brasil, segundo destino (2.354 t)"
+   ],
+   [
+    "US$ 300 M",
+    "Inversión comprometida por el Grupo Costa en el rubro"
+   ]
+  ],
+  "clave": [
+   "2",
+   "mercados nuevos para el cerdo en 2027"
+  ],
+  "fig": {
+   "k": "exportaciones"
+  },
+  "cap": "Con acceso al mercado mundial, los productores venden al precio mundial (más alto que el interno): la cantidad producida sube y la diferencia con el consumo local se exporta.",
+  "pasos": [
+   "Chile y Japón aprueban las condiciones sanitarias del cerdo paraguayo",
+   "Los productores pueden vender a más compradores",
+   "Aumenta la demanda de carne porcina paraguaya",
+   "Crecen la producción, la inversión y el empleo",
+   "Baja la dependencia de un solo mercado (Taiwán)"
+  ],
+  "conceptos": [
+   [
+    "Ventaja comparativa",
+    "Producir a menor costo de oportunidad que otro país."
+   ],
+   [
+    "Barrera no arancelaria",
+    "Exigencias sanitarias o técnicas que limitan importaciones."
+   ],
+   [
+    "Diversificación de mercados",
+    "Vender a más países para reducir el riesgo."
+   ],
+   [
+    "Economías de escala",
+    "Costo medio más bajo al producir más."
+   ]
+  ],
+  "diagramas": [
+   "exportaciones",
+   "arancel"
+  ],
+  "rel": [
+   "carne-exporta-menos",
+   "ue-auditoria-carne"
+  ],
+  "pregunta": {
+   "q": "¿Qué tipo de barrera se supera cuando Japón habilita la carne porcina paraguaya?",
+   "opts": [
+    "Una barrera no arancelaria (sanitaria)",
+    "Un arancel",
+    "Una cuota de importación de bienes industriales",
+    "Un subsidio a la exportación"
+   ],
+   "ok": 0,
+   "fb": "La habilitación sanitaria elimina una barrera no arancelaria: sin ella, la carne no puede entrar aunque no haya arancel."
+  },
+  "evaluacion": {
+   "ganan": [
+    [
+     "Productores e industria porcina",
+     "Tienen más compradores y pueden vender más caro."
+    ],
+    [
+     "Trabajadores del rubro",
+     "La expansión y la inversión crean empleo."
+    ],
+    [
+     "Consumidores de Chile y Japón",
+     "Tienen otra fuente de carne y más competencia."
+    ]
+   ],
+   "pierden": [
+    [
+     "Productores de cerdo de los países que importan",
+     "Enfrentan más competencia."
+    ],
+    [
+     "Consumidores paraguayos de cerdo",
+     "Si la demanda externa sube mucho, el precio interno puede subir."
+    ]
+   ],
+   "corto": "La habilitación rige desde 2027; en el corto plazo el beneficio son las inversiones que se anuncian.",
+   "largo": "Si se cumplen los controles sanitarios, el cerdo puede ser un rubro de exportación diversificado; un brote o un rechazo sanitario puede cerrar mercados de golpe.",
+   "supuestos": [
+    "Que la habilitación se concrete en 2027 como anunció el ministro.",
+    "Que se mantengan los estándares sanitarios.",
+    "Que la producción crezca para abastecer nuevos mercados."
+   ],
+   "conclusion": "Abrir mercados ayuda a diversificar exportaciones y depender menos de Taiwán, pero el beneficio depende de producir más con buena sanidad; el anuncio es una oportunidad, no un resultado."
+  }
+ },
+ {
+  "id": "letras-tesoro-600m",
+  "fecha": "2026-12-02",
+  "medio": "Última Hora",
+  "url": "https://www.ultimahora.com/menor-ingreso-fiscal-y-caso-ueno-obligan-al-gobierno-a-buscar-mas-de-usd-600-millones-en-nuevas-deudas",
+  "mas": [
+   [
+    "5Días",
+    "https://5dias.com.py/article/gobierno-recurre-a-nuevas-fuentes-de-financiamiento-para-cubrir-ms-de-us-600-millones",
+    "2026-11-28"
+   ],
+   [
+    "La Nación",
+    "https://www.lanacion.com.py/negocios/2026/11/28/gremios-insisten-en-mantener-responsabilidad-fiscal-y-piden-mayor-eficiencia-en-el-gasto/",
+    "2026-11-28"
+   ],
+   [
+    "ABC Color",
+    "https://www.abc.com.py/economia/2026/12/02/pgn-2026-ejecutivo-pide-otros-us-150-millones-de-deuda-un-dia-despues-de-solicitar-us-482-millones/",
+    "2026-12-02"
+   ]
+  ],
+  "titulo": "Recauda menos de lo previsto: el Gobierno pide emitir letras del Tesoro por G. 3,1 billones",
+  "unidad": "macro",
+  "tema": "3.6",
+  "kc": "intervencion",
+  "inst": [
+   "mef"
+  ],
+  "resumen": "El 25 de noviembre, el MEF presentó al Congreso un proyecto para emitir letras del Tesoro por hasta G. 3,1 billones (unos US$ 489,7 millones a G. 6.330), que se pagarían dentro de los 12 meses siguientes. Con un préstamo de US$ 150 millones del Banco Mundial, la nueva deuda pasa los US$ 600 millones, según Última Hora. La causa: al 20 de noviembre, los ingresos tributarios crecieron solo 1,3 % frente a 2025, cuando el Presupuesto 2026 suponía 8 %. ABC Color detalla que el 26 de noviembre el Ejecutivo envió el segundo pedido: el préstamo 9862-PY del Banco Mundial por US$ 150 millones, de apoyo presupuestario, y una ampliación del Presupuesto 2026 de G. 939.147 millones para el MOPC (rutas, caminos vecinales, puentes y dragado). Entre ambos pedidos suman G. 4,04 billones, unos US$ 639 millones.",
+  "contexto": "Cuando el Estado recauda menos de lo que planeó pero mantiene el gasto, el déficit crece y hay que financiarlo con deuda. Según el MEF, la recaudación sufrió por la apreciación del guaraní (13,9 % acumulada a octubre), que reduce en guaraníes los impuestos de importación, por la caída de hasta 15 % de los ingresos de las binacionales y por la crisis de Ueno. Las letras son deuda de corto plazo: ayudan a pagar a proveedores y a las constructoras a fin de año, pero hay que renovarlas o pagarlas en 2027. La Asociación Rural del Paraguay rechazó el nuevo endeudamiento y, junto con el Foro Multisectorial, pide bajar el déficit de 3,9 % a 2,9 % del PIB, según La Nación. Con el riesgo país en alza, cada nueva emisión puede costar una tasa de interés más alta.",
+  "datos": [
+   [
+    "G. 3,1 billones",
+    "Letras del Tesoro que pide emitir el MEF (unos US$ 489,7 millones)"
+   ],
+   [
+    "US$ 150 M",
+    "Préstamo del Banco Mundial, parte del pago de US$ 300 millones a constructoras"
+   ],
+   [
+    "1,3 %",
+    "Crecimiento nominal de los ingresos tributarios al 20 de noviembre (se esperaba 8 %)"
+   ],
+   [
+    "G. 38,28 billones",
+    "Ingresos tributarios de la Administración Central al 20 de noviembre"
+   ],
+   [
+    "13,9 %",
+    "Apreciación acumulada del guaraní a octubre, según el MEF"
+   ],
+   [
+    "US$ 454 M",
+    "Préstamos que esperan aprobación del Congreso (CAF y BID)"
+   ],
+   [
+    "G. 4,04 billones",
+    "Total de los dos pedidos de deuda (unos US$ 639 millones), según ABC Color"
+   ],
+   [
+    "G. 939.147 M",
+    "Ampliación del Presupuesto 2026 para el MOPC con el préstamo del Banco Mundial"
+   ]
+  ],
+  "clave": [
+   "US$ 600 M",
+   "de deuda nueva para cerrar 2026"
+  ],
+  "fig": {
+   "k": "barras",
+   "u": "% de crecimiento de la recaudación tributaria 2026",
+   "rows": [
+    [
+     "Previsto en el Presupuesto",
+     8
+    ],
+    [
+     "Real al 20 de noviembre",
+     1.3,
+     1
+    ]
+   ]
+  },
+  "cap": "Crecimiento de los ingresos tributarios en 2026: lo previsto en el Presupuesto (8 %) frente a lo recaudado al 20 de noviembre (1,3 %), según el MEF vía Última Hora. La diferencia se cubre con deuda.",
+  "pasos": [
+   "El guaraní se aprecia y la crisis de Ueno frena la actividad",
+   "La recaudación crece 1,3 % en vez de 8 %",
+   "El gasto comprometido (proveedores, constructoras) se mantiene",
+   "El déficit crece y el MEF pide letras del Tesoro y préstamos",
+   "Más deuda: más intereses futuros y menos margen fiscal"
+  ],
+  "conceptos": [
+   [
+    "Letras del Tesoro",
+    "Deuda pública de corto plazo (menos de un año) para cubrir faltantes de caja."
+   ],
+   [
+    "Déficit fiscal",
+    "Cuando el gasto del Estado supera sus ingresos en un año."
+   ],
+   [
+    "Deuda pública",
+    "Suma de lo que el Estado debe por los déficits acumulados."
+   ],
+   [
+    "Estabilizador automático",
+    "La recaudación cae sola cuando la economía se frena, lo que amortigua la caída de la DA."
+   ]
+  ],
+  "diagramas": [
+   "politica-fiscal",
+   "bonos"
+  ],
+  "rel": [
+   "deficit-octubre",
+   "vialeras-300m",
+   "pgn-suspendido",
+   "gremios-pgn-recorte",
+   "recaudacion-noviembre"
+  ],
+  "pregunta": {
+   "q": "¿Por qué la apreciación del guaraní reduce la recaudación, según el MEF?",
+   "opts": [
+    "Porque los impuestos sobre importaciones en dólares valen menos guaraníes",
+    "Porque los exportadores pagan más impuestos",
+    "Porque sube la inflación y baja el consumo",
+    "Porque el BCP deja de transferir utilidades"
+   ],
+   "ok": 0,
+   "fb": "Con un dólar más barato, el valor en guaraníes de lo importado baja, y con él el IVA y los aranceles que se cobran en la aduana."
+  },
+  "evaluacion": {
+   "ganan": [
+    [
+     "Proveedores y constructoras",
+     "Pueden cobrar antes de fin de año las deudas atrasadas del Estado."
+    ],
+    [
+     "Trabajadores de la construcción",
+     "Los pagos ayudan a sostener obras y empleos."
+    ]
+   ],
+   "pierden": [
+    [
+     "Contribuyentes futuros",
+     "Pagarán los intereses y el capital de la nueva deuda."
+    ],
+    [
+     "El Estado",
+     "Tiene menos margen fiscal y puede pagar tasas más altas si sube el riesgo país."
+    ]
+   ],
+   "corto": "Las letras dan liquidez para pagar compromisos de 2026 y evitar que la falta de pagos frene aún más la actividad.",
+   "largo": "Si la deuda de corto plazo se renueva una y otra vez, crece el costo de los intereses y puede afectar la calificación.",
+   "supuestos": [
+    "Que el Congreso apruebe la emisión",
+    "Que la recaudación se recupere en 2027",
+    "Que el mercado compre las letras a una tasa razonable"
+   ],
+   "conclusion": "Endeudarse en una caída de la recaudación puede ser razonable para no cortar pagos en plena crisis, pero solo si viene con un plan creíble para bajar el déficit; si no, posterga el problema."
+  }
  }
 ]

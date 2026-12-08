@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07",
+ "actualizado": "2026-12-08",
  "indicadores": [
   {
    "n": "Tasa del BCP",
@@ -412,6 +412,16 @@
     "7 dic",
     "Grupo Vázquez acumula tres impagos de bonos; la custodia separada permitió ubicar los activos de los fondos de Ueno.",
     "bonistas-ueno"
+   ],
+   [
+    "7 dic",
+    "El BCP adjudica la primera parte de los activos de Ueno a 10 entidades.",
+    "ueno-devolucion"
+   ],
+   [
+    "8 dic",
+    "Un informe estima hasta 54.900 empleos menos en 2027 por la crisis.",
+    "ueno-empleo-credito-2027"
    ]
   ],
   "lentes": [
@@ -430,6 +440,516 @@
   ]
  },
  "noticias": [
+  {
+   "id": "ueno-empleo-credito-2027",
+   "fecha": "2026-12-08",
+   "medio": "ABC Color",
+   "url": "https://www.abc.com.py/economia/2026/12/08/crisis-de-ueno-que-tan-fuerte-podria-ser-el-golpe-al-empleo-y-al-credito-en-2027/",
+   "titulo": "La crisis de Ueno podría dejar hasta 54.900 empleos menos y 17 % menos crédito en 2027",
+   "unidad": "macro",
+   "tema": "3.3",
+   "kc": "cambio",
+   "resumen": "Según un informe del economista Wildo González citado por ABC Color, en 2027 Paraguay tendría en promedio entre 20.500 y 54.900 ocupados menos que sin la crisis de Ueno, según cuánto se recupere del agujero del banco. En el escenario central (45 % de probabilidad) serían 28.100 empleos menos y el crédito caería hasta 9,2 %; si las pérdidas contagian a otras entidades, la caída del crédito llegaría a 17 %. Los préstamos entre bancos bajaron de G. 1,45 billones diarios a fines de octubre a G. 0,6 billones a fines de noviembre, mientras los depósitos de los bancos en el BCP subieron de G. 3,1 a G. 7,1 billones.",
+   "contexto": "El informe usa un modelo macroeconómico con sector bancario para medir cómo una pérdida de capital de los bancos llega a la economía real. Si los bancos y financieras absorben parte del agujero de US$ 1.900 millones, tienen menos capital para prestar y el crédito se encarece: caen la inversión y el consumo, y con ellos la demanda agregada. El economista aclara que no habla de despidos masivos, sino de menos ocupados que en un escenario sin crisis; dos tercios del ajuste serían personas que dejan de buscar trabajo y un tercio, desempleo. Que los bancos tengan liquidez pero se presten menos entre ellos muestra desconfianza, no falta de dinero, y explica por qué la política monetaria sola no alcanza.",
+   "datos": [
+    [
+     "54.900",
+     "Empleos menos en 2027 en el peor escenario (contagio), 1,68 % de 3,27 millones de ocupados"
+    ],
+    [
+     "28.100",
+     "Empleos menos en el escenario central (45 % de probabilidad)"
+    ],
+    [
+     "20.500",
+     "Empleos menos en el escenario favorable (30 % de probabilidad)"
+    ],
+    [
+     "−17 %",
+     "Caída máxima del crédito con contagio (−9,2 % en el central, −6,9 % en el favorable)"
+    ],
+    [
+     "G. 1,45 → 0,6 billones",
+     "Préstamos diarios entre bancos: fines de octubre frente a fines de noviembre"
+    ],
+    [
+     "G. 3,1 → 7,1 billones",
+     "Dinero de los bancos en la facilidad de depósito del BCP"
+    ],
+    [
+     "7 %-18 %",
+     "Parte del patrimonio de bancos y financieras que podrían perder (10 % en el central)"
+    ],
+    [
+     "G. 8,5 billones",
+     "Cartera de créditos de Ueno que no se transferiría (4,6 % del crédito)"
+    ],
+    [
+     "US$ 16 M",
+     "Colocaciones en Bolsa en noviembre (US$ 109 M en septiembre)"
+    ]
+   ],
+   "clave": [
+    "28.100",
+    "empleos menos en 2027 en el escenario central"
+   ],
+   "fig": {
+    "k": "macro",
+    "mueve": "D",
+    "dir": -1
+   },
+   "cap": "Menos crédito reduce la inversión y el consumo: la DA se desplaza de DA₁ a DA₂ y baja el PIB real, con menos empleo que sin la crisis.",
+   "pasos": [
+    "Ueno deja un agujero de US$ 1.900 millones",
+    "Parte de la pérdida recae sobre otros bancos y baja su capital",
+    "Los bancos prestan menos y desconfían entre sí",
+    "Caen la inversión y el consumo (la DA se desplaza a la izquierda)",
+    "Hay menos empleo y más inactividad que sin la crisis"
+   ],
+   "conceptos": [
+    [
+     "Desempleo cíclico",
+     "El que aparece cuando cae la demanda agregada."
+    ],
+    [
+     "Mercado interbancario",
+     "Donde los bancos se prestan dinero de un día para otro."
+    ],
+    [
+     "Contagio financiero",
+     "Cuando la quiebra de un banco pone en riesgo a otros."
+    ],
+    [
+     "Inactividad",
+     "Personas sin trabajo que no buscan empleo: no cuentan como desempleadas."
+    ]
+   ],
+   "diagramas": [
+    "da-oa-da",
+    "politica-monetaria"
+   ],
+   "rel": [
+    "financiamiento-2027",
+    "ueno-devolucion",
+    "bancos-ganancias-oct"
+   ],
+   "pregunta": {
+    "q": "Según el informe, ¿por qué bajan los préstamos entre bancos si hay liquidez?",
+    "opts": [
+     "Por desconfianza entre las entidades",
+     "Porque el BCP subió mucho la tasa",
+     "Porque no hay dinero en el sistema",
+     "Porque bajó la demanda de dólares"
+    ],
+    "ok": 0,
+    "fb": "Las tasas interbancarias se mantuvieron estables y los bancos depositaron más en el BCP: hay dinero, pero prefieren no prestárselo a otros bancos por miedo a nuevas pérdidas."
+   },
+   "evaluacion": {
+    "ganan": [
+     [
+      "Bancos más sólidos",
+      "Pueden captar clientes y depósitos que salen de entidades más débiles."
+     ]
+    ],
+    "pierden": [
+     [
+      "Trabajadores",
+      "Hasta 54.900 ocupados menos que sin la crisis, sobre todo por inactividad."
+     ],
+     [
+      "Pymes y hogares",
+      "Les cuesta más conseguir crédito para invertir o consumir."
+     ],
+     [
+      "Bancos y financieras",
+      "Podrían perder entre 7 % y 18 % de su patrimonio."
+     ]
+    ],
+    "corto": "Menos préstamos entre bancos y menos crédito nuevo frenan el consumo y la inversión en los próximos meses.",
+    "largo": "Si se recupera parte del agujero y vuelve la confianza, el crédito se normaliza; si hay contagio, el golpe al empleo dura todo 2027.",
+    "supuestos": [
+     "Cuánto se recupere del déficit de Ueno",
+     "Que no haya contagio a otras entidades",
+     "Que el Estado y el FGD absorban parte de la pérdida"
+    ],
+    "conclusion": "El informe muestra que una crisis bancaria llega al empleo a través del crédito y la demanda agregada; el tamaño del golpe depende sobre todo de quién paga la pérdida, una decisión de política más que de mercado."
+   },
+   "inst": [
+    "bcp"
+   ]
+  },
+  {
+   "id": "tarjetas-mora-oct",
+   "fecha": "2026-12-07",
+   "medio": "ABC Color",
+   "url": "https://www.abc.com.py/negocios/2026/12/07/saldo-de-tarjeteo-sigue-creciendo-y-la-mora-tambien-estos-datos-revela-el-bcp-al-mes-de-octubre/",
+   "titulo": "Deuda con tarjeta: las líneas chicas crecen 34 % y su mora sube a 8,6 %",
+   "unidad": "macro",
+   "tema": "3.2",
+   "kc": "bienestar",
+   "resumen": "Según los indicadores financieros del BCP a octubre, citados por ABC Color, el saldo de las tarjetas de crédito con líneas de hasta G. 3 millones llegó a G. 1,71 billones, 34,3 % más que un año antes, aunque venía creciendo cerca de 50 %. La morosidad de esas líneas subió a 8,6 %, frente a 7,3 % en octubre de 2025. Toda la cartera de tarjetas suma G. 7,50 billones (+23,5 %) y su mora pasó de 4,7 % a 6,1 %.",
+   "contexto": "Las líneas pequeñas son las de los hogares con menos ingresos, que usan la tarjeta para llegar a fin de mes. El crédito al consumo permite gastar hoy ingresos futuros: sostiene el consumo, el mayor componente de la demanda agregada, pero aumenta la deuda de los hogares. Si la mora sigue subiendo, los bancos endurecen el crédito y el consumo cae justo cuando la economía ya sufre por Ueno. Por eso el FMI pidió al país medidas prudenciales ante el rápido crecimiento de los préstamos de consumo.",
+   "datos": [
+    [
+     "G. 1,71 billones",
+     "Saldo de tarjetas con líneas de hasta G. 3 millones (octubre 2026)"
+    ],
+    [
+     "+34,3 %",
+     "Crecimiento interanual de ese saldo (venía cerca de 50 %)"
+    ],
+    [
+     "8,6 %",
+     "Mora en líneas de hasta G. 3 millones (7,3 % un año antes, 7,6 % en septiembre)"
+    ],
+    [
+     "G. 7,50 billones",
+     "Cartera total de tarjetas, +23,5 % interanual"
+    ],
+    [
+     "6,1 %",
+     "Mora de toda la cartera de tarjetas (4,7 % un año antes)"
+    ],
+    [
+     "4,3 %",
+     "Mora de las líneas de más de G. 10 millones"
+    ]
+   ],
+   "clave": [
+    "8,6 %",
+    "mora de las tarjetas con líneas de hasta G. 3 millones"
+   ],
+   "fig": {
+    "k": "barras",
+    "u": "% de mora",
+    "rows": [
+     [
+      "Líneas hasta G. 3 M",
+      8.6,
+      1
+     ],
+     [
+      "Líneas G. 5-10 M",
+      7.1,
+      0
+     ],
+     [
+      "Líneas más de G. 10 M",
+      4.3,
+      0
+     ],
+     [
+      "Total tarjetas",
+      6.1,
+      0
+     ]
+    ]
+   },
+   "cap": "Mora de las tarjetas de crédito por tamaño de la línea, octubre de 2026: es más alta en las líneas chicas, las de los hogares más vulnerables.",
+   "pasos": [
+    "Los ingresos de muchos hogares no alcanzan",
+    "Usan la tarjeta para gastos diarios y crece la deuda",
+    "El consumo se sostiene a corto plazo",
+    "Sube la mora porque la deuda crece más que los ingresos",
+    "Los bancos pueden restringir el crédito y el consumo caería"
+   ],
+   "conceptos": [
+    [
+     "Consumo",
+     "Gasto de los hogares; el mayor componente de la demanda agregada."
+    ],
+    [
+     "Morosidad",
+     "Parte de los préstamos que se pagan con atraso."
+    ],
+    [
+     "Medidas macroprudenciales",
+     "Reglas para limitar riesgos del sistema financiero, como topes al crédito de consumo."
+    ]
+   ],
+   "diagramas": [
+    "da-oa-da",
+    "politica-monetaria"
+   ],
+   "rel": [
+    "pagos-bancard",
+    "consumo-cae",
+    "ueno-empleo-credito-2027"
+   ],
+   "pregunta": {
+    "q": "¿Por qué un aumento de la mora puede reducir la demanda agregada?",
+    "opts": [
+     "Porque los bancos prestan menos y los hogares consumen menos",
+     "Porque baja la tasa de interés",
+     "Porque aumentan las exportaciones",
+     "Porque el Estado gasta más"
+    ],
+    "ok": 0,
+    "fb": "Con más atrasos, los bancos se vuelven más cautelosos y dan menos crédito; los hogares endeudados también recortan gastos, y cae el consumo (C), parte de la DA."
+   },
+   "evaluacion": {
+    "ganan": [
+     [
+      "Bancos y emisores de tarjetas",
+      "Cobran intereses altos sobre un saldo que crece 23,5 %."
+     ],
+     [
+      "Comercios",
+      "Venden más gracias al consumo financiado."
+     ]
+    ],
+    "pierden": [
+     [
+      "Hogares de menores ingresos",
+      "Se endeudan para gastos diarios y su mora llega a 8,6 %."
+     ],
+     [
+      "Estabilidad financiera",
+      "Más mora en un año de crisis bancaria aumenta el riesgo del sistema."
+     ]
+    ],
+    "corto": "El consumo se sostiene con deuda, pero la mora sigue subiendo y el crecimiento del crédito se frena.",
+    "largo": "Si los ingresos no mejoran, más hogares sobreendeudados reducirán su consumo y los bancos endurecerán el crédito.",
+    "supuestos": [
+     "Que el empleo no empeore por la crisis de Ueno",
+     "Que las tasas de las tarjetas no suban",
+     "Que el BCP no aplique nuevas medidas prudenciales"
+    ],
+    "conclusion": "El crédito con tarjeta suaviza el consumo, pero su crecimiento con mora en alza muestra hogares frágiles; medidas prudenciales podrían reducir riesgos, aunque a costa de menos consumo a corto plazo."
+   },
+   "inst": [
+    "bcp"
+   ]
+  },
+  {
+   "id": "mercosur-ue-desafios",
+   "fecha": "2026-12-08",
+   "medio": "ABC Color",
+   "url": "https://www.abc.com.py/economia/2026/12/08/acuerdo-mercosur-ue-el-desafio-de-paraguay-para-no-quedar-relegado-frente-a-brasil-y-argentina/",
+   "titulo": "Acuerdo Mercosur-UE: abrirse solo sumaría 0,1 % al PIB; con reformas, 1,1 %",
+   "unidad": "global",
+   "tema": "4.4",
+   "kc": "interdependencia",
+   "resumen": "Gustavo Rojas, investigador de Cadep, dijo a ABC Color que Paraguay corre el riesgo de que Brasil se quede con buena parte de los beneficios del acuerdo Mercosur-UE, cuyo pilar comercial rige de forma provisional desde el 1 de mayo de 2026. La UE libera 74 % del comercio de inmediato y 92 % en diez años, mientras el Mercosur abre 72 % en diez años y 91 % en 15. Según escenarios del BID citados en su investigación, la apertura sola elevaría el PIB paraguayo cerca de 0,1 %, y combinada con reformas de productividad e integración regional, hasta 1,1 %.",
+   "contexto": "Un acuerdo de libre comercio baja aranceles entre los socios y crea comercio, pero sus beneficios no se reparten por igual: las economías grandes atraen más inversión. Paraguay, sin salida al mar, depende de rutas de Argentina y Brasil y debe cumplir exigencias técnicas europeas que no se resuelven solo bajando aranceles. El calendario asimétrico le da al Mercosur 10 a 15 años para preparar a sus industrias antes de abrirse a los productos europeos. Además, el bloque todavía no acordó cómo repartir los cupos de carne y miel, y Paraguay pide un reparto equitativo.",
+   "datos": [
+    [
+     "0,1 % → 1,1 %",
+     "Aumento del PIB paraguayo: solo con apertura frente a apertura con reformas (BID)"
+    ],
+    [
+     "74 % / 92 %",
+     "Comercio que la UE libera de inmediato y en 10 años"
+    ],
+    [
+     "72 % / 91 %",
+     "Comercio que el Mercosur libera en 10 y en 15 años"
+    ],
+    [
+     "1 de mayo de 2026",
+     "Inicio de la aplicación provisional del pilar comercial"
+    ],
+    [
+     "75 %",
+     "Medidas técnicas de ambos bloques que presentan diferencias (BID)"
+    ]
+   ],
+   "clave": [
+    "1,1 %",
+    "más de PIB si la apertura va con reformas (BID)"
+   ],
+   "fig": {
+    "k": "exportaciones"
+   },
+   "cap": "Con el arancel europeo más bajo, el precio que reciben los exportadores paraguayos sube hacia el precio mundial y se exporta más (cantidad entre Q₁ y Q₂).",
+   "pasos": [
+    "La UE baja sus aranceles a productos del Mercosur",
+    "Las exportaciones paraguayas pueden competir mejor en Europa",
+    "Pero las economías más grandes atraen más inversión europea",
+    "Sin infraestructura ni cumplimiento técnico, Paraguay aprovecha poco (0,1 % del PIB)",
+    "Con reformas de productividad e integración, el beneficio sube a 1,1 %"
+   ],
+   "conceptos": [
+    [
+     "Acuerdo de libre comercio",
+     "Los socios eliminan aranceles entre sí, pero cada uno mantiene su arancel frente a terceros."
+    ],
+    [
+     "Creación de comercio",
+     "Se pasa a comprar a un socio más eficiente gracias a la baja del arancel."
+    ],
+    [
+     "Barreras no arancelarias",
+     "Normas técnicas y sanitarias que limitan el comercio aunque no haya arancel."
+    ],
+    [
+     "Cupo arancelario",
+     "Cantidad que entra con arancel bajo; lo que excede paga el arancel completo."
+    ]
+   ],
+   "diagramas": [
+    "exportaciones",
+    "arancel"
+   ],
+   "rel": [
+    "cupos-ue-mercosur",
+    "mercosur-cumbre-montevideo",
+    "biocombustibles-mezcla"
+   ],
+   "pregunta": {
+    "q": "¿Por qué la sola baja de aranceles podría aumentar poco el PIB de Paraguay?",
+    "opts": [
+     "Porque persisten barreras no arancelarias y problemas de infraestructura",
+     "Porque la UE no compra carne",
+     "Porque el acuerdo sube los aranceles",
+     "Porque Paraguay no exporta biocombustibles"
+    ],
+    "ok": 0,
+    "fb": "Las exigencias técnicas, la condición de país sin litoral y la falta de escala limitan cuánto se puede exportar aunque baje el arancel; por eso el BID estima 0,1 % sin reformas y 1,1 % con ellas."
+   },
+   "evaluacion": {
+    "ganan": [
+     [
+      "Exportadores de carne y biocombustibles",
+      "Acceden a un mercado grande con aranceles más bajos o cupos."
+     ],
+     [
+      "Consumidores paraguayos (a largo plazo)",
+      "Tendrán productos europeos más baratos cuando el Mercosur se abra."
+     ]
+    ],
+    "pierden": [
+     [
+      "Industrias paraguayas que compiten con Europa",
+      "Enfrentarán más competencia cuando se abra el mercado en 10 a 15 años."
+     ],
+     [
+      "Paraguay frente a Brasil",
+      "Puede quedar relegado en inversión y en el reparto de cupos."
+     ]
+    ],
+    "corto": "Pocos cambios: el pilar comercial recién se aplica y los cupos todavía no se reparten.",
+    "largo": "Si Paraguay mejora infraestructura, normas y productividad, puede integrarse a cadenas de valor regionales y ganar hasta 1,1 % del PIB.",
+    "supuestos": [
+     "Que el acuerdo se ratifique por completo",
+     "Que Paraguay logre un reparto equitativo de los cupos",
+     "Que se hagan las reformas de productividad"
+    ],
+    "conclusion": "El acuerdo abre una oportunidad, pero el beneficio depende menos de los aranceles que de la capacidad del país para competir; sin políticas de oferta, el mayor provecho quedaría en Brasil."
+   },
+   "sector": [
+    "agro",
+    "comercio"
+   ],
+   "mundo": [
+    "brasil",
+    "argentina"
+   ]
+  },
+  {
+   "id": "pension-tributos",
+   "fecha": "2026-12-07",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.py/politica/2026/12/07/mds-planteara-excluir-de-la-ley-de-pension-universal-a-adultos-mayores-que-tributan/",
+   "titulo": "Pensión para adultos mayores: el MDS quiere excluir a quienes pagan cualquier impuesto",
+   "unidad": "macro",
+   "tema": "3.4",
+   "kc": "equidad",
+   "resumen": "El ministro de Desarrollo Social, Tadeo Rojas, dijo a Unicanal, según La Nación, que el programa de pensión universal para adultos mayores tiene 378.600 beneficiarios y sumó más de 85.000 desde 2024. Hoy la ley excluye solo a quienes pagan el IRP; el MDS propondrá excluir a quien pague cualquier tributo, como el IVA. En 2026 el programa llega a los 68 años y desde febrero quiere bajar a 67, según la caja que se le asigne; hay 30.000 personas de 66 años y 35.000 de 65.",
+   "contexto": "La pensión no contributiva es una transferencia del Estado que reduce la pobreza en la vejez y la desigualdad de ingresos. Con recursos limitados, el Gobierno debe elegir entre ampliar la cobertura (bajar la edad) o focalizar mejor para llegar a los más pobres. Usar el pago de impuestos como señal de ingresos es una forma barata de focalizar, pero puede dejar afuera a personas que pagan IVA con negocios pequeños y siguen siendo pobres. Es un caso de costo de oportunidad del gasto público y de la tensión entre eficiencia y equidad.",
+   "datos": [
+    [
+     "378.600",
+     "Beneficiarios de la pensión para adultos mayores"
+    ],
+    [
+     "85.000+",
+     "Nuevos beneficiarios desde 2024"
+    ],
+    [
+     "68 → 67 años",
+     "Edad que cubre el programa en 2026 y meta desde febrero"
+    ],
+    [
+     "30.000 / 35.000",
+     "Personas de 66 y de 65 años que se sumarían al bajar la edad"
+    ]
+   ],
+   "clave": [
+    "378.600",
+    "adultos mayores reciben la pensión"
+   ],
+   "fig": {
+    "k": "lorenz"
+   },
+   "cap": "Las transferencias a los adultos mayores pobres acercan la curva de Lorenz a la línea de igualdad.",
+   "pasos": [
+    "El Estado paga una pensión a adultos mayores sin jubilación",
+    "Sube el ingreso de los hogares más pobres",
+    "La caja es limitada y hay que elegir a quién cubrir",
+    "El MDS propone excluir a quien pague cualquier impuesto",
+    "Se libera dinero para bajar la edad de 68 a 67 años"
+   ],
+   "conceptos": [
+    [
+     "Pago de transferencia",
+     "Dinero que el Estado entrega sin recibir un bien a cambio, como una pensión."
+    ],
+    [
+     "Focalización",
+     "Dirigir un programa a quienes más lo necesitan."
+    ],
+    [
+     "Costo de oportunidad",
+     "Lo que se deja de hacer con el mismo dinero, por ejemplo cubrir a más personas."
+    ]
+   ],
+   "diagramas": [
+    "lorenz",
+    "politica-fiscal"
+   ],
+   "rel": [],
+   "pregunta": {
+    "q": "¿Cuál es el principal riesgo de excluir de la pensión a quien paga IVA?",
+    "opts": [
+     "Dejar afuera a personas pobres con pequeños negocios",
+     "Aumentar la inflación",
+     "Subir el desempleo de los jóvenes",
+     "Bajar las exportaciones"
+    ],
+    "ok": 0,
+    "fb": "Pagar IVA muestra actividad económica, pero no necesariamente ingresos altos: una pequeña despensa puede pagar IVA y su dueña seguir siendo pobre. La focalización puede cometer errores de exclusión."
+   },
+   "evaluacion": {
+    "ganan": [
+     [
+      "Adultos mayores de 67 años sin ingresos",
+      "Podrían entrar al programa con el dinero que se libera."
+     ],
+     [
+      "El Estado",
+      "Gasta mejor si la pensión llega a quienes más la necesitan."
+     ]
+    ],
+    "pierden": [
+     [
+      "Adultos mayores con pequeños negocios",
+      "Podrían perder la pensión aunque sus ingresos sean bajos."
+     ]
+    ],
+    "corto": "Si el Congreso cambia la ley, algunos beneficiarios saldrían del programa y otros de 67 años entrarían.",
+    "largo": "Una mejor focalización puede bajar la pobreza en la vejez con el mismo presupuesto, si los criterios no excluyen a pobres.",
+    "supuestos": [
+     "Que el Congreso apruebe la modificación",
+     "Que el pago de impuestos refleje bien los ingresos",
+     "Que el MDS reciba la caja para bajar la edad"
+    ],
+    "conclusion": "Focalizar mejor ayuda a la equidad con recursos escasos, pero usar cualquier impuesto como filtro es un criterio grueso: conviene medir ingresos reales para no excluir a personas pobres."
+   },
+   "inst": [
+    "mef"
+   ]
+  },
   {
    "id": "financiamiento-2027",
    "fecha": "2026-12-07",
@@ -560,7 +1080,8 @@
    "rel": [
     "pgn-suspendido",
     "deficit-octubre",
-    "isc-diesel"
+    "isc-diesel",
+    "ueno-empleo-credito-2027"
    ],
    "pregunta": {
     "q": "Según el informe, ¿por qué una depreciación del guaraní empeoraría la situación fiscal?",
@@ -2277,286 +2798,6 @@
    }
   },
   {
-   "id": "recaudacion-noviembre",
-   "fecha": "2026-12-01",
-   "medio": "Última Hora",
-   "url": "https://www.ultimahora.com/caso-ueno-tuvo-impacto-minimo-en-recaudacion-de-noviembre-pero-sigue-caida-en-aduanas",
-   "opinion": false,
-   "titulo": "Recaudación a noviembre: sube 1,3 %, con impuestos internos en alza y la aduana en caída",
-   "unidad": "macro",
-   "tema": "3.6",
-   "kc": "intervencion",
-   "inst": [
-    "dnit",
-    "mef"
-   ],
-   "resumen": "La DNIT informó que de enero a noviembre recaudó G. 39,7 billones, 1,3 % más que en el mismo periodo de 2025. En noviembre, los impuestos internos sumaron G. 2,4 billones (+4,4 %), mientras que la aduana cayó 8,2 % en el mes y 9,8 % en el acumulado del año. Según el titular de la DNIT, Óscar Orué, Ueno afectó la primera quincena, pero luego los pagos se normalizaron.",
-   "contexto": "La aduana cobra sobre el valor en dólares de lo importado: con un guaraní más fuerte, el mismo cargamento equivale a menos guaraníes y se recauda menos. A eso se suma la rebaja del 50 % del impuesto al diésel. Los impuestos internos crecen sobre todo por el IRE y el impuesto a los dividendos, en especial de la banca, la electricidad y la construcción. Con ingresos que crecen mucho menos de lo previsto en el Presupuesto, el Gobierno pidió más de US$ 600 millones de deuda para cerrar el año.",
-   "datos": [
-    [
-     "G. 39,7 billones",
-     "Recaudación de la DNIT, enero-noviembre 2026 (+1,3 %)"
-    ],
-    [
-     "+4,4 %",
-     "Impuestos internos en noviembre (G. 2,4 billones)"
-    ],
-    [
-     "+9,4 %",
-     "Impuestos internos acumulados en el año"
-    ],
-    [
-     "−8,2 %",
-     "Recaudación aduanera en noviembre"
-    ],
-    [
-     "−9,8 %",
-     "Aduana acumulada a noviembre (G. 14,7 billones)"
-    ],
-    [
-     "5 % del PIB",
-     "Crecimiento de los ingresos que proyecta la DNIT para fin de año"
-    ]
-   ],
-   "clave": [
-    "+1,3 %",
-    "recaudación acumulada a noviembre"
-   ],
-   "fig": {
-    "k": "barras",
-    "u": "%",
-    "rows": [
-     [
-      "Impuestos internos (nov.)",
-      4.4,
-      0
-     ],
-     [
-      "Internos acumulados",
-      9.4,
-      0
-     ],
-     [
-      "Total acumulado",
-      1.3,
-      1
-     ],
-     [
-      "Aduana (nov.)",
-      -8.2,
-      0
-     ],
-     [
-      "Aduana acumulada",
-      -9.8,
-      0
-     ]
-    ]
-   },
-   "cap": "Variación frente a 2025: los impuestos internos crecen, pero la caída de la aduana (guaraní fuerte y rebaja del ISC al diésel) deja el total casi estancado.",
-   "pasos": [
-    "El guaraní se aprecia frente al dólar",
-    "Las importaciones valen menos guaraníes en la aduana",
-    "Además se rebaja a la mitad el ISC del diésel",
-    "La recaudación aduanera cae 9,8 % en el año",
-    "El total apenas crece y el Gobierno se endeuda para cerrar 2026"
-   ],
-   "conceptos": [
-    [
-     "Ingresos tributarios",
-     "Lo que el Estado recauda con impuestos; financia el gasto público."
-    ],
-    [
-     "Impuesto indirecto",
-     "Grava el consumo o las importaciones, como el IVA o el ISC."
-    ],
-    [
-     "Déficit fiscal",
-     "Cuando el gasto público supera los ingresos."
-    ],
-    [
-     "Estabilizador automático",
-     "Recaudación que cae sola cuando se enfría la actividad."
-    ]
-   ],
-   "diagramas": [
-    "politica-fiscal",
-    "tipo-cambio"
-   ],
-   "rel": [
-    "letras-tesoro-600m",
-    "deficit-octubre",
-    "isc-diesel",
-    "dnit-ueno"
-   ],
-   "pregunta": {
-    "q": "¿Por qué un guaraní más fuerte reduce la recaudación de la aduana?",
-    "opts": [
-     "Porque las importaciones valen menos guaraníes y el impuesto se calcula sobre ese valor",
-     "Porque suben los aranceles",
-     "Porque se importa menos por la depreciación",
-     "Porque baja el IRE de los bancos"
-    ],
-    "ok": 0,
-    "fb": "Los tributos de aduana se calculan sobre el valor en guaraníes de lo importado; si el dólar baja, el mismo bien paga menos."
-   },
-   "evaluacion": {
-    "ganan": [
-     [
-      "Importadores y consumidores",
-      "Pagan menos impuestos en guaraníes por los bienes importados y el diésel."
-     ],
-     [
-      "Transportistas",
-      "Se benefician de la rebaja del ISC al diésel."
-     ]
-    ],
-    "pierden": [
-     [
-      "El Estado",
-      "Recauda menos de lo presupuestado y tiene que endeudarse."
-     ],
-     [
-      "Proveedores y beneficiarios del gasto",
-      "Corren el riesgo de atrasos en los pagos."
-     ]
-    ],
-    "corto": "La DNIT espera que diciembre, el mes de más compras, mejore la recaudación; el déficit se cubre con letras del Tesoro y préstamos.",
-    "largo": "Si la recaudación depende mucho de la aduana y del tipo de cambio, las cuentas públicas quedan expuestas a los vaivenes del dólar; ampliar la base de impuestos internos da más estabilidad.",
-    "supuestos": [
-     "Que el consumo de diciembre no caiga por la crisis de Ueno.",
-     "Que el guaraní no siga apreciándose.",
-     "Que la rebaja del ISC termine el 31 de diciembre."
-    ],
-    "conclusion": "Los impuestos internos muestran que la economía sigue creciendo, pero la caída de la aduana y las rebajas de impuestos dejan al fisco con poco margen; el desafío es no cerrar el año con más deuda de corto plazo."
-   }
-  },
-  {
-   "id": "carne-porcina-mercados",
-   "fecha": "2026-12-02",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.py/negocios/2026/12/02/anuncian-apertura-de-mercados-de-chile-y-japon-para-la-carne-porcina-paraguaya/",
-   "opinion": false,
-   "titulo": "Chile y Japón abrirán sus mercados a la carne de cerdo paraguaya en 2027",
-   "unidad": "global",
-   "tema": "4.1",
-   "kc": "interdependencia",
-   "sector": [
-    "agro",
-    "industria"
-   ],
-   "resumen": "El ministro de Industria y Comercio, Marco Riquelme, anunció en la Expo Agrodinámica que el año que viene Chile y Japón habilitarán la carne porcina paraguaya, por primera vez. Hasta octubre se exportaron más de 16.000 toneladas de cerdo por más de US$ 43 millones, según el Senacsa citado por La Nación. Taiwán compra el 85 % del valor.",
-   "contexto": "Abrir un mercado no es bajar un arancel: es superar barreras sanitarias que cada país exige antes de comprar carne. Hoy las exportaciones de cerdo dependen casi de un solo comprador (Taiwán), y sumar destinos reduce ese riesgo. Con más demanda externa, los productores pueden crecer y aprovechar economías de escala; La Nación menciona que el grupo español Costa comprometió una inversión de US$ 300 millones en el rubro. Es un ejemplo de cómo el comercio internacional permite especializarse y vender a precios mundiales.",
-   "datos": [
-    [
-     "16.000 t",
-     "Carne porcina exportada a octubre de 2026"
-    ],
-    [
-     "US$ 43 M",
-     "Ingresos por esas exportaciones"
-    ],
-    [
-     "85 %",
-     "Participación de Taiwán en el valor exportado (12.497 t)"
-    ],
-    [
-     "US$ 4,4 M",
-     "Exportaciones a Brasil, segundo destino (2.354 t)"
-    ],
-    [
-     "US$ 300 M",
-     "Inversión comprometida por el Grupo Costa en el rubro"
-    ]
-   ],
-   "clave": [
-    "2",
-    "mercados nuevos para el cerdo en 2027"
-   ],
-   "fig": {
-    "k": "exportaciones"
-   },
-   "cap": "Con acceso al mercado mundial, los productores venden al precio mundial (más alto que el interno): la cantidad producida sube y la diferencia con el consumo local se exporta.",
-   "pasos": [
-    "Chile y Japón aprueban las condiciones sanitarias del cerdo paraguayo",
-    "Los productores pueden vender a más compradores",
-    "Aumenta la demanda de carne porcina paraguaya",
-    "Crecen la producción, la inversión y el empleo",
-    "Baja la dependencia de un solo mercado (Taiwán)"
-   ],
-   "conceptos": [
-    [
-     "Ventaja comparativa",
-     "Producir a menor costo de oportunidad que otro país."
-    ],
-    [
-     "Barrera no arancelaria",
-     "Exigencias sanitarias o técnicas que limitan importaciones."
-    ],
-    [
-     "Diversificación de mercados",
-     "Vender a más países para reducir el riesgo."
-    ],
-    [
-     "Economías de escala",
-     "Costo medio más bajo al producir más."
-    ]
-   ],
-   "diagramas": [
-    "exportaciones",
-    "arancel"
-   ],
-   "rel": [
-    "carne-exporta-menos",
-    "ue-auditoria-carne"
-   ],
-   "pregunta": {
-    "q": "¿Qué tipo de barrera se supera cuando Japón habilita la carne porcina paraguaya?",
-    "opts": [
-     "Una barrera no arancelaria (sanitaria)",
-     "Un arancel",
-     "Una cuota de importación de bienes industriales",
-     "Un subsidio a la exportación"
-    ],
-    "ok": 0,
-    "fb": "La habilitación sanitaria elimina una barrera no arancelaria: sin ella, la carne no puede entrar aunque no haya arancel."
-   },
-   "evaluacion": {
-    "ganan": [
-     [
-      "Productores e industria porcina",
-      "Tienen más compradores y pueden vender más caro."
-     ],
-     [
-      "Trabajadores del rubro",
-      "La expansión y la inversión crean empleo."
-     ],
-     [
-      "Consumidores de Chile y Japón",
-      "Tienen otra fuente de carne y más competencia."
-     ]
-    ],
-    "pierden": [
-     [
-      "Productores de cerdo de los países que importan",
-      "Enfrentan más competencia."
-     ],
-     [
-      "Consumidores paraguayos de cerdo",
-      "Si la demanda externa sube mucho, el precio interno puede subir."
-     ]
-    ],
-    "corto": "La habilitación rige desde 2027; en el corto plazo el beneficio son las inversiones que se anuncian.",
-    "largo": "Si se cumplen los controles sanitarios, el cerdo puede ser un rubro de exportación diversificado; un brote o un rechazo sanitario puede cerrar mercados de golpe.",
-    "supuestos": [
-     "Que la habilitación se concrete en 2027 como anunció el ministro.",
-     "Que se mantengan los estándares sanitarios.",
-     "Que la producción crezca para abastecer nuevos mercados."
-    ],
-    "conclusion": "Abrir mercados ayuda a diversificar exportaciones y depender menos de Taiwán, pero el beneficio depende de producir más con buena sanidad; el anuncio es una oportunidad, no un resultado."
-   }
-  },
-  {
    "id": "fondos-mutuos-ueno",
    "fecha": "2026-12-01",
    "medio": "ABC Color",
@@ -2688,307 +2929,6 @@
      "Que no haya nuevas pérdidas en emisores vinculados al grupo."
     ],
     "conclusion": "La pérdida es menor que la de un colapso total gracias a la liquidez del BCP, pero deja una lección: más rendimiento implica más riesgo, y el ahorrista necesita información clara para elegir."
-   }
-  },
-  {
-   "id": "dolar-6700-2027",
-   "fecha": "2026-12-01",
-   "medio": "ABC Color",
-   "url": "https://www.abc.com.py/economia/2026/12/01/proyectan-una-cotizacion-de-g-6700-segun-exportaciones-y-flujos-de-capital/",
-   "mas": [
-    [
-     "La Nación",
-     "https://www.lanacion.com.py/negocios/2026/11/30/el-dolar-arranca-la-semana-a-la-baja-y-se-ubica-por-debajo-de-los-g-6300/",
-     "2026-11-30"
-    ]
-   ],
-   "opinion": false,
-   "titulo": "Proyectan un dólar a G. 6.700 en 2027: dependerá de la Fed, la soja y los capitales",
-   "unidad": "global",
-   "tema": "4.5",
-   "kc": "interdependencia",
-   "mundo": [
-    "eeuu",
-    "brasil",
-    "argentina"
-   ],
-   "resumen": "ABC Color recoge un análisis de Bloomberg Línea, con estimaciones de UBS Global Wealth Management y Greyhound Trading, según el cual el guaraní podría depreciarse hasta unos G. 6.700 por dólar en 2027; el diario aclara que es un escenario probable, no una certeza. Para Brasil, UBS proyecta R$ 5,50 por dólar en el primer trimestre y R$ 5,80 a fin de año, y en Argentina el mercado espera entre ARS 1.950 y 2.000 de promedio. Por ahora el dólar baja: el 30 de noviembre cotizaba G. 6.120 a la compra y G. 6.280 a la venta en las casas de cambio, y el promedio interbancario fue G. 6.357,79, según La Nación.",
-   "contexto": "El análisis señala tres factores para Paraguay: las exportaciones agrícolas, los ingresos de las binacionales y la entrada de capitales por la deuda pública emitida en guaraníes en el exterior. Si la Reserva Federal sube sus tasas y el BCP no lo acompaña, la diferencia de tasas se achica, los activos en guaraníes atraen menos y aumenta la demanda de dólares. En cambio, mejores precios de la soja traerían más dólares al país y frenarían la depreciación. ABC Color advierte que hay que distinguir los dólares que vienen de la producción de los que vienen de operaciones financieras, que son menos estables. Un real o un peso argentino que se deprecien más que el guaraní abaratan los productos de Brasil y Argentina y restan competitividad a los productores paraguayos.",
-   "datos": [
-    [
-     "G. 6.700",
-     "Dólar proyectado para 2027 (escenario de UBS y Greyhound Trading, vía Bloomberg Línea)"
-    ],
-    [
-     "G. 6.120 / 6.280",
-     "Compra y venta minorista el 30 de noviembre (La Nación)"
-    ],
-    [
-     "G. 6.357,79",
-     "Promedio interbancario del 30 de noviembre, según el BCP (La Nación)"
-    ],
-    [
-     "G. 6.255 / 6.100",
-     "Dólar previsto para fin de 2026 por analistas locales y por Itaú"
-    ],
-    [
-     "R$ 5,50 → 5,80",
-     "Real por dólar proyectado por UBS para 2027"
-    ],
-    [
-     "ARS 1.950-2.000",
-     "Peso argentino por dólar, promedio esperado para 2027"
-    ]
-   ],
-   "clave": [
-    "G. 6.700",
-    "Dólar proyectado para 2027"
-   ],
-   "fig": {
-    "k": "divisas",
-    "mueve": "D",
-    "dir": -1
-   },
-   "cap": "Si la Fed sube su tasa y la del BCP no cambia, invertir en guaraníes atrae menos: cae la demanda de guaraníes (D₁ a D₂) y el guaraní se deprecia (el dólar sube hacia G. 6.700).",
-   "pasos": [
-    "La Fed podría subir su tasa de interés",
-    "Se achica la diferencia entre las tasas de Paraguay y EE.UU.",
-    "Los inversores compran menos activos en guaraníes",
-    "Cae la demanda de guaraníes y el guaraní se deprecia",
-    "Mejores precios de la soja podrían compensar con más dólares"
-   ],
-   "conceptos": [
-    [
-     "Depreciación",
-     "Pérdida de valor de una moneda flotante frente a otra."
-    ],
-    [
-     "Diferencial de tasas",
-     "Diferencia entre la tasa de interés local y la de otro país; atrae o espanta capitales."
-    ],
-    [
-     "Flujos de capital",
-     "Dinero que entra o sale del país para invertir en activos financieros."
-    ],
-    [
-     "Tipo de cambio flotante",
-     "Lo fijan la oferta y la demanda de divisas, con intervenciones ocasionales del banco central."
-    ]
-   ],
-   "diagramas": [
-    "tipo-cambio",
-    "politica-monetaria"
-   ],
-   "rel": [
-    "dolar-agro",
-    "dolar-6600",
-    "guarani-cae",
-    "maquinaria-agricola-27",
-    "bcp-cambiaria"
-   ],
-   "pregunta": {
-    "q": "Si la Reserva Federal sube su tasa y el BCP mantiene la suya, ¿qué le pasaría al guaraní, todo lo demás igual?",
-    "opts": [
-     "Se depreciaría, porque cae la demanda de activos en guaraníes",
-     "Se apreciaría, porque llegan más capitales",
-     "No cambiaría, porque el tipo de cambio es fijo",
-     "Se apreciaría, porque suben las importaciones"
-    ],
-    "ok": 0,
-    "fb": "Con menos diferencia de tasas, invertir en guaraníes rinde menos en comparación: baja la demanda de guaraníes y sube el dólar."
-   },
-   "evaluacion": {
-    "ganan": [
-     [
-      "Exportadores",
-      "Recibirían más guaraníes por cada dólar vendido."
-     ],
-     [
-      "Producción local que compite con importaciones",
-      "Lo importado se encarece en guaraníes."
-     ]
-    ],
-    "pierden": [
-     [
-      "Importadores y consumidores",
-      "Pagan más por bienes importados, lo que puede subir la inflación."
-     ],
-     [
-      "Hogares y empresas con deudas en dólares",
-      "Su deuda pesa más si ganan en guaraníes."
-     ]
-    ],
-    "corto": "Hoy el dólar baja hacia G. 6.300 tras el pico de la crisis de Ueno; la proyección habla de 2027.",
-    "largo": "El tipo de cambio dependerá de la tasa de la Fed, del precio de la soja y de que sigan entrando capitales por la deuda pública; los dólares financieros son menos estables que los de la producción.",
-    "supuestos": [
-     "Que la Fed suba sus tasas.",
-     "Que el BCP no acompañe con su tasa.",
-     "Que la cosecha y los precios de la soja sean normales."
-    ],
-    "conclusion": "Una proyección no es un pronóstico seguro: sirve para ver cómo se conectan tasas, comercio y capitales; para el BCP el desafío es cuidar la estabilidad sin encarecer el crédito."
-   }
-  },
-  {
-   "id": "letras-tesoro-600m",
-   "fecha": "2026-12-02",
-   "medio": "Última Hora",
-   "url": "https://www.ultimahora.com/menor-ingreso-fiscal-y-caso-ueno-obligan-al-gobierno-a-buscar-mas-de-usd-600-millones-en-nuevas-deudas",
-   "mas": [
-    [
-     "5Días",
-     "https://5dias.com.py/article/gobierno-recurre-a-nuevas-fuentes-de-financiamiento-para-cubrir-ms-de-us-600-millones",
-     "2026-11-28"
-    ],
-    [
-     "La Nación",
-     "https://www.lanacion.com.py/negocios/2026/11/28/gremios-insisten-en-mantener-responsabilidad-fiscal-y-piden-mayor-eficiencia-en-el-gasto/",
-     "2026-11-28"
-    ],
-    [
-     "ABC Color",
-     "https://www.abc.com.py/economia/2026/12/02/pgn-2026-ejecutivo-pide-otros-us-150-millones-de-deuda-un-dia-despues-de-solicitar-us-482-millones/",
-     "2026-12-02"
-    ]
-   ],
-   "titulo": "Recauda menos de lo previsto: el Gobierno pide emitir letras del Tesoro por G. 3,1 billones",
-   "unidad": "macro",
-   "tema": "3.6",
-   "kc": "intervencion",
-   "inst": [
-    "mef"
-   ],
-   "resumen": "El 25 de noviembre, el MEF presentó al Congreso un proyecto para emitir letras del Tesoro por hasta G. 3,1 billones (unos US$ 489,7 millones a G. 6.330), que se pagarían dentro de los 12 meses siguientes. Con un préstamo de US$ 150 millones del Banco Mundial, la nueva deuda pasa los US$ 600 millones, según Última Hora. La causa: al 20 de noviembre, los ingresos tributarios crecieron solo 1,3 % frente a 2025, cuando el Presupuesto 2026 suponía 8 %. ABC Color detalla que el 26 de noviembre el Ejecutivo envió el segundo pedido: el préstamo 9862-PY del Banco Mundial por US$ 150 millones, de apoyo presupuestario, y una ampliación del Presupuesto 2026 de G. 939.147 millones para el MOPC (rutas, caminos vecinales, puentes y dragado). Entre ambos pedidos suman G. 4,04 billones, unos US$ 639 millones.",
-   "contexto": "Cuando el Estado recauda menos de lo que planeó pero mantiene el gasto, el déficit crece y hay que financiarlo con deuda. Según el MEF, la recaudación sufrió por la apreciación del guaraní (13,9 % acumulada a octubre), que reduce en guaraníes los impuestos de importación, por la caída de hasta 15 % de los ingresos de las binacionales y por la crisis de Ueno. Las letras son deuda de corto plazo: ayudan a pagar a proveedores y a las constructoras a fin de año, pero hay que renovarlas o pagarlas en 2027. La Asociación Rural del Paraguay rechazó el nuevo endeudamiento y, junto con el Foro Multisectorial, pide bajar el déficit de 3,9 % a 2,9 % del PIB, según La Nación. Con el riesgo país en alza, cada nueva emisión puede costar una tasa de interés más alta.",
-   "datos": [
-    [
-     "G. 3,1 billones",
-     "Letras del Tesoro que pide emitir el MEF (unos US$ 489,7 millones)"
-    ],
-    [
-     "US$ 150 M",
-     "Préstamo del Banco Mundial, parte del pago de US$ 300 millones a constructoras"
-    ],
-    [
-     "1,3 %",
-     "Crecimiento nominal de los ingresos tributarios al 20 de noviembre (se esperaba 8 %)"
-    ],
-    [
-     "G. 38,28 billones",
-     "Ingresos tributarios de la Administración Central al 20 de noviembre"
-    ],
-    [
-     "13,9 %",
-     "Apreciación acumulada del guaraní a octubre, según el MEF"
-    ],
-    [
-     "US$ 454 M",
-     "Préstamos que esperan aprobación del Congreso (CAF y BID)"
-    ],
-    [
-     "G. 4,04 billones",
-     "Total de los dos pedidos de deuda (unos US$ 639 millones), según ABC Color"
-    ],
-    [
-     "G. 939.147 M",
-     "Ampliación del Presupuesto 2026 para el MOPC con el préstamo del Banco Mundial"
-    ]
-   ],
-   "clave": [
-    "US$ 600 M",
-    "de deuda nueva para cerrar 2026"
-   ],
-   "fig": {
-    "k": "barras",
-    "u": "% de crecimiento de la recaudación tributaria 2026",
-    "rows": [
-     [
-      "Previsto en el Presupuesto",
-      8
-     ],
-     [
-      "Real al 20 de noviembre",
-      1.3,
-      1
-     ]
-    ]
-   },
-   "cap": "Crecimiento de los ingresos tributarios en 2026: lo previsto en el Presupuesto (8 %) frente a lo recaudado al 20 de noviembre (1,3 %), según el MEF vía Última Hora. La diferencia se cubre con deuda.",
-   "pasos": [
-    "El guaraní se aprecia y la crisis de Ueno frena la actividad",
-    "La recaudación crece 1,3 % en vez de 8 %",
-    "El gasto comprometido (proveedores, constructoras) se mantiene",
-    "El déficit crece y el MEF pide letras del Tesoro y préstamos",
-    "Más deuda: más intereses futuros y menos margen fiscal"
-   ],
-   "conceptos": [
-    [
-     "Letras del Tesoro",
-     "Deuda pública de corto plazo (menos de un año) para cubrir faltantes de caja."
-    ],
-    [
-     "Déficit fiscal",
-     "Cuando el gasto del Estado supera sus ingresos en un año."
-    ],
-    [
-     "Deuda pública",
-     "Suma de lo que el Estado debe por los déficits acumulados."
-    ],
-    [
-     "Estabilizador automático",
-     "La recaudación cae sola cuando la economía se frena, lo que amortigua la caída de la DA."
-    ]
-   ],
-   "diagramas": [
-    "politica-fiscal",
-    "bonos"
-   ],
-   "rel": [
-    "deficit-octubre",
-    "vialeras-300m",
-    "pgn-suspendido",
-    "gremios-pgn-recorte",
-    "recaudacion-noviembre"
-   ],
-   "pregunta": {
-    "q": "¿Por qué la apreciación del guaraní reduce la recaudación, según el MEF?",
-    "opts": [
-     "Porque los impuestos sobre importaciones en dólares valen menos guaraníes",
-     "Porque los exportadores pagan más impuestos",
-     "Porque sube la inflación y baja el consumo",
-     "Porque el BCP deja de transferir utilidades"
-    ],
-    "ok": 0,
-    "fb": "Con un dólar más barato, el valor en guaraníes de lo importado baja, y con él el IVA y los aranceles que se cobran en la aduana."
-   },
-   "evaluacion": {
-    "ganan": [
-     [
-      "Proveedores y constructoras",
-      "Pueden cobrar antes de fin de año las deudas atrasadas del Estado."
-     ],
-     [
-      "Trabajadores de la construcción",
-      "Los pagos ayudan a sostener obras y empleos."
-     ]
-    ],
-    "pierden": [
-     [
-      "Contribuyentes futuros",
-      "Pagarán los intereses y el capital de la nueva deuda."
-     ],
-     [
-      "El Estado",
-      "Tiene menos margen fiscal y puede pagar tasas más altas si sube el riesgo país."
-     ]
-    ],
-    "corto": "Las letras dan liquidez para pagar compromisos de 2026 y evitar que la falta de pagos frene aún más la actividad.",
-    "largo": "Si la deuda de corto plazo se renueva una y otra vez, crece el costo de los intereses y puede afectar la calificación.",
-    "supuestos": [
-     "Que el Congreso apruebe la emisión",
-     "Que la recaudación se recupere en 2027",
-     "Que el mercado compre las letras a una tasa razonable"
-    ],
-    "conclusion": "Endeudarse en una caída de la recaudación puede ser razonable para no cortar pagos en plena crisis, pero solo si viene con un plan creíble para bajar el déficit; si no, posterga el problema."
    }
   },
   {
@@ -3922,7 +3862,7 @@
   },
   {
    "id": "ueno-devolucion",
-   "fecha": "2026-12-06",
+   "fecha": "2026-12-07",
    "medio": "ABC Color",
    "url": "https://www.abc.com.py/economia/2026/11/04/bcp-designa-nuevo-presidente-interino-y-detalla-como-devolvera-la-plata-a-ahorristas-de-ueno/",
    "mas": [
@@ -4010,13 +3950,18 @@
      "La Nación",
      "https://www.lanacion.com.py/negocios/2026/12/06/bcp-contacta-a-depositantes-de-ueno-bank-para-recuperar-anticipos-cobrados-indebidamente/",
      "2026-12-06"
+    ],
+    [
+     "ABC Color",
+     "https://www.abc.com.py/economia/2026/12/07/ueno-bank-bcp-realiza-primera-adjudicacion-de-activos-y-pasivos-a-10-entidades/",
+     "2026-12-07"
     ]
    ],
    "titulo": "Ueno: el BCP confirma un agujero de US$ 1.900 millones y empieza a traspasar depósitos a otros bancos",
    "unidad": "micro",
    "tema": "2.10",
    "kc": "intervencion",
-   "resumen": "Con la Ley 7755/26, el fondo de garantía de depósitos (FGD) puede adelantar hasta G. 121.760.000 (40 salarios mínimos) por cliente de Ueno Bank. Según el BCP, citado por Última Hora, al vencer el plazo legal el 11 de noviembre el anticipo llegó al 100 % de los clientes: 1.812.348 personas, por G. 3,99 billones (unos US$ 644 millones). A 29.988 titulares de certificados de depósito (CDA) el dinero ya se transfirió, pero se libera después de validar sus datos en una plataforma del BCP; el resto, hasta 75 salarios mínimos, se pagará en las próximas semanas. Según ABC Color (16 nov), queda un remanente de poco más de G. 1 billón por cubrir y el lunes 16 vence el plazo del balance de exclusión; después se licitarán las carteras entre bancos y financieras, y lo obtenido servirá para pagar los 35 salarios mínimos que faltan hasta el tope de 75 (G. 228.300.000). El 20 de noviembre, tras reunirse con el presidente del BCP, Jorge Schreiner, el presidente Pedro Alliana aseguró que se devolverá el 100 % de los depósitos a la vista, a plazo y en CDA, según La Nación; el BCP detallaría el cronograma en los próximos días. El diario informó además que hay unos G. 9 billones (unos US$ 1.450 millones) en activos valuados para transferir a los bancos en lotes de US$ 60 a 80 millones, con 10 días para analizarlos. Según ABC Color (20 nov), la presidenta ejecutiva de Asoban, Liz Cramer, explicó que los depósitos de hasta 40 salarios mínimos ya fueron transferidos a los bancos, pero los ahorristas podrán usarlos cuando el BCP verifique a quién pertenecen y ordene el desbloqueo; los bancos ofrecen créditos para gastos diarios, que pueden incluir seis meses de gracia. El 26 de noviembre, el presidente del BCP, Jorge Schreiner, y los directores Pedro Acosta y Fernando Rivarola presentaron una nueva hoja de ruta, según La Nación y Última Hora: desde la semana siguiente, otros bancos asumirán los depósitos de unos 1.000 clientes (personas, mipymes y medianas empresas) con un tope inicial de G. 2.000 millones, ampliable a G. 5.000 millones, lo que alcanzaría a más del 99 % de los depositantes originales. Los bancos receptores reciben a cambio activos sanos de Ueno, sin un desembolso directo del FGD. Quedarían entre 100 y 160 grandes depositantes para una etapa posterior, y una ley de urgencia fijaría hasta 180 días para la liquidación, con metas cada 30 días. Según ABC Color (30 de noviembre), el balance de exclusión estaría listo el lunes 30 y, tras una licitación entre bancos, unos 1.100 clientes (incluidas mipymes) recibirían esta semana hasta G. 5.000 millones en otra entidad; los 160 mayores depositantes, sobre todo entidades públicas, quedan para después. El 30 de noviembre, el BCP extendió hasta el 18 de diciembre la exoneración de intereses moratorios y recargos para los deudores de Ueno, porque todavía no se definió el traspaso de las carteras de crédito; los canales para pagar esas deudas aún no están habilitados (ABC Color). El plazo para pagar el saldo del fondo de garantía vence el miércoles 2 de diciembre, y según Última Hora el BCP identificó G. 9,2 billones (unos US$ 1.500 millones) en activos para respaldar el traspaso de depósitos y créditos. El 2 de diciembre venció el plazo para que los bancos ofertaran por las carteras de Ueno, licitadas en lotes de US$ 60 a 80 millones. Según el director del BCP Pedro Acosta, citado por ABC Color, el directorio analiza las ofertas el jueves 3 y, si son satisfactorias, el traspaso de activos y pasivos empezaría el viernes 4; de las ofertas dependerá si el tope por depositante es de G. 1.000 o de G. 5.000 millones. Si un banco compra la cartera de tarjetas, los clientes conservarían su límite, saldo y tasa; si no hay venta, el BCP habilitaría bocas de cobranza. El 3 de diciembre, el BCP confirmó que los activos transferibles de Ueno suman G. 9,5 billones (unos US$ 1.500 millones), suficientes para cubrir G. 8,9 billones de depósitos del sector privado (G. 5,8 billones) y de las cajas previsionales (G. 3,1 billones), según ABC Color. Los bancos ofertaron US$ 279 millones en la primera licitación: desde el viernes 4 se transfieren depósitos de hasta G. 250 millones más por persona (unos G. 370 millones con el anticipo), y el miércoles 9 se llama a una segunda licitación por lotes para llegar a G. 5.000 millones. Sumando los depósitos públicos sin cubrir (G. 1,6 billones) y otros pasivos (G. 10,4 billones), el déficit total es de G. 12 billones, unos US$ 1.900 millones. El 4 de diciembre empezó la adjudicación y el traspaso de los primeros depósitos; el BCP lanzó ese día la segunda licitación, por el disponible del balance de exclusión (unos US$ 200 millones), que podría permitir transferir hasta US$ 400 millones, y su presidente Jorge Schreiner espera haber traspasado más del 98 % antes de la ley de etapa especial (Última Hora). Según La Nación (6 dic), desde el viernes 4 el FGD envía correos a depositantes con cuentas embargadas que cobraron el anticipo sin tener derecho (Ley 7745/26) para que lo devuelvan por un único canal oficial; el BCP no informó cuántas personas ni qué monto.",
+   "resumen": "Con la Ley 7755/26, el fondo de garantía de depósitos (FGD) puede adelantar hasta G. 121.760.000 (40 salarios mínimos) por cliente de Ueno Bank. Según el BCP, citado por Última Hora, al vencer el plazo legal el 11 de noviembre el anticipo llegó al 100 % de los clientes: 1.812.348 personas, por G. 3,99 billones (unos US$ 644 millones). A 29.988 titulares de certificados de depósito (CDA) el dinero ya se transfirió, pero se libera después de validar sus datos en una plataforma del BCP; el resto, hasta 75 salarios mínimos, se pagará en las próximas semanas. Según ABC Color (16 nov), queda un remanente de poco más de G. 1 billón por cubrir y el lunes 16 vence el plazo del balance de exclusión; después se licitarán las carteras entre bancos y financieras, y lo obtenido servirá para pagar los 35 salarios mínimos que faltan hasta el tope de 75 (G. 228.300.000). El 20 de noviembre, tras reunirse con el presidente del BCP, Jorge Schreiner, el presidente Pedro Alliana aseguró que se devolverá el 100 % de los depósitos a la vista, a plazo y en CDA, según La Nación; el BCP detallaría el cronograma en los próximos días. El diario informó además que hay unos G. 9 billones (unos US$ 1.450 millones) en activos valuados para transferir a los bancos en lotes de US$ 60 a 80 millones, con 10 días para analizarlos. Según ABC Color (20 nov), la presidenta ejecutiva de Asoban, Liz Cramer, explicó que los depósitos de hasta 40 salarios mínimos ya fueron transferidos a los bancos, pero los ahorristas podrán usarlos cuando el BCP verifique a quién pertenecen y ordene el desbloqueo; los bancos ofrecen créditos para gastos diarios, que pueden incluir seis meses de gracia. El 26 de noviembre, el presidente del BCP, Jorge Schreiner, y los directores Pedro Acosta y Fernando Rivarola presentaron una nueva hoja de ruta, según La Nación y Última Hora: desde la semana siguiente, otros bancos asumirán los depósitos de unos 1.000 clientes (personas, mipymes y medianas empresas) con un tope inicial de G. 2.000 millones, ampliable a G. 5.000 millones, lo que alcanzaría a más del 99 % de los depositantes originales. Los bancos receptores reciben a cambio activos sanos de Ueno, sin un desembolso directo del FGD. Quedarían entre 100 y 160 grandes depositantes para una etapa posterior, y una ley de urgencia fijaría hasta 180 días para la liquidación, con metas cada 30 días. Según ABC Color (30 de noviembre), el balance de exclusión estaría listo el lunes 30 y, tras una licitación entre bancos, unos 1.100 clientes (incluidas mipymes) recibirían esta semana hasta G. 5.000 millones en otra entidad; los 160 mayores depositantes, sobre todo entidades públicas, quedan para después. El 30 de noviembre, el BCP extendió hasta el 18 de diciembre la exoneración de intereses moratorios y recargos para los deudores de Ueno, porque todavía no se definió el traspaso de las carteras de crédito; los canales para pagar esas deudas aún no están habilitados (ABC Color). El plazo para pagar el saldo del fondo de garantía vence el miércoles 2 de diciembre, y según Última Hora el BCP identificó G. 9,2 billones (unos US$ 1.500 millones) en activos para respaldar el traspaso de depósitos y créditos. El 2 de diciembre venció el plazo para que los bancos ofertaran por las carteras de Ueno, licitadas en lotes de US$ 60 a 80 millones. Según el director del BCP Pedro Acosta, citado por ABC Color, el directorio analiza las ofertas el jueves 3 y, si son satisfactorias, el traspaso de activos y pasivos empezaría el viernes 4; de las ofertas dependerá si el tope por depositante es de G. 1.000 o de G. 5.000 millones. Si un banco compra la cartera de tarjetas, los clientes conservarían su límite, saldo y tasa; si no hay venta, el BCP habilitaría bocas de cobranza. El 3 de diciembre, el BCP confirmó que los activos transferibles de Ueno suman G. 9,5 billones (unos US$ 1.500 millones), suficientes para cubrir G. 8,9 billones de depósitos del sector privado (G. 5,8 billones) y de las cajas previsionales (G. 3,1 billones), según ABC Color. Los bancos ofertaron US$ 279 millones en la primera licitación: desde el viernes 4 se transfieren depósitos de hasta G. 250 millones más por persona (unos G. 370 millones con el anticipo), y el miércoles 9 se llama a una segunda licitación por lotes para llegar a G. 5.000 millones. Sumando los depósitos públicos sin cubrir (G. 1,6 billones) y otros pasivos (G. 10,4 billones), el déficit total es de G. 12 billones, unos US$ 1.900 millones. El 4 de diciembre empezó la adjudicación y el traspaso de los primeros depósitos; el BCP lanzó ese día la segunda licitación, por el disponible del balance de exclusión (unos US$ 200 millones), que podría permitir transferir hasta US$ 400 millones, y su presidente Jorge Schreiner espera haber traspasado más del 98 % antes de la ley de etapa especial (Última Hora). Según La Nación (6 dic), desde el viernes 4 el FGD envía correos a depositantes con cuentas embargadas que cobraron el anticipo sin tener derecho (Ley 7745/26) para que lo devuelvan por un único canal oficial; el BCP no informó cuántas personas ni qué monto. El lunes 7 de diciembre, según ABC Color, el BCP hizo la primera adjudicación de activos y pasivos de Ueno a 10 bancos y financieras, por G. 1.343.022 millones en activos; los contratos se firman el 7 y 8 de diciembre y los receptores tendrán 3 días para contactar a los clientes. El 10 de diciembre se abren los sobres del segundo concurso para el resto de los activos, y la firma terminará el 15. Las cuotas de préstamos que vencían en noviembre y diciembre pasan al final del calendario, sin intereses moratorios.",
    "contexto": "La garantía de depósitos protege a los ahorristas que no pueden saber cómo maneja un banco su dinero: el banco sabe mucho más que el cliente, un caso de información asimétrica. Pero también tiene un costo: si los bancos saben que el Estado cubrirá a sus clientes, pueden asumir más riesgos (riesgo moral). Por eso la garantía tiene un tope y viene acompañada de supervisión. Unos 280.000 clientes que solo tenían cuenta en Ueno recibirán cuentas temporales por 90 días en otros bancos. El BCP informó que Ueno tenía unos G. 14,5 billones en depósitos y que el FGD cubre hasta G. 4,5 billones, el 26 %; la próxima etapa es pasar activos y pasivos a otra entidad. El FGD ya desembolsó unos US$ 644 millones, dispone de unos US$ 900 millones y pasará a figurar entre los acreedores de Ueno (La Nación). Según Última Hora, Schreiner dijo que las tasas de los CDA traspasados podrían bajar de 12 % a 7 u 8 %: el ahorrista recupera su dinero, pero con un rendimiento menor. Los 30.000 cuotapartistas de los fondos mutuos de Ueno podrán rescatar hasta G. 30 millones por semana.",
    "datos": [
     [
@@ -4026,6 +3971,10 @@
     [
      "G. 9,5 billones",
      "Activos transferibles, frente a G. 8,9 billones de depósitos privados y previsionales"
+    ],
+    [
+     "G. 1,34 billones",
+     "Activos de Ueno adjudicados a 10 entidades en la primera licitación (7 dic)"
     ],
     [
      "US$ 279 M",
@@ -4631,7 +4580,7 @@
   },
   {
    "id": "itaipu-tarifa-2027",
-   "fecha": "2026-12-06",
+   "fecha": "2026-12-07",
    "medio": "Última Hora",
    "url": "https://www.ultimahora.com/itaipu-inicia-la-cuenta-regresiva-para-negociar-la-tarifa",
    "titulo": "Itaipú: a 36 días de que venza la tarifa, organizaciones dicen que la ANDE paga US$ 389 millones de más",
@@ -4644,7 +4593,7 @@
    "mundo": [
     "brasil"
    ],
-   "resumen": "Félix Sosa, que volvió a presidir la ANDE el lunes 9, dijo a Última Hora que urge definir la tarifa de Itaipú y el acuerdo operativo antes de que venzan el 31 de diciembre de 2026. Según el entendimiento de mayo de 2024, desde 2027 la tarifa reflejaría solo el costo estricto de operación; con la fórmula del Cecuse quedaría entre US$ 8 y US$ 10 por kW al mes. El 16 de noviembre Última Hora informó que, tras la destitución de Santiago Peña, el Ejecutivo aún no dijo públicamente quién negociará por Paraguay. Según el ingeniero Guillermo López Flores, si no hay acuerdo antes del 31 de diciembre Brasil pagaría la tarifa técnica y Paraguay perdería unos US$ 650 millones anuales para obras; para la ANDE, en cambio, la tarifa de compra bajaría entre 38 % y 48 %. El 18 de noviembre, el presidente Alliana reemplazó a Justo Zacarías Irún por el ingeniero Hugo Zárate como director general paraguayo de Itaipú, tras conocerse que la binacional tenía US$ 163,8 millones y G. 115.200 millones depositados en Ueno, según Última Hora. El canciller Rubén Ramírez Lezcano dijo que la meta es definir la tarifa antes del 31 de diciembre y negociar el Anexo C durante 2027; el equipo técnico paraguayo lo encabeza el ministro de Industria y Comercio, Marco Riquelme, y Alliana aceptó reunirse con Lula en Brasilia. El 23 de noviembre asumieron en el Consejo de Administración de Itaipú, por el Decreto 7243/2026, el expresidente Nicanor Duarte Frutos y los ministros Marco Riquelme, Rolando de Barros Barreto y Rubén Ramírez Lezcano; cobrarán solo el sueldo de consejero, que según sus declaraciones juradas es de G. 124,6 millones, informó ABC Color. Ese mismo diario anunció que el canciller de Brasil, Mauro Vieira, llega a Asunción el martes 24 para tratar Itaipú con su par paraguayo. Hoy rige una tarifa de US$ 19,28 por kW-mes; del lado brasileño, el director Enio Verri apunta a US$ 10 a US$ 12 desde 2027. El 25 de noviembre, ABC Color publicó un comunicado de cinco organizaciones (entre ellas Itaipú Causa Nacional y el Movimiento Campesino Paraguayo) que sostiene que el costo del servicio de Itaipú no debería pasar de US$ 8,87 por kW-mes y que la tarifa de US$ 19,28 le cuesta a la ANDE US$ 389 millones solo en 2026. Piden bajar la tarifa al costo, ampliar la tarifa social y exportar a Brasil la energía sobrante a por lo menos US$ 100 por MWh; advierten que bajar la tarifa sin subir la compensación por cesión de energía reduciría el precio efectivo de exportación. Según el presidente de la ANDE, Félix Sosa, Alliana pretende viajar a Brasil este año para tratar el tema. Según 5Días (4 dic), Alliana y Lula acordaron en Montevideo que el 16 de diciembre, en Brasilia, se reunirán las Altas Partes Contratantes y los equipos técnicos para negociar la tarifa y la revisión del Anexo C. ABC Color (6 dic) informó que los gastos socioambientales de Itaipú, que forman parte del costo de la tarifa, subieron 44 % en el primer semestre, a US$ 684,4 millones.",
+   "resumen": "Félix Sosa, que volvió a presidir la ANDE el lunes 9, dijo a Última Hora que urge definir la tarifa de Itaipú y el acuerdo operativo antes de que venzan el 31 de diciembre de 2026. Según el entendimiento de mayo de 2024, desde 2027 la tarifa reflejaría solo el costo estricto de operación; con la fórmula del Cecuse quedaría entre US$ 8 y US$ 10 por kW al mes. El 16 de noviembre Última Hora informó que, tras la destitución de Santiago Peña, el Ejecutivo aún no dijo públicamente quién negociará por Paraguay. Según el ingeniero Guillermo López Flores, si no hay acuerdo antes del 31 de diciembre Brasil pagaría la tarifa técnica y Paraguay perdería unos US$ 650 millones anuales para obras; para la ANDE, en cambio, la tarifa de compra bajaría entre 38 % y 48 %. El 18 de noviembre, el presidente Alliana reemplazó a Justo Zacarías Irún por el ingeniero Hugo Zárate como director general paraguayo de Itaipú, tras conocerse que la binacional tenía US$ 163,8 millones y G. 115.200 millones depositados en Ueno, según Última Hora. El canciller Rubén Ramírez Lezcano dijo que la meta es definir la tarifa antes del 31 de diciembre y negociar el Anexo C durante 2027; el equipo técnico paraguayo lo encabeza el ministro de Industria y Comercio, Marco Riquelme, y Alliana aceptó reunirse con Lula en Brasilia. El 23 de noviembre asumieron en el Consejo de Administración de Itaipú, por el Decreto 7243/2026, el expresidente Nicanor Duarte Frutos y los ministros Marco Riquelme, Rolando de Barros Barreto y Rubén Ramírez Lezcano; cobrarán solo el sueldo de consejero, que según sus declaraciones juradas es de G. 124,6 millones, informó ABC Color. Ese mismo diario anunció que el canciller de Brasil, Mauro Vieira, llega a Asunción el martes 24 para tratar Itaipú con su par paraguayo. Hoy rige una tarifa de US$ 19,28 por kW-mes; del lado brasileño, el director Enio Verri apunta a US$ 10 a US$ 12 desde 2027. El 25 de noviembre, ABC Color publicó un comunicado de cinco organizaciones (entre ellas Itaipú Causa Nacional y el Movimiento Campesino Paraguayo) que sostiene que el costo del servicio de Itaipú no debería pasar de US$ 8,87 por kW-mes y que la tarifa de US$ 19,28 le cuesta a la ANDE US$ 389 millones solo en 2026. Piden bajar la tarifa al costo, ampliar la tarifa social y exportar a Brasil la energía sobrante a por lo menos US$ 100 por MWh; advierten que bajar la tarifa sin subir la compensación por cesión de energía reduciría el precio efectivo de exportación. Según el presidente de la ANDE, Félix Sosa, Alliana pretende viajar a Brasil este año para tratar el tema. Según 5Días (4 dic), Alliana y Lula acordaron en Montevideo que el 16 de diciembre, en Brasilia, se reunirán las Altas Partes Contratantes y los equipos técnicos para negociar la tarifa y la revisión del Anexo C. ABC Color (6 dic) informó que los gastos socioambientales de Itaipú, que forman parte del costo de la tarifa, subieron 44 % en el primer semestre, a US$ 684,4 millones. Según Última Hora (7 dic), el ingeniero Ricardo Canese pide que la tarifa sea al costo y critica la energía barata a industrias electrointensivas: la ANDE firmó en octubre un contrato a 15 años con Kuntur SA para un centro de datos en Yguazú, que pagará en promedio US$ 48,91 por MWh en 220 kV, frente a una tarifa técnica de la ANDE de US$ 44,33 por MWh.",
    "contexto": "Itaipú vende electricidad sin competencia: la tarifa no la fija el mercado sino un acuerdo entre Paraguay y Brasil, como en un monopolio regulado. Como la deuda de construcción se terminó de pagar en 2023, una tarifa basada solo en el costo sería mucho más baja y abarataría la energía para la ANDE, pero también reduciría los fondos que Itaipú dedica a gastos sociales. Según el artículo, la negociación la conduce el ministro Javier Giménez, y Sosa adelantó que la ANDE volverá a vender energía al mercado libre de Brasil.",
    "datos": [
     [
@@ -4710,6 +4659,10 @@
     [
      "US$ 16,71",
      "Tarifa por kW-mes que pagan los brasileños, según Diário do Comércio"
+    ],
+    [
+     "US$ 48,91 vs 44,33",
+     "Precio por MWh del contrato de la ANDE con un centro de datos frente a su tarifa técnica (Última Hora)"
     ]
    ],
    "clave": [
@@ -4840,6 +4793,11 @@
      "ABC Color",
      "https://www.abc.com.py/economia/2026/12/06/itaipu-destino-us-684-millones-a-programas-socioambientales-el-primer-semestre-de-2026/",
      "2026-12-06"
+    ],
+    [
+     "Última Hora",
+     "https://www.ultimahora.com/itaipu-cuestionan-concesiones-millonarias-y-exigen-que-la-tarifa-refleje-el-costo-real",
+     "2026-12-07"
     ]
    ]
   },
@@ -10290,13 +10248,13 @@
   },
   "2026-12-07": {
    "titulo": "Después del rescate: quién paga la cuenta de Ueno",
-   "texto": "La semana arranca con la pregunta de quién paga el agujero de Ueno: Última Hora reveló que el banco aportó al fondo de garantía menos del 4 % de lo que costó el primer pago a sus ahorristas, porque la cuota es la misma para todos los bancos sin importar su riesgo. El FGD pide devolver anticipos cobrados por cuentas embargadas, más de 1.500 bonistas piden intervenir Grupo Vázquez e Itti y en el Senado vuelve el debate de llevar los fondos públicos al BNF. El Gobierno llevó a 0 % el impuesto al diésel hasta fin de año, con un costo fiscal de unos US$ 16 millones, mientras el Foro Multisectorial advierte sobre la deuda del Presupuesto 2027. En energía, Itaipú gastó US$ 684 millones en programas socioambientales en seis meses antes de la negociación del Anexo C del 16 de diciembre, y la mezcla de biodiésel sube a 8 % en 2027; la Conacom aprobó la fusión de Farmacenter y Catedral. El lunes, un informe del economista Wildo González proyectó un déficit de 4,8 % del PIB para 2027 y necesidades de financiamiento de US$ 4.730 millones, y Última Hora mostró que el MOPC adjudicó 7 de 9 lotes de obras a ofertas que no eran las más baratas.",
+   "texto": "La semana arranca con la pregunta de quién paga el agujero de Ueno: Última Hora reveló que el banco aportó al fondo de garantía menos del 4 % de lo que costó el primer pago a sus ahorristas, porque la cuota es la misma para todos los bancos sin importar su riesgo. El FGD pide devolver anticipos cobrados por cuentas embargadas, más de 1.500 bonistas piden intervenir Grupo Vázquez e Itti y en el Senado vuelve el debate de llevar los fondos públicos al BNF. El Gobierno llevó a 0 % el impuesto al diésel hasta fin de año, con un costo fiscal de unos US$ 16 millones, mientras el Foro Multisectorial advierte sobre la deuda del Presupuesto 2027. En energía, Itaipú gastó US$ 684 millones en programas socioambientales en seis meses antes de la negociación del Anexo C del 16 de diciembre, y la mezcla de biodiésel sube a 8 % en 2027; la Conacom aprobó la fusión de Farmacenter y Catedral. El lunes, un informe del economista Wildo González proyectó un déficit de 4,8 % del PIB para 2027 y necesidades de financiamiento de US$ 4.730 millones, y Última Hora mostró que el MOPC adjudicó 7 de 9 lotes de obras a ofertas que no eran las más baratas. El martes, feriado de Caacupé, ABC Color publicó otro informe de González: la crisis de Ueno podría dejar entre 20.500 y 54.900 empleos menos en 2027, y el BCP ya adjudicó la primera parte de los activos del banco a 10 entidades. Además, la mora de las tarjetas con líneas chicas subió a 8,6 % y Cadep advirtió que, sin reformas, el acuerdo con la UE sumaría solo 0,1 % al PIB.",
    "claves": [
+    "ueno-empleo-credito-2027",
     "fgd-cuota-fija",
     "financiamiento-2027",
     "isc-diesel",
-    "mopc-licitaciones",
-    "itaipu-socioambientales"
+    "mercosur-ue-desafios"
    ]
   }
  },
@@ -10413,8 +10371,8 @@
    ],
    "agenda": [
     [
-     "2026-12-09",
-     "Segunda licitación por lotes de los activos de Ueno."
+     "2026-12-10",
+     "Apertura de sobres del segundo concurso por el resto de los activos de Ueno; firma de contratos hasta el 15 de diciembre."
     ]
    ],
    "eventos": [
@@ -10557,6 +10515,10 @@
     [
      "2026-12-04",
      "El FGD empieza a pedir por correo a depositantes con cuentas embargadas que devuelvan el anticipo cobrado sin derecho."
+    ],
+    [
+     "2026-12-07",
+     "Primera adjudicación de activos y pasivos de Ueno a 10 bancos y financieras, por G. 1,34 billones en activos."
     ]
    ],
    "enlaces": [
@@ -11610,15 +11572,6 @@
     "fuente": "Infobae"
    },
    {
-    "f": "2026-12-09",
-    "t": "Segunda licitación de los activos de Ueno",
-    "d": "El BCP licita por lotes para cubrir depósitos de hasta G. 5.000 millones por cliente.",
-    "tipo": "BCP",
-    "tema": "3.5",
-    "url": "https://www.abc.com.py/economia/2026/12/03/bcp-confirma-que-ueno-deja-un-agujero-de-us-1900-millones-y-manana-empieza-a-transferir-recursos-a-otros-bancos/",
-    "fuente": "ABC Color"
-   },
-   {
     "f": "2026-12-10",
     "t": "Asamblea de bonistas de itti",
     "d": "Decidirán si reestructuran o exigen el pago anticipado de 21 series de bonos de la tecnológica del Grupo Vázquez.",
@@ -11628,6 +11581,15 @@
     "fuente": "5Días"
    },
    {
+    "f": "2026-12-10",
+    "t": "Segundo concurso de activos de Ueno",
+    "d": "El BCP abre los sobres de ofertas por el resto de los activos y pasivos del banco intervenido.",
+    "tipo": "BCP",
+    "tema": "3.5",
+    "url": "https://www.abc.com.py/economia/2026/12/07/ueno-bank-bcp-realiza-primera-adjudicacion-de-activos-y-pasivos-a-10-entidades/",
+    "fuente": "ABC Color"
+   },
+   {
     "f": "2026-12-15",
     "t": "Chile decide su tasa de interés",
     "d": "El Banco Central de Chile anuncia su tasa, hoy en 4,5 %, con la inflación en alza.",
@@ -11635,6 +11597,15 @@
     "tema": "3.5",
     "url": "https://www.riotimesonline.com/chile-inflation-outlook-central-bank-next-steps-2026/",
     "fuente": "The Rio Times"
+   },
+   {
+    "f": "2026-12-15",
+    "t": "Termina la firma de contratos del segundo concurso de Ueno",
+    "d": "Cierre de la evaluación y firma de la segunda etapa de traspaso de activos de Ueno.",
+    "tipo": "BCP",
+    "tema": "3.5",
+    "url": "https://www.abc.com.py/economia/2026/12/07/ueno-bank-bcp-realiza-primera-adjudicacion-de-activos-y-pasivos-a-10-entidades/",
+    "fuente": "ABC Color"
    },
    {
     "f": "2026-12-16",
@@ -12372,7 +12343,8 @@
     "bancos-ganancias-oct",
     "ips-fondo-renta",
     "fgd-cuota-fija",
-    "cavapy-custodia"
+    "cavapy-custodia",
+    "ueno-empleo-credito-2027"
    ],
    "hitos": [
     [
@@ -12742,8 +12714,18 @@
      "bonistas-ueno"
     ],
     [
-     "2026-12-09",
-     "Segunda licitación de activos de Ueno por lotes.",
+     "2026-12-07",
+     "El BCP adjudica la primera parte de los activos de Ueno a 10 bancos y financieras (G. 1,34 billones).",
+     "ueno-devolucion"
+    ],
+    [
+     "2026-12-08",
+     "Un informe estima hasta 54.900 empleos menos y una caída del crédito de hasta 17 % en 2027 por la crisis.",
+     "ueno-empleo-credito-2027"
+    ],
+    [
+     "2026-12-10",
+     "Apertura de sobres del segundo concurso por el resto de los activos de Ueno (firma hasta el 15).",
      "ueno-devolucion"
     ]
    ]
@@ -14468,7 +14450,6 @@
   ],
   "noticias": [
    "itaipu-socioambientales",
-   "itaipu-tarifa-2027",
    "ande-ueno",
    "itaipu-opinion",
    "energia-cedida",
@@ -14476,7 +14457,8 @@
    "consumo-electrico",
    "uranio-ia",
    "itaipu-ueno-obras",
-   "itaipu-transferencias-nov"
+   "itaipu-transferencias-nov",
+   "itaipu-tarifa-2027"
   ]
  },
  "miradas": [
@@ -16553,8 +16535,8 @@
   }
  },
  "cambios": {
-  "fecha": "2026-12-07",
-  "hora": "11:55",
+  "fecha": "2026-12-08",
+  "hora": "10:38",
   "fuente": "Maxicambios (Asunción)",
   "url": "https://www.maxicambios.com.py/",
   "nota": "Precios de referencia de Maxicambios en Asunción, en guaraníes por cada unidad de moneda extranjera. Pueden variar entre casas de cambio, sucursales y a lo largo del día.",
@@ -16715,6 +16697,11 @@
      "2026-12-07",
      5900,
      6250
+    ],
+    [
+     "2026-12-08",
+     5900,
+     6250
     ]
    ],
    "ARS": [
@@ -16845,6 +16832,11 @@
     ],
     [
      "2026-12-07",
+     3.4,
+     3.9
+    ],
+    [
+     "2026-12-08",
      3.4,
      3.9
     ]
@@ -16979,6 +16971,11 @@
      "2026-12-07",
      1050,
      1150
+    ],
+    [
+     "2026-12-08",
+     1050,
+     1150
     ]
    ],
    "EUR": [
@@ -17111,6 +17108,11 @@
      "2026-12-07",
      6000,
      6700
+    ],
+    [
+     "2026-12-08",
+     6000,
+     6700
     ]
    ]
   }
@@ -17229,6 +17231,11 @@
     "3",
     "Impagos de intereses de bonos de Grupo Vázquez en noviembre",
     "bonistas-ueno"
+   ],
+   [
+    "28.100",
+    "Empleos menos en 2027 en el escenario central de un informe de Wildo González",
+    "ueno-empleo-credito-2027"
    ]
   ],
   "actores": [
@@ -17346,6 +17353,11 @@
     "Caja de Valores (Cavapy) y SIV",
     "Verificaron que existían los activos de los fondos mutuos de Ueno",
     "cavapy-custodia"
+   ],
+   [
+    "BCP",
+    "Adjudicó la primera parte de los activos de Ueno a 10 entidades (7 dic).",
+    "ueno-devolucion"
    ]
   ],
   "preguntas": [
@@ -17356,7 +17368,7 @@
   ]
  },
  "ia": {
-  "actualizado": "2026-12-07",
+  "actualizado": "2026-12-08",
   "recomendados": [
    {
     "id": "isc-diesel",
@@ -17866,44 +17878,6 @@
       [
        "tc-flotante",
        "Tipo de cambio flotante"
-      ]
-     ]
-    }
-   },
-   {
-    "id": "combustibles",
-    "to": "Precios de combustibles: cuánto subieron el gasoil y las naftas en Petropar y los privados en 2026",
-    "fo": "2026-10-28",
-    "e": 3,
-    "niv": "Media",
-    "por": "El diésel cuesta 48,6 % más que en febrero por el petróleo caro. Es un ejemplo claro de inflación por costos: el diésel mueve casi todo lo que se transporta.",
-    "kc": [
-     [
-      "interdependencia",
-      "Una guerra en Medio Oriente encarece el combustible en Paraguay."
-     ],
-     [
-      "bienestar",
-      "Transporte y alimentos más caros golpean más a los hogares pobres."
-     ]
-    ],
-    "dg": "Inflación por alza de costos: la OACP se desplaza a la izquierda.",
-    "ev": "Efectos en precios, producción y empleo; quién sufre más; si el Estado debería bajar impuestos o subsidiar.",
-    "g": {
-     "p": [
-      "¿Cuánto subió el diésel desde febrero y cuántas subas hubo?",
-      "¿Cuál es la causa de las subas?",
-      "¿Qué papel tuvo el tipo de cambio?"
-     ],
-     "d": "El diésel común de Petropar cuesta G. 9.285, 48,6 % más que en febrero, tras seis subas en el año.",
-     "a": [
-      [
-       "inflacion-costos",
-       "Inflación por alza de costos"
-      ],
-      [
-       "oacp-desplaz",
-       "Desplazamientos de la OACP"
       ]
      ]
     }
@@ -18931,9 +18905,47 @@
       ]
      ]
     }
+   },
+   {
+    "id": "mercosur-ue-desafios",
+    "to": "Acuerdo Mercosur-UE: el desafío de Paraguay para no quedar relegado frente a Brasil y Argentina",
+    "fo": "2026-12-08",
+    "e": 3,
+    "niv": "Exigente",
+    "por": "Un acuerdo comercial concreto con cifras propias (calendario de liberalización y escenarios del BID) y una pregunta clara para evaluar: ¿basta bajar aranceles para que un país pequeño gane?",
+    "kc": [
+     [
+      "interdependencia",
+      "¿Cómo depende el beneficio de Paraguay de Brasil, Argentina y la UE?"
+     ],
+     [
+      "equidad",
+      "¿Se reparten por igual los beneficios entre socios grandes y chicos?"
+     ]
+    ],
+    "dg": "Diagrama de libre comercio con exportaciones (o arancel) y, para el largo plazo, OALP a la derecha si hay reformas de productividad.",
+    "ev": "Creación de comercio frente a barreras no arancelarias; país sin litoral; reparto de cupos; si hacen falta políticas de oferta para aprovechar el acuerdo.",
+    "g": {
+     "p": [
+      "¿Qué parte del comercio libera cada bloque y en qué plazos?",
+      "¿Por qué Brasil podría quedarse con más beneficios que Paraguay?",
+      "¿Qué diferencia hay entre el efecto de la apertura sola y con reformas, según el BID?"
+     ],
+     "d": "La apertura sola elevaría el PIB paraguayo alrededor de 0,1 %; con reformas e integración regional, cerca de 1,1 % (BID).",
+     "a": [
+      [
+       "arancel",
+       "Arancel"
+      ],
+      [
+       "politicas-oferta",
+       "Políticas de oferta"
+      ]
+     ]
+    }
    }
   ],
-  "enlaces": "2026-12-07",
+  "enlaces": "2026-12-08",
   "reservas": "https://script.google.com/macros/s/AKfycbzXOrEyQdhJYrYTNBw5-G-DvkYBoUF6obGpfHGQMsS06-GmLXMW5z4EjEbcPj_3LqSouw/exec"
  }
 }
