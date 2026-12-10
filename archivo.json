@@ -1,5 +1,687 @@
 [
  {
+  "id": "avicola-exporta-2026",
+  "fecha": "2026-12-04",
+  "medio": "ABC Color",
+  "url": "https://www.abc.com.py/economia/2026/12/04/exportaciones-avicolas-paraguayas-que-hay-detras-del-crecimiento-del-sector-este-ano/",
+  "titulo": "Las exportaciones de pollo se duplican en 2026 con nuevos mercados",
+  "unidad": "global",
+  "tema": "4.1",
+  "kc": "cambio",
+  "sector": [
+   "agro"
+  ],
+  "resumen": "Entre enero y noviembre, Paraguay exportó 14.568 toneladas de carne aviar, menudencias y despojos, 61,31 % más que en 2025, por US$ 18 millones (+88,56 %), según el Senacsa citado por ABC Color. La carne de pollo explica casi todo el salto: 9.550 toneladas (+122,96 %) por US$ 15,03 millones. Irak compra el 30 %, Vietnam el 13 % y Albania el 11 %; Taiwán abrió su mercado y recibió el primer envío (150 toneladas) en julio, y JBS (Seara) hizo su primera exportación a Angola en noviembre.",
+  "contexto": "Es un ejemplo de diversificación de exportaciones: además de soja y carne vacuna, crece un producto con más valor agregado que llega a mercados nuevos. Abrir un mercado exige acuerdos sanitarios y, a veces, enfrentar aranceles (ABC menciona un 20 % en Taiwán). La llegada de una multinacional como JBS aporta escala y contactos comerciales. Aun así, el monto sigue siendo pequeño frente a la carne vacuna o la soja, y el sector depende de pocos compradores.",
+  "datos": [
+   [
+    "14.568 t",
+    "Exportaciones avícolas de enero a noviembre (+61,31 %)"
+   ],
+   [
+    "US$ 18 M",
+    "Valor exportado (+88,56 % frente a 2025)"
+   ],
+   [
+    "+122,96 %",
+    "Crecimiento de la carne de pollo en toneladas"
+   ],
+   [
+    "30 %",
+    "Parte de Irak, el mayor comprador"
+   ]
+  ],
+  "clave": [
+   "+88,56 %",
+   "más dólares por exportaciones avícolas a noviembre"
+  ],
+  "fig": {
+   "k": "barras",
+   "u": "US$ millones",
+   "rows": [
+    [
+     "Carne aviar 2025",
+     6.78,
+     0
+    ],
+    [
+     "Carne aviar 2026",
+     15.03,
+     1
+    ],
+    [
+     "Total avícola 2025",
+     9.55,
+     0
+    ],
+    [
+     "Total avícola 2026",
+     18,
+     1
+    ]
+   ]
+  },
+  "cap": "Exportaciones avícolas de enero a noviembre (US$ millones). Fuente: Senacsa, citado por ABC Color (4 dic 2026).",
+  "pasos": [
+   "Paraguay abre nuevos mercados (Taiwán, Angola) con acuerdos sanitarios.",
+   "Llegan inversiones como la planta de JBS (Seara) en Caaguazú.",
+   "Sube la cantidad exportada y también el valor por tonelada.",
+   "Entran más dólares y el sector diversifica las exportaciones del país.",
+   "El riesgo es depender de pocos compradores, como Irak (30 %)."
+  ],
+  "conceptos": [
+   [
+    "Diversificación de exportaciones",
+    "Vender más productos y a más destinos para depender menos de uno solo."
+   ],
+   [
+    "Ventaja comparativa",
+    "Producir a menor costo de oportunidad que otros países; Paraguay la tiene en granos y proteína animal."
+   ],
+   [
+    "Barreras sanitarias",
+    "Requisitos de salud animal que un país exige antes de permitir importaciones."
+   ]
+  ],
+  "diagramas": [
+   "exportaciones"
+  ],
+  "rel": [
+   "carne-porcina-mercados",
+   "carne-exporta-menos"
+  ],
+  "pregunta": {
+   "q": "Las exportaciones avícolas crecieron 61 % en toneladas y 89 % en dólares. ¿Qué implica esa diferencia?",
+   "opts": [
+    "Que el valor promedio por tonelada exportada subió",
+    "Que el precio por tonelada bajó",
+    "Que se exportó menos cantidad",
+    "Que el guaraní se depreció"
+   ],
+   "ok": 0,
+   "fb": "Si el valor crece más que el volumen, cada tonelada se vendió en promedio más cara (en parte porque creció la carne de pollo, de más valor que los despojos)."
+  },
+  "evaluacion": {
+   "ganan": [
+    [
+     "Productores y frigoríficos avícolas",
+     "Venden más y a mejor precio en mercados nuevos."
+    ],
+    [
+     "Trabajadores del sector",
+     "Más producción en plantas como la de Caaguazú genera empleo."
+    ],
+    [
+     "Economía en general",
+     "Más dólares de exportación y menos dependencia de la soja."
+    ]
+   ],
+   "pierden": [
+    [
+     "Consumidores locales",
+     "Si la demanda externa sube mucho, el pollo podría encarecerse en el mercado interno."
+    ],
+    [
+     "Productores pequeños",
+     "Pueden quedar en desventaja frente a grandes empresas como JBS."
+    ]
+   ],
+   "corto": "Siguen los envíos a los mercados recién abiertos y crece la producción de las plantas nuevas.",
+   "largo": "Si se consolidan nuevos destinos y se bajan aranceles (como el 20 % de Taiwán), el pollo puede ser un rubro exportador estable.",
+   "supuestos": [
+    "Que se mantengan las habilitaciones sanitarias.",
+    "Que no caigan los precios internacionales.",
+    "Que el dólar no se aprecie tanto que reste competitividad."
+   ],
+   "conclusion": "El crecimiento muestra que la apertura de mercados y la inversión extranjera pueden diversificar exportaciones, aunque el sector todavía es pequeño y depende de pocos compradores."
+  }
+ },
+ {
+  "id": "farmacias-fusion",
+  "fecha": "2026-12-04",
+  "medio": "5Días",
+  "url": "https://www.5dias.com.py/article/conacom-aprueba-fusin-de-farmacenter-y-catedral-nace-red-con-ms-de-500-farmacias",
+  "titulo": "La Conacom aprueba sin condiciones la fusión de Farmacenter y Catedral",
+  "unidad": "micro",
+  "tema": "2.11",
+  "kc": "eficiencia",
+  "resumen": "La Comisión Nacional de la Competencia (Conacom) autorizó sin condiciones la fusión de Farmacenter y Farmacias Catedral, según 5Días. La nueva red tendrá más de 500 sucursales y 3.000 trabajadores, más del 12 % de las farmacias del país, en un mercado minorista que facturó más de US$ 1.000 millones en 2025.",
+  "contexto": "Cuando dos empresas que venden lo mismo se unen (una fusión horizontal), el mercado queda más concentrado. Eso puede ser bueno, si la empresa más grande compra más barato a los laboratorios y reduce costos (economías de escala), o malo, si gana poder de mercado y puede subir precios porque hay menos competencia. Por eso la Conacom revisa las fusiones grandes antes de aprobarlas. Con 12 % de los locales, la nueva red no es un monopolio a nivel nacional, pero el efecto puede ser mayor en barrios o ciudades donde queden pocas farmacias. La nota completa de 5Días es solo para suscriptores; aquí se usan los datos de su resumen público.",
+  "datos": [
+   [
+    "500+",
+    "Sucursales de la nueva red"
+   ],
+   [
+    "12 %+",
+    "Parte de las farmacias del país"
+   ],
+   [
+    "3.000",
+    "Trabajadores de la red"
+   ],
+   [
+    "US$ 1.000 M+",
+    "Facturación minorista del mercado farmacéutico en 2025"
+   ]
+  ],
+  "clave": [
+   "12 %",
+   "de las farmacias del país en una sola red"
+  ],
+  "fig": {
+   "k": "barras",
+   "u": "% de las farmacias",
+   "rows": [
+    [
+     "Nueva red Catedral-Farmacenter",
+     12,
+     1
+    ],
+    [
+     "Resto de las farmacias",
+     88,
+     0
+    ]
+   ]
+  },
+  "cap": "La nueva red reúne algo más del 12 % de las farmacias del país (5Días); el resto se reparte entre otras cadenas y farmacias independientes.",
+  "pasos": [
+   "Dos cadenas de farmacias deciden fusionarse",
+   "La Conacom analiza si la fusión reduce mucho la competencia",
+   "La aprueba sin condiciones: la red reúne más de 12 % de las farmacias",
+   "La red puede comprar más barato y bajar costos (economías de escala)",
+   "Si hay poca competencia en una zona, podría subir precios (poder de mercado)"
+  ],
+  "conceptos": [
+   [
+    "Fusión horizontal",
+    "Unión de dos empresas que venden el mismo producto."
+   ],
+   [
+    "Poder de mercado",
+    "Capacidad de una empresa de subir el precio sin perder a todos sus clientes."
+   ],
+   [
+    "Economías de escala",
+    "El costo por unidad baja al producir o comprar en mayor cantidad."
+   ],
+   [
+    "Autoridad de competencia",
+    "Organismo que controla fusiones y prácticas que dañan la competencia (en Paraguay, la Conacom)."
+   ]
+  ],
+  "diagramas": [
+   "monopolio"
+  ],
+  "rel": [
+   "conacom-frigorificos"
+  ],
+  "pregunta": {
+   "q": "La Conacom aprobó una fusión que reúne el 12 % de las farmacias. ¿Qué argumento apoya aprobarla sin condiciones?",
+   "opts": [
+    "La red puede lograr economías de escala y, con 88 % de farmacias fuera de ella, sigue habiendo competencia",
+    "Toda fusión baja los precios, sin importar la competencia",
+    "Una red con 12 % de las farmacias es un monopolio",
+    "Las fusiones nunca afectan a los consumidores"
+   ],
+   "ok": 0,
+   "fb": "Con 12 % de los locales la red no domina el mercado nacional, y la escala puede bajar costos. El riesgo de poder de mercado depende de cuánta competencia quede en cada zona."
+  },
+  "evaluacion": {
+   "ganan": [
+    [
+     "Dueños de la nueva red",
+     "Compran en mayor escala y negocian mejor con los laboratorios."
+    ],
+    [
+     "Consumidores",
+     "Si los ahorros de costo se trasladan a los precios."
+    ]
+   ],
+   "pierden": [
+    [
+     "Farmacias independientes",
+     "Compiten con una cadena más grande y con mejores condiciones de compra."
+    ],
+    [
+     "Consumidores de zonas con pocas farmacias",
+     "Podrían enfrentar precios más altos si queda menos competencia."
+    ]
+   ],
+   "corto": "La red integra sus sucursales y sus compras; los precios no deberían cambiar mucho mientras haya competencia cerca.",
+   "largo": "Si el mercado se sigue concentrando, crece el riesgo de poder de mercado y la Conacom tendrá que vigilar los precios y nuevas fusiones.",
+   "supuestos": [
+    "Que el 12 % de los locales refleje una parte parecida de las ventas.",
+    "Que las economías de escala se trasladen al consumidor."
+   ],
+   "conclusion": "Con 12 % de las farmacias la fusión parece más una búsqueda de escala que una amenaza de monopolio, pero su efecto real depende de la competencia en cada barrio."
+  },
+  "sector": [
+   "comercio"
+  ]
+ },
+ {
+  "id": "itaipu-transferencias-nov",
+  "fecha": "2026-12-03",
+  "medio": "Última Hora",
+  "url": "https://www.ultimahora.com/itaipu-se-transfirieron-usd-419-millones-para-el-estado-paraguayo",
+  "titulo": "Itaipú transfirió US$ 419 millones al Estado entre enero y noviembre",
+  "unidad": "macro",
+  "tema": "3.6",
+  "kc": "interdependencia",
+  "inst": [
+   "mef"
+  ],
+  "sector": [
+   "energia"
+  ],
+  "mundo": [
+   "brasil"
+  ],
+  "resumen": "Según la Dirección Financiera de Itaipú, citada por Última Hora, el Estado paraguayo recibió unos US$ 419 millones de la binacional entre enero y noviembre de 2026 por las obligaciones del Anexo C del Tratado. El Tesoro cobró unos US$ 244 millones de royalties y US$ 124 millones por la energía cedida a Brasil, y la ANDE, US$ 51 millones de resarcimientos. Solo en noviembre entraron US$ 38 millones.",
+  "contexto": "Son ingresos no tributarios: el Estado los recibe por ser dueño de la mitad de la represa, no por cobrar impuestos. Una parte de los royalties financia el Presupuesto y otra la transfiere el MEF a gobernaciones y municipios; la compensación por la energía cedida va al Fondo Nacional de Alimentación Escolar (Fonae) y, en parte, a los gobiernos locales. Estos fondos pesan más en un año en que la recaudación de impuestos crece poco y el déficit fiscal es alto. Pero dependen de cuánto genere la represa y de lo que se negocie en el nuevo Anexo C con Brasil, mientras la tarifa acordada vence a fin de año.",
+  "datos": [
+   [
+    "US$ 419 M",
+    "Transferencias de Itaipú al Estado paraguayo, enero-noviembre 2026"
+   ],
+   [
+    "US$ 244 M",
+    "Royalties cobrados por el Tesoro"
+   ],
+   [
+    "US$ 124 M",
+    "Compensación por la energía cedida a Brasil"
+   ],
+   [
+    "US$ 51 M",
+    "Resarcimientos a la ANDE"
+   ],
+   [
+    "US$ 38 M",
+    "Total transferido solo en noviembre"
+   ]
+  ],
+  "clave": [
+   "US$ 419 M",
+   "de Itaipú al Estado en 11 meses"
+  ],
+  "fig": {
+   "k": "barras",
+   "u": "US$ millones, enero-noviembre 2026",
+   "rows": [
+    [
+     "Royalties",
+     244,
+     1
+    ],
+    [
+     "Energía cedida",
+     124
+    ],
+    [
+     "Resarcimientos ANDE",
+     51
+    ]
+   ]
+  },
+  "cap": "Cómo se reparten los US$ 419 millones que Itaipú transfirió al Estado paraguayo entre enero y noviembre de 2026: royalties, compensación por energía cedida y resarcimientos a la ANDE (Itaipú vía Última Hora).",
+  "pasos": [
+   "Itaipú genera y vende energía",
+   "El Anexo C fija pagos a los dos Estados dueños",
+   "Paraguay recibe royalties, compensación por cesión y resarcimientos",
+   "El MEF usa los fondos en el Presupuesto, en municipios y en el Fonae",
+   "Estos ingresos no tributarios ayudan a cubrir el déficit"
+  ],
+  "conceptos": [
+   [
+    "Ingresos no tributarios",
+    "Ingresos del Estado que no vienen de impuestos, como los royalties o las ganancias de empresas públicas."
+   ],
+   [
+    "Royalties",
+    "Pago al Estado por el uso de un recurso natural, en este caso el agua del río Paraná."
+   ],
+   [
+    "Energía cedida",
+    "Parte de la energía paraguaya de Itaipú que usa Brasil, a cambio de una compensación."
+   ],
+   [
+    "Anexo C",
+    "Parte del Tratado de Itaipú que fija las bases financieras y la tarifa."
+   ]
+  ],
+  "diagramas": [
+   "politica-fiscal"
+  ],
+  "rel": [
+   "itaipu-tarifa-2027",
+   "deficit-octubre",
+   "recaudacion-noviembre",
+   "itaipu-ueno-obras"
+  ],
+  "pregunta": {
+   "q": "¿Por qué los royalties de Itaipú son un ingreso no tributario?",
+   "opts": [
+    "Porque el Estado los recibe como dueño de un recurso y socio de la represa, no por cobrar impuestos",
+    "Porque los pagan los consumidores en su factura de luz como un impuesto",
+    "Porque son préstamos de Brasil",
+    "Porque los cobra la DNIT"
+   ],
+   "ok": 0,
+   "fb": "Los royalties son un pago por usar un recurso natural. Entre enero y noviembre de 2026 sumaron unos US$ 244 millones para el Tesoro."
+  },
+  "evaluacion": {
+   "ganan": [
+    [
+     "Gobernaciones y municipios",
+     "Reciben una parte de los royalties y de la compensación para gastos locales."
+    ],
+    [
+     "Escuelas (Fonae)",
+     "La compensación por la energía cedida financia la alimentación escolar."
+    ]
+   ],
+   "pierden": [
+    [
+     "ANDE",
+     "Recibe la parte más chica (US$ 51 millones) en un año en que tiene fondos atrapados en Ueno."
+    ],
+    [
+     "Contribuyentes, a futuro",
+     "Si estos fondos se usan en gasto corriente y luego caen, el Estado tendrá que recortar o cobrar más impuestos."
+    ]
+   ],
+   "corto": "Diciembre sumará otra transferencia que ayudará a cerrar las cuentas de 2026, en un año de recaudación débil.",
+   "largo": "El monto dependerá de cuánto genere la represa y de lo que Paraguay y Brasil negocien en el nuevo Anexo C.",
+   "supuestos": [
+    "Que la generación de la represa se mantenga (depende de las lluvias)",
+    "Que la negociación del Anexo C no reduzca los pagos",
+    "Que los fondos se usen en gasto productivo"
+   ],
+   "conclusion": "Los US$ 419 millones son un apoyo importante para las finanzas públicas, pero no reemplazan una recaudación sólida: dependen del clima y de una negociación binacional."
+  }
+ },
+ {
+  "id": "expectativas-empresariales-nov",
+  "fecha": "2026-12-02",
+  "medio": "Última Hora",
+  "url": "https://www.ultimahora.com/expectativas-empresariales-vuelven-a-zona-de-pesimismo-en-noviembre",
+  "titulo": "Las expectativas empresariales vuelven a terreno pesimista en noviembre",
+  "unidad": "macro",
+  "tema": "3.2",
+  "kc": "cambio",
+  "sector": [
+   "comercio"
+  ],
+  "resumen": "El Indicador de Expectativas Empresariales de la Cámara Nacional de Comercio y Servicios bajó a 49,73 puntos en noviembre, por debajo del umbral de 50 que separa el optimismo del pesimismo, después de tres meses por encima. Cayó 1,26 % frente a octubre y 1,72 % frente a un año antes. Solo el sector inmobiliario quedó sobre 50 (50,29); comercio marcó 49,43 y construcción 49,25, según Última Hora.",
+  "contexto": "Las expectativas de las empresas anticipan sus decisiones de inversión y contratación. Si esperan vender menos, posponen compras de maquinaria, reponen menos mercadería y contratan menos: eso reduce la inversión (I), un componente de la demanda agregada. El índice cayó en el mes del colapso de Ueno Bank, que congeló depósitos y frenó el consumo. En comercio, el indicador de ventas de los últimos tres meses bajó de 50 a 48,5. Es un dato de encuesta, no de producción, pero ayuda a anticipar el IMAEP de los próximos meses.",
+  "datos": [
+   [
+    "49,73",
+    "Indicador de Expectativas Empresariales de noviembre (umbral: 50)"
+   ],
+   [
+    "−1,26 %",
+    "Variación frente a octubre"
+   ],
+   [
+    "−1,72 %",
+    "Variación interanual"
+   ],
+   [
+    "50,29",
+    "Inmobiliario, el único sector sobre 50"
+   ],
+   [
+    "49,43",
+    "Comercio"
+   ],
+   [
+    "49,25",
+    "Construcción"
+   ]
+  ],
+  "clave": [
+   "49,73",
+   "puntos: las empresas pasan al pesimismo"
+  ],
+  "fig": {
+   "k": "barras",
+   "u": "puntos del índice (50 = neutro)",
+   "rows": [
+    [
+     "Inmobiliario",
+     50.29
+    ],
+    [
+     "Otros servicios",
+     49.86
+    ],
+    [
+     "Transporte",
+     49.79
+    ],
+    [
+     "Financiero",
+     49.67
+    ],
+    [
+     "Comercio",
+     49.43,
+     1
+    ],
+    [
+     "Construcción",
+     49.25
+    ]
+   ]
+  },
+  "cap": "Expectativas empresariales por sector en noviembre de 2026: solo el inmobiliario supera los 50 puntos (CNCSP vía Última Hora).",
+  "pasos": [
+   "Cae Ueno Bank y se congelan depósitos",
+   "Baja el consumo y las ventas",
+   "Las empresas esperan un futuro peor (índice bajo 50)",
+   "Posponen inversión y contrataciones",
+   "La DA crece menos o cae"
+  ],
+  "conceptos": [
+   [
+    "Expectativas empresariales",
+    "Lo que las empresas esperan de sus ventas y de la economía; influye en la inversión."
+   ],
+   [
+    "Inversión",
+    "Gasto de las empresas en bienes de capital; componente más volátil de la DA."
+   ],
+   [
+    "Indicador adelantado",
+    "Dato que anticipa hacia dónde irá la actividad económica."
+   ]
+  ],
+  "diagramas": [
+   "da-oa-da"
+  ],
+  "rel": [
+   "consumo-cae",
+   "pib-2025-71",
+   "havan-inversion"
+  ],
+  "pregunta": {
+   "q": "Si las empresas pasan al pesimismo, ¿qué curva se mueve primero y hacia dónde?",
+   "opts": [
+    "La DA, a la izquierda, porque cae la inversión",
+    "La OACP, a la derecha",
+    "La OALP, a la derecha",
+    "La DA, a la derecha, porque ahorran más"
+   ],
+   "ok": 0,
+   "fb": "Con peores expectativas, las empresas invierten menos; la inversión es parte de la DA, que se desplaza a la izquierda."
+  },
+  "evaluacion": {
+   "ganan": [
+    [
+     "Empresas con liquidez",
+     "Pueden comprar activos o ganar clientes mientras sus competidores se retraen."
+    ]
+   ],
+   "pierden": [
+    [
+     "Trabajadores",
+     "Si las empresas no contratan, el empleo crece menos."
+    ],
+    [
+     "Comercio y construcción",
+     "Son los sectores con expectativas más bajas."
+    ]
+   ],
+   "corto": "Menos inversión y reposición de mercadería en el cierre de año, justo cuando deberían crecer las ventas.",
+   "largo": "Si la confianza se recupera con la devolución de depósitos de Ueno, el efecto será pasajero; si no, la inversión puede frenarse en 2027.",
+   "supuestos": [
+    "Que la encuesta represente bien a las empresas",
+    "Que la devolución de depósitos de Ueno avance en diciembre"
+   ],
+   "conclusion": "El índice está apenas bajo 50: muestra cautela más que pesimismo profundo, pero confirma que la crisis de Ueno llegó a las decisiones de las empresas."
+  }
+ },
+ {
+  "id": "havan-inversion",
+  "fecha": "2026-12-02",
+  "medio": "ABC Color",
+  "url": "https://www.abc.com.py/economia/2026/12/02/gobierno-anuncia-inversion-brasilena-de-us260-millones-en-paraguay/",
+  "mas": [
+   [
+    "Prensa Mercosur",
+    "https://prensamercosur.org/2026/12/03/paraguay-cadena-brasilena-havan-invertira-usd-250-millones-para-abrir-hasta-ocho-megatiendas-en-paraguay/",
+    "2026-12-03"
+   ]
+  ],
+  "titulo": "La cadena brasileña Havan invertirá unos US$ 250 millones en megatiendas en Paraguay",
+  "unidad": "global",
+  "tema": "4.10",
+  "kc": "interdependencia",
+  "sector": [
+   "comercio"
+  ],
+  "mundo": [
+   "brasil"
+  ],
+  "resumen": "El 2 de diciembre, el vicepresidente Antonio Barrios anunció que Havan, una cadena brasileña de megatiendas, invertirá unos US$ 260 millones y generará unos 2.000 empleos directos, según ABC Color; su socio local, Andrés Gwynn, habló de US$ 250 millones y de 8 megatiendas de 30.000 m² en Central y en capitales departamentales. Havan tiene 203 tiendas y más de 4 millones de clientes en Brasil, y Paraguay será su primer país fuera de ese mercado. Prensa Mercosur menciona entre seis y ocho tiendas y venta financiada en cuotas sin intereses.",
+  "contexto": "Es inversión extranjera directa (IED): una empresa de otro país construye y opera negocios propios en Paraguay. Entra en la cuenta financiera de la balanza de pagos y suma a la demanda agregada por la inversión en obras y luego por el empleo. Llega en un momento delicado, con el consumo golpeado por la crisis de Ueno, por lo que el Gobierno la presenta como una señal de confianza. Para el comercio minorista local significa más competencia: precios más bajos y más opciones para los consumidores, pero presión sobre las tiendas pequeñas. Los montos y la cantidad de tiendas todavía no coinciden entre las fuentes, así que es un anuncio, no una obra en marcha.",
+  "datos": [
+   [
+    "US$ 250-260 M",
+    "Inversión anunciada (US$ 260 M según Barrios; US$ 250 M según el socio local)"
+   ],
+   [
+    "2.000",
+    "Empleos directos previstos"
+   ],
+   [
+    "8",
+    "Megatiendas de 30.000 m² según Andrés Gwynn (entre 6 y 8 según Prensa Mercosur)"
+   ],
+   [
+    "203",
+    "Tiendas de Havan en Brasil"
+   ],
+   [
+    "4 millones",
+    "Clientes de Havan en Brasil"
+   ],
+   [
+    "1.º",
+    "Paraguay sería su primer país fuera de Brasil"
+   ]
+  ],
+  "clave": [
+   "US$ 250 M",
+   "de inversión extranjera directa anunciada"
+  ],
+  "fig": {
+   "k": "macro",
+   "mueve": "D",
+   "dir": 1
+  },
+  "cap": "La inversión (I) es un componente de la demanda agregada: la construcción de las megatiendas desplaza la DA a la derecha, con más producción y empleo. A largo plazo, más capacidad comercial también puede mover la OALP.",
+  "pasos": [
+   "Havan decide expandirse fuera de Brasil",
+   "Invierte unos US$ 250 millones en Paraguay (IED)",
+   "Sube la inversión y la DA se desplaza a la derecha",
+   "Se crean unos 2.000 empleos directos",
+   "Más competencia en el comercio minorista: precios y opciones para el consumidor"
+  ],
+  "conceptos": [
+   [
+    "Inversión extranjera directa",
+    "Inversión de una empresa extranjera para crear o controlar negocios en otro país."
+   ],
+   [
+    "Cuenta financiera",
+    "Parte de la balanza de pagos que registra la IED y otros flujos de capital."
+   ],
+   [
+    "Empresa multinacional",
+    "Empresa que produce o vende en varios países."
+   ],
+   [
+    "Competencia",
+    "Más vendedores en un mercado tienden a bajar precios y a mejorar la oferta."
+   ]
+  ],
+  "diagramas": [
+   "da-oa-da",
+   "politicas-oferta"
+  ],
+  "rel": [
+   "consumo-cae",
+   "black-friday-cde",
+   "dende-2027"
+  ],
+  "pregunta": {
+   "q": "¿En qué parte de la balanza de pagos se registra la inversión de Havan cuando ingresa el capital?",
+   "opts": [
+    "En la cuenta financiera",
+    "En la balanza comercial",
+    "En la renta primaria",
+    "En la cuenta de capital como donación"
+   ],
+   "ok": 0,
+   "fb": "La IED es un flujo de capital: se registra en la cuenta financiera. Las ganancias que la empresa envíe luego a Brasil saldrán por la renta primaria de la cuenta corriente."
+  },
+  "evaluacion": {
+   "ganan": [
+    [
+     "Trabajadores",
+     "Unos 2.000 empleos directos, más los de la construcción."
+    ],
+    [
+     "Consumidores",
+     "Más oferta, competencia en precios y compras en cuotas sin intereses."
+    ]
+   ],
+   "pierden": [
+    [
+     "Comercios pequeños y medianos",
+     "Compiten con una cadena grande que compra en volumen y financia a sus clientes."
+    ],
+    [
+     "Balanza de pagos a futuro",
+     "Las ganancias que se envíen a Brasil saldrán como renta primaria."
+    ]
+   ],
+   "corto": "Mejora el clima de confianza y genera obras y empleo cuando el consumo está frenado.",
+   "largo": "Puede aumentar la productividad del comercio, pero también concentrar el mercado minorista y desplazar a comercios locales.",
+   "supuestos": [
+    "Que la inversión se concrete por el monto anunciado",
+    "Que el consumo se recupere tras la crisis de Ueno",
+    "Que la financiación en cuotas no aumente en exceso el endeudamiento de los hogares"
+   ],
+   "conclusion": "La IED es positiva para el empleo y la inversión, pero sus beneficios dependen de que se concrete y de cuánto reemplace a comercio local en lugar de sumar actividad nueva."
+  }
+ },
+ {
   "id": "el-nino-cosecha",
   "fecha": "2026-11-28",
   "medio": "Última Hora",

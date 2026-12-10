@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-08",
+ "actualizado": "2026-12-10",
  "indicadores": [
   {
    "n": "Tasa del BCP",
@@ -422,6 +422,11 @@
     "8 dic",
     "Un informe estima hasta 54.900 empleos menos en 2027 por la crisis.",
     "ueno-empleo-credito-2027"
+   ],
+   [
+    "10 dic",
+    "Un informe estima pérdidas finales de G. 10,2 billones por Ueno; el FGD, el más afectado.",
+    "ueno-perdidas-reparto"
    ]
   ],
   "lentes": [
@@ -440,6 +445,705 @@
   ]
  },
  "noticias": [
+  {
+   "id": "ueno-perdidas-reparto",
+   "fecha": "2026-12-10",
+   "medio": "ABC Color",
+   "url": "https://www.abc.com.py/economia/2026/12/10/crisis-de-ueno-quien-terminara-pagando-el-agujero-de-us-1900-millones/",
+   "titulo": "Ueno: quién paga el agujero de US$ 1.900 millones, en tres escenarios",
+   "unidad": "macro",
+   "tema": "3.6",
+   "kc": "equidad",
+   "resumen": "El economista Wildo González, en un informe citado por ABC Color, calcula cómo se repartirían las pérdidas de Ueno, cuyo déficit patrimonial es de G. 12 billones (US$ 1.900 millones, 3,1 % del PIB de 2026). En su escenario central (45 % de probabilidad) se recupera solo 15 % y las pérdidas llegan a G. 10,2 billones: G. 3,3 billones para el Fondo de Garantía de Depósitos (FGD), G. 2,9 billones para bancos y financieras, G. 2,5 billones para acreedores externos y G. 1,4 billones para el Estado por sus depósitos. En el peor escenario, con contagio, el costo sube a G. 14 billones.",
+   "contexto": "Cuando quiebra un banco, alguien tiene que absorber la diferencia entre lo que debía y lo que vale: sus acreedores, los otros bancos (a través del fondo de garantía) o el Estado. Según el informe, el FGD tenía US$ 1.635 millones en septiembre y, tras pagar unos US$ 620 millones a los ahorristas de Ueno, quedó con cerca de US$ 1.020 millones, lo que alcanza para cubrir apenas 25-30 % de los depósitos garantizados del resto del sistema. Si los bancos reponen el fondo, tendrán menos capital para prestar; si lo hace el Tesoro, sube la presión sobre un déficit que ya supera el tope legal. González lo llama un pasivo contingente que todavía no figura en las cuentas públicas.",
+   "datos": [
+    [
+     "G. 12 billones",
+     "Déficit patrimonial de Ueno (US$ 1.900 millones, 3,1 % del PIB de 2026), según el balance de exclusión del BCP"
+    ],
+    [
+     "G. 10,2 billones",
+     "Pérdidas finales en el escenario central (recuperación de 15 %), según Wildo González"
+    ],
+    [
+     "G. 7,8 / 14 billones",
+     "Pérdidas en el escenario favorable (recupera 35 %) y en el adverso (sin recuperación y con contagio)"
+    ],
+    [
+     "G. 3,3 billones",
+     "Pérdida del FGD en el escenario central (entre 2,5 y 3,9 según el escenario)"
+    ],
+    [
+     "US$ 1.635 M → 1.020 M",
+     "Recursos del FGD en septiembre y después de pagar a los ahorristas de Ueno"
+    ],
+    [
+     "25-30 %",
+     "Parte de los depósitos garantizados del resto del sistema (G. 26,2 billones) que podría cubrir hoy el FGD"
+    ],
+    [
+     "G. 300.000 M",
+     "Bonos previstos para el FGD en el Mensaje 453: menos de un octavo de sus pérdidas potenciales"
+    ]
+   ],
+   "clave": [
+    "G. 10,2 billones",
+    "pérdidas de Ueno en el escenario central"
+   ],
+   "fig": {
+    "k": "barras",
+    "u": "G. billones",
+    "rows": [
+     [
+      "Fondo de garantía",
+      3.3,
+      1
+     ],
+     [
+      "Bancos y financieras",
+      2.9,
+      0
+     ],
+     [
+      "Acreedores externos",
+      2.5,
+      0
+     ],
+     [
+      "Estado (depósitos)",
+      1.4,
+      0
+     ]
+    ]
+   },
+   "cap": "Reparto de las pérdidas de Ueno en el escenario central de Wildo González (recuperación de 15 %): el fondo de garantía es el que más pierde.",
+   "pasos": [
+    "Ueno debe mucho más de lo que valen sus activos",
+    "El FGD pagó a los ahorristas y ahora es acreedor del banco",
+    "Si se recupera poco, el FGD, los bancos, el Estado y los acreedores externos pierden",
+    "Hay que reponer el fondo: con aportes de los bancos o con dinero del Tesoro",
+    "Menos crédito (si pagan los bancos) o más déficit y deuda (si paga el Estado)"
+   ],
+   "conceptos": [
+    [
+     "Pasivo contingente",
+     "Deuda que el Estado podría tener que pagar si ocurre algo, aunque hoy no figure en sus cuentas."
+    ],
+    [
+     "Fondo de garantía de depósitos",
+     "Fondo pagado por los bancos que devuelve los ahorros cuando una entidad quiebra."
+    ],
+    [
+     "Riesgo moral",
+     "Si alguien sabe que otro cubrirá sus pérdidas, puede asumir más riesgos."
+    ],
+    [
+     "Orden de prelación",
+     "Quién cobra primero cuando se liquida una empresa."
+    ]
+   ],
+   "diagramas": [
+    "politica-fiscal",
+    "da-oa-da"
+   ],
+   "rel": [
+    "ueno-devolucion",
+    "fgd-cuota-fija",
+    "ueno-empleo-credito-2027",
+    "financiamiento-2027"
+   ],
+   "pregunta": {
+    "q": "Si el Tesoro repone el fondo de garantía con deuda, ¿qué efecto es más probable?",
+    "opts": [
+     "Sube el déficit y la deuda pública, y puede subir el costo de endeudarse",
+     "Los bancos prestan menos porque pierden capital",
+     "Baja la inflación de inmediato",
+     "Desaparece el riesgo moral"
+    ],
+    "ok": 0,
+    "fb": "Si paga el Estado, el costo pasa a las cuentas públicas: más déficit y deuda, y quizá una tasa mayor para financiarse. Si pagaran los bancos, el golpe iría a su capital y al crédito."
+   },
+   "evaluacion": {
+    "ganan": [
+     [
+      "Ahorristas de Ueno",
+      "Recuperaron sus depósitos garantizados gracias al FGD."
+     ],
+     [
+      "Acreedores con prioridad",
+      "Si el FGD queda como acreedor común, ellos cobran antes."
+     ]
+    ],
+    "pierden": [
+     [
+      "Bancos y financieras",
+      "Pueden perder entre G. 2,3 y 5,5 billones y tener que reponer el fondo, lo que reduce su capital para prestar."
+     ],
+     [
+      "Contribuyentes",
+      "Si el Tesoro repone el FGD, la pérdida se paga con impuestos o más deuda."
+     ],
+     [
+      "Acreedores externos",
+      "Perderían entre G. 1,9 y 2,9 billones según el escenario."
+     ]
+    ],
+    "corto": "Sigue la incertidumbre sobre cuánto se recupera de los activos de Ueno; el FGD queda con menos colchón para otra crisis.",
+    "largo": "Reponer el fondo llevará años con aportes de 0,12 % trimestral; si lo hace el Estado, aumenta la deuda pública y la presión sobre la calificación del país.",
+    "supuestos": [
+     "Los escenarios y probabilidades son estimaciones de un economista, no cifras oficiales",
+     "Que el FGD quede como acreedor común (inferencia del autor)",
+     "Que no haya contagio a otras entidades"
+    ],
+    "conclusion": "El costo de Ueno no desaparece: se reparte entre bancos, Estado y acreedores. Cuánto paga cada uno depende de lo que se recupere y de decisiones legales todavía abiertas, así que el riesgo fiscal es real pero incierto."
+   },
+   "inst": [
+    "bcp",
+    "mef"
+   ]
+  },
+  {
+   "id": "letras-tesoro-cierre-2026",
+   "fecha": "2026-12-09",
+   "medio": "Última Hora",
+   "url": "https://www.ultimahora.com/senado-aprueba-emision-de-letras-del-tesoro-por-casi-usd-500-millones-para-bicicleteo",
+   "titulo": "El Senado aprueba Letras del Tesoro por unos US$ 490 millones para pagar sueldos y aguinaldos",
+   "unidad": "macro",
+   "tema": "3.6",
+   "kc": "eleccion",
+   "resumen": "El Senado aprobó con 30 votos un proyecto que autoriza emitir Letras del Tesoro por hasta G. 3,1 billones (unos US$ 489,7 millones) para cerrar el ejercicio fiscal 2026; ahora pasa a Diputados. El ministro de Economía, Oscar Lovera, explicó que en diciembre el Tesoro debe pagar G. 1,9 billones de aguinaldo y G. 500.000 millones de gratificaciones a jubilados, además de sueldos y deudas con proveedores. Al 20 de noviembre, los ingresos tributarios crecían apenas 1,3 % nominal, frente al 8 % proyectado.",
+   "contexto": "Cuando el Estado recauda menos de lo previsto pero mantiene el gasto, se abre una brecha que debe cubrir con deuda. Según Última Hora, la caída se explica sobre todo por la apreciación del guaraní (que reduce el valor en guaraníes de los impuestos ligados al dólar) y por menores ingresos de las binacionales, que cayeron hasta 15 %. Las letras son deuda de corto plazo (máximo 12 meses): el ministro dice que se pagarán con la mayor recaudación de algunos meses de 2027. Varios senadores criticaron que la deuda financie gasto corriente y no inversión.",
+   "datos": [
+    [
+     "G. 3,1 billones",
+     "Monto máximo de Letras del Tesoro aprobado por el Senado (≈ US$ 489,7 millones)"
+    ],
+    [
+     "G. 1,9 billones",
+     "Aguinaldo de diciembre que debe cubrir el Tesoro"
+    ],
+    [
+     "G. 500.000 M",
+     "Gratificaciones de jubilados en diciembre"
+    ],
+    [
+     "1,3 %",
+     "Crecimiento nominal de los ingresos tributarios al 20 de noviembre (se esperaba 8 %)"
+    ],
+    [
+     "G. 38,28 billones",
+     "Ingresos tributarios de la Administración Central al 20 de noviembre"
+    ],
+    [
+     "−15 %",
+     "Caída de los recursos de las entidades binacionales"
+    ],
+    [
+     "12 meses",
+     "Plazo máximo de las letras"
+    ],
+    [
+     "US$ 150 M",
+     "Otro préstamo del Banco Mundial aprobado por el Senado el 2 de diciembre"
+    ]
+   ],
+   "clave": [
+    "US$ 490 M",
+    "de deuda de corto plazo para cerrar 2026"
+   ],
+   "fig": {
+    "k": "barras",
+    "u": "%",
+    "rows": [
+     [
+      "Ingresos tributarios proyectados",
+      8,
+      0
+     ],
+     [
+      "Ingresos tributarios reales (al 20 nov)",
+      1.3,
+      1
+     ]
+    ]
+   },
+   "cap": "La recaudación creció 1,3 % frente al 8 % previsto: esa brecha obliga al Gobierno a emitir deuda de corto plazo para pagar gastos de diciembre.",
+   "pasos": [
+    "El guaraní se aprecia y caen los ingresos de las binacionales",
+    "La recaudación crece 1,3 % en vez de 8 %",
+    "El gasto de diciembre (sueldos, aguinaldo, proveedores) no baja",
+    "El Gobierno emite Letras del Tesoro para cubrir la brecha",
+    "Sube la deuda de corto plazo, que se debe pagar con la recaudación de 2027"
+   ],
+   "conceptos": [
+    [
+     "Letras del Tesoro",
+     "Deuda pública de corto plazo (hasta un año): el inversor presta al Estado y recupera el valor nominal al vencimiento."
+    ],
+    [
+     "Gasto corriente",
+     "Gasto que se consume en el año (salarios, jubilaciones), a diferencia de la inversión en obras."
+    ],
+    [
+     "Déficit fiscal",
+     "Diferencia negativa entre ingresos y gastos del Estado en un año."
+    ],
+    [
+     "Refinanciación («bicicleteo»)",
+     "Pagar deuda o gastos con deuda nueva."
+    ]
+   ],
+   "diagramas": [
+    "politica-fiscal",
+    "bonos"
+   ],
+   "rel": [
+    "financiamiento-2027",
+    "deficit-octubre",
+    "pgn-suspendido",
+    "ueno-perdidas-reparto"
+   ],
+   "pregunta": {
+    "q": "¿Por qué la apreciación del guaraní reduce la recaudación del Estado paraguayo?",
+    "opts": [
+     "Porque los impuestos sobre importaciones y operaciones en dólares valen menos guaraníes",
+     "Porque los consumidores compran menos",
+     "Porque suben las tasas de interés",
+     "Porque bajan los salarios públicos"
+    ],
+    "ok": 0,
+    "fb": "Muchos impuestos (por ejemplo, en aduanas) se calculan sobre valores en dólares; con un dólar más barato, en guaraníes se recauda menos."
+   },
+   "evaluacion": {
+    "ganan": [
+     [
+      "Funcionarios y jubilados",
+      "Cobran el aguinaldo y las gratificaciones de diciembre a tiempo."
+     ],
+     [
+      "Proveedores del Estado",
+      "Pueden cobrar pagos atrasados."
+     ]
+    ],
+    "pierden": [
+     [
+      "Contribuyentes futuros",
+      "La deuda de hoy se paga con recaudación de 2027."
+     ],
+     [
+      "La credibilidad fiscal",
+      "Financiar gasto corriente con deuda, según senadores citados por Última Hora, repite un patrón de «bono en bono»."
+     ]
+    ],
+    "corto": "Se evita un atraso en salarios y aguinaldos en diciembre, una medida que sostiene el consumo y la demanda agregada en plena crisis.",
+    "largo": "Si la recaudación de 2027 no mejora como espera el MEF, las letras se renovarán con más deuda y crecerá el costo de los intereses.",
+    "supuestos": [
+     "Que Diputados apruebe el proyecto",
+     "Que la recaudación mejore en 2027 como estima el ministro",
+     "Que las tasas de interés para el Estado no suban por la crisis de Ueno"
+    ],
+    "conclusion": "Es una solución de liquidez razonable para no dejar de pagar sueldos, pero no resuelve el problema de fondo: los ingresos crecen mucho menos que el gasto, y endeudarse para gasto corriente debilita las finanzas públicas."
+   },
+   "inst": [
+    "mef",
+    "dnit"
+   ]
+  },
+  {
+   "id": "salario-minimo-region",
+   "fecha": "2026-12-10",
+   "medio": "ABC Color",
+   "url": "https://www.abc.com.py/economia/2026/12/10/paraguay-mantendra-salario-minimo-de-us-482-por-debajo-de-chile-y-ecuador-en-2027/",
+   "titulo": "El salario mínimo de Paraguay (unos US$ 482) seguirá sin cambios hasta julio de 2027",
+   "unidad": "micro",
+   "tema": "2.7",
+   "kc": "equidad",
+   "resumen": "El salario mínimo paraguayo seguirá en G. 3.044.000 al mes (unos US$ 482) durante el primer semestre de 2027: el último reajuste, de 5 %, rige desde el 1 de julio de 2026 (Decreto 6225). Según un material de MF Economía publicado por ABC Color con datos de Bloomberg Línea, queda por debajo de Chile (US$ 542) y Ecuador (US$ 500), y por encima de Perú (US$ 352), Brasil (US$ 311 proyectados) y Argentina (US$ 256 en enero).",
+   "contexto": "El salario mínimo es un precio mínimo en el mercado de trabajo: si se fija por encima del equilibrio, sube el ingreso de quienes conservan su empleo pero puede reducir la contratación formal. Por eso Paraguay lo ajusta cada año según la inflación, con recomendación del Consejo Nacional de Salarios Mínimos (Conasam). Comparar montos en dólares entre países es engañoso: dependen del tipo de cambio y del costo de vida, y no miden el poder adquisitivo. El artículo resume el dilema: preservar el poder de compra sin encarecer demasiado el empleo formal.",
+   "datos": [
+    [
+     "G. 3.044.000",
+     "Salario mínimo mensual vigente (≈ US$ 482), sin cambios hasta julio de 2027"
+    ],
+    [
+     "5 %",
+     "Reajuste aplicado desde el 1 de julio de 2026 (Decreto 6225)"
+    ],
+    [
+     "US$ 542",
+     "Salario mínimo de Chile (553.553 pesos chilenos), con ajuste en enero"
+    ],
+    [
+     "US$ 500",
+     "Salario básico de Ecuador para 2027 (+3,7 %)"
+    ],
+    [
+     "US$ 352",
+     "Remuneración mínima de Perú desde octubre de 2026"
+    ],
+    [
+     "US$ 311",
+     "Salario mínimo proyectado de Brasil para 2027 (falta aprobar el presupuesto)"
+    ],
+    [
+     "US$ 256",
+     "Salario mínimo de Argentina en enero de 2027"
+    ]
+   ],
+   "clave": [
+    "US$ 482",
+    "salario mínimo paraguayo en dólares"
+   ],
+   "fig": {
+    "k": "minimo"
+   },
+   "cap": "El salario mínimo funciona como un precio mínimo por encima del salario de equilibrio: la cantidad de trabajo ofrecida supera la demandada y aparece desempleo (o empleo informal).",
+   "pasos": [
+    "El Conasam recomienda un reajuste según la inflación",
+    "El Gobierno fija el salario mínimo por decreto (5 % en julio de 2026)",
+    "Sube el costo de contratar trabajadores formales",
+    "Las empresas contratan menos formales o pasan a la informalidad si el mínimo supera el equilibrio",
+    "Los que conservan el empleo ganan más poder de compra"
+   ],
+   "conceptos": [
+    [
+     "Precio mínimo",
+     "Precio fijado por ley por encima del de equilibrio."
+    ],
+    [
+     "Salario real",
+     "Salario nominal ajustado por inflación: mide el poder de compra."
+    ],
+    [
+     "Informalidad",
+     "Empleo sin contrato ni seguridad social; donde el mínimo no se cumple."
+    ],
+    [
+     "Tipo de cambio",
+     "Al convertir salarios a dólares, el resultado cambia con la cotización."
+    ]
+   ],
+   "diagramas": [
+    "salario-minimo",
+    "oferta-demanda"
+   ],
+   "rel": [
+    "indemnizacion-vazquez",
+    "ueno-empleo-credito-2027"
+   ],
+   "pregunta": {
+    "q": "¿Por qué comparar salarios mínimos en dólares no mide bien el poder de compra?",
+    "opts": [
+     "Porque depende del tipo de cambio y no considera el costo de vida de cada país",
+     "Porque los dólares no se usan en Paraguay",
+     "Porque todos los países tienen la misma inflación",
+     "Porque el salario mínimo no es un precio"
+    ],
+    "ok": 0,
+    "fb": "Un mismo monto en dólares compra cosas distintas en cada país y cambia con la cotización; para comparar poder de compra hay que ajustar por precios."
+   },
+   "evaluacion": {
+    "ganan": [
+     [
+      "Empresas formales",
+      "No enfrentan un aumento de costos laborales hasta julio de 2027."
+     ],
+     [
+      "Trabajadores con empleo formal",
+      "Conservan el aumento de 5 % de julio, superior a la inflación de 2,2 %."
+     ]
+    ],
+    "pierden": [
+     [
+      "Trabajadores que cobran el mínimo",
+      "Si la inflación se acelera en 2027, su poder de compra cae hasta el próximo reajuste."
+     ],
+     [
+      "Trabajadores informales",
+      "El mínimo no los alcanza: en Paraguay la informalidad es alta."
+     ]
+    ],
+    "corto": "Sin reajuste hasta julio, el salario real depende de la inflación del primer semestre de 2027.",
+    "largo": "Un mínimo que sube más que la productividad puede empujar más empleo a la informalidad; uno que sube menos que la inflación reduce el bienestar de los trabajadores formales.",
+    "supuestos": [
+     "Que el salario mínimo esté por encima del de equilibrio en algunos sectores",
+     "Que la inflación siga cerca de la meta del BCP",
+     "Las comparaciones en dólares dependen del tipo de cambio usado"
+    ],
+    "conclusion": "El mínimo paraguayo está en un nivel medio de la región, pero lo importante es su poder de compra y su efecto sobre el empleo formal; el reajuste según la inflación busca un equilibrio entre ambos."
+   },
+   "inst": [
+    "mef"
+   ],
+   "mundo": [
+    "brasil",
+    "argentina"
+   ]
+  },
+  {
+   "id": "pesca-veda-subsidios",
+   "fecha": "2026-12-09",
+   "medio": "ABC Color",
+   "url": "https://www.abc.com.py/economia/2026/12/09/pese-a-los-subsidios-persiste-la-pesca-ilegal-durante-la-veda/",
+   "titulo": "Pesca ilegal en plena veda: uno de cada cuatro pescadores no la respeta, pese a los subsidios",
+   "unidad": "micro",
+   "tema": "2.8",
+   "kc": "sostenibilidad",
+   "resumen": "El Ministerio del Ambiente (Mades) informó a ABC Color que, aunque entre 70 y 75 % de los pescadores respeta la veda reproductiva, un grupo sigue pescando de noche en el río Paraná, entre Misiones, Itapúa y Ñeembucú. En los últimos operativos se incautaron cerca de 5.000 metros de espineles y más de 3.000 metros de redes. Según el responsable de Pesca, Mario Martínez, los infractores reciben subsidios del Estado; la veda termina el 21 de diciembre.",
+   "contexto": "Los peces de un río son un recurso de uso común: nadie puede excluir a otros de pescar, pero lo que pesca uno deja menos para los demás (rivalidad). Si cada pescador piensa solo en su ganancia, se pesca de más y el recurso se agota: la tragedia de los comunes. La veda prohíbe pescar en la época de reproducción, y el subsidio compensa a los pescadores para que no lo hagan. El problema es que la vigilancia en una zona tan amplia es difícil y el castigo esperado es bajo, así que a algunos les conviene incumplir.",
+   "datos": [
+    [
+     "70-75 %",
+     "Pescadores que respetan la veda, según el Mades"
+    ],
+    [
+     "≈5.000 m",
+     "Espineles incautados en los últimos operativos"
+    ],
+    [
+     "3.000+ m",
+     "Redes incautadas"
+    ],
+    [
+     "21 dic",
+     "Fin de la veda en aguas compartidas con Argentina"
+    ]
+   ],
+   "clave": [
+    "25-30 %",
+    "de los pescadores no respetaría la veda"
+   ],
+   "fig": {
+    "k": "externalidad",
+    "t": 0
+   },
+   "cap": "Cada pescador ignora el costo que su captura impone a los demás y al futuro del recurso: el costo marginal social supera al privado y se pesca más que el óptimo. La veda y el subsidio buscan acercarse a ese óptimo.",
+   "pasos": [
+    "Los peces del río son de uso común: rivales y no excluibles",
+    "Cada pescador captura sin pagar el daño a la reproducción",
+    "Sin control, la pesca supera el nivel socialmente óptimo",
+    "El Estado impone una veda y paga subsidios para compensar",
+    "Si la vigilancia es débil, algunos incumplen y el recurso se sigue agotando"
+   ],
+   "conceptos": [
+    [
+     "Recurso de uso común",
+     "Rival pero no excluible: cualquiera lo usa y lo que uno toma reduce lo de los demás."
+    ],
+    [
+     "Tragedia de los comunes",
+     "Sobreexplotación de un recurso común cuando cada uno actúa por su cuenta."
+    ],
+    [
+     "Veda",
+     "Prohibición temporal de pescar para proteger la reproducción."
+    ],
+    [
+     "Subsidio",
+     "Pago del Estado; aquí, para compensar el ingreso perdido por no pescar."
+    ]
+   ],
+   "diagramas": [
+    "externalidad"
+   ],
+   "rel": [],
+   "pregunta": {
+    "q": "¿Por qué los peces de un río se sobreexplotan sin regulación?",
+    "opts": [
+     "Porque son rivales y no excluibles: cada uno pesca sin pagar el costo que impone a los demás",
+     "Porque son bienes públicos que nadie quiere",
+     "Porque su demanda es perfectamente inelástica",
+     "Porque los pescadores tienen poder de mercado"
+    ],
+    "ok": 0,
+    "fb": "Es un recurso de uso común: nadie puede impedir que otros pesquen, pero cada pez pescado ya no está para los demás ni para reproducirse."
+   },
+   "evaluacion": {
+    "ganan": [
+     [
+      "Pescadores que respetan la veda",
+      "El recurso se recupera y podrán pescar más en el futuro."
+     ],
+     [
+      "Pescadores ilegales (a corto plazo)",
+      "Venden pescado cuando hay menos oferta, sin pagar el costo para el resto."
+     ]
+    ],
+    "pierden": [
+     [
+      "El ecosistema y las generaciones futuras",
+      "Pescar en época reproductiva reduce la población de peces."
+     ],
+     [
+      "El Estado",
+      "Paga subsidios y vigilancia que no logran todo el cumplimiento."
+     ]
+    ],
+    "corto": "La pesca ilegal reduce la reproducción de esta temporada; los decomisos aumentan el costo de incumplir.",
+    "largo": "Si el incumplimiento sigue, bajan las capturas futuras y el ingreso de todos los pescadores; condicionar el subsidio al cumplimiento y mejorar el control lo haría más eficaz.",
+    "supuestos": [
+     "Que el porcentaje de cumplimiento informado por el Mades sea representativo",
+     "Que el subsidio alcance para compensar el ingreso perdido",
+     "Que los decomisos sean un castigo creíble"
+    ],
+    "conclusion": "La veda con subsidio es una buena respuesta a un recurso común, pero funciona solo si incumplir es más caro que cumplir; sin vigilancia suficiente, parte del subsidio se paga sin lograr su objetivo."
+   },
+   "sector": [
+    "agro"
+   ]
+  },
+  {
+   "id": "temporal-comercio-seguros",
+   "fecha": "2026-12-09",
+   "medio": "ABC Color",
+   "url": "https://www.abc.com.py/economia/2026/12/09/temporal-en-paraguay-siniestro-de-gran-magnitud-vuelve-a-poner-a-prueba-al-sector-asegurador/",
+   "mas": [
+    [
+     "Última Hora",
+     "https://www.ultimahora.com/por-temporal-y-cortes-de-energia-supermercados-operan-al-50",
+     "2026-12-09"
+    ],
+    [
+     "ABC Color",
+     "https://www.abc.com.py/economia/2026/12/09/feprinco-reporta-impacto-comercial-por-temporal-y-pide-tolerancia-con-trabajadores/",
+     "2026-12-09"
+    ]
+   ],
+   "titulo": "El temporal frena el comercio y muestra que casi nadie asegura su casa contra tormentas",
+   "unidad": "micro",
+   "tema": "2.4",
+   "kc": "eleccion",
+   "resumen": "El temporal del 8 de diciembre causó cortes masivos de luz e internet: los supermercados operaron al 50 %, según la Cámara Paraguaya de Supermercados (Última Hora), y Feprinco dijo que muchos comercios no pudieron abrir justo cuando esperaban repuntar las ventas de diciembre (ABC Color). Las aseguradoras recibieron muchos reclamos, pero según la Asociación de Agentes de Seguros, la póliza de incendio y afines (que cubre vendavales y tormentas) es solo alrededor de 6 % del mercado, frente a 42 % de los seguros de auto.",
+   "contexto": "Un seguro contra tormentas es barato y protege de una pérdida grande, así que la teoría clásica predice que muchas familias lo comprarían. La gremial de agentes de seguros atribuye la baja cobertura al desconocimiento o falta de interés: es un ejemplo de racionalidad limitada y sesgo de optimismo, que la economía del comportamiento estudia. Un choque así también es un shock de oferta temporal: se pierden horas de trabajo, mercadería y ventas, y la actividad se frena unos días. Feprinco advierte que eventos similares podrían repetirse hasta marzo por El Niño.",
+   "datos": [
+    [
+     "50 %",
+     "Nivel de operación de los supermercados por los cortes de luz (Capasu, vía Última Hora)"
+    ],
+    [
+     "74",
+     "Líneas de media tensión de la ANDE fuera de servicio en Asunción y Central"
+    ],
+    [
+     "≈US$ 700 M",
+     "Primaje (capital asegurado) del mercado de seguros, según la AASP"
+    ],
+    [
+     "42 %",
+     "Parte del mercado que corresponde al seguro de automóviles"
+    ],
+    [
+     "≈6 %",
+     "Parte de la póliza de incendio y afines, que cubre vendavales y tormentas"
+    ],
+    [
+     "35",
+     "Compañías de seguros supervisadas por la Superintendencia de Seguros del BCP"
+    ]
+   ],
+   "clave": [
+    "≈6 %",
+    "del mercado asegurador cubre tormentas e incendios"
+   ],
+   "fig": {
+    "k": "barras",
+    "u": "%",
+    "rows": [
+     [
+      "Automóviles",
+      42,
+      0
+     ],
+     [
+      "Incendio y afines (tormentas)",
+      6,
+      1
+     ]
+    ]
+   },
+   "cap": "Composición del mercado asegurador según la AASP: el seguro de auto pesa 42 %; la póliza que cubre vendavales y tormentas, apenas 6 %.",
+   "pasos": [
+    "Una tormenta severa daña casas, comercios, autos y la red eléctrica",
+    "Los comercios cierran o trabajan a media marcha: caen las ventas",
+    "Quien tenía seguro recupera parte de la pérdida; la mayoría no lo tenía",
+    "Por sesgo de optimismo o desconocimiento, pocos contratan pólizas contra tormentas",
+    "La pérdida recae sobre los hogares y empresas, o termina pidiendo ayuda al Estado"
+   ],
+   "conceptos": [
+    [
+     "Racionalidad limitada",
+     "Las personas deciden con información y tiempo limitados, y no siempre eligen lo óptimo."
+    ],
+    [
+     "Sesgo de optimismo",
+     "Creer que a uno no le pasará lo malo, y por eso no protegerse."
+    ],
+    [
+     "Seguro",
+     "Pago de una prima para trasladar el riesgo de una pérdida grande a una aseguradora."
+    ],
+    [
+     "Shock de oferta",
+     "Hecho que reduce de golpe la capacidad de producir y vender."
+    ]
+   ],
+   "diagramas": [
+    "oferta-demanda",
+    "da-oa-oacp"
+   ],
+   "rel": [
+    "consumo-cae"
+   ],
+   "pregunta": {
+    "q": "Según la economía del comportamiento, ¿por qué pocas familias aseguran su casa contra tormentas aunque el seguro sea barato?",
+    "opts": [
+     "Por sesgo de optimismo y falta de información: subestiman el riesgo",
+     "Porque el seguro es un bien inferior",
+     "Porque la demanda de seguros es perfectamente elástica",
+     "Porque las aseguradoras tienen poder de monopolio"
+    ],
+    "ok": 0,
+    "fb": "La teoría del consumidor racional predice que se aseguraría; en la práctica, la gente subestima los riesgos poco frecuentes o no conoce las pólizas."
+   },
+   "evaluacion": {
+    "ganan": [
+     [
+      "Hogares y comercios asegurados",
+      "Recuperan parte de las pérdidas por la póliza."
+     ],
+     [
+      "Ferreterías y servicios de reparación",
+      "Sube la demanda para reponer techos, ventanas y estructuras."
+     ]
+    ],
+    "pierden": [
+     [
+      "Comercios y supermercados",
+      "Perdieron ventas en un día clave de diciembre y mercadería perecedera."
+     ],
+     [
+      "Hogares sin seguro",
+      "Asumen solos el costo de reparar."
+     ],
+     [
+      "Trabajadores",
+      "Algunos no pudieron llegar a trabajar o perdieron ingresos."
+     ]
+    ],
+    "corto": "Caen las ventas y la actividad durante unos días, hasta que se repone la energía y las telecomunicaciones.",
+    "largo": "Si estos eventos se repiten, podría subir la demanda de seguros y las primas; también aumenta la presión para invertir en una red eléctrica más resistente.",
+    "supuestos": [
+     "Que la actividad se normalice en pocos días, como estima Feprinco",
+     "Los porcentajes del mercado asegurador son los que da la gremial",
+     "Que no haya nuevos temporales seguidos"
+    ],
+    "conclusion": "El golpe económico del temporal parece corto, pero dejó a la vista un problema de decisión: pocos se protegen contra riesgos poco frecuentes. Informar mejor o usar opciones por defecto (nudges) podría ser más eficaz que esperar que cada familia decida sola."
+   },
+   "sector": [
+    "comercio",
+    "energia"
+   ]
+  },
   {
    "id": "ueno-empleo-credito-2027",
    "fecha": "2026-12-08",
@@ -1694,131 +2398,6 @@
    ]
   },
   {
-   "id": "farmacias-fusion",
-   "fecha": "2026-12-04",
-   "medio": "5Días",
-   "url": "https://www.5dias.com.py/article/conacom-aprueba-fusin-de-farmacenter-y-catedral-nace-red-con-ms-de-500-farmacias",
-   "titulo": "La Conacom aprueba sin condiciones la fusión de Farmacenter y Catedral",
-   "unidad": "micro",
-   "tema": "2.11",
-   "kc": "eficiencia",
-   "resumen": "La Comisión Nacional de la Competencia (Conacom) autorizó sin condiciones la fusión de Farmacenter y Farmacias Catedral, según 5Días. La nueva red tendrá más de 500 sucursales y 3.000 trabajadores, más del 12 % de las farmacias del país, en un mercado minorista que facturó más de US$ 1.000 millones en 2025.",
-   "contexto": "Cuando dos empresas que venden lo mismo se unen (una fusión horizontal), el mercado queda más concentrado. Eso puede ser bueno, si la empresa más grande compra más barato a los laboratorios y reduce costos (economías de escala), o malo, si gana poder de mercado y puede subir precios porque hay menos competencia. Por eso la Conacom revisa las fusiones grandes antes de aprobarlas. Con 12 % de los locales, la nueva red no es un monopolio a nivel nacional, pero el efecto puede ser mayor en barrios o ciudades donde queden pocas farmacias. La nota completa de 5Días es solo para suscriptores; aquí se usan los datos de su resumen público.",
-   "datos": [
-    [
-     "500+",
-     "Sucursales de la nueva red"
-    ],
-    [
-     "12 %+",
-     "Parte de las farmacias del país"
-    ],
-    [
-     "3.000",
-     "Trabajadores de la red"
-    ],
-    [
-     "US$ 1.000 M+",
-     "Facturación minorista del mercado farmacéutico en 2025"
-    ]
-   ],
-   "clave": [
-    "12 %",
-    "de las farmacias del país en una sola red"
-   ],
-   "fig": {
-    "k": "barras",
-    "u": "% de las farmacias",
-    "rows": [
-     [
-      "Nueva red Catedral-Farmacenter",
-      12,
-      1
-     ],
-     [
-      "Resto de las farmacias",
-      88,
-      0
-     ]
-    ]
-   },
-   "cap": "La nueva red reúne algo más del 12 % de las farmacias del país (5Días); el resto se reparte entre otras cadenas y farmacias independientes.",
-   "pasos": [
-    "Dos cadenas de farmacias deciden fusionarse",
-    "La Conacom analiza si la fusión reduce mucho la competencia",
-    "La aprueba sin condiciones: la red reúne más de 12 % de las farmacias",
-    "La red puede comprar más barato y bajar costos (economías de escala)",
-    "Si hay poca competencia en una zona, podría subir precios (poder de mercado)"
-   ],
-   "conceptos": [
-    [
-     "Fusión horizontal",
-     "Unión de dos empresas que venden el mismo producto."
-    ],
-    [
-     "Poder de mercado",
-     "Capacidad de una empresa de subir el precio sin perder a todos sus clientes."
-    ],
-    [
-     "Economías de escala",
-     "El costo por unidad baja al producir o comprar en mayor cantidad."
-    ],
-    [
-     "Autoridad de competencia",
-     "Organismo que controla fusiones y prácticas que dañan la competencia (en Paraguay, la Conacom)."
-    ]
-   ],
-   "diagramas": [
-    "monopolio"
-   ],
-   "rel": [
-    "conacom-frigorificos"
-   ],
-   "pregunta": {
-    "q": "La Conacom aprobó una fusión que reúne el 12 % de las farmacias. ¿Qué argumento apoya aprobarla sin condiciones?",
-    "opts": [
-     "La red puede lograr economías de escala y, con 88 % de farmacias fuera de ella, sigue habiendo competencia",
-     "Toda fusión baja los precios, sin importar la competencia",
-     "Una red con 12 % de las farmacias es un monopolio",
-     "Las fusiones nunca afectan a los consumidores"
-    ],
-    "ok": 0,
-    "fb": "Con 12 % de los locales la red no domina el mercado nacional, y la escala puede bajar costos. El riesgo de poder de mercado depende de cuánta competencia quede en cada zona."
-   },
-   "evaluacion": {
-    "ganan": [
-     [
-      "Dueños de la nueva red",
-      "Compran en mayor escala y negocian mejor con los laboratorios."
-     ],
-     [
-      "Consumidores",
-      "Si los ahorros de costo se trasladan a los precios."
-     ]
-    ],
-    "pierden": [
-     [
-      "Farmacias independientes",
-      "Compiten con una cadena más grande y con mejores condiciones de compra."
-     ],
-     [
-      "Consumidores de zonas con pocas farmacias",
-      "Podrían enfrentar precios más altos si queda menos competencia."
-     ]
-    ],
-    "corto": "La red integra sus sucursales y sus compras; los precios no deberían cambiar mucho mientras haya competencia cerca.",
-    "largo": "Si el mercado se sigue concentrando, crece el riesgo de poder de mercado y la Conacom tendrá que vigilar los precios y nuevas fusiones.",
-    "supuestos": [
-     "Que el 12 % de los locales refleje una parte parecida de las ventas.",
-     "Que las economías de escala se trasladen al consumidor."
-    ],
-    "conclusion": "Con 12 % de las farmacias la fusión parece más una búsqueda de escala que una amenaza de monopolio, pero su efecto real depende de la competencia en cada barrio."
-   },
-   "sector": [
-    "comercio"
-   ]
-  },
-  {
    "id": "itaipu-socioambientales",
    "fecha": "2026-12-06",
    "medio": "ABC Color",
@@ -2094,143 +2673,6 @@
      "Que no haya un acuerdo intermedio sobre negociaciones a distintas velocidades."
     ],
     "conclusion": "Un bloque más flexible beneficia a quien tiene mercados propios para negociar, pero a una economía pequeña y sin litoral como Paraguay le conviene la negociación conjunta, que le da escala; por eso defiende el bloque y un reparto igualitario de las cuotas."
-   }
-  },
-  {
-   "id": "avicola-exporta-2026",
-   "fecha": "2026-12-04",
-   "medio": "ABC Color",
-   "url": "https://www.abc.com.py/economia/2026/12/04/exportaciones-avicolas-paraguayas-que-hay-detras-del-crecimiento-del-sector-este-ano/",
-   "titulo": "Las exportaciones de pollo se duplican en 2026 con nuevos mercados",
-   "unidad": "global",
-   "tema": "4.1",
-   "kc": "cambio",
-   "sector": [
-    "agro"
-   ],
-   "resumen": "Entre enero y noviembre, Paraguay exportó 14.568 toneladas de carne aviar, menudencias y despojos, 61,31 % más que en 2025, por US$ 18 millones (+88,56 %), según el Senacsa citado por ABC Color. La carne de pollo explica casi todo el salto: 9.550 toneladas (+122,96 %) por US$ 15,03 millones. Irak compra el 30 %, Vietnam el 13 % y Albania el 11 %; Taiwán abrió su mercado y recibió el primer envío (150 toneladas) en julio, y JBS (Seara) hizo su primera exportación a Angola en noviembre.",
-   "contexto": "Es un ejemplo de diversificación de exportaciones: además de soja y carne vacuna, crece un producto con más valor agregado que llega a mercados nuevos. Abrir un mercado exige acuerdos sanitarios y, a veces, enfrentar aranceles (ABC menciona un 20 % en Taiwán). La llegada de una multinacional como JBS aporta escala y contactos comerciales. Aun así, el monto sigue siendo pequeño frente a la carne vacuna o la soja, y el sector depende de pocos compradores.",
-   "datos": [
-    [
-     "14.568 t",
-     "Exportaciones avícolas de enero a noviembre (+61,31 %)"
-    ],
-    [
-     "US$ 18 M",
-     "Valor exportado (+88,56 % frente a 2025)"
-    ],
-    [
-     "+122,96 %",
-     "Crecimiento de la carne de pollo en toneladas"
-    ],
-    [
-     "30 %",
-     "Parte de Irak, el mayor comprador"
-    ]
-   ],
-   "clave": [
-    "+88,56 %",
-    "más dólares por exportaciones avícolas a noviembre"
-   ],
-   "fig": {
-    "k": "barras",
-    "u": "US$ millones",
-    "rows": [
-     [
-      "Carne aviar 2025",
-      6.78,
-      0
-     ],
-     [
-      "Carne aviar 2026",
-      15.03,
-      1
-     ],
-     [
-      "Total avícola 2025",
-      9.55,
-      0
-     ],
-     [
-      "Total avícola 2026",
-      18,
-      1
-     ]
-    ]
-   },
-   "cap": "Exportaciones avícolas de enero a noviembre (US$ millones). Fuente: Senacsa, citado por ABC Color (4 dic 2026).",
-   "pasos": [
-    "Paraguay abre nuevos mercados (Taiwán, Angola) con acuerdos sanitarios.",
-    "Llegan inversiones como la planta de JBS (Seara) en Caaguazú.",
-    "Sube la cantidad exportada y también el valor por tonelada.",
-    "Entran más dólares y el sector diversifica las exportaciones del país.",
-    "El riesgo es depender de pocos compradores, como Irak (30 %)."
-   ],
-   "conceptos": [
-    [
-     "Diversificación de exportaciones",
-     "Vender más productos y a más destinos para depender menos de uno solo."
-    ],
-    [
-     "Ventaja comparativa",
-     "Producir a menor costo de oportunidad que otros países; Paraguay la tiene en granos y proteína animal."
-    ],
-    [
-     "Barreras sanitarias",
-     "Requisitos de salud animal que un país exige antes de permitir importaciones."
-    ]
-   ],
-   "diagramas": [
-    "exportaciones"
-   ],
-   "rel": [
-    "carne-porcina-mercados",
-    "carne-exporta-menos"
-   ],
-   "pregunta": {
-    "q": "Las exportaciones avícolas crecieron 61 % en toneladas y 89 % en dólares. ¿Qué implica esa diferencia?",
-    "opts": [
-     "Que el valor promedio por tonelada exportada subió",
-     "Que el precio por tonelada bajó",
-     "Que se exportó menos cantidad",
-     "Que el guaraní se depreció"
-    ],
-    "ok": 0,
-    "fb": "Si el valor crece más que el volumen, cada tonelada se vendió en promedio más cara (en parte porque creció la carne de pollo, de más valor que los despojos)."
-   },
-   "evaluacion": {
-    "ganan": [
-     [
-      "Productores y frigoríficos avícolas",
-      "Venden más y a mejor precio en mercados nuevos."
-     ],
-     [
-      "Trabajadores del sector",
-      "Más producción en plantas como la de Caaguazú genera empleo."
-     ],
-     [
-      "Economía en general",
-      "Más dólares de exportación y menos dependencia de la soja."
-     ]
-    ],
-    "pierden": [
-     [
-      "Consumidores locales",
-      "Si la demanda externa sube mucho, el pollo podría encarecerse en el mercado interno."
-     ],
-     [
-      "Productores pequeños",
-      "Pueden quedar en desventaja frente a grandes empresas como JBS."
-     ]
-    ],
-    "corto": "Siguen los envíos a los mercados recién abiertos y crece la producción de las plantas nuevas.",
-    "largo": "Si se consolidan nuevos destinos y se bajan aranceles (como el 20 % de Taiwán), el pollo puede ser un rubro exportador estable.",
-    "supuestos": [
-     "Que se mantengan las habilitaciones sanitarias.",
-     "Que no caigan los precios internacionales.",
-     "Que el dólar no se aprecie tanto que reste competitividad."
-    ],
-    "conclusion": "El crecimiento muestra que la apertura de mercados y la inversión extranjera pueden diversificar exportaciones, aunque el sector todavía es pequeño y depende de pocos compradores."
    }
   },
   {
@@ -2511,148 +2953,6 @@
      "Que no entren nuevos competidores al mercado"
     ],
     "conclusion": "La baja de las ganancias es sobre todo contable (salió Ueno) y no muestra una crisis del sistema. Lo interesante es evaluar si un margen de 9,75 % y tanta concentración reflejan riesgo real o falta de competencia."
-   }
-  },
-  {
-   "id": "itaipu-transferencias-nov",
-   "fecha": "2026-12-03",
-   "medio": "Última Hora",
-   "url": "https://www.ultimahora.com/itaipu-se-transfirieron-usd-419-millones-para-el-estado-paraguayo",
-   "titulo": "Itaipú transfirió US$ 419 millones al Estado entre enero y noviembre",
-   "unidad": "macro",
-   "tema": "3.6",
-   "kc": "interdependencia",
-   "inst": [
-    "mef"
-   ],
-   "sector": [
-    "energia"
-   ],
-   "mundo": [
-    "brasil"
-   ],
-   "resumen": "Según la Dirección Financiera de Itaipú, citada por Última Hora, el Estado paraguayo recibió unos US$ 419 millones de la binacional entre enero y noviembre de 2026 por las obligaciones del Anexo C del Tratado. El Tesoro cobró unos US$ 244 millones de royalties y US$ 124 millones por la energía cedida a Brasil, y la ANDE, US$ 51 millones de resarcimientos. Solo en noviembre entraron US$ 38 millones.",
-   "contexto": "Son ingresos no tributarios: el Estado los recibe por ser dueño de la mitad de la represa, no por cobrar impuestos. Una parte de los royalties financia el Presupuesto y otra la transfiere el MEF a gobernaciones y municipios; la compensación por la energía cedida va al Fondo Nacional de Alimentación Escolar (Fonae) y, en parte, a los gobiernos locales. Estos fondos pesan más en un año en que la recaudación de impuestos crece poco y el déficit fiscal es alto. Pero dependen de cuánto genere la represa y de lo que se negocie en el nuevo Anexo C con Brasil, mientras la tarifa acordada vence a fin de año.",
-   "datos": [
-    [
-     "US$ 419 M",
-     "Transferencias de Itaipú al Estado paraguayo, enero-noviembre 2026"
-    ],
-    [
-     "US$ 244 M",
-     "Royalties cobrados por el Tesoro"
-    ],
-    [
-     "US$ 124 M",
-     "Compensación por la energía cedida a Brasil"
-    ],
-    [
-     "US$ 51 M",
-     "Resarcimientos a la ANDE"
-    ],
-    [
-     "US$ 38 M",
-     "Total transferido solo en noviembre"
-    ]
-   ],
-   "clave": [
-    "US$ 419 M",
-    "de Itaipú al Estado en 11 meses"
-   ],
-   "fig": {
-    "k": "barras",
-    "u": "US$ millones, enero-noviembre 2026",
-    "rows": [
-     [
-      "Royalties",
-      244,
-      1
-     ],
-     [
-      "Energía cedida",
-      124
-     ],
-     [
-      "Resarcimientos ANDE",
-      51
-     ]
-    ]
-   },
-   "cap": "Cómo se reparten los US$ 419 millones que Itaipú transfirió al Estado paraguayo entre enero y noviembre de 2026: royalties, compensación por energía cedida y resarcimientos a la ANDE (Itaipú vía Última Hora).",
-   "pasos": [
-    "Itaipú genera y vende energía",
-    "El Anexo C fija pagos a los dos Estados dueños",
-    "Paraguay recibe royalties, compensación por cesión y resarcimientos",
-    "El MEF usa los fondos en el Presupuesto, en municipios y en el Fonae",
-    "Estos ingresos no tributarios ayudan a cubrir el déficit"
-   ],
-   "conceptos": [
-    [
-     "Ingresos no tributarios",
-     "Ingresos del Estado que no vienen de impuestos, como los royalties o las ganancias de empresas públicas."
-    ],
-    [
-     "Royalties",
-     "Pago al Estado por el uso de un recurso natural, en este caso el agua del río Paraná."
-    ],
-    [
-     "Energía cedida",
-     "Parte de la energía paraguaya de Itaipú que usa Brasil, a cambio de una compensación."
-    ],
-    [
-     "Anexo C",
-     "Parte del Tratado de Itaipú que fija las bases financieras y la tarifa."
-    ]
-   ],
-   "diagramas": [
-    "politica-fiscal"
-   ],
-   "rel": [
-    "itaipu-tarifa-2027",
-    "deficit-octubre",
-    "recaudacion-noviembre",
-    "itaipu-ueno-obras"
-   ],
-   "pregunta": {
-    "q": "¿Por qué los royalties de Itaipú son un ingreso no tributario?",
-    "opts": [
-     "Porque el Estado los recibe como dueño de un recurso y socio de la represa, no por cobrar impuestos",
-     "Porque los pagan los consumidores en su factura de luz como un impuesto",
-     "Porque son préstamos de Brasil",
-     "Porque los cobra la DNIT"
-    ],
-    "ok": 0,
-    "fb": "Los royalties son un pago por usar un recurso natural. Entre enero y noviembre de 2026 sumaron unos US$ 244 millones para el Tesoro."
-   },
-   "evaluacion": {
-    "ganan": [
-     [
-      "Gobernaciones y municipios",
-      "Reciben una parte de los royalties y de la compensación para gastos locales."
-     ],
-     [
-      "Escuelas (Fonae)",
-      "La compensación por la energía cedida financia la alimentación escolar."
-     ]
-    ],
-    "pierden": [
-     [
-      "ANDE",
-      "Recibe la parte más chica (US$ 51 millones) en un año en que tiene fondos atrapados en Ueno."
-     ],
-     [
-      "Contribuyentes, a futuro",
-      "Si estos fondos se usan en gasto corriente y luego caen, el Estado tendrá que recortar o cobrar más impuestos."
-     ]
-    ],
-    "corto": "Diciembre sumará otra transferencia que ayudará a cerrar las cuentas de 2026, en un año de recaudación débil.",
-    "largo": "El monto dependerá de cuánto genere la represa y de lo que Paraguay y Brasil negocien en el nuevo Anexo C.",
-    "supuestos": [
-     "Que la generación de la represa se mantenga (depende de las lluvias)",
-     "Que la negociación del Anexo C no reduzca los pagos",
-     "Que los fondos se usen en gasto productivo"
-    ],
-    "conclusion": "Los US$ 419 millones son un apoyo importante para las finanzas públicas, pero no reemplazan una recaudación sólida: dependen del clima y de una negociación binacional."
    }
   },
   {
@@ -4593,7 +4893,7 @@
    "mundo": [
     "brasil"
    ],
-   "resumen": "Félix Sosa, que volvió a presidir la ANDE el lunes 9, dijo a Última Hora que urge definir la tarifa de Itaipú y el acuerdo operativo antes de que venzan el 31 de diciembre de 2026. Según el entendimiento de mayo de 2024, desde 2027 la tarifa reflejaría solo el costo estricto de operación; con la fórmula del Cecuse quedaría entre US$ 8 y US$ 10 por kW al mes. El 16 de noviembre Última Hora informó que, tras la destitución de Santiago Peña, el Ejecutivo aún no dijo públicamente quién negociará por Paraguay. Según el ingeniero Guillermo López Flores, si no hay acuerdo antes del 31 de diciembre Brasil pagaría la tarifa técnica y Paraguay perdería unos US$ 650 millones anuales para obras; para la ANDE, en cambio, la tarifa de compra bajaría entre 38 % y 48 %. El 18 de noviembre, el presidente Alliana reemplazó a Justo Zacarías Irún por el ingeniero Hugo Zárate como director general paraguayo de Itaipú, tras conocerse que la binacional tenía US$ 163,8 millones y G. 115.200 millones depositados en Ueno, según Última Hora. El canciller Rubén Ramírez Lezcano dijo que la meta es definir la tarifa antes del 31 de diciembre y negociar el Anexo C durante 2027; el equipo técnico paraguayo lo encabeza el ministro de Industria y Comercio, Marco Riquelme, y Alliana aceptó reunirse con Lula en Brasilia. El 23 de noviembre asumieron en el Consejo de Administración de Itaipú, por el Decreto 7243/2026, el expresidente Nicanor Duarte Frutos y los ministros Marco Riquelme, Rolando de Barros Barreto y Rubén Ramírez Lezcano; cobrarán solo el sueldo de consejero, que según sus declaraciones juradas es de G. 124,6 millones, informó ABC Color. Ese mismo diario anunció que el canciller de Brasil, Mauro Vieira, llega a Asunción el martes 24 para tratar Itaipú con su par paraguayo. Hoy rige una tarifa de US$ 19,28 por kW-mes; del lado brasileño, el director Enio Verri apunta a US$ 10 a US$ 12 desde 2027. El 25 de noviembre, ABC Color publicó un comunicado de cinco organizaciones (entre ellas Itaipú Causa Nacional y el Movimiento Campesino Paraguayo) que sostiene que el costo del servicio de Itaipú no debería pasar de US$ 8,87 por kW-mes y que la tarifa de US$ 19,28 le cuesta a la ANDE US$ 389 millones solo en 2026. Piden bajar la tarifa al costo, ampliar la tarifa social y exportar a Brasil la energía sobrante a por lo menos US$ 100 por MWh; advierten que bajar la tarifa sin subir la compensación por cesión de energía reduciría el precio efectivo de exportación. Según el presidente de la ANDE, Félix Sosa, Alliana pretende viajar a Brasil este año para tratar el tema. Según 5Días (4 dic), Alliana y Lula acordaron en Montevideo que el 16 de diciembre, en Brasilia, se reunirán las Altas Partes Contratantes y los equipos técnicos para negociar la tarifa y la revisión del Anexo C. ABC Color (6 dic) informó que los gastos socioambientales de Itaipú, que forman parte del costo de la tarifa, subieron 44 % en el primer semestre, a US$ 684,4 millones. Según Última Hora (7 dic), el ingeniero Ricardo Canese pide que la tarifa sea al costo y critica la energía barata a industrias electrointensivas: la ANDE firmó en octubre un contrato a 15 años con Kuntur SA para un centro de datos en Yguazú, que pagará en promedio US$ 48,91 por MWh en 220 kV, frente a una tarifa técnica de la ANDE de US$ 44,33 por MWh.",
+   "resumen": "Félix Sosa, que volvió a presidir la ANDE el lunes 9, dijo a Última Hora que urge definir la tarifa de Itaipú y el acuerdo operativo antes de que venzan el 31 de diciembre de 2026. Según el entendimiento de mayo de 2024, desde 2027 la tarifa reflejaría solo el costo estricto de operación; con la fórmula del Cecuse quedaría entre US$ 8 y US$ 10 por kW al mes. El 16 de noviembre Última Hora informó que, tras la destitución de Santiago Peña, el Ejecutivo aún no dijo públicamente quién negociará por Paraguay. Según el ingeniero Guillermo López Flores, si no hay acuerdo antes del 31 de diciembre Brasil pagaría la tarifa técnica y Paraguay perdería unos US$ 650 millones anuales para obras; para la ANDE, en cambio, la tarifa de compra bajaría entre 38 % y 48 %. El 18 de noviembre, el presidente Alliana reemplazó a Justo Zacarías Irún por el ingeniero Hugo Zárate como director general paraguayo de Itaipú, tras conocerse que la binacional tenía US$ 163,8 millones y G. 115.200 millones depositados en Ueno, según Última Hora. El canciller Rubén Ramírez Lezcano dijo que la meta es definir la tarifa antes del 31 de diciembre y negociar el Anexo C durante 2027; el equipo técnico paraguayo lo encabeza el ministro de Industria y Comercio, Marco Riquelme, y Alliana aceptó reunirse con Lula en Brasilia. El 23 de noviembre asumieron en el Consejo de Administración de Itaipú, por el Decreto 7243/2026, el expresidente Nicanor Duarte Frutos y los ministros Marco Riquelme, Rolando de Barros Barreto y Rubén Ramírez Lezcano; cobrarán solo el sueldo de consejero, que según sus declaraciones juradas es de G. 124,6 millones, informó ABC Color. Ese mismo diario anunció que el canciller de Brasil, Mauro Vieira, llega a Asunción el martes 24 para tratar Itaipú con su par paraguayo. Hoy rige una tarifa de US$ 19,28 por kW-mes; del lado brasileño, el director Enio Verri apunta a US$ 10 a US$ 12 desde 2027. El 25 de noviembre, ABC Color publicó un comunicado de cinco organizaciones (entre ellas Itaipú Causa Nacional y el Movimiento Campesino Paraguayo) que sostiene que el costo del servicio de Itaipú no debería pasar de US$ 8,87 por kW-mes y que la tarifa de US$ 19,28 le cuesta a la ANDE US$ 389 millones solo en 2026. Piden bajar la tarifa al costo, ampliar la tarifa social y exportar a Brasil la energía sobrante a por lo menos US$ 100 por MWh; advierten que bajar la tarifa sin subir la compensación por cesión de energía reduciría el precio efectivo de exportación. Según el presidente de la ANDE, Félix Sosa, Alliana pretende viajar a Brasil este año para tratar el tema. Según 5Días (4 dic), Alliana y Lula acordaron en Montevideo que el 16 de diciembre, en Brasilia, se reunirán las Altas Partes Contratantes y los equipos técnicos para negociar la tarifa y la revisión del Anexo C. ABC Color (6 dic) informó que los gastos socioambientales de Itaipú, que forman parte del costo de la tarifa, subieron 44 % en el primer semestre, a US$ 684,4 millones. Según Última Hora (7 dic), el ingeniero Ricardo Canese pide que la tarifa sea al costo y critica la energía barata a industrias electrointensivas: la ANDE firmó en octubre un contrato a 15 años con Kuntur SA para un centro de datos en Yguazú, que pagará en promedio US$ 48,91 por MWh en 220 kV, frente a una tarifa técnica de la ANDE de US$ 44,33 por MWh. El 9 de diciembre el Senado dio acuerdo a Hugo Zárate como director general paraguayo de Itaipú (28 votos a favor, 4 en contra y 2 abstenciones) y a otros tres directores, con cuestionamientos por los fondos de la binacional en Ueno; según el senador Oscar Salomón, querían que el equipo paraguayo esté completo para la reunión bilateral del 16 de diciembre (ABC Color).",
    "contexto": "Itaipú vende electricidad sin competencia: la tarifa no la fija el mercado sino un acuerdo entre Paraguay y Brasil, como en un monopolio regulado. Como la deuda de construcción se terminó de pagar en 2023, una tarifa basada solo en el costo sería mucho más baja y abarataría la energía para la ANDE, pero también reduciría los fondos que Itaipú dedica a gastos sociales. Según el artículo, la negociación la conduce el ministro Javier Giménez, y Sosa adelantó que la ANDE volverá a vender energía al mercado libre de Brasil.",
    "datos": [
     [
@@ -4798,6 +5098,11 @@
      "Última Hora",
      "https://www.ultimahora.com/itaipu-cuestionan-concesiones-millonarias-y-exigen-que-la-tarifa-refleje-el-costo-real",
      "2026-12-07"
+    ],
+    [
+     "ABC Color",
+     "https://www.abc.com.py/economia/2026/12/09/senado-da-luz-verde-a-hugo-zarate-como-director-de-itaipu-entre-duros-cuestionamientos/",
+     "2026-12-09"
     ]
    ]
   },
@@ -9393,284 +9698,6 @@
    "sector": [
     "agro"
    ]
-  },
-  {
-   "id": "havan-inversion",
-   "fecha": "2026-12-02",
-   "medio": "ABC Color",
-   "url": "https://www.abc.com.py/economia/2026/12/02/gobierno-anuncia-inversion-brasilena-de-us260-millones-en-paraguay/",
-   "mas": [
-    [
-     "Prensa Mercosur",
-     "https://prensamercosur.org/2026/12/03/paraguay-cadena-brasilena-havan-invertira-usd-250-millones-para-abrir-hasta-ocho-megatiendas-en-paraguay/",
-     "2026-12-03"
-    ]
-   ],
-   "titulo": "La cadena brasileña Havan invertirá unos US$ 250 millones en megatiendas en Paraguay",
-   "unidad": "global",
-   "tema": "4.10",
-   "kc": "interdependencia",
-   "sector": [
-    "comercio"
-   ],
-   "mundo": [
-    "brasil"
-   ],
-   "resumen": "El 2 de diciembre, el vicepresidente Antonio Barrios anunció que Havan, una cadena brasileña de megatiendas, invertirá unos US$ 260 millones y generará unos 2.000 empleos directos, según ABC Color; su socio local, Andrés Gwynn, habló de US$ 250 millones y de 8 megatiendas de 30.000 m² en Central y en capitales departamentales. Havan tiene 203 tiendas y más de 4 millones de clientes en Brasil, y Paraguay será su primer país fuera de ese mercado. Prensa Mercosur menciona entre seis y ocho tiendas y venta financiada en cuotas sin intereses.",
-   "contexto": "Es inversión extranjera directa (IED): una empresa de otro país construye y opera negocios propios en Paraguay. Entra en la cuenta financiera de la balanza de pagos y suma a la demanda agregada por la inversión en obras y luego por el empleo. Llega en un momento delicado, con el consumo golpeado por la crisis de Ueno, por lo que el Gobierno la presenta como una señal de confianza. Para el comercio minorista local significa más competencia: precios más bajos y más opciones para los consumidores, pero presión sobre las tiendas pequeñas. Los montos y la cantidad de tiendas todavía no coinciden entre las fuentes, así que es un anuncio, no una obra en marcha.",
-   "datos": [
-    [
-     "US$ 250-260 M",
-     "Inversión anunciada (US$ 260 M según Barrios; US$ 250 M según el socio local)"
-    ],
-    [
-     "2.000",
-     "Empleos directos previstos"
-    ],
-    [
-     "8",
-     "Megatiendas de 30.000 m² según Andrés Gwynn (entre 6 y 8 según Prensa Mercosur)"
-    ],
-    [
-     "203",
-     "Tiendas de Havan en Brasil"
-    ],
-    [
-     "4 millones",
-     "Clientes de Havan en Brasil"
-    ],
-    [
-     "1.º",
-     "Paraguay sería su primer país fuera de Brasil"
-    ]
-   ],
-   "clave": [
-    "US$ 250 M",
-    "de inversión extranjera directa anunciada"
-   ],
-   "fig": {
-    "k": "macro",
-    "mueve": "D",
-    "dir": 1
-   },
-   "cap": "La inversión (I) es un componente de la demanda agregada: la construcción de las megatiendas desplaza la DA a la derecha, con más producción y empleo. A largo plazo, más capacidad comercial también puede mover la OALP.",
-   "pasos": [
-    "Havan decide expandirse fuera de Brasil",
-    "Invierte unos US$ 250 millones en Paraguay (IED)",
-    "Sube la inversión y la DA se desplaza a la derecha",
-    "Se crean unos 2.000 empleos directos",
-    "Más competencia en el comercio minorista: precios y opciones para el consumidor"
-   ],
-   "conceptos": [
-    [
-     "Inversión extranjera directa",
-     "Inversión de una empresa extranjera para crear o controlar negocios en otro país."
-    ],
-    [
-     "Cuenta financiera",
-     "Parte de la balanza de pagos que registra la IED y otros flujos de capital."
-    ],
-    [
-     "Empresa multinacional",
-     "Empresa que produce o vende en varios países."
-    ],
-    [
-     "Competencia",
-     "Más vendedores en un mercado tienden a bajar precios y a mejorar la oferta."
-    ]
-   ],
-   "diagramas": [
-    "da-oa-da",
-    "politicas-oferta"
-   ],
-   "rel": [
-    "consumo-cae",
-    "black-friday-cde",
-    "dende-2027"
-   ],
-   "pregunta": {
-    "q": "¿En qué parte de la balanza de pagos se registra la inversión de Havan cuando ingresa el capital?",
-    "opts": [
-     "En la cuenta financiera",
-     "En la balanza comercial",
-     "En la renta primaria",
-     "En la cuenta de capital como donación"
-    ],
-    "ok": 0,
-    "fb": "La IED es un flujo de capital: se registra en la cuenta financiera. Las ganancias que la empresa envíe luego a Brasil saldrán por la renta primaria de la cuenta corriente."
-   },
-   "evaluacion": {
-    "ganan": [
-     [
-      "Trabajadores",
-      "Unos 2.000 empleos directos, más los de la construcción."
-     ],
-     [
-      "Consumidores",
-      "Más oferta, competencia en precios y compras en cuotas sin intereses."
-     ]
-    ],
-    "pierden": [
-     [
-      "Comercios pequeños y medianos",
-      "Compiten con una cadena grande que compra en volumen y financia a sus clientes."
-     ],
-     [
-      "Balanza de pagos a futuro",
-      "Las ganancias que se envíen a Brasil saldrán como renta primaria."
-     ]
-    ],
-    "corto": "Mejora el clima de confianza y genera obras y empleo cuando el consumo está frenado.",
-    "largo": "Puede aumentar la productividad del comercio, pero también concentrar el mercado minorista y desplazar a comercios locales.",
-    "supuestos": [
-     "Que la inversión se concrete por el monto anunciado",
-     "Que el consumo se recupere tras la crisis de Ueno",
-     "Que la financiación en cuotas no aumente en exceso el endeudamiento de los hogares"
-    ],
-    "conclusion": "La IED es positiva para el empleo y la inversión, pero sus beneficios dependen de que se concrete y de cuánto reemplace a comercio local en lugar de sumar actividad nueva."
-   }
-  },
-  {
-   "id": "expectativas-empresariales-nov",
-   "fecha": "2026-12-02",
-   "medio": "Última Hora",
-   "url": "https://www.ultimahora.com/expectativas-empresariales-vuelven-a-zona-de-pesimismo-en-noviembre",
-   "titulo": "Las expectativas empresariales vuelven a terreno pesimista en noviembre",
-   "unidad": "macro",
-   "tema": "3.2",
-   "kc": "cambio",
-   "sector": [
-    "comercio"
-   ],
-   "resumen": "El Indicador de Expectativas Empresariales de la Cámara Nacional de Comercio y Servicios bajó a 49,73 puntos en noviembre, por debajo del umbral de 50 que separa el optimismo del pesimismo, después de tres meses por encima. Cayó 1,26 % frente a octubre y 1,72 % frente a un año antes. Solo el sector inmobiliario quedó sobre 50 (50,29); comercio marcó 49,43 y construcción 49,25, según Última Hora.",
-   "contexto": "Las expectativas de las empresas anticipan sus decisiones de inversión y contratación. Si esperan vender menos, posponen compras de maquinaria, reponen menos mercadería y contratan menos: eso reduce la inversión (I), un componente de la demanda agregada. El índice cayó en el mes del colapso de Ueno Bank, que congeló depósitos y frenó el consumo. En comercio, el indicador de ventas de los últimos tres meses bajó de 50 a 48,5. Es un dato de encuesta, no de producción, pero ayuda a anticipar el IMAEP de los próximos meses.",
-   "datos": [
-    [
-     "49,73",
-     "Indicador de Expectativas Empresariales de noviembre (umbral: 50)"
-    ],
-    [
-     "−1,26 %",
-     "Variación frente a octubre"
-    ],
-    [
-     "−1,72 %",
-     "Variación interanual"
-    ],
-    [
-     "50,29",
-     "Inmobiliario, el único sector sobre 50"
-    ],
-    [
-     "49,43",
-     "Comercio"
-    ],
-    [
-     "49,25",
-     "Construcción"
-    ]
-   ],
-   "clave": [
-    "49,73",
-    "puntos: las empresas pasan al pesimismo"
-   ],
-   "fig": {
-    "k": "barras",
-    "u": "puntos del índice (50 = neutro)",
-    "rows": [
-     [
-      "Inmobiliario",
-      50.29
-     ],
-     [
-      "Otros servicios",
-      49.86
-     ],
-     [
-      "Transporte",
-      49.79
-     ],
-     [
-      "Financiero",
-      49.67
-     ],
-     [
-      "Comercio",
-      49.43,
-      1
-     ],
-     [
-      "Construcción",
-      49.25
-     ]
-    ]
-   },
-   "cap": "Expectativas empresariales por sector en noviembre de 2026: solo el inmobiliario supera los 50 puntos (CNCSP vía Última Hora).",
-   "pasos": [
-    "Cae Ueno Bank y se congelan depósitos",
-    "Baja el consumo y las ventas",
-    "Las empresas esperan un futuro peor (índice bajo 50)",
-    "Posponen inversión y contrataciones",
-    "La DA crece menos o cae"
-   ],
-   "conceptos": [
-    [
-     "Expectativas empresariales",
-     "Lo que las empresas esperan de sus ventas y de la economía; influye en la inversión."
-    ],
-    [
-     "Inversión",
-     "Gasto de las empresas en bienes de capital; componente más volátil de la DA."
-    ],
-    [
-     "Indicador adelantado",
-     "Dato que anticipa hacia dónde irá la actividad económica."
-    ]
-   ],
-   "diagramas": [
-    "da-oa-da"
-   ],
-   "rel": [
-    "consumo-cae",
-    "pib-2025-71",
-    "havan-inversion"
-   ],
-   "pregunta": {
-    "q": "Si las empresas pasan al pesimismo, ¿qué curva se mueve primero y hacia dónde?",
-    "opts": [
-     "La DA, a la izquierda, porque cae la inversión",
-     "La OACP, a la derecha",
-     "La OALP, a la derecha",
-     "La DA, a la derecha, porque ahorran más"
-    ],
-    "ok": 0,
-    "fb": "Con peores expectativas, las empresas invierten menos; la inversión es parte de la DA, que se desplaza a la izquierda."
-   },
-   "evaluacion": {
-    "ganan": [
-     [
-      "Empresas con liquidez",
-      "Pueden comprar activos o ganar clientes mientras sus competidores se retraen."
-     ]
-    ],
-    "pierden": [
-     [
-      "Trabajadores",
-      "Si las empresas no contratan, el empleo crece menos."
-     ],
-     [
-      "Comercio y construcción",
-      "Son los sectores con expectativas más bajas."
-     ]
-    ],
-    "corto": "Menos inversión y reposición de mercadería en el cierre de año, justo cuando deberían crecer las ventas.",
-    "largo": "Si la confianza se recupera con la devolución de depósitos de Ueno, el efecto será pasajero; si no, la inversión puede frenarse en 2027.",
-    "supuestos": [
-     "Que la encuesta represente bien a las empresas",
-     "Que la devolución de depósitos de Ueno avance en diciembre"
-    ],
-    "conclusion": "El índice está apenas bajo 50: muestra cautela más que pesimismo profundo, pero confirma que la crisis de Ueno llegó a las decisiones de las empresas."
-   }
   }
  ],
  "historial": {
@@ -10248,13 +10275,13 @@
   },
   "2026-12-07": {
    "titulo": "Después del rescate: quién paga la cuenta de Ueno",
-   "texto": "La semana arranca con la pregunta de quién paga el agujero de Ueno: Última Hora reveló que el banco aportó al fondo de garantía menos del 4 % de lo que costó el primer pago a sus ahorristas, porque la cuota es la misma para todos los bancos sin importar su riesgo. El FGD pide devolver anticipos cobrados por cuentas embargadas, más de 1.500 bonistas piden intervenir Grupo Vázquez e Itti y en el Senado vuelve el debate de llevar los fondos públicos al BNF. El Gobierno llevó a 0 % el impuesto al diésel hasta fin de año, con un costo fiscal de unos US$ 16 millones, mientras el Foro Multisectorial advierte sobre la deuda del Presupuesto 2027. En energía, Itaipú gastó US$ 684 millones en programas socioambientales en seis meses antes de la negociación del Anexo C del 16 de diciembre, y la mezcla de biodiésel sube a 8 % en 2027; la Conacom aprobó la fusión de Farmacenter y Catedral. El lunes, un informe del economista Wildo González proyectó un déficit de 4,8 % del PIB para 2027 y necesidades de financiamiento de US$ 4.730 millones, y Última Hora mostró que el MOPC adjudicó 7 de 9 lotes de obras a ofertas que no eran las más baratas. El martes, feriado de Caacupé, ABC Color publicó otro informe de González: la crisis de Ueno podría dejar entre 20.500 y 54.900 empleos menos en 2027, y el BCP ya adjudicó la primera parte de los activos del banco a 10 entidades. Además, la mora de las tarjetas con líneas chicas subió a 8,6 % y Cadep advirtió que, sin reformas, el acuerdo con la UE sumaría solo 0,1 % al PIB.",
+   "texto": "La semana arranca con la pregunta de quién paga el agujero de Ueno: Última Hora reveló que el banco aportó al fondo de garantía menos del 4 % de lo que costó el primer pago a sus ahorristas, porque la cuota es la misma para todos los bancos sin importar su riesgo. El FGD pide devolver anticipos cobrados por cuentas embargadas, más de 1.500 bonistas piden intervenir Grupo Vázquez e Itti y en el Senado vuelve el debate de llevar los fondos públicos al BNF. El Gobierno llevó a 0 % el impuesto al diésel hasta fin de año, con un costo fiscal de unos US$ 16 millones, mientras el Foro Multisectorial advierte sobre la deuda del Presupuesto 2027. En energía, Itaipú gastó US$ 684 millones en programas socioambientales en seis meses antes de la negociación del Anexo C del 16 de diciembre, y la mezcla de biodiésel sube a 8 % en 2027; la Conacom aprobó la fusión de Farmacenter y Catedral. El lunes, un informe del economista Wildo González proyectó un déficit de 4,8 % del PIB para 2027 y necesidades de financiamiento de US$ 4.730 millones, y Última Hora mostró que el MOPC adjudicó 7 de 9 lotes de obras a ofertas que no eran las más baratas. El martes, feriado de Caacupé, ABC Color publicó otro informe de González: la crisis de Ueno podría dejar entre 20.500 y 54.900 empleos menos en 2027, y el BCP ya adjudicó la primera parte de los activos del banco a 10 entidades. Además, la mora de las tarjetas con líneas chicas subió a 8,6 % y Cadep advirtió que, sin reformas, el acuerdo con la UE sumaría solo 0,1 % al PIB. El miércoles, tras un temporal que dejó muertos y cortes masivos de luz, los supermercados operaron al 50 % y se vio que pocos hogares aseguran su casa contra tormentas; el Senado aprobó Letras del Tesoro por unos US$ 490 millones para pagar aguinaldos y dio acuerdo a Hugo Zárate en Itaipú. El jueves, otro informe de González estimó en G. 10,2 billones las pérdidas finales de Ueno, con el fondo de garantía como el más golpeado.",
    "claves": [
     "ueno-empleo-credito-2027",
-    "fgd-cuota-fija",
+    "ueno-perdidas-reparto",
+    "letras-tesoro-cierre-2026",
     "financiamiento-2027",
-    "isc-diesel",
-    "mercosur-ue-desafios"
+    "isc-diesel"
    ]
   }
  },
@@ -10519,6 +10546,10 @@
     [
      "2026-12-07",
      "Primera adjudicación de activos y pasivos de Ueno a 10 bancos y financieras, por G. 1,34 billones en activos."
+    ],
+    [
+     "2026-12-10",
+     "Un informe de Wildo González (ABC Color) estima en G. 10,2 billones las pérdidas finales de Ueno en su escenario central; el FGD perdería G. 3,3 billones."
     ]
    ],
    "enlaces": [
@@ -10763,6 +10794,10 @@
     [
      "2026-12-07",
      "Un informe de Wildo González (ABC Color) estima un déficit de 4,8 % del PIB en 2027 y necesidades de financiamiento de US$ 4.730 millones; Capaco calcula en US$ 202-203 millones la deuda con constructoras."
+    ],
+    [
+     "2026-12-09",
+     "El Senado aprueba Letras del Tesoro por hasta G. 3,1 billones (≈ US$ 490 millones) para pagar sueldos, aguinaldo y proveedores de 2026; pasa a Diputados."
     ]
    ],
    "enlaces": [
@@ -12344,7 +12379,8 @@
     "ips-fondo-renta",
     "fgd-cuota-fija",
     "cavapy-custodia",
-    "ueno-empleo-credito-2027"
+    "ueno-empleo-credito-2027",
+    "ueno-perdidas-reparto"
    ],
    "hitos": [
     [
@@ -12727,6 +12763,11 @@
      "2026-12-10",
      "Apertura de sobres del segundo concurso por el resto de los activos de Ueno (firma hasta el 15).",
      "ueno-devolucion"
+    ],
+    [
+     "2026-12-10",
+     "Un informe calcula quién absorbe las pérdidas: en el escenario central, G. 10,2 billones, con el FGD como el más afectado.",
+     "ueno-perdidas-reparto"
     ]
    ]
   },
@@ -12757,7 +12798,8 @@
     "letras-tesoro-600m",
     "recaudacion-noviembre",
     "financiamiento-2027",
-    "mopc-licitaciones"
+    "mopc-licitaciones",
+    "letras-tesoro-cierre-2026"
    ],
    "hitos": [
     [
@@ -12929,6 +12971,11 @@
      "2026-12-07",
      "Un informe de Wildo González (ABC Color) proyecta un déficit de 4,8 % del PIB en 2027 y necesidades de financiamiento de US$ 4.730 millones.",
      "financiamiento-2027"
+    ],
+    [
+     "2026-12-09",
+     "El Senado aprueba Letras del Tesoro por ≈ US$ 490 millones para cerrar 2026.",
+     "letras-tesoro-cierre-2026"
     ]
    ]
   },
@@ -15967,11 +16014,11 @@
     "n": "Hugo Zárate",
     "cargo": "Director general paraguayo · Itaipú Binacional",
     "tipo": "Gobierno",
-    "estado": "En el cargo",
+    "estado": "En el cargo (acuerdo del Senado el 9 dic 2026)",
     "que": "Ingeniero con 37 años en Itaipú; designado por Alliana el 18 de noviembre de 2026 en lugar de Justo Zacarías Irún.",
     "link": "#itaipu",
-    "fuente": "Última Hora",
-    "url": "https://www.ultimahora.com/hugo-zarate-asume-en-itaipu-y-priorizara-acuerdo-sobre-tarifa-para-el-2027"
+    "fuente": "ABC Color",
+    "url": "https://www.abc.com.py/economia/2026/12/09/senado-da-luz-verde-a-hugo-zarate-como-director-de-itaipu-entre-duros-cuestionamientos/"
    },
    {
     "n": "Marco Riquelme",
@@ -16535,8 +16582,8 @@
   }
  },
  "cambios": {
-  "fecha": "2026-12-08",
-  "hora": "10:38",
+  "fecha": "2026-12-10",
+  "hora": "07:23",
   "fuente": "Maxicambios (Asunción)",
   "url": "https://www.maxicambios.com.py/",
   "nota": "Precios de referencia de Maxicambios en Asunción, en guaraníes por cada unidad de moneda extranjera. Pueden variar entre casas de cambio, sucursales y a lo largo del día.",
@@ -16562,8 +16609,8 @@
    [
     "EUR",
     "Euro",
-    6000,
-    6700
+    5900,
+    6680
    ]
   ],
   "historial": {
@@ -16700,6 +16747,11 @@
     ],
     [
      "2026-12-08",
+     5900,
+     6250
+    ],
+    [
+     "2026-12-10",
      5900,
      6250
     ]
@@ -16839,6 +16891,11 @@
      "2026-12-08",
      3.4,
      3.9
+    ],
+    [
+     "2026-12-10",
+     3.4,
+     3.9
     ]
    ],
    "BRL": [
@@ -16974,6 +17031,11 @@
     ],
     [
      "2026-12-08",
+     1050,
+     1150
+    ],
+    [
+     "2026-12-10",
      1050,
      1150
     ]
@@ -17113,6 +17175,11 @@
      "2026-12-08",
      6000,
      6700
+    ],
+    [
+     "2026-12-10",
+     5900,
+     6680
     ]
    ]
   }
@@ -17236,6 +17303,11 @@
     "28.100",
     "Empleos menos en 2027 en el escenario central de un informe de Wildo González",
     "ueno-empleo-credito-2027"
+   ],
+   [
+    "G. 10,2 billones",
+    "Pérdidas finales de Ueno en el escenario central de Wildo González (recupera 15 %)",
+    "ueno-perdidas-reparto"
    ]
   ],
   "actores": [
@@ -17358,6 +17430,11 @@
     "BCP",
     "Adjudicó la primera parte de los activos de Ueno a 10 entidades (7 dic).",
     "ueno-devolucion"
+   ],
+   [
+    "Wildo González (economista)",
+    "Estimó cómo se repartirían las pérdidas de Ueno entre FGD, bancos, Estado y acreedores externos",
+    "ueno-perdidas-reparto"
    ]
   ],
   "preguntas": [
@@ -18945,7 +19022,7 @@
     }
    }
   ],
-  "enlaces": "2026-12-08",
+  "enlaces": "2026-12-10",
   "reservas": "https://script.google.com/macros/s/AKfycbzXOrEyQdhJYrYTNBw5-G-DvkYBoUF6obGpfHGQMsS06-GmLXMW5z4EjEbcPj_3LqSouw/exec"
  }
 }
