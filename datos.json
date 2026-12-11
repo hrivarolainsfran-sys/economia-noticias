@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-10",
+ "actualizado": "2026-12-11",
  "indicadores": [
   {
    "n": "Tasa del BCP",
@@ -427,6 +427,11 @@
     "10 dic",
     "Un informe estima pérdidas finales de G. 10,2 billones por Ueno; el FGD, el más afectado.",
     "ueno-perdidas-reparto"
+   ],
+   [
+    "10 dic",
+    "Por el temporal, el BCP posterga al 11 de diciembre la segunda licitación de activos de Ueno.",
+    "ueno-devolucion"
    ]
   ],
   "lentes": [
@@ -2676,286 +2681,6 @@
    }
   },
   {
-   "id": "ips-fondo-renta",
-   "fecha": "2026-12-04",
-   "medio": "Última Hora",
-   "url": "https://www.ultimahora.com/ips-uso-69-del-fondo-de-renta-para-financiar-aguinaldo-y-jubilaciones",
-   "titulo": "El IPS usa 69 % de sus rentas para pagar jubilaciones y aguinaldo",
-   "unidad": "macro",
-   "tema": "3.6",
-   "kc": "sostenibilidad",
-   "inst": [
-    "ips"
-   ],
-   "resumen": "El Consejo del IPS autorizó el 10 de noviembre usar G. 1 billón 81.418 millones de las rentas acumuladas al 31 de octubre (69 % del fondo) para pagar jubilaciones y aguinaldo de noviembre y diciembre; en 2025 se usó 34 %, según Última Hora. En la nota de pedido figura que el IPS no puede usar G. 411.789 millones de una cuenta operativa en Ueno. La consejera Mirtha Arias dice que usar rentas es una práctica anual desde 2020 y que, con este uso, el fondo alcanzaría hasta aproximadamente 2032 y no hasta 2036 como estimaba el informe actuarial.",
-   "contexto": "Un sistema de jubilaciones se sostiene con los aportes de los trabajadores activos y con la renta de su fondo de reserva. Si hay cada vez más jubilados (hoy 92.000) y viven más años, los pagos crecen más rápido que los aportes y hay que usar las reservas. Gastar más renta hoy acorta el plazo en que el fondo puede cubrir el déficit. La crisis de Ueno agravó el problema porque dejó inmovilizado dinero del IPS. Si el fondo se agota, el Estado podría tener que cubrir la diferencia, lo que presiona las finanzas públicas.",
-   "datos": [
-    [
-     "69 %",
-     "Parte de las rentas acumuladas usada en 2026 (34 % en 2025)"
-    ],
-    [
-     "G. 1,08 billones",
-     "Rentas usadas para jubilaciones y aguinaldo"
-    ],
-    [
-     "G. 411.789 M",
-     "Fondos del IPS inmovilizados en una cuenta de Ueno"
-    ],
-    [
-     "2036 → 2032",
-     "Año hasta el que las rentas cubrirían el déficit, según la consejera"
-    ]
-   ],
-   "clave": [
-    "69 %",
-    "de las rentas del IPS usadas para pagar a jubilados"
-   ],
-   "fig": {
-    "k": "barras",
-    "u": "% de las rentas usadas",
-    "rows": [
-     [
-      "2025",
-      34,
-      0
-     ],
-     [
-      "2026",
-      69,
-      1
-     ]
-    ]
-   },
-   "cap": "Parte de las rentas acumuladas del fondo de jubilaciones del IPS usada para pagar beneficios. Fuente: Última Hora (4 dic 2026).",
-   "pasos": [
-    "Crece el número de jubilados y aumenta la esperanza de vida.",
-    "Los pagos de jubilaciones crecen más que los aportes.",
-    "El aguinaldo de los jubilados no tiene una fuente propia de financiamiento.",
-    "El IPS usa una parte mayor de la renta de su fondo (69 %) y hay fondos trabados en Ueno.",
-    "El fondo cubriría el déficit por menos años (hasta 2032 y no 2036)."
-   ],
-   "conceptos": [
-    [
-     "Sistema de reparto",
-     "Las jubilaciones se pagan con los aportes de quienes trabajan hoy."
-    ],
-    [
-     "Fondo de reserva",
-     "Ahorro invertido que se usa cuando los aportes no alcanzan."
-    ],
-    [
-     "Envejecimiento de la población",
-     "Más personas mayores frente a las que trabajan; presiona los sistemas de pensiones."
-    ],
-    [
-     "Pasivo contingente",
-     "Gasto que el Estado podría tener que asumir si el sistema no alcanza."
-    ]
-   ],
-   "diagramas": [
-    "politica-fiscal"
-   ],
-   "rel": [
-    "ueno-devolucion",
-    "sp-calificacion"
-   ],
-   "pregunta": {
-    "q": "¿Por qué usar más renta del fondo del IPS hoy acorta la vida del sistema?",
-    "opts": [
-     "Porque el fondo crece menos y alcanza para cubrir el déficit por menos años",
-     "Porque aumenta los aportes de los trabajadores",
-     "Porque baja la cantidad de jubilados",
-     "Porque sube la tasa de interés del BCP"
-    ],
-    "ok": 0,
-    "fb": "La renta que no se reinvierte deja de hacer crecer el fondo; si cada año se usa más, la reserva se consume antes."
-   },
-   "evaluacion": {
-    "ganan": [
-     [
-      "Jubilados actuales",
-      "Cobran a tiempo sus haberes y el aguinaldo de fin de año."
-     ]
-    ],
-    "pierden": [
-     [
-      "Trabajadores que aportan hoy",
-      "El fondo que debería pagar sus jubilaciones futuras se achica."
-     ],
-     [
-      "Contribuyentes",
-      "Si la reserva se agota, el Estado podría tener que cubrir el déficit con impuestos o deuda."
-     ]
-    ],
-    "corto": "Se garantizan los pagos de noviembre y diciembre pese a los fondos trabados en Ueno.",
-    "largo": "El plazo para reformar el sistema se acorta: con este ritmo, las rentas cubrirían el déficit hasta 2032 y no hasta 2036.",
-    "supuestos": [
-     "Que el IPS no recupere pronto el dinero de Ueno.",
-     "Que el número de jubilados siga creciendo más rápido que el de aportantes.",
-     "Que no aparezcan nuevas fuentes de renta (por ejemplo, de sus 800 inmuebles)."
-    ],
-    "conclusion": "Usar las rentas evita un problema inmediato, pero no resuelve el desequilibrio de fondo; sin cambios en aportes, beneficios o inversiones, el costo se traslada a los trabajadores futuros o al Estado."
-   }
-  },
-  {
-   "id": "bancos-ganancias-oct",
-   "fecha": "2026-12-04",
-   "medio": "ABC Color",
-   "url": "https://www.abc.com.py/economia/2026/12/04/ganancias-de-bancos-cayeron-6-al-mes-de-octubre-ya-sin-ueno/",
-   "titulo": "Las ganancias de los bancos caen 6 % a octubre, ya sin Ueno en las cuentas",
-   "unidad": "micro",
-   "tema": "2.11",
-   "kc": "eficiencia",
-   "inst": [
-    "bcp"
-   ],
-   "resumen": "Según el boletín financiero del BCP citado por ABC Color, los bancos ganaron G. 4,43 billones (unos US$ 715 millones) entre enero y octubre de 2026, 6 % menos que los G. 4,70 billones del mismo periodo de 2025. La caída se explica sobre todo porque el consolidado ya no incluye a Ueno: solo en octubre las utilidades fueron de G. 625.267 millones, 33 % menos que en septiembre (G. 938.168 millones).",
-   "contexto": "El negocio bancario sigue activo: el margen de intermediación (lo que los bancos cobran por los préstamos menos lo que pagan por los depósitos) llegaba a 9,75 % en octubre. Según ABC Color, lo que frena las ganancias son los costos y las previsiones que los bancos apartan por posibles impagos. Además, cobraron G. 484.295 millones (unos US$ 80 millones) de intereses por los instrumentos de regulación monetaria (IRM) del BCP, un ingreso casi sin riesgo que creció 4 %. Las ganancias están muy concentradas: Continental (G. 1,15 billones) e Itaú (G. 1,12 billones) suman algo más de la mitad del total. Un margen amplio con pocas entidades grandes es un rasgo de oligopolio, aunque el margen también refleja el riesgo de crédito y los costos de prestar en una economía con mucha informalidad.",
-   "datos": [
-    [
-     "G. 4,43 billones",
-     "Ganancias de los bancos, enero-octubre 2026 (unos US$ 715 millones)"
-    ],
-    [
-     "−6 %",
-     "Frente a G. 4,70 billones en el mismo periodo de 2025"
-    ],
-    [
-     "−33 %",
-     "Ganancias de octubre frente a septiembre (sin Ueno en el consolidado)"
-    ],
-    [
-     "9,75 %",
-     "Margen de intermediación financiera a octubre"
-    ],
-    [
-     "G. 484.295 M",
-     "Intereses que el BCP pagó a los bancos por los IRM (+4 %)"
-    ],
-    [
-     "G. 1,15 billones",
-     "Ganancia de Continental, el banco que más ganó"
-    ]
-   ],
-   "clave": [
-    "−6 %",
-    "ganancias de los bancos a octubre, ya sin Ueno"
-   ],
-   "fig": {
-    "k": "barras",
-    "u": "billones de G., ganancia enero-octubre 2026",
-    "rows": [
-     [
-      "Continental",
-      1.15,
-      1
-     ],
-     [
-      "Itaú",
-      1.12,
-      1
-     ],
-     [
-      "GNB",
-      0.47
-     ],
-     [
-      "BNF",
-      0.43
-     ],
-     [
-      "Sudameris",
-      0.39
-     ],
-     [
-      "Familiar",
-      0.37
-     ],
-     [
-      "Atlas",
-      0.25
-     ]
-    ]
-   },
-   "cap": "Ganancias acumuladas de enero a octubre de 2026 de los siete bancos que más ganaron, en billones de guaraníes: los dos primeros suman algo más de la mitad del total del sistema (G. 4,43 billones). Datos del BCP vía ABC Color.",
-   "pasos": [
-    "Ueno entra en resolución y deja de sumarse al consolidado de los bancos",
-    "Las ganancias de octubre caen 33 % frente a septiembre",
-    "Los bancos apartan más previsiones por posibles impagos",
-    "El margen de intermediación sigue alto (9,75 %)",
-    "La ganancia acumulada cae 6 %, pero sigue concentrada en pocos bancos"
-   ],
-   "conceptos": [
-    [
-     "Margen de intermediación",
-     "Diferencia entre la tasa que cobra un banco por prestar y la que paga por los depósitos."
-    ],
-    [
-     "Oligopolio",
-     "Mercado con pocas empresas grandes, que tienen cierto poder para fijar precios."
-    ],
-    [
-     "Previsiones",
-     "Dinero que un banco aparta de sus ganancias para cubrir préstamos que quizá no se cobren."
-    ],
-    [
-     "IRM",
-     "Títulos que emite el BCP para retirar guaraníes de circulación; los bancos los compran y cobran intereses."
-    ]
-   ],
-   "diagramas": [
-    "monopolio",
-    "politica-monetaria"
-   ],
-   "rel": [
-    "ueno-devolucion",
-    "asoban-regulacion",
-    "ueno-intervencion"
-   ],
-   "pregunta": {
-    "q": "¿Qué es el margen de intermediación financiera?",
-    "opts": [
-     "La diferencia entre la tasa que cobran los bancos por los préstamos y la que pagan por los depósitos",
-     "La ganancia total de un banco en un año",
-     "El encaje legal que exige el BCP",
-     "La tasa de política monetaria"
-    ],
-    "ok": 0,
-    "fb": "A octubre de 2026 era 9,75 %. Un margen amplio puede reflejar riesgo de crédito y costos altos, pero también poca competencia entre bancos."
-   },
-   "evaluacion": {
-    "ganan": [
-     [
-      "Bancos grandes",
-      "Mantienen ganancias altas y pueden sumar clientes y depósitos que dejó Ueno."
-     ],
-     [
-      "Bancos que compran activos de Ueno",
-      "Reciben carteras sanas y clientes nuevos."
-     ]
-    ],
-    "pierden": [
-     [
-      "Familias y mipymes que piden crédito",
-      "Un margen alto significa préstamos caros."
-     ],
-     [
-      "Ahorristas",
-      "Reciben por sus depósitos mucho menos de lo que pagan los deudores."
-     ]
-    ],
-    "corto": "Las ganancias de 2026 probablemente cierren por debajo de las de 2025, porque Ueno estaba entre los seis bancos más rentables hasta septiembre (ABC Color) y los bancos siguen apartando previsiones.",
-    "largo": "Si la crisis concentra todavía más los depósitos en los bancos grandes, su poder de mercado puede crecer; más competencia (nuevos bancos, fintech, cooperativas) y una buena supervisión podrían bajar el margen.",
-    "supuestos": [
-     "Que la morosidad no suba mucho por la caída del consumo",
-     "Que el BCP mantenga la tasa y lo que paga por los IRM",
-     "Que no entren nuevos competidores al mercado"
-    ],
-    "conclusion": "La baja de las ganancias es sobre todo contable (salió Ueno) y no muestra una crisis del sistema. Lo interesante es evaluar si un margen de 9,75 % y tanta concentración reflejan riesgo real o falta de competencia."
-   }
-  },
-  {
    "id": "ueno-etapa-especial",
    "fecha": "2026-12-03",
    "medio": "Última Hora",
@@ -3594,151 +3319,6 @@
    ]
   },
   {
-   "id": "cupos-ue-mercosur",
-   "fecha": "2026-12-04",
-   "medio": "ABC Color",
-   "url": "https://www.abc.com.py/economia/2026/11/27/tras-visita-de-milei-paraguay-pone-en-la-mesa-su-reclamo-por-cuotas-de-exportacion-a-europa/",
-   "titulo": "Paraguay pide un cupo fijo de carne sin arancel para la Unión Europea dentro del Mercosur",
-   "unidad": "global",
-   "tema": "4.3",
-   "kc": "interdependencia",
-   "sector": [
-    "agro",
-    "comercio"
-   ],
-   "mundo": [
-    "argentina",
-    "brasil"
-   ],
-   "resumen": "Tras la visita de Javier Milei, el viceministro de Comercio Alberto Sborovsky dijo a ABC Color que Paraguay reclama cupos fijos dentro del Mercosur para exportar sin arancel a la Unión Europea, sobre todo carne bovina, y después arroz y etanol. Hoy rige el sistema «primero llegado, primero servido», que según el viceministro favorece a Brasil; Paraguay pide alrededor de 25 % y el tema se discutirá en la cumbre del Mercosur de principios de diciembre en Uruguay. El 4 de diciembre, la 69.ª Cumbre del Mercosur en Montevideo discute el reparto. Paraguay mantiene su pedido de 25 % para cada socio: el ministro de Industria y Comercio, Marco Riquelme, sostiene que no se lo puede evaluar solo por su historia exportadora. Según el investigador del Cadep Gustavo Rojas, citado por ABC Color, el sistema de «primero llegado» favorece a las economías más grandes, como Brasil y Argentina, y la definición podría extenderse hasta septiembre de 2027.",
-   "contexto": "El acuerdo Mercosur-Unión Europea da cuotas: una cantidad de producto que entra a Europa sin arancel; lo que pasa de esa cantidad paga el arancel normal. El bloque reparte esas cuotas entre sus miembros con el sistema SACME. Argentina, Brasil y Uruguay proponen repartirlas según una división pareja y el historial de exportaciones, criterio que según Sborovsky castiga a Paraguay porque exporta a Europa hace menos tiempo. Paraguay propone que lo que un país no use vuelva a repartirse. Es un caso de integración económica: un mercado común negocia como bloque con terceros, pero sus miembros siguen compitiendo entre sí. Según ABC Color (29 de noviembre), el tema vuelve a la cumbre del Mercosur del 3 y 4 de diciembre en Montevideo; el ministro Marco Riquelme insiste en el 25 % por país y, mientras no haya acuerdo, rige el sistema de «primero en llegar».",
-   "datos": [
-    [
-     "25 %",
-     "Parte de las cuotas que pide Paraguay, según Sborovsky"
-    ],
-    [
-     "25 % o más",
-     "Cupo que Paraguay ya tiene en almidón de mandioca"
-    ],
-    [
-     "2 años",
-     "Cada cuánto se negocian las cuotas"
-    ],
-    [
-     "25 años",
-     "Lo que tardó en concretarse el acuerdo Mercosur-UE"
-    ],
-    [
-     "11.000 t",
-     "Cupo de carne bovina habilitado para el primer periodo de 2026 (de 99.000 t anuales)"
-    ],
-    [
-     "4 dic",
-     "69.ª Cumbre del Mercosur, en Montevideo"
-    ],
-    [
-     "sep. 2027",
-     "Hasta cuándo podría extenderse la definición del reparto, según el Cadep"
-    ]
-   ],
-   "clave": [
-    "25 %",
-    "de las cuotas sin arancel que pide Paraguay"
-   ],
-   "fig": {
-    "k": "arancel"
-   },
-   "cap": "Sin cuota, la carne paraguaya paga el arancel europeo y vende menos; con una cuota sin arancel, una parte entra al precio más bajo y Paraguay exporta más.",
-   "pasos": [
-    "La UE da cuotas sin arancel al Mercosur como bloque",
-    "Hoy se reparten por orden de llegada y Brasil llega primero",
-    "Paraguay pide un cupo fijo cercano a 25 %",
-    "Con más cupo, más carne entra a Europa sin pagar arancel",
-    "Suben los ingresos de exportación y la previsibilidad de los frigoríficos"
-   ],
-   "conceptos": [
-    [
-     "Cuota arancelaria",
-     "Cantidad que entra sin arancel o con arancel reducido; lo que excede paga el arancel normal."
-    ],
-    [
-     "Mercado común",
-     "Bloque con libre comercio interno, arancel externo común y libre movimiento de factores."
-    ],
-    [
-     "Desviación y creación de comercio",
-     "Efectos de un acuerdo: se comercia más entre socios, a veces a costa de terceros más eficientes."
-    ],
-    [
-     "Ventaja comparativa",
-     "Producir a menor costo de oportunidad, como la carne en Paraguay."
-    ]
-   ],
-   "diagramas": [
-    "arancel",
-    "exportaciones"
-   ],
-   "rel": [
-    "ue-auditoria-carne",
-    "faena-bovina-octubre",
-    "conacom-frigorificos"
-   ],
-   "pregunta": {
-    "q": "Una cuota sin arancel de la UE permite que una cantidad de carne entre sin pagar arancel. ¿Qué pasa si Paraguay consigue una cuota mayor?",
-    "opts": [
-     "Puede vender más carne en Europa a un precio de entrada más bajo",
-     "Paga un arancel más alto en Europa",
-     "Deja de pertenecer al Mercosur",
-     "Tiene que bajar el arancel a la carne importada"
-    ],
-    "ok": 0,
-    "fb": "La cuota elimina el arancel sobre esa cantidad: la carne paraguaya entra más barata y es más competitiva frente a la producida en Europa y en otros países."
-   },
-   "evaluacion": {
-    "ganan": [
-     [
-      "Frigoríficos y ganaderos paraguayos",
-      "Un cupo fijo les da previsibilidad y acceso sin arancel a un mercado de precios altos."
-     ],
-     [
-      "Consumidores europeos",
-      "Acceden a carne más barata dentro de la cuota."
-     ]
-    ],
-    "pierden": [
-     [
-      "Exportadores de Brasil y Argentina",
-      "Si Paraguay recibe más cupo, ellos reciben menos de las mismas cuotas."
-     ],
-     [
-      "Productores europeos de carne",
-      "Enfrentan más competencia de carne sudamericana."
-     ]
-    ],
-    "corto": "La decisión depende de la cumbre del Mercosur de diciembre; mientras tanto sigue el sistema de primero llegado, primero servido.",
-    "largo": "Un cupo fijo podría atraer inversión en frigoríficos y exportaciones con más valor agregado, siempre que Paraguay cumpla las exigencias sanitarias europeas.",
-    "supuestos": [
-     "Que los socios acepten un criterio distinto al historial de exportaciones.",
-     "Que Paraguay apruebe la auditoría sanitaria de la UE.",
-     "Que el acuerdo Mercosur-UE se aplique sin nuevas demoras."
-    ],
-    "conclusion": "El reclamo tiene lógica de desarrollo, pero choca con los intereses de socios más grandes; como las cuotas son chicas, el beneficio real depende tanto del cupo como de cumplir las normas sanitarias."
-   },
-   "mas": [
-    [
-     "ABC Color",
-     "https://www.abc.com.py/economia/2026/11/29/cuotas-del-mercosur-ue-paraguay-reivindica-su-potencia-productiva-en-reclamo-de-un-reparto-equitativo/",
-     "2026-11-29"
-    ],
-    [
-     "ABC Color",
-     "https://www.abc.com.py/economia/2026/12/04/cumbre-del-mercosur-socios-buscaran-definir-el-reparto-de-cuotas-de-exportacion-a-la-ue/",
-     "2026-12-04"
-    ]
-   ]
-  },
-  {
    "id": "bonistas-ueno",
    "fecha": "2026-12-07",
    "medio": "Última Hora",
@@ -4162,7 +3742,7 @@
   },
   {
    "id": "ueno-devolucion",
-   "fecha": "2026-12-07",
+   "fecha": "2026-12-10",
    "medio": "ABC Color",
    "url": "https://www.abc.com.py/economia/2026/11/04/bcp-designa-nuevo-presidente-interino-y-detalla-como-devolvera-la-plata-a-ahorristas-de-ueno/",
    "mas": [
@@ -4255,6 +3835,11 @@
      "ABC Color",
      "https://www.abc.com.py/economia/2026/12/07/ueno-bank-bcp-realiza-primera-adjudicacion-de-activos-y-pasivos-a-10-entidades/",
      "2026-12-07"
+    ],
+    [
+     "Última Hora",
+     "https://www.ultimahora.com/bcp-prorroga-presentacion-de-ofertas-para-transferencia-de-activos-y-pasivos-de-ueno",
+     "2026-12-10"
     ]
    ],
    "titulo": "Ueno: el BCP confirma un agujero de US$ 1.900 millones y empieza a traspasar depósitos a otros bancos",
@@ -9698,6 +9283,503 @@
    "sector": [
     "agro"
    ]
+  },
+  {
+   "id": "apagon-ande-temporal",
+   "fecha": "2026-12-10",
+   "medio": "Última Hora",
+   "url": "https://www.ultimahora.com/crisis-electrica-ande-alega-reposicion-del-70-los-usuarios-cuestionan-la-cifra",
+   "mas": [
+    [
+     "Última Hora",
+     "https://www.ultimahora.com/temporal-y-corte-de-energia-deja-una-semana-perdida-a-las-mipymes-en-pleno-diciembre",
+     "2026-12-10"
+    ],
+    [
+     "Última Hora",
+     "https://www.ultimahora.com/supermercados-enfrentan-danos-en-cadena-de-frio-y-fallas-en-pagos-electronicos",
+     "2026-12-10"
+    ],
+    [
+     "Última Hora",
+     "https://www.ultimahora.com/industria-busca-medir-perdidas-tras-tormenta-y-urge-normalizar-energia-para-sostener-empleos",
+     "2026-12-10"
+    ],
+    [
+     "La Nación",
+     "https://www.lanacion.com.py/negocios/2026/12/10/dnit-vuelve-a-postergar-vencimientos-impositivos-hasta-el-14-de-diciembre/",
+     "2026-12-10"
+    ],
+    [
+     "ABC Color",
+     "https://www.abc.com.py/economia/2026/12/11/temporal-golpea-a-las-mipymes-estiman-que-el-80-del-sector-resulto-afectado/",
+     "2026-12-11"
+    ]
+   ],
+   "titulo": "El apagón tras el temporal paraliza a las mipymes en plena temporada de fin de año",
+   "unidad": "macro",
+   "tema": "3.2",
+   "kc": "cambio",
+   "sector": [
+    "energia",
+    "comercio"
+   ],
+   "inst": [
+    "dnit"
+   ],
+   "resumen": "El temporal del 8 de diciembre dejó sin luz al 80 % de los usuarios de Asunción y el área metropolitana, según la ANDE (Última Hora). Dos días después la estatal decía haber repuesto el 70 %, pero 39 de los 68 barrios de la capital seguían a oscuras y unos 208 barrios no tenían agua. Fedemipymes estima que el 80 % de las mipymes fue afectado (ABC Color) y los supermercados trabajaban a alrededor del 50 %.",
+   "contexto": "Sin electricidad tampoco hay agua, internet ni pagos con tarjeta: según el presidente de Fedemipymes, entre el 80 % y el 90 % de los pagos de su sector se hacen con tarjeta, así que muchos negocios no pudieron vender aunque abrieran. El golpe llega en diciembre, el mes en que los comercios esperan recuperar con el aguinaldo lo que perdieron con la crisis de Ueno. Para la macroeconomía es un shock negativo de oferta: por unos días el país produce menos con los mismos recursos. El Gobierno declaró emergencia por 30 días en Asunción y cinco departamentos, y la DNIT pasó al 14 de diciembre los vencimientos de impuestos del 7 al 11. La Unión Industrial Paraguaya pidió mejorar la infraestructura para que esto no se repita.",
+   "datos": [
+    [
+     "80 %",
+     "Usuarios sin luz en Asunción y el área metropolitana tras el temporal (ANDE, vía Última Hora)"
+    ],
+    [
+     "70 %",
+     "Servicio repuesto al mediodía del 10 de diciembre, según la ANDE; los usuarios cuestionan la cifra"
+    ],
+    [
+     "39 de 68",
+     "Barrios de Asunción que seguían sin luz ese mediodía"
+    ],
+    [
+     "208",
+     "Barrios sin agua potable por el apagón (Essap)"
+    ],
+    [
+     "80 %",
+     "Mipymes afectadas, según Fedemipymes (ABC Color)"
+    ],
+    [
+     "≈50 %",
+     "Nivel de operación de los supermercados (Capasu, 10 dic)"
+    ],
+    [
+     "30 días",
+     "Emergencia en Asunción y cinco departamentos"
+    ]
+   ],
+   "clave": [
+    "80 %",
+    "de las mipymes afectadas por el temporal, según Fedemipymes"
+   ],
+   "fig": {
+    "k": "macro",
+    "mueve": "O",
+    "dir": -1
+   },
+   "cap": "Shock negativo de oferta: sin luz, agua ni pagos electrónicos, las empresas producen y venden menos. La OACP se desplaza a la izquierda; baja el PIB real y el nivel de precios tiende a subir.",
+   "pasos": [
+    "El temporal derriba árboles, postes y cables",
+    "Se cortan la luz, el agua, internet y los pagos con tarjeta",
+    "Comercios, talleres y fábricas cierran o trabajan a media marcha y pierden mercadería",
+    "La OACP se desplaza a la izquierda: cae la producción de diciembre",
+    "Si la red tarda semanas en recuperarse, el golpe se nota en el empleo y en el crecimiento del mes"
+   ],
+   "conceptos": [
+    [
+     "Shock de oferta",
+     "Hecho inesperado que cambia la capacidad de producir de la economía y desplaza la OACP"
+    ],
+    [
+     "Infraestructura",
+     "Redes básicas (energía, agua, comunicaciones) de las que dependen todas las empresas"
+    ],
+    [
+     "Bien público",
+     "Bien no rival y no excluible que el mercado provee poco, como la poda y la prevención en la vía pública"
+    ],
+    [
+     "Monopolio natural",
+     "Mercado donde una sola empresa, como la ANDE, abastece a menor costo que varias"
+    ]
+   ],
+   "diagramas": [
+    "da-oa-oacp",
+    "monopolio"
+   ],
+   "rel": [
+    "temporal-comercio-seguros",
+    "consumo-cae",
+    "ande-tarifa",
+    "mipymes-fogapy"
+   ],
+   "pregunta": {
+    "q": "¿Cómo se representa el efecto del apagón en el modelo DA-OA?",
+    "opts": [
+     "La OACP se desplaza a la izquierda: baja la producción y los precios tienden a subir",
+     "La DA se desplaza a la derecha porque la gente compra agua y velas",
+     "La OALP se desplaza a la derecha por la reconstrucción",
+     "No cambia nada porque es un hecho natural"
+    ],
+    "ok": 0,
+    "fb": "Sin energía ni pagos electrónicos las empresas producen y venden menos con los mismos recursos: es un shock negativo de oferta de corto plazo (OACP a la izquierda)."
+   },
+   "evaluacion": {
+    "ganan": [
+     [
+      "Negocios con generador",
+      "Los grandes comercios con respaldo propio siguieron abiertos y captaron clientes de los que cerraron, según Capasu"
+     ],
+     [
+      "Vendedores de agua y no perecederos",
+      "La demanda de estos productos subió en los días del apagón"
+     ]
+    ],
+    "pierden": [
+     [
+      "Mipymes",
+      "No pueden vender sin luz ni POS, pierden mercadería y aun así deben pagar el aguinaldo"
+     ],
+     [
+      "Hogares",
+      "Pierden alimentos y medicamentos refrigerados y se quedan sin agua"
+     ],
+     [
+      "Trabajadores",
+      "Si las ventas de diciembre no se recuperan, peligran puestos y horas de trabajo, advierte la UIP"
+     ]
+    ],
+    "corto": "Diciembre tendrá menos ventas y producción en el área metropolitana; muchas mipymes buscarán préstamos para pagar aguinaldos.",
+    "largo": "Si se invierte en la red eléctrica y en planes de emergencia, el país puede reducir el daño de futuros temporales; si no, el riesgo se repite.",
+    "supuestos": [
+     "Que la red se reponga en las dos a cuatro semanas que mencionan los gremios",
+     "Que el temporal no tenga réplicas fuertes en los próximos meses"
+    ],
+    "conclusion": "El daño es temporal pero llega en el peor momento para las mipymes, que ya venían golpeadas por Ueno. La lección económica es que la infraestructura es la base de toda la producción: invertir en ella es una política de oferta."
+   }
+  },
+  {
+   "id": "imaep-octubre",
+   "fecha": "2026-12-10",
+   "medio": "Última Hora",
+   "url": "https://www.ultimahora.com/actividad-economica-crece-5-1-a-octubre-aunque-presenta-desaceleracion",
+   "mas": [
+    [
+     "ABC Color",
+     "https://www.abc.com.py/economia/2026/12/11/actividad-economica-crece-pero-a-menor-ritmo-al-mes-de-octubre/",
+     "2026-12-11"
+    ]
+   ],
+   "titulo": "La economía creció solo 1,5 % en octubre: se frenan el campo y los servicios",
+   "unidad": "macro",
+   "tema": "3.1",
+   "kc": "cambio",
+   "inst": [
+    "bcp"
+   ],
+   "sector": [
+    "agro",
+    "industria"
+   ],
+   "resumen": "Según el IMAEP del BCP, la actividad económica creció 1,5 % interanual en octubre y acumula 5,1 % en el año, menos que el 5,5 % acumulado a setiembre y el 5,9 % de octubre de 2025 (Última Hora). Crecieron la industria y la electricidad (+6,1 % el sector secundario), mientras cayeron el sector primario (−3,5 %) y los servicios (−0,5 %).",
+   "contexto": "El IMAEP es la medición mensual más parecida al PIB: suma, a precios constantes, lo que produce la economía. Octubre muestra una desaceleración fuerte: la agricultura produjo menos maíz, trigo, algodón y yerba, la construcción cayó por menos obras públicas y privadas, y en servicios bajaron transporte, restaurantes y hoteles. Sin agricultura ni binacionales, que suelen mover mucho el número, la economía creció apenas 1 %. Octubre es además el primer mes antes de la crisis de Ueno, que estalló a inicios de noviembre, por lo que el dato no recoge todavía ese golpe.",
+   "datos": [
+    [
+     "1,5 %",
+     "Crecimiento interanual de la actividad en octubre (IMAEP)"
+    ],
+    [
+     "5,1 %",
+     "Crecimiento acumulado de enero a octubre"
+    ],
+    [
+     "5,5 %",
+     "Acumulado a setiembre"
+    ],
+    [
+     "+6,1 %",
+     "Sector secundario (electricidad, agua y manufacturas)"
+    ],
+    [
+     "+5,7 %",
+     "Manufacturas en el año a octubre"
+    ],
+    [
+     "−3,5 %",
+     "Sector primario"
+    ],
+    [
+     "−0,5 %",
+     "Servicios"
+    ],
+    [
+     "1 %",
+     "Crecimiento sin agricultura ni binacionales"
+    ]
+   ],
+   "clave": [
+    "1,5 %",
+    "creció la economía en octubre, frente al mismo mes de 2025"
+   ],
+   "fig": {
+    "k": "barras",
+    "u": "%",
+    "rows": [
+     [
+      "Secundario",
+      6.1,
+      0
+     ],
+     [
+      "Manufacturas",
+      5.7,
+      0
+     ],
+     [
+      "Total (IMAEP)",
+      1.5,
+      1
+     ],
+     [
+      "Sin agro ni binacionales",
+      1.0,
+      0
+     ],
+     [
+      "Servicios",
+      -0.5,
+      0
+     ],
+     [
+      "Primario",
+      -3.5,
+      0
+     ]
+    ]
+   },
+   "cap": "Variación interanual de octubre de 2026 por sector (BCP, vía Última Hora). La industria y la electricidad crecen; el campo y los servicios caen y frenan el total.",
+   "pasos": [
+    "El campo produce menos maíz, trigo, algodón y yerba",
+    "Se ejecutan menos obras públicas y privadas: cae la construcción",
+    "Transporte, restaurantes y hoteles venden menos",
+    "La industria y la electricidad compensan solo en parte",
+    "El crecimiento del mes baja a 1,5 % y el acumulado del año, a 5,1 %"
+   ],
+   "conceptos": [
+    [
+     "IMAEP",
+     "Indicador mensual del BCP que estima la producción de bienes y servicios a precios constantes"
+    ],
+    [
+     "Variación interanual",
+     "Cambio frente al mismo mes del año anterior"
+    ],
+    [
+     "PIB real",
+     "Producción valorada a precios de un año base, sin el efecto de la inflación"
+    ],
+    [
+     "Ciclo económico",
+     "Subas y bajas de la actividad alrededor de su tendencia de largo plazo"
+    ]
+   ],
+   "diagramas": [
+    "da-oa-da"
+   ],
+   "rel": [
+    "ueno-empleo-credito-2027",
+    "dende-2027",
+    "expectativas-empresariales-nov"
+   ],
+   "pregunta": {
+    "q": "¿Por qué el BCP mide el IMAEP a precios constantes?",
+    "opts": [
+     "Para que el crecimiento muestre más producción y no solo precios más altos",
+     "Para que el dato salga más alto",
+     "Porque así lo pide el FMI para dar préstamos",
+     "Para medir la inflación del mes"
+    ],
+    "ok": 0,
+    "fb": "Si se midiera a precios corrientes, una suba de precios parecería crecimiento. A precios constantes se aísla el cambio en la cantidad producida, como en el PIB real."
+   },
+   "evaluacion": {
+    "ganan": [
+     [
+      "Industria",
+      "Carnes, aceites, lácteos y productos químicos siguen creciendo"
+     ],
+     [
+      "Sector eléctrico",
+      "La generación de energía empuja al sector secundario"
+     ]
+    ],
+    "pierden": [
+     [
+      "Agricultores de maíz, trigo y yerba",
+      "Produjeron menos que en 2025"
+     ],
+     [
+      "Construcción y sus trabajadores",
+      "Hay menos obras públicas y privadas"
+     ],
+     [
+      "Servicios de transporte, hoteles y restaurantes",
+      "Sus ventas cayeron en el año"
+     ]
+    ],
+    "corto": "Con la crisis de Ueno y el temporal, noviembre y diciembre podrían mostrar un crecimiento todavía menor.",
+    "largo": "La mayor cosecha de soja 2025/26 puede sostener el crecimiento del año, pero la dependencia del campo y del clima sigue siendo un riesgo.",
+    "supuestos": [
+     "Que las cifras no se revisen mucho",
+     "Que la cosecha de soja sea tan buena como prevé el MAG"
+    ],
+    "conclusion": "La economía todavía crece, pero mucho más despacio y con una base estrecha: la industria y la energía compensan al campo y a los servicios. El dato de octubre no refleja aún el golpe de Ueno."
+   }
+  },
+  {
+   "id": "carne-usda-2027",
+   "fecha": "2026-12-11",
+   "medio": "ABC Color",
+   "url": "https://www.abc.com.py/economia/2026/12/11/entre-5-paises-de-alc-que-concentran-el-45-de-exportaciones-mundiales-de-carne/",
+   "titulo": "El USDA prevé que Paraguay exporte 400.000 toneladas de carne en 2027, aún 17 % menos que en 2025",
+   "unidad": "global",
+   "tema": "4.1",
+   "kc": "interdependencia",
+   "sector": [
+    "agro"
+   ],
+   "mundo": [
+    "brasil",
+    "eeuu"
+   ],
+   "resumen": "Según proyecciones del Departamento de Agricultura de EE.UU. (USDA) publicadas por ABC Color, Paraguay exportaría 400.000 toneladas de carne bovina en 2027, 5,3 % más que en 2026, pero 17,2 % menos que las 483.000 de 2025. Brasil, Argentina, Uruguay, México y Paraguay concentrarían cerca del 45 % de las exportaciones mundiales, que bajarían 0,6 %.",
+   "contexto": "El análisis, elaborado por MF Economía e Inversiones para ABC Color, muestra que la carne paraguaya compite en un mercado mundial en el que la región tiene ventaja comparativa por su abundancia de tierra y ganado. Brasil, el mayor exportador, enviaría 1,2 % menos y enfrenta restricciones en China y la Unión Europea, lo que abre espacio a Paraguay, aunque podría desviar su carne a otros mercados y aumentar la competencia. Estados Unidos sigue siendo un destino clave, pero el USDA no supone que sigan las ampliaciones de cupos con menos arancel de 2026. El texto concluye que el desafío es ganar productividad, trazabilidad y nuevos destinos.",
+   "datos": [
+    [
+     "400.000 t",
+     "Exportaciones de carne bovina de Paraguay proyectadas para 2027 (equivalente carcasa)"
+    ],
+    [
+     "+5,3 %",
+     "Frente a las 380.000 t estimadas para 2026"
+    ],
+    [
+     "−17,2 %",
+     "Frente a las 483.000 t de 2025"
+    ],
+    [
+     "2,9 %",
+     "Participación de Paraguay en las exportaciones mundiales (puesto 11)"
+    ],
+    [
+     "≈45 %",
+     "Parte de las exportaciones mundiales de Brasil, Argentina, Uruguay, México y Paraguay"
+    ],
+    [
+     "−0,6 %",
+     "Variación de las exportaciones mundiales de 2026 a 2027"
+    ],
+    [
+     "460.000 t",
+     "Proyección más optimista del informe del USDA de setiembre sobre Paraguay"
+    ]
+   ],
+   "clave": [
+    "400.000 t",
+    "de carne exportaría Paraguay en 2027, según el USDA"
+   ],
+   "fig": {
+    "k": "barras",
+    "u": "miles de t",
+    "rows": [
+     [
+      "Brasil",
+      4100,
+      0
+     ],
+     [
+      "Argentina",
+      800,
+      0
+     ],
+     [
+      "Uruguay",
+      515,
+      0
+     ],
+     [
+      "México",
+      430,
+      0
+     ],
+     [
+      "Paraguay",
+      400,
+      1
+     ]
+    ]
+   },
+   "cap": "Exportaciones de carne bovina proyectadas para 2027 por el USDA, en miles de toneladas equivalente carcasa (ABC Color). Paraguay es el quinto de la región.",
+   "pasos": [
+    "Paraguay tiene ventaja comparativa en la producción de carne",
+    "Se recupera el hato ganadero y sube la producción",
+    "Brasil exporta menos y tiene trabas en China y la UE",
+    "Paraguay puede vender más afuera: entran más divisas",
+    "El resultado depende de los precios, los costos y el acceso a mercados"
+   ],
+   "conceptos": [
+    [
+     "Ventaja comparativa",
+     "Producir un bien con menor costo de oportunidad que otros países"
+    ],
+    [
+     "Contingente arancelario",
+     "Cupo de importación que paga un arancel menor; lo que pasa el cupo paga más"
+    ],
+    [
+     "Equivalente carcasa",
+     "Medida que convierte cortes y carne procesada al peso del animal faenado"
+    ]
+   ],
+   "diagramas": [
+    "exportaciones",
+    "arancel"
+   ],
+   "rel": [
+    "mercosur-ue-desafios"
+   ],
+   "pregunta": {
+    "q": "Según la teoría del comercio, ¿por qué Paraguay exporta carne?",
+    "opts": [
+     "Porque tiene ventaja comparativa: la produce con menor costo de oportunidad",
+     "Porque el Estado obliga a exportar",
+     "Porque en Paraguay no se consume carne",
+     "Porque la carne no tiene aranceles en ningún país"
+    ],
+    "ok": 0,
+    "fb": "Con mucha tierra y ganado, Paraguay produce carne con un costo de oportunidad menor que muchos países; especializarse y exportar le permite ganar con el comercio."
+   },
+   "evaluacion": {
+    "ganan": [
+     [
+      "Frigoríficos y ganaderos",
+      "Más exportaciones significan más demanda de ganado y más divisas"
+     ],
+     [
+      "Trabajadores de la industria cárnica",
+      "La faena y el procesamiento generan empleo"
+     ]
+    ],
+    "pierden": [
+     [
+      "Consumidores locales",
+      "Si se exporta más, el precio interno de la carne tiende a subir"
+     ],
+     [
+      "Competidores de Brasil",
+      "Pierden espacio si Paraguay gana mercados"
+     ]
+    ],
+    "corto": "En 2027 las exportaciones se recuperarían en parte, pero seguirían por debajo de 2025.",
+    "largo": "Con más productividad, trazabilidad y nuevos mercados (como el cupo con la UE), Paraguay podría ganar participación mundial.",
+    "supuestos": [
+     "Que se cumplan las proyecciones del USDA",
+     "Que no se cierren mercados por temas sanitarios",
+     "Que los precios internacionales se mantengan"
+    ],
+    "conclusion": "La carne sigue siendo una ventaja comparativa clara, pero la recuperación es parcial y depende de factores externos. Diversificar destinos reduce el riesgo de depender de pocos compradores."
+   }
   }
  ],
  "historial": {
@@ -9735,9 +9817,20 @@
     [
      "2026-09-30",
      3.9
+    ],
+    [
+     "2026-10-31",
+     1.5
     ]
    ],
-   "lee": "Variación del mes frente al mismo mes de 2025. Es el indicador mensual más parecido al PIB: en mayo la economía se desaceleró y desde junio volvió a crecer fuerte."
+   "lee": "Variación del mes frente al mismo mes de 2025. Es el indicador mensual más parecido al PIB: tras crecer fuerte de junio a agosto, se frenó en setiembre y en octubre subió solo 1,5 %.",
+   "eventos": [
+    [
+     "2026-10-31",
+     "Octubre: el campo y los servicios caen y la economía crece solo 1,5 %.",
+     "imaep-octubre"
+    ]
+   ]
   },
   "desempleo": {
    "t": "Tasa de desempleo",
@@ -10275,13 +10368,13 @@
   },
   "2026-12-07": {
    "titulo": "Después del rescate: quién paga la cuenta de Ueno",
-   "texto": "La semana arranca con la pregunta de quién paga el agujero de Ueno: Última Hora reveló que el banco aportó al fondo de garantía menos del 4 % de lo que costó el primer pago a sus ahorristas, porque la cuota es la misma para todos los bancos sin importar su riesgo. El FGD pide devolver anticipos cobrados por cuentas embargadas, más de 1.500 bonistas piden intervenir Grupo Vázquez e Itti y en el Senado vuelve el debate de llevar los fondos públicos al BNF. El Gobierno llevó a 0 % el impuesto al diésel hasta fin de año, con un costo fiscal de unos US$ 16 millones, mientras el Foro Multisectorial advierte sobre la deuda del Presupuesto 2027. En energía, Itaipú gastó US$ 684 millones en programas socioambientales en seis meses antes de la negociación del Anexo C del 16 de diciembre, y la mezcla de biodiésel sube a 8 % en 2027; la Conacom aprobó la fusión de Farmacenter y Catedral. El lunes, un informe del economista Wildo González proyectó un déficit de 4,8 % del PIB para 2027 y necesidades de financiamiento de US$ 4.730 millones, y Última Hora mostró que el MOPC adjudicó 7 de 9 lotes de obras a ofertas que no eran las más baratas. El martes, feriado de Caacupé, ABC Color publicó otro informe de González: la crisis de Ueno podría dejar entre 20.500 y 54.900 empleos menos en 2027, y el BCP ya adjudicó la primera parte de los activos del banco a 10 entidades. Además, la mora de las tarjetas con líneas chicas subió a 8,6 % y Cadep advirtió que, sin reformas, el acuerdo con la UE sumaría solo 0,1 % al PIB. El miércoles, tras un temporal que dejó muertos y cortes masivos de luz, los supermercados operaron al 50 % y se vio que pocos hogares aseguran su casa contra tormentas; el Senado aprobó Letras del Tesoro por unos US$ 490 millones para pagar aguinaldos y dio acuerdo a Hugo Zárate en Itaipú. El jueves, otro informe de González estimó en G. 10,2 billones las pérdidas finales de Ueno, con el fondo de garantía como el más golpeado.",
+   "texto": "La semana arranca con la pregunta de quién paga el agujero de Ueno: Última Hora reveló que el banco aportó al fondo de garantía menos del 4 % de lo que costó el primer pago a sus ahorristas, porque la cuota es la misma para todos los bancos sin importar su riesgo. El FGD pide devolver anticipos cobrados por cuentas embargadas, más de 1.500 bonistas piden intervenir Grupo Vázquez e Itti y en el Senado vuelve el debate de llevar los fondos públicos al BNF. El Gobierno llevó a 0 % el impuesto al diésel hasta fin de año, con un costo fiscal de unos US$ 16 millones, mientras el Foro Multisectorial advierte sobre la deuda del Presupuesto 2027. En energía, Itaipú gastó US$ 684 millones en programas socioambientales en seis meses antes de la negociación del Anexo C del 16 de diciembre, y la mezcla de biodiésel sube a 8 % en 2027; la Conacom aprobó la fusión de Farmacenter y Catedral. El lunes, un informe del economista Wildo González proyectó un déficit de 4,8 % del PIB para 2027 y necesidades de financiamiento de US$ 4.730 millones, y Última Hora mostró que el MOPC adjudicó 7 de 9 lotes de obras a ofertas que no eran las más baratas. El martes, feriado de Caacupé, ABC Color publicó otro informe de González: la crisis de Ueno podría dejar entre 20.500 y 54.900 empleos menos en 2027, y el BCP ya adjudicó la primera parte de los activos del banco a 10 entidades. Además, la mora de las tarjetas con líneas chicas subió a 8,6 % y Cadep advirtió que, sin reformas, el acuerdo con la UE sumaría solo 0,1 % al PIB. El miércoles, tras un temporal que dejó muertos y cortes masivos de luz, los supermercados operaron al 50 % y se vio que pocos hogares aseguran su casa contra tormentas; el Senado aprobó Letras del Tesoro por unos US$ 490 millones para pagar aguinaldos y dio acuerdo a Hugo Zárate en Itaipú. El jueves, otro informe de González estimó en G. 10,2 billones las pérdidas finales de Ueno, con el fondo de garantía como el más golpeado. El jueves, el BCP informó que la economía creció solo 1,5 % en octubre (5,1 % en el año), frenada por el campo y los servicios, y pospuso por el temporal la segunda licitación de activos de Ueno. El apagón siguió: la ANDE dijo haber repuesto el 70 %, pero miles de usuarios seguían sin luz ni agua y Fedemipymes estimó que el 80 % de las mipymes fue afectado. El viernes, el USDA proyectó que Paraguay exportará 400.000 toneladas de carne en 2027.",
    "claves": [
     "ueno-empleo-credito-2027",
     "ueno-perdidas-reparto",
-    "letras-tesoro-cierre-2026",
-    "financiamiento-2027",
-    "isc-diesel"
+    "apagon-ande-temporal",
+    "imaep-octubre",
+    "letras-tesoro-cierre-2026"
    ]
   }
  },
@@ -10398,8 +10491,12 @@
    ],
    "agenda": [
     [
-     "2026-12-10",
-     "Apertura de sobres del segundo concurso por el resto de los activos de Ueno; firma de contratos hasta el 15 de diciembre."
+     "2026-12-11",
+     "Plazo para presentar ofertas en el segundo concurso de activos y pasivos de Ueno (postergado por el temporal)."
+    ],
+    [
+     "2026-12-15",
+     "Termina la firma de contratos del segundo concurso de Ueno."
     ]
    ],
    "eventos": [
@@ -10550,6 +10647,14 @@
     [
      "2026-12-10",
      "Un informe de Wildo González (ABC Color) estima en G. 10,2 billones las pérdidas finales de Ueno en su escenario central; el FGD perdería G. 3,3 billones."
+    ],
+    [
+     "2026-12-10",
+     "Publica el IMAEP de octubre: +1,5 % interanual y 5,1 % acumulado en el año."
+    ],
+    [
+     "2026-12-10",
+     "Por el temporal, posterga al 11 de diciembre la presentación de ofertas del segundo concurso de activos y pasivos de Ueno."
     ]
    ],
    "enlaces": [
@@ -10895,7 +11000,12 @@
      "Impuestos de aduana en el año, por el guaraní fuerte"
     ]
    ],
-   "agenda": [],
+   "agenda": [
+    [
+     "2026-12-14",
+     "Nuevo vencimiento de las obligaciones tributarias del 7 al 11 de diciembre."
+    ]
+   ],
    "eventos": [
     [
      "2023",
@@ -10920,6 +11030,10 @@
     [
      "2026-12-07",
      "Óscar Orué estima que el ISC a 0 % para el diésel restará al menos US$ 7 M a la recaudación (US$ 16 M en 2026 con la primera rebaja)."
+    ],
+    [
+     "2026-12-10",
+     "Por el temporal y la caída de sus sistemas, pasa al 14 de diciembre los vencimientos de impuestos del 7 al 11 de diciembre."
     ]
    ],
    "enlaces": [
@@ -11616,13 +11730,22 @@
     "fuente": "5Días"
    },
    {
-    "f": "2026-12-10",
-    "t": "Segundo concurso de activos de Ueno",
-    "d": "El BCP abre los sobres de ofertas por el resto de los activos y pasivos del banco intervenido.",
+    "f": "2026-12-11",
+    "t": "Segundo concurso de activos de Ueno (postergado)",
+    "d": "El BCP pasó del 10 al 11 de diciembre el plazo de las ofertas por el temporal.",
     "tipo": "BCP",
     "tema": "3.5",
-    "url": "https://www.abc.com.py/economia/2026/12/07/ueno-bank-bcp-realiza-primera-adjudicacion-de-activos-y-pasivos-a-10-entidades/",
-    "fuente": "ABC Color"
+    "url": "https://www.ultimahora.com/bcp-prorroga-presentacion-de-ofertas-para-transferencia-de-activos-y-pasivos-de-ueno",
+    "fuente": "Última Hora, 10 dic"
+   },
+   {
+    "f": "2026-12-14",
+    "t": "Vencen los impuestos postergados por el temporal",
+    "d": "La DNIT unificó en esta fecha los vencimientos del 7 al 11 de diciembre.",
+    "tipo": "Datos",
+    "tema": "3.6",
+    "url": "https://www.lanacion.com.py/negocios/2026/12/10/dnit-vuelve-a-postergar-vencimientos-impositivos-hasta-el-14-de-diciembre/",
+    "fuente": "La Nación, 10 dic"
    },
    {
     "f": "2026-12-15",
@@ -11841,6 +11964,10 @@
     [
      "US$ 43 M",
      "Carne porcina exportada a octubre (85 % a Taiwán); Chile y Japón se abren en 2027"
+    ],
+    [
+     "400.000 t",
+     "Carne bovina que exportaría Paraguay en 2027, según el USDA (ABC Color, 11 dic)"
     ]
    ],
    "graficos": [
@@ -12768,6 +12895,11 @@
      "2026-12-10",
      "Un informe calcula quién absorbe las pérdidas: en el escenario central, G. 10,2 billones, con el FGD como el más afectado.",
      "ueno-perdidas-reparto"
+    ],
+    [
+     "2026-12-10",
+     "Por el temporal, el BCP posterga al 11 de diciembre la presentación de ofertas del segundo concurso de activos de Ueno.",
+     "ueno-devolucion"
     ]
    ]
   },
@@ -13233,6 +13365,47 @@
      "mercosur-cumbre-montevideo"
     ]
    ]
+  },
+  {
+   "id": "temporal-diciembre-2026",
+   "titulo": "El temporal de diciembre y la economía",
+   "estado": "En curso",
+   "dek": "Una tormenta dejó sin luz, agua ni pagos electrónicos a buena parte del área metropolitana justo en el mes de más ventas del año.",
+   "aprender": [
+    "Qué es un shock negativo de oferta y cómo mueve la OACP.",
+    "Por qué la infraestructura (energía, agua, internet) es la base de toda la producción.",
+    "Por qué pocos se aseguran contra riesgos grandes: racionalidad limitada."
+   ],
+   "noticias": [
+    "temporal-comercio-seguros",
+    "apagon-ande-temporal"
+   ],
+   "hitos": [
+    [
+     "2026-12-08",
+     "Un temporal con vientos de 80 a 90 km/h deja sin luz al 80 % de Asunción y el área metropolitana.",
+     "apagon-ande-temporal"
+    ],
+    [
+     "2026-12-09",
+     "Los supermercados operan al 50 % y se ve que pocos hogares aseguran su casa contra tormentas.",
+     "temporal-comercio-seguros"
+    ],
+    [
+     "2026-12-10",
+     "La ANDE dice haber repuesto el 70 %; la DNIT pasa los vencimientos al 14 de diciembre.",
+     "apagon-ande-temporal"
+    ],
+    [
+     "2026-12-11",
+     "Fedemipymes estima que el 80 % de las mipymes fue afectado.",
+     "apagon-ande-temporal"
+    ],
+    [
+     "2026-12-14",
+     "Vencen los impuestos postergados por el temporal."
+    ]
+   ]
   }
  ],
  "pais": {
@@ -13629,7 +13802,7 @@
   "nota": "No hay un dato reciente y confiable de acceso a agua potable; se agregará cuando se publique."
  },
  "mundo": {
-  "actualizado": "2026-12-05",
+  "actualizado": "2026-12-11",
   "intro": "Paraguay es una economía pequeña y abierta: lo que pasa con el petróleo, sus vecinos, China o las tasas de Estados Unidos llega rápido a los precios, al dólar y a las exportaciones. Cada tarjeta explica por qué importa y por dónde llega el efecto.",
   "actores": [
    {
@@ -13638,6 +13811,10 @@
     "sub": "Precio internacional del crudo",
     "por": "Paraguay importa todos sus combustibles. Su precio llega al transporte, a los alimentos y a la inflación.",
     "datos": [
+     [
+      "< US$ 85",
+      "Brent el 11 de diciembre, tras caer cerca de 5 % por señales de tregua en Irán; el WTI, US$ 77 (5Días)"
+     ],
      [
       "≈US$ 92",
       "Brent por barril, según el comunicado del BCP del 20 de noviembre (La Nación)"
@@ -16582,8 +16759,8 @@
   }
  },
  "cambios": {
-  "fecha": "2026-12-10",
-  "hora": "07:23",
+  "fecha": "2026-12-11",
+  "hora": "09:30",
   "fuente": "Maxicambios (Asunción)",
   "url": "https://www.maxicambios.com.py/",
   "nota": "Precios de referencia de Maxicambios en Asunción, en guaraníes por cada unidad de moneda extranjera. Pueden variar entre casas de cambio, sucursales y a lo largo del día.",
@@ -16592,19 +16769,19 @@
     "USD",
     "Dólar estadounidense",
     5900,
-    6250
+    6220
    ],
    [
     "ARS",
     "Peso argentino",
-    3.4,
-    3.9
+    3,
+    3.8
    ],
    [
     "BRL",
     "Real brasileño",
-    1050,
-    1150
+    1000,
+    1140
    ],
    [
     "EUR",
@@ -16754,6 +16931,11 @@
      "2026-12-10",
      5900,
      6250
+    ],
+    [
+     "2026-12-11",
+     5900,
+     6220
     ]
    ],
    "ARS": [
@@ -16896,6 +17078,11 @@
      "2026-12-10",
      3.4,
      3.9
+    ],
+    [
+     "2026-12-11",
+     3,
+     3.8
     ]
    ],
    "BRL": [
@@ -17038,6 +17225,11 @@
      "2026-12-10",
      1050,
      1150
+    ],
+    [
+     "2026-12-11",
+     1000,
+     1140
     ]
    ],
    "EUR": [
@@ -17178,6 +17370,11 @@
     ],
     [
      "2026-12-10",
+     5900,
+     6680
+    ],
+    [
+     "2026-12-11",
      5900,
      6680
     ]
@@ -19022,7 +19219,7 @@
     }
    }
   ],
-  "enlaces": "2026-12-10",
+  "enlaces": "2026-12-11",
   "reservas": "https://script.google.com/macros/s/AKfycbzXOrEyQdhJYrYTNBw5-G-DvkYBoUF6obGpfHGQMsS06-GmLXMW5z4EjEbcPj_3LqSouw/exec"
  }
 }

@@ -1,5 +1,430 @@
 [
  {
+  "id": "ips-fondo-renta",
+  "fecha": "2026-12-04",
+  "medio": "Última Hora",
+  "url": "https://www.ultimahora.com/ips-uso-69-del-fondo-de-renta-para-financiar-aguinaldo-y-jubilaciones",
+  "titulo": "El IPS usa 69 % de sus rentas para pagar jubilaciones y aguinaldo",
+  "unidad": "macro",
+  "tema": "3.6",
+  "kc": "sostenibilidad",
+  "inst": [
+   "ips"
+  ],
+  "resumen": "El Consejo del IPS autorizó el 10 de noviembre usar G. 1 billón 81.418 millones de las rentas acumuladas al 31 de octubre (69 % del fondo) para pagar jubilaciones y aguinaldo de noviembre y diciembre; en 2025 se usó 34 %, según Última Hora. En la nota de pedido figura que el IPS no puede usar G. 411.789 millones de una cuenta operativa en Ueno. La consejera Mirtha Arias dice que usar rentas es una práctica anual desde 2020 y que, con este uso, el fondo alcanzaría hasta aproximadamente 2032 y no hasta 2036 como estimaba el informe actuarial.",
+  "contexto": "Un sistema de jubilaciones se sostiene con los aportes de los trabajadores activos y con la renta de su fondo de reserva. Si hay cada vez más jubilados (hoy 92.000) y viven más años, los pagos crecen más rápido que los aportes y hay que usar las reservas. Gastar más renta hoy acorta el plazo en que el fondo puede cubrir el déficit. La crisis de Ueno agravó el problema porque dejó inmovilizado dinero del IPS. Si el fondo se agota, el Estado podría tener que cubrir la diferencia, lo que presiona las finanzas públicas.",
+  "datos": [
+   [
+    "69 %",
+    "Parte de las rentas acumuladas usada en 2026 (34 % en 2025)"
+   ],
+   [
+    "G. 1,08 billones",
+    "Rentas usadas para jubilaciones y aguinaldo"
+   ],
+   [
+    "G. 411.789 M",
+    "Fondos del IPS inmovilizados en una cuenta de Ueno"
+   ],
+   [
+    "2036 → 2032",
+    "Año hasta el que las rentas cubrirían el déficit, según la consejera"
+   ]
+  ],
+  "clave": [
+   "69 %",
+   "de las rentas del IPS usadas para pagar a jubilados"
+  ],
+  "fig": {
+   "k": "barras",
+   "u": "% de las rentas usadas",
+   "rows": [
+    [
+     "2025",
+     34,
+     0
+    ],
+    [
+     "2026",
+     69,
+     1
+    ]
+   ]
+  },
+  "cap": "Parte de las rentas acumuladas del fondo de jubilaciones del IPS usada para pagar beneficios. Fuente: Última Hora (4 dic 2026).",
+  "pasos": [
+   "Crece el número de jubilados y aumenta la esperanza de vida.",
+   "Los pagos de jubilaciones crecen más que los aportes.",
+   "El aguinaldo de los jubilados no tiene una fuente propia de financiamiento.",
+   "El IPS usa una parte mayor de la renta de su fondo (69 %) y hay fondos trabados en Ueno.",
+   "El fondo cubriría el déficit por menos años (hasta 2032 y no 2036)."
+  ],
+  "conceptos": [
+   [
+    "Sistema de reparto",
+    "Las jubilaciones se pagan con los aportes de quienes trabajan hoy."
+   ],
+   [
+    "Fondo de reserva",
+    "Ahorro invertido que se usa cuando los aportes no alcanzan."
+   ],
+   [
+    "Envejecimiento de la población",
+    "Más personas mayores frente a las que trabajan; presiona los sistemas de pensiones."
+   ],
+   [
+    "Pasivo contingente",
+    "Gasto que el Estado podría tener que asumir si el sistema no alcanza."
+   ]
+  ],
+  "diagramas": [
+   "politica-fiscal"
+  ],
+  "rel": [
+   "ueno-devolucion",
+   "sp-calificacion"
+  ],
+  "pregunta": {
+   "q": "¿Por qué usar más renta del fondo del IPS hoy acorta la vida del sistema?",
+   "opts": [
+    "Porque el fondo crece menos y alcanza para cubrir el déficit por menos años",
+    "Porque aumenta los aportes de los trabajadores",
+    "Porque baja la cantidad de jubilados",
+    "Porque sube la tasa de interés del BCP"
+   ],
+   "ok": 0,
+   "fb": "La renta que no se reinvierte deja de hacer crecer el fondo; si cada año se usa más, la reserva se consume antes."
+  },
+  "evaluacion": {
+   "ganan": [
+    [
+     "Jubilados actuales",
+     "Cobran a tiempo sus haberes y el aguinaldo de fin de año."
+    ]
+   ],
+   "pierden": [
+    [
+     "Trabajadores que aportan hoy",
+     "El fondo que debería pagar sus jubilaciones futuras se achica."
+    ],
+    [
+     "Contribuyentes",
+     "Si la reserva se agota, el Estado podría tener que cubrir el déficit con impuestos o deuda."
+    ]
+   ],
+   "corto": "Se garantizan los pagos de noviembre y diciembre pese a los fondos trabados en Ueno.",
+   "largo": "El plazo para reformar el sistema se acorta: con este ritmo, las rentas cubrirían el déficit hasta 2032 y no hasta 2036.",
+   "supuestos": [
+    "Que el IPS no recupere pronto el dinero de Ueno.",
+    "Que el número de jubilados siga creciendo más rápido que el de aportantes.",
+    "Que no aparezcan nuevas fuentes de renta (por ejemplo, de sus 800 inmuebles)."
+   ],
+   "conclusion": "Usar las rentas evita un problema inmediato, pero no resuelve el desequilibrio de fondo; sin cambios en aportes, beneficios o inversiones, el costo se traslada a los trabajadores futuros o al Estado."
+  }
+ },
+ {
+  "id": "bancos-ganancias-oct",
+  "fecha": "2026-12-04",
+  "medio": "ABC Color",
+  "url": "https://www.abc.com.py/economia/2026/12/04/ganancias-de-bancos-cayeron-6-al-mes-de-octubre-ya-sin-ueno/",
+  "titulo": "Las ganancias de los bancos caen 6 % a octubre, ya sin Ueno en las cuentas",
+  "unidad": "micro",
+  "tema": "2.11",
+  "kc": "eficiencia",
+  "inst": [
+   "bcp"
+  ],
+  "resumen": "Según el boletín financiero del BCP citado por ABC Color, los bancos ganaron G. 4,43 billones (unos US$ 715 millones) entre enero y octubre de 2026, 6 % menos que los G. 4,70 billones del mismo periodo de 2025. La caída se explica sobre todo porque el consolidado ya no incluye a Ueno: solo en octubre las utilidades fueron de G. 625.267 millones, 33 % menos que en septiembre (G. 938.168 millones).",
+  "contexto": "El negocio bancario sigue activo: el margen de intermediación (lo que los bancos cobran por los préstamos menos lo que pagan por los depósitos) llegaba a 9,75 % en octubre. Según ABC Color, lo que frena las ganancias son los costos y las previsiones que los bancos apartan por posibles impagos. Además, cobraron G. 484.295 millones (unos US$ 80 millones) de intereses por los instrumentos de regulación monetaria (IRM) del BCP, un ingreso casi sin riesgo que creció 4 %. Las ganancias están muy concentradas: Continental (G. 1,15 billones) e Itaú (G. 1,12 billones) suman algo más de la mitad del total. Un margen amplio con pocas entidades grandes es un rasgo de oligopolio, aunque el margen también refleja el riesgo de crédito y los costos de prestar en una economía con mucha informalidad.",
+  "datos": [
+   [
+    "G. 4,43 billones",
+    "Ganancias de los bancos, enero-octubre 2026 (unos US$ 715 millones)"
+   ],
+   [
+    "−6 %",
+    "Frente a G. 4,70 billones en el mismo periodo de 2025"
+   ],
+   [
+    "−33 %",
+    "Ganancias de octubre frente a septiembre (sin Ueno en el consolidado)"
+   ],
+   [
+    "9,75 %",
+    "Margen de intermediación financiera a octubre"
+   ],
+   [
+    "G. 484.295 M",
+    "Intereses que el BCP pagó a los bancos por los IRM (+4 %)"
+   ],
+   [
+    "G. 1,15 billones",
+    "Ganancia de Continental, el banco que más ganó"
+   ]
+  ],
+  "clave": [
+   "−6 %",
+   "ganancias de los bancos a octubre, ya sin Ueno"
+  ],
+  "fig": {
+   "k": "barras",
+   "u": "billones de G., ganancia enero-octubre 2026",
+   "rows": [
+    [
+     "Continental",
+     1.15,
+     1
+    ],
+    [
+     "Itaú",
+     1.12,
+     1
+    ],
+    [
+     "GNB",
+     0.47
+    ],
+    [
+     "BNF",
+     0.43
+    ],
+    [
+     "Sudameris",
+     0.39
+    ],
+    [
+     "Familiar",
+     0.37
+    ],
+    [
+     "Atlas",
+     0.25
+    ]
+   ]
+  },
+  "cap": "Ganancias acumuladas de enero a octubre de 2026 de los siete bancos que más ganaron, en billones de guaraníes: los dos primeros suman algo más de la mitad del total del sistema (G. 4,43 billones). Datos del BCP vía ABC Color.",
+  "pasos": [
+   "Ueno entra en resolución y deja de sumarse al consolidado de los bancos",
+   "Las ganancias de octubre caen 33 % frente a septiembre",
+   "Los bancos apartan más previsiones por posibles impagos",
+   "El margen de intermediación sigue alto (9,75 %)",
+   "La ganancia acumulada cae 6 %, pero sigue concentrada en pocos bancos"
+  ],
+  "conceptos": [
+   [
+    "Margen de intermediación",
+    "Diferencia entre la tasa que cobra un banco por prestar y la que paga por los depósitos."
+   ],
+   [
+    "Oligopolio",
+    "Mercado con pocas empresas grandes, que tienen cierto poder para fijar precios."
+   ],
+   [
+    "Previsiones",
+    "Dinero que un banco aparta de sus ganancias para cubrir préstamos que quizá no se cobren."
+   ],
+   [
+    "IRM",
+    "Títulos que emite el BCP para retirar guaraníes de circulación; los bancos los compran y cobran intereses."
+   ]
+  ],
+  "diagramas": [
+   "monopolio",
+   "politica-monetaria"
+  ],
+  "rel": [
+   "ueno-devolucion",
+   "asoban-regulacion",
+   "ueno-intervencion"
+  ],
+  "pregunta": {
+   "q": "¿Qué es el margen de intermediación financiera?",
+   "opts": [
+    "La diferencia entre la tasa que cobran los bancos por los préstamos y la que pagan por los depósitos",
+    "La ganancia total de un banco en un año",
+    "El encaje legal que exige el BCP",
+    "La tasa de política monetaria"
+   ],
+   "ok": 0,
+   "fb": "A octubre de 2026 era 9,75 %. Un margen amplio puede reflejar riesgo de crédito y costos altos, pero también poca competencia entre bancos."
+  },
+  "evaluacion": {
+   "ganan": [
+    [
+     "Bancos grandes",
+     "Mantienen ganancias altas y pueden sumar clientes y depósitos que dejó Ueno."
+    ],
+    [
+     "Bancos que compran activos de Ueno",
+     "Reciben carteras sanas y clientes nuevos."
+    ]
+   ],
+   "pierden": [
+    [
+     "Familias y mipymes que piden crédito",
+     "Un margen alto significa préstamos caros."
+    ],
+    [
+     "Ahorristas",
+     "Reciben por sus depósitos mucho menos de lo que pagan los deudores."
+    ]
+   ],
+   "corto": "Las ganancias de 2026 probablemente cierren por debajo de las de 2025, porque Ueno estaba entre los seis bancos más rentables hasta septiembre (ABC Color) y los bancos siguen apartando previsiones.",
+   "largo": "Si la crisis concentra todavía más los depósitos en los bancos grandes, su poder de mercado puede crecer; más competencia (nuevos bancos, fintech, cooperativas) y una buena supervisión podrían bajar el margen.",
+   "supuestos": [
+    "Que la morosidad no suba mucho por la caída del consumo",
+    "Que el BCP mantenga la tasa y lo que paga por los IRM",
+    "Que no entren nuevos competidores al mercado"
+   ],
+   "conclusion": "La baja de las ganancias es sobre todo contable (salió Ueno) y no muestra una crisis del sistema. Lo interesante es evaluar si un margen de 9,75 % y tanta concentración reflejan riesgo real o falta de competencia."
+  }
+ },
+ {
+  "id": "cupos-ue-mercosur",
+  "fecha": "2026-12-04",
+  "medio": "ABC Color",
+  "url": "https://www.abc.com.py/economia/2026/11/27/tras-visita-de-milei-paraguay-pone-en-la-mesa-su-reclamo-por-cuotas-de-exportacion-a-europa/",
+  "titulo": "Paraguay pide un cupo fijo de carne sin arancel para la Unión Europea dentro del Mercosur",
+  "unidad": "global",
+  "tema": "4.3",
+  "kc": "interdependencia",
+  "sector": [
+   "agro",
+   "comercio"
+  ],
+  "mundo": [
+   "argentina",
+   "brasil"
+  ],
+  "resumen": "Tras la visita de Javier Milei, el viceministro de Comercio Alberto Sborovsky dijo a ABC Color que Paraguay reclama cupos fijos dentro del Mercosur para exportar sin arancel a la Unión Europea, sobre todo carne bovina, y después arroz y etanol. Hoy rige el sistema «primero llegado, primero servido», que según el viceministro favorece a Brasil; Paraguay pide alrededor de 25 % y el tema se discutirá en la cumbre del Mercosur de principios de diciembre en Uruguay. El 4 de diciembre, la 69.ª Cumbre del Mercosur en Montevideo discute el reparto. Paraguay mantiene su pedido de 25 % para cada socio: el ministro de Industria y Comercio, Marco Riquelme, sostiene que no se lo puede evaluar solo por su historia exportadora. Según el investigador del Cadep Gustavo Rojas, citado por ABC Color, el sistema de «primero llegado» favorece a las economías más grandes, como Brasil y Argentina, y la definición podría extenderse hasta septiembre de 2027.",
+  "contexto": "El acuerdo Mercosur-Unión Europea da cuotas: una cantidad de producto que entra a Europa sin arancel; lo que pasa de esa cantidad paga el arancel normal. El bloque reparte esas cuotas entre sus miembros con el sistema SACME. Argentina, Brasil y Uruguay proponen repartirlas según una división pareja y el historial de exportaciones, criterio que según Sborovsky castiga a Paraguay porque exporta a Europa hace menos tiempo. Paraguay propone que lo que un país no use vuelva a repartirse. Es un caso de integración económica: un mercado común negocia como bloque con terceros, pero sus miembros siguen compitiendo entre sí. Según ABC Color (29 de noviembre), el tema vuelve a la cumbre del Mercosur del 3 y 4 de diciembre en Montevideo; el ministro Marco Riquelme insiste en el 25 % por país y, mientras no haya acuerdo, rige el sistema de «primero en llegar».",
+  "datos": [
+   [
+    "25 %",
+    "Parte de las cuotas que pide Paraguay, según Sborovsky"
+   ],
+   [
+    "25 % o más",
+    "Cupo que Paraguay ya tiene en almidón de mandioca"
+   ],
+   [
+    "2 años",
+    "Cada cuánto se negocian las cuotas"
+   ],
+   [
+    "25 años",
+    "Lo que tardó en concretarse el acuerdo Mercosur-UE"
+   ],
+   [
+    "11.000 t",
+    "Cupo de carne bovina habilitado para el primer periodo de 2026 (de 99.000 t anuales)"
+   ],
+   [
+    "4 dic",
+    "69.ª Cumbre del Mercosur, en Montevideo"
+   ],
+   [
+    "sep. 2027",
+    "Hasta cuándo podría extenderse la definición del reparto, según el Cadep"
+   ]
+  ],
+  "clave": [
+   "25 %",
+   "de las cuotas sin arancel que pide Paraguay"
+  ],
+  "fig": {
+   "k": "arancel"
+  },
+  "cap": "Sin cuota, la carne paraguaya paga el arancel europeo y vende menos; con una cuota sin arancel, una parte entra al precio más bajo y Paraguay exporta más.",
+  "pasos": [
+   "La UE da cuotas sin arancel al Mercosur como bloque",
+   "Hoy se reparten por orden de llegada y Brasil llega primero",
+   "Paraguay pide un cupo fijo cercano a 25 %",
+   "Con más cupo, más carne entra a Europa sin pagar arancel",
+   "Suben los ingresos de exportación y la previsibilidad de los frigoríficos"
+  ],
+  "conceptos": [
+   [
+    "Cuota arancelaria",
+    "Cantidad que entra sin arancel o con arancel reducido; lo que excede paga el arancel normal."
+   ],
+   [
+    "Mercado común",
+    "Bloque con libre comercio interno, arancel externo común y libre movimiento de factores."
+   ],
+   [
+    "Desviación y creación de comercio",
+    "Efectos de un acuerdo: se comercia más entre socios, a veces a costa de terceros más eficientes."
+   ],
+   [
+    "Ventaja comparativa",
+    "Producir a menor costo de oportunidad, como la carne en Paraguay."
+   ]
+  ],
+  "diagramas": [
+   "arancel",
+   "exportaciones"
+  ],
+  "rel": [
+   "ue-auditoria-carne",
+   "faena-bovina-octubre",
+   "conacom-frigorificos"
+  ],
+  "pregunta": {
+   "q": "Una cuota sin arancel de la UE permite que una cantidad de carne entre sin pagar arancel. ¿Qué pasa si Paraguay consigue una cuota mayor?",
+   "opts": [
+    "Puede vender más carne en Europa a un precio de entrada más bajo",
+    "Paga un arancel más alto en Europa",
+    "Deja de pertenecer al Mercosur",
+    "Tiene que bajar el arancel a la carne importada"
+   ],
+   "ok": 0,
+   "fb": "La cuota elimina el arancel sobre esa cantidad: la carne paraguaya entra más barata y es más competitiva frente a la producida en Europa y en otros países."
+  },
+  "evaluacion": {
+   "ganan": [
+    [
+     "Frigoríficos y ganaderos paraguayos",
+     "Un cupo fijo les da previsibilidad y acceso sin arancel a un mercado de precios altos."
+    ],
+    [
+     "Consumidores europeos",
+     "Acceden a carne más barata dentro de la cuota."
+    ]
+   ],
+   "pierden": [
+    [
+     "Exportadores de Brasil y Argentina",
+     "Si Paraguay recibe más cupo, ellos reciben menos de las mismas cuotas."
+    ],
+    [
+     "Productores europeos de carne",
+     "Enfrentan más competencia de carne sudamericana."
+    ]
+   ],
+   "corto": "La decisión depende de la cumbre del Mercosur de diciembre; mientras tanto sigue el sistema de primero llegado, primero servido.",
+   "largo": "Un cupo fijo podría atraer inversión en frigoríficos y exportaciones con más valor agregado, siempre que Paraguay cumpla las exigencias sanitarias europeas.",
+   "supuestos": [
+    "Que los socios acepten un criterio distinto al historial de exportaciones.",
+    "Que Paraguay apruebe la auditoría sanitaria de la UE.",
+    "Que el acuerdo Mercosur-UE se aplique sin nuevas demoras."
+   ],
+   "conclusion": "El reclamo tiene lógica de desarrollo, pero choca con los intereses de socios más grandes; como las cuotas son chicas, el beneficio real depende tanto del cupo como de cumplir las normas sanitarias."
+  },
+  "mas": [
+   [
+    "ABC Color",
+    "https://www.abc.com.py/economia/2026/11/29/cuotas-del-mercosur-ue-paraguay-reivindica-su-potencia-productiva-en-reclamo-de-un-reparto-equitativo/",
+    "2026-11-29"
+   ],
+   [
+    "ABC Color",
+    "https://www.abc.com.py/economia/2026/12/04/cumbre-del-mercosur-socios-buscaran-definir-el-reparto-de-cuotas-de-exportacion-a-la-ue/",
+    "2026-12-04"
+   ]
+  ]
+ },
+ {
   "id": "avicola-exporta-2026",
   "fecha": "2026-12-04",
   "medio": "ABC Color",
