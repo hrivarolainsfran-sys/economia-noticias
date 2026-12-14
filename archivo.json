@@ -1,5 +1,433 @@
 [
  {
+  "id": "mercosur-cumbre-montevideo",
+  "fecha": "2026-12-05",
+  "medio": "La Nación",
+  "url": "https://www.lanacion.com.py/politica/2026/12/05/tensa-cumbre-en-montevideo-lula-y-milei-chocan-por-el-futuro-comercial-del-mercosur/",
+  "titulo": "Cumbre del Mercosur: Brasil y Argentina chocan por negociar acuerdos por separado",
+  "unidad": "global",
+  "tema": "4.3",
+  "kc": "interdependencia",
+  "mundo": [
+   "brasil",
+   "argentina"
+  ],
+  "sector": [
+   "comercio"
+  ],
+  "resumen": "En la 69.ª Cumbre del Mercosur (Montevideo, 4 de diciembre), Lula y Milei discutieron si cada socio puede firmar acuerdos comerciales por su cuenta. Argentina y Uruguay quieren esa libertad; Brasil y Paraguay sostienen que se negocie en bloque. Lula anunció que Brasil también negociará solo si los demás siguen por separado y advirtió que revisaría las reglas de origen y reforzaría los controles en frontera, según La Nación. En el reparto de las cuotas del acuerdo con la UE, Paraguay pide 25 % para cada socio fundador; Argentina, Brasil y Uruguay prefieren repartir según la producción y las exportaciones pasadas.",
+  "contexto": "El Mercosur es una unión aduanera: sus miembros comercian casi sin aranceles entre sí y cobran un arancel externo común a terceros países. Por eso, en principio, negocian juntos con el resto del mundo. Si un socio firma un acuerdo propio, un producto de afuera podría entrar con arancel bajo por ese país y luego pasar a los demás; las reglas de origen sirven para evitarlo. Que el bloque se vuelva más flexible (más parecido a un área de libre comercio) da libertad a los países grandes, pero quita poder de negociación a los pequeños como Paraguay, que depende de Brasil y Argentina como compradores y como ruta hacia los puertos.",
+  "datos": [
+   [
+    "69.ª",
+    "Cumbre del Mercosur, Montevideo, 4 de diciembre"
+   ],
+   [
+    "25 %",
+    "Cuota de la UE que Paraguay pide para cada socio fundador"
+   ],
+   [
+    "200 M+",
+    "Consumidores del mercado brasileño, según Lula"
+   ],
+   [
+    "1991",
+    "Año de fundación del Mercosur (Tratado de Asunción)"
+   ]
+  ],
+  "clave": [
+   "25 %",
+   "la parte de las cuotas europeas que pide Paraguay"
+  ],
+  "fig": {
+   "k": "arancel"
+  },
+  "cap": "Arancel externo común: el precio interno queda por encima del precio mundial. Si un socio baja su arancel por su cuenta, los productos de afuera pueden entrar por ese país al resto del bloque.",
+  "pasos": [
+   "Argentina y Uruguay quieren negociar acuerdos comerciales por su cuenta.",
+   "Eso rompería el arancel externo común de la unión aduanera.",
+   "Brasil teme que productos de terceros entren por Argentina y le compitan a sus productores.",
+   "Lula amenaza con negociar solo y endurecer las reglas de origen y los controles.",
+   "Paraguay, más pequeño, pierde poder de negociación si el bloque se fragmenta."
+  ],
+  "conceptos": [
+   [
+    "Unión aduanera",
+    "Libre comercio entre los socios más un arancel común frente a terceros países."
+   ],
+   [
+    "Área de libre comercio",
+    "Libre comercio entre los socios, pero cada uno fija su propio arancel frente al resto."
+   ],
+   [
+    "Reglas de origen",
+    "Requisitos para que un producto se considere hecho en el bloque y reciba la preferencia arancelaria."
+   ],
+   [
+    "Cuota arancelaria",
+    "Cantidad que puede entrar con arancel bajo o nulo; lo que pasa de ese volumen paga el arancel normal."
+   ]
+  ],
+  "diagramas": [
+   "arancel",
+   "exportaciones"
+  ],
+  "rel": [
+   "cupos-ue-mercosur",
+   "carne-porcina-mercados"
+  ],
+  "pregunta": {
+   "q": "¿Por qué un socio de una unión aduanera no puede, en principio, firmar solo un acuerdo de libre comercio con otro país?",
+   "opts": [
+    "Porque todos los socios comparten un arancel externo común frente a terceros países",
+    "Porque los socios usan la misma moneda",
+    "Porque está prohibido exportar fuera del bloque",
+    "Porque los aranceles entre socios son más altos que con terceros"
+   ],
+   "ok": 0,
+   "fb": "En una unión aduanera los socios aplican el mismo arancel a los productos de afuera; si uno lo baja por su cuenta, los productos de terceros podrían entrar al bloque por ese país."
+  },
+  "evaluacion": {
+   "ganan": [
+    [
+     "Argentina y Uruguay",
+     "Si logran flexibilizar el bloque, pueden firmar acuerdos con mercados grandes (como el CPTPP) sin esperar a los demás."
+    ],
+    [
+     "Consumidores de los países que abran más",
+     "Podrían acceder a importaciones más baratas de terceros países."
+    ]
+   ],
+   "pierden": [
+    [
+     "Productores brasileños",
+     "Temen competencia de productos de terceros que entren con preferencias por Argentina."
+    ],
+    [
+     "Paraguay",
+     "Pierde poder de negociación como bloque y podría enfrentar más controles en la frontera con Brasil, su mayor socio."
+    ],
+    [
+     "Exportadores paraguayos a la UE",
+     "Si gana el reparto proporcional, reciben una parte menor de las cuotas sin arancel."
+    ]
+   ],
+   "corto": "Más incertidumbre sobre las reglas del bloque y sobre cuánta cuota europea le tocará a cada país; posibles demoras en la frontera si Brasil endurece los controles.",
+   "largo": "El Mercosur podría pasar de unión aduanera a algo más parecido a un área de libre comercio, con más acuerdos individuales y reglas de origen más estrictas.",
+   "supuestos": [
+    "Que Brasil cumpla su advertencia de negociar solo.",
+    "Que la UE acepte el reparto interno que acuerden los socios.",
+    "Que no haya un acuerdo intermedio sobre negociaciones a distintas velocidades."
+   ],
+   "conclusion": "Un bloque más flexible beneficia a quien tiene mercados propios para negociar, pero a una economía pequeña y sin litoral como Paraguay le conviene la negociación conjunta, que le da escala; por eso defiende el bloque y un reparto igualitario de las cuotas."
+  }
+ },
+ {
+  "id": "biocombustibles-mezcla",
+  "fecha": "2026-12-05",
+  "medio": "Última Hora",
+  "url": "https://www.ultimahora.com/biocombustibles-apuntan-a-la-ue-y-al-transporte-fluvial-para-crecer-en-2027",
+  "titulo": "La mezcla obligatoria de biodiésel sube a 8 % en 2027 y la UE abre un cupo sin arancel",
+  "unidad": "micro",
+  "tema": "2.8",
+  "kc": "sostenibilidad",
+  "resumen": "Según la cámara Biocap, entre enero y octubre de 2026 Paraguay produjo 686,87 millones de litros de etanol (220 millones exportados) y comercializó 110,49 millones de litros de biodiésel, 21,7 % más que un año antes; las exportaciones de biodiésel subieron 46,8 %. Desde el 1 de enero de 2027 la mezcla obligatoria de biodiésel en el diésel común pasa de 7 % a 8 %, y el acuerdo Mercosur-UE da a Paraguay un cupo de 50.000 toneladas al año de biodiésel sin arancel.",
+  "contexto": "Quemar diésel genera una externalidad negativa: contamina y emite gases de efecto invernadero, un costo que no paga quien lo usa. Una forma de corregirla es la regulación: obligar a mezclar el combustible fósil con biocombustibles. La Ley 7635/2026 permite una mezcla de entre 5 % y 20 %, y una resolución del MIC la fija en 8 % desde 2027; en las naftas de menos de 97 octanos la mezcla mínima de etanol es de 30 %. Biocap estima que el 8 % creará una demanda interna de 139 a 147 millones de litros por año, con una capacidad instalada de unos 293 millones en diez plantas. El sector también apuesta a vender biodiésel puro (B100) para barcos, ya reglamentado por el MIC.",
+  "datos": [
+   [
+    "7 % → 8 %",
+    "Mezcla obligatoria de biodiésel en el diésel común desde el 1 de enero de 2027"
+   ],
+   [
+    "686,87 M litros",
+    "Producción de etanol, enero-octubre 2026 (581,56 M de cereales y 105,31 M de caña)"
+   ],
+   [
+    "220 M litros",
+    "Exportaciones de etanol, enero-octubre"
+   ],
+   [
+    "110,49 M litros",
+    "Biodiésel comercializado, enero-octubre (+21,7 %)"
+   ],
+   [
+    "+46,8 %",
+    "Exportaciones de biodiésel (33,51 M litros)"
+   ],
+   [
+    "+13,3 %",
+    "Biodiésel vendido en el mercado interno (76,97 M litros)"
+   ],
+   [
+    "293 M litros",
+    "Capacidad instalada de biodiésel por año (10 plantas)"
+   ],
+   [
+    "139-147 M litros",
+    "Demanda interna anual estimada con la mezcla de 8 %"
+   ],
+   [
+    "50.000 t",
+    "Cupo anual de biodiésel sin arancel en la UE desde 2027 (≈ 57 M litros)"
+   ],
+   [
+    "30 %",
+    "Mezcla mínima de etanol en naftas de menos de 97 octanos"
+   ]
+  ],
+  "clave": [
+   "8 %",
+   "de biodiésel obligatorio en el diésel desde 2027"
+  ],
+  "fig": {
+   "k": "mercado",
+   "mueve": "D",
+   "dir": 1
+  },
+  "cap": "Mercado del biodiésel: la mezcla obligatoria más alta desplaza la demanda (D) a la derecha. Con capacidad ociosa, la oferta es bastante elástica y sube sobre todo la cantidad.",
+  "pasos": [
+   "El diésel fósil contamina: su costo social es mayor que su costo privado",
+   "El Estado obliga a mezclar más biodiésel (de 7 % a 8 %)",
+   "Sube la demanda de biodiésel y de soja y otras materias primas",
+   "Las plantas usan más de su capacidad ociosa y producen más",
+   "Se importa menos diésel fósil y bajan algo las emisiones"
+  ],
+  "conceptos": [
+   [
+    "Externalidad negativa",
+    "Costo que una actividad impone a terceros sin pagarlo."
+   ],
+   [
+    "Regulación",
+    "Norma que obliga o prohíbe algo para corregir una falla de mercado."
+   ],
+   [
+    "Contingente arancelario",
+    "Cantidad que puede entrar a un mercado con un arancel menor o cero."
+   ],
+   [
+    "Capacidad ociosa",
+    "Parte de la capacidad de producción que no se está usando."
+   ]
+  ],
+  "diagramas": [
+   "externalidad",
+   "oferta-demanda"
+  ],
+  "rel": [
+   "isc-diesel",
+   "cupos-ue-mercosur",
+   "mercosur-cumbre-montevideo"
+  ],
+  "pregunta": {
+   "q": "La mezcla obligatoria de biodiésel sube de 7 % a 8 % y las plantas usan solo la mitad de su capacidad. ¿Qué pasa en el mercado del biodiésel?",
+   "opts": [
+    "La demanda se desplaza a la derecha; como la oferta es elástica, sube sobre todo la cantidad y poco el precio",
+    "La oferta se desplaza a la izquierda y el precio sube mucho",
+    "La demanda se desplaza a la izquierda porque el diésel es más caro",
+    "No cambia nada, porque la mezcla es una norma y no un precio"
+   ],
+   "ok": 0,
+   "fb": "La norma obliga a comprar más biodiésel: la demanda se desplaza a la derecha. Con capacidad ociosa (293 M de litros frente a una demanda de 139-147 M), las plantas pueden producir más sin subir mucho sus costos: la oferta es elástica."
+  },
+  "evaluacion": {
+   "ganan": [
+    [
+     "Productores de biocombustibles",
+     "Tienen una demanda asegurada por ley y un cupo sin arancel en Europa."
+    ],
+    [
+     "Productores de soja, maíz y caña",
+     "Venden más materia prima a las plantas."
+    ],
+    [
+     "La sociedad",
+     "Se reduce algo la contaminación del diésel fósil."
+    ]
+   ],
+   "pierden": [
+    [
+     "Importadores de diésel",
+     "Venden un poco menos de combustible fósil."
+    ],
+    [
+     "Consumidores de diésel",
+     "Pagarían más si el biodiésel resulta más caro que el fósil; según Biocap, en 2026 a veces fue más barato."
+    ]
+   ],
+   "corto": "Desde enero sube la demanda interna de biodiésel y las plantas aprovechan su capacidad ociosa; las exportaciones a la UE empiezan con el cupo de 2027.",
+   "largo": "Si la mezcla sigue subiendo dentro del rango de 5 % a 20 %, el país depende menos del petróleo importado, pero más tierra se destina a cultivos para energía.",
+   "supuestos": [
+    "Que se cumplan los porcentajes de mezcla, algo que el propio gremio pide garantizar.",
+    "Que el precio del biodiésel siga cerca del precio del diésel fósil."
+   ],
+   "conclusion": "La mezcla obligatoria es una regulación sencilla para reducir una externalidad y sumar valor a la soja; su costo para el consumidor depende de los precios del petróleo, y su beneficio ambiental depende de cómo se producen las materias primas."
+  },
+  "sector": [
+   "energia",
+   "industria"
+  ],
+  "mundo": [
+   "petroleo"
+  ]
+ },
+ {
+  "id": "dende-2027",
+  "fecha": "2026-12-04",
+  "medio": "ABC Color",
+  "url": "https://www.abc.com.py/economia/2026/11/26/en-medio-de-escenario-complejo-dende-proyecta-que-pib-crecera-por-debajo-de-4-en-2027/",
+  "titulo": "Dende prevé que la economía crecerá menos de 4 % en 2027",
+  "unidad": "macro",
+  "tema": "3.3",
+  "kc": "cambio",
+  "resumen": "En su encuentro «Perspectivas 2027», Desarrollo en Democracia (Dende) proyectó que el PIB de Paraguay crecerá entre 4,4 % y 5 % en 2026 y entre 3,5 % y 4 % en 2027, según ABC Color. El exministro de Hacienda César Barreto estimó que el dólar cerraría 2026 entre G. 6.250 y G. 6.450, y 2027 entre G. 6.350 y G. 6.550. En el último programa de su ciclo en ABC TV (ABC Color, 4 dic), Alberto Acosta y César Barreto ratificaron un crecimiento de 3,5 % a 4 % para 2027, con una inflación cerca de la meta de 3,5 % y un dólar entre G. 6.450 y G. 6.500. Según ellos, el campo y la industria sostuvieron 2026: cosecha récord de soja de 12,6 millones de toneladas, exportaciones de maquila cerca de 30 % mayores, unos US$ 1.000 millones de inversión extranjera directa neta y unos US$ 120 millones mensuales de remesas. Barreto estimó que la incertidumbre política subió el riesgo país entre 30 y 40 puntos básicos desde noviembre.",
+  "contexto": "Es una de las primeras proyecciones para 2027 después de la crisis de Ueno, y anticipa una desaceleración: la economía seguiría creciendo, pero más lento. Barreto dijo que el impacto de Ueno sobre el sistema financiero será limitado, pero que el golpe a la confianza será importante; cuando hogares y empresas confían menos, consumen e invierten menos y la demanda agregada crece más despacio. También recomendó disciplina fiscal para conservar el grado de inversión, en un momento en que el Presupuesto 2027 prevé un déficit de 3,9 % del PIB. La proyección de un dólar algo más caro refleja el cambio de tendencia del tipo de cambio desde la caída de Ueno.",
+  "datos": [
+   [
+    "3,5-4 %",
+    "Crecimiento del PIB proyectado por Dende para 2027"
+   ],
+   [
+    "4,4-5 %",
+    "Crecimiento proyectado para 2026"
+   ],
+   [
+    "G. 6.250-6.450",
+    "Dólar al cierre de 2026, según César Barreto"
+   ],
+   [
+    "G. 6.350-6.550",
+    "Dólar al cierre de 2027, según César Barreto"
+   ],
+   [
+    "12,6 M t",
+    "Cosecha récord de soja en 2026, según Dende"
+   ],
+   [
+    "≈30 %",
+    "Crecimiento de las exportaciones de maquila, según Dende"
+   ],
+   [
+    "G. 6.450-6.500",
+    "Dólar previsto para 2027 (el rango del Presupuesto)"
+   ],
+   [
+    "+30-40 pb",
+    "Suba del riesgo país por la incertidumbre política, según Barreto"
+   ]
+  ],
+  "clave": [
+   "3,5-4 %",
+   "crecimiento previsto para 2027"
+  ],
+  "fig": {
+   "k": "barras",
+   "u": "% de crecimiento del PIB",
+   "rows": [
+    [
+     "2026 (mín.)",
+     4.4
+    ],
+    [
+     "2026 (máx.)",
+     5
+    ],
+    [
+     "2027 (mín.)",
+     3.5,
+     1
+    ],
+    [
+     "2027 (máx.)",
+     4,
+     1
+    ]
+   ]
+  },
+  "cap": "Rangos de crecimiento del PIB proyectados por Dende para 2026 y 2027 (ABC Color, 26 nov).",
+  "pasos": [
+   "Cae Ueno y se debilita la confianza de hogares y empresas",
+   "El consumo y la inversión crecen más lento",
+   "La DA aumenta menos que en 2026",
+   "El crecimiento del PIB baja de 4,4-5 % a 3,5-4 %",
+   "El Gobierno necesita disciplina fiscal para no perder el grado de inversión"
+  ],
+  "conceptos": [
+   [
+    "Crecimiento económico",
+    "Aumento del PIB real de un año a otro."
+   ],
+   [
+    "Desaceleración",
+    "La economía sigue creciendo, pero a una tasa menor."
+   ],
+   [
+    "Confianza",
+    "Expectativas de hogares y empresas que influyen en el consumo y la inversión."
+   ],
+   [
+    "Grado de inversión",
+    "Calificación que indica bajo riesgo de impago y abarata la deuda del país."
+   ]
+  ],
+  "diagramas": [
+   "da-oa-da"
+  ],
+  "rel": [
+   "itau-proyeccion",
+   "pgn-suspendido",
+   "bonos-embi"
+  ],
+  "pregunta": {
+   "q": "Dende prevé que el PIB crezca 3,5-4 % en 2027, menos que en 2026. ¿Qué significa?",
+   "opts": [
+    "La economía sigue creciendo, pero más lento (desaceleración)",
+    "La economía entra en recesión",
+    "El PIB de 2027 será menor que el de 2026",
+    "La inflación será negativa"
+   ],
+   "ok": 0,
+   "fb": "Un crecimiento menor pero positivo es una desaceleración: el PIB sigue subiendo, solo que a menor ritmo. Habría recesión si el PIB real cayera."
+  },
+  "evaluacion": {
+   "ganan": [
+    [
+     "Ahorristas en dólares",
+     "Si el dólar sube como prevé Barreto, sus ahorros valen más en guaraníes."
+    ]
+   ],
+   "pierden": [
+    [
+     "Trabajadores",
+     "Con menos crecimiento se crean menos empleos."
+    ],
+    [
+     "Importadores y consumidores",
+     "Un dólar más caro encarece los productos importados."
+    ],
+    [
+     "El Estado",
+     "Menos crecimiento significa menos recaudación, con un déficit ya alto."
+    ]
+   ],
+   "corto": "El fin de 2026 todavía muestra un crecimiento alto, pero con menos confianza y consumo por el caso Ueno.",
+   "largo": "Si la confianza se recupera y se ordenan las cuentas públicas, el crecimiento podría volver a su ritmo; si no, el riesgo país y el costo de la deuda pueden subir.",
+   "supuestos": [
+    "Que no haya otra crisis bancaria.",
+    "Que el clima y los precios de la soja acompañen.",
+    "Son proyecciones de un centro de estudios, no datos oficiales."
+   ],
+   "conclusion": "Crecer 3,5-4 % sigue siendo bueno para la región, pero la caída frente a 2026 muestra que la confianza también es un factor económico; la disciplina fiscal es la herramienta para cuidarla."
+  },
+  "mas": [
+   [
+    "ABC Color",
+    "https://www.abc.com.py/economia/2026/12/04/que-sectores-sostuvieron-la-economia-paraguaya-en-2026-y-cuanto-podria-crecer-en-2027/",
+    "2026-12-04"
+   ]
+  ]
+ },
+ {
   "id": "ips-fondo-renta",
   "fecha": "2026-12-04",
   "medio": "Última Hora",

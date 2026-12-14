@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-11",
+ "actualizado": "2026-12-14",
  "indicadores": [
   {
    "n": "Tasa del BCP",
@@ -450,6 +450,390 @@
   ]
  },
  "noticias": [
+  {
+   "id": "tomate-precio-escasez",
+   "fecha": "2026-12-14",
+   "medio": "ABC Color",
+   "url": "https://www.abc.com.py/economia/2026/12/14/productores-aseguran-que-el-elevado-precio-del-tomate-se-debe-a-la-falta-de-apoyo-estatal/",
+   "titulo": "El tomate llega a G. 20.000 el kilo: las lluvias y pocos productores reducen la oferta",
+   "unidad": "micro",
+   "tema": "2.6",
+   "kc": "escasez",
+   "resumen": "En el mercado municipal de Coronel Oviedo el kilo de tomate se vende entre G. 17.000 y G. 20.000, y otros productos de la huerta entre G. 10.000 y G. 11.000, según ABC Color. Un productor atribuye la escasez a que pocos agricultores cultivan tomate por falta de apoyo del MAG (semillas, invernaderos, asistencia técnica) y a las lluvias, que dañaron invernaderos. El MAG atribuye la suba al clima, que retrasa la cosecha, y asegura que hay tomate suficiente y que no se está importando.",
+   "contexto": "El tomate es un caso típico de oferta inelástica a corto plazo: una vez plantado, no se puede cosechar más de un día para otro, así que cuando la lluvia reduce la cosecha el precio sube mucho. A más largo plazo la oferta es más elástica, porque los productores pueden sembrar más o invertir en invernaderos, y por eso piden apoyo estatal para producir todo el año. La demanda también es bastante inelástica (es un producto de consumo diario), lo que amplifica la suba. El productor reconoce que el precio alto beneficia a quienes tienen cosecha, pero perjudica a los consumidores.",
+   "datos": [
+    [
+     "G. 17.000-20.000",
+     "Precio del kilo de tomate en el mercado municipal de Coronel Oviedo"
+    ],
+    [
+     "G. 10.000-11.000",
+     "Precio del kilo de otros productos hortícolas"
+    ],
+    [
+     "≈3 años",
+     "Tiempo desde que los productores pidieron semillas e infraestructura al MAG, según uno de ellos"
+    ]
+   ],
+   "clave": [
+    "G. 20.000",
+    "por kilo de tomate en Coronel Oviedo"
+   ],
+   "fig": {
+    "k": "mercado",
+    "mueve": "O",
+    "dir": -1
+   },
+   "cap": "Las lluvias y la menor cantidad de productores desplazan la oferta de O₁ a O₂ (a la izquierda): con una oferta y una demanda poco elásticas, el precio del tomate sube mucho y la cantidad vendida baja poco.",
+   "pasos": [
+    "Lluvias constantes dañan invernaderos y retrasan la cosecha",
+    "Pocos productores cultivan tomate por falta de apoyo",
+    "La oferta se desplaza a la izquierda",
+    "Como la oferta es inelástica a corto plazo y la demanda también, el precio sube mucho",
+    "Los productores con cosecha ganan; los consumidores pagan más"
+   ],
+   "conceptos": [
+    [
+     "Elasticidad precio de la oferta (EPO)",
+     "Cuánto responde la cantidad ofrecida a un cambio de precio."
+    ],
+    [
+     "Oferta inelástica a corto plazo",
+     "En la agricultura, la producción no puede aumentar rápido aunque suba el precio."
+    ],
+    [
+     "Desplazamiento de la oferta",
+     "Un cambio en costos o en el clima mueve toda la curva."
+    ],
+    [
+     "Subsidio a la producción",
+     "Ayuda estatal (semillas, infraestructura) que baja costos y desplaza la oferta a la derecha."
+    ]
+   ],
+   "diagramas": [
+    "oferta-demanda"
+   ],
+   "rel": [
+    "inflacion-nov",
+    "temporal-comercio-seguros"
+   ],
+   "pregunta": {
+    "q": "¿Por qué una pequeña caída en la cosecha de tomate puede hacer subir mucho su precio?",
+    "opts": [
+     "Porque la oferta y la demanda de tomate son inelásticas a corto plazo",
+     "Porque la demanda es perfectamente elástica",
+     "Porque el tomate es un bien inferior",
+     "Porque el Estado fija un precio mínimo"
+    ],
+    "ok": 0,
+    "fb": "Si ni los productores pueden aumentar rápido la cosecha ni los consumidores dejan fácilmente de comprar, el ajuste se hace casi todo por el precio."
+   },
+   "evaluacion": {
+    "ganan": [
+     [
+      "Productores con cosecha disponible",
+      "Venden a precios mucho más altos, como reconoce el propio productor."
+     ],
+     [
+      "Importadores (si se habilitara importar)",
+      "Tendrían un mercado con precios altos; hoy el MAG dice que no se importa."
+     ]
+    ],
+    "pierden": [
+     [
+      "Consumidores",
+      "Pagan hasta G. 20.000 por kilo de un producto de consumo diario."
+     ],
+     [
+      "Productores afectados por las lluvias",
+      "Perdieron cosecha e invernaderos, así que no aprovechan el precio alto."
+     ]
+    ],
+    "corto": "El precio seguirá alto hasta que haya varios días de sol y se normalice la cosecha, según el MAG.",
+    "largo": "Si el Estado apoyara con semillas e invernaderos, la oferta sería más estable y elástica durante todo el año; sin apoyo, las subas se repetirán en cada temporada de lluvias.",
+    "supuestos": [
+     "Que la escasez sea temporal, como dice el MAG",
+     "Que no se habiliten importaciones",
+     "Los precios son de un mercado (Coronel Oviedo), no un promedio nacional"
+    ],
+    "conclusion": "La suba se explica sobre todo por una oferta poco elástica golpeada por el clima. Un apoyo a la producción podría reducir la volatilidad, pero tiene un costo fiscal y su eficacia depende de cómo se diseñe."
+   },
+   "sector": [
+    "agro"
+   ]
+  },
+  {
+   "id": "capeco-dolar-1500m",
+   "fecha": "2026-12-14",
+   "medio": "ABC Color",
+   "url": "https://www.abc.com.py/negocios/abc-campo/2026/12/14/caida-del-dolar-estiman-que-us-1500-millones-del-sector-agroexportador-no-ingresaron-a-la-economia/",
+   "titulo": "Capeco: la caída del dólar le costó al agro unos US$ 1.500 millones",
+   "unidad": "global",
+   "tema": "4.5",
+   "kc": "interdependencia",
+   "resumen": "En su evaluación anual, la Cámara Paraguaya de Exportadores de Cereales y Oleaginosas (Capeco) estimó que la apreciación del guaraní hizo que unos US$ 1.500 millones del sector agroexportador no ingresaran a la economía, solo por la diferencia de cambio. Según ABC Color, el dólar pasó de cerca de G. 8.000 en abril de 2025 a aproximarse a G. 5.000 en 2026. El presidente de Capeco, José Berea, dijo que la corrección llegó recién a fines de 2026, tras la crisis de Ueno, y anunció que el complejo soja podría superar US$ 5.000 millones exportados en 2026.",
+   "contexto": "Cuando el guaraní se aprecia, cada dólar que gana un exportador se convierte en menos guaraníes: sus ingresos en moneda local caen aunque venda lo mismo. Como los exportadores gastan esos guaraníes en salarios, insumos y servicios, menos ingreso en guaraníes también reduce el efecto multiplicador sobre el resto de la economía. Del otro lado, un guaraní fuerte abarata las importaciones y ayuda a mantener baja la inflación. Por eso los exportadores pedían que el BCP interviniera comprando dólares, una decisión que tiene costos y beneficios.",
+   "datos": [
+    [
+     "US$ 1.500 M",
+     "Ingresos que el agro dejó de volcar a la economía por la diferencia de cambio, según Capeco"
+    ],
+    [
+     "≈G. 8.000 → ≈G. 5.000",
+     "Dólar en abril de 2025 y su nivel más bajo en 2026"
+    ],
+    [
+     "US$ 5.000 M+",
+     "Exportaciones esperadas del complejo soja (grano, harina y aceite) en 2026"
+    ],
+    [
+     "≈2×",
+     "Apreciación del guaraní frente a la de otros países de la región, según Berea"
+    ]
+   ],
+   "clave": [
+    "US$ 1.500 M",
+    "dejó de ingresar al agro por el dólar bajo"
+   ],
+   "fig": {
+    "k": "divisas",
+    "mueve": "D",
+    "dir": 1
+   },
+   "cap": "Más demanda de guaraníes (por ejemplo, por exportaciones y entrada de capitales) desplaza la demanda a la derecha: el guaraní se aprecia y cada dólar exportado vale menos guaraníes.",
+   "pasos": [
+    "Entran muchos dólares y sube la demanda de guaraníes",
+    "El guaraní se aprecia: el dólar baja de G. 8.000 a cerca de G. 5.000",
+    "Cada dólar exportado rinde menos guaraníes",
+    "Caen los ingresos en moneda local de productores y exportadores",
+    "Se gasta menos en la economía interna: menor efecto multiplicador"
+   ],
+   "conceptos": [
+    [
+     "Apreciación",
+     "Aumento del valor de una moneda frente a otra en un tipo de cambio flotante."
+    ],
+    [
+     "Competitividad exportadora",
+     "Capacidad de vender afuera; un guaraní fuerte la reduce."
+    ],
+    [
+     "Efecto multiplicador",
+     "Un gasto inicial genera ingresos y más gasto en otros sectores."
+    ],
+    [
+     "Intervención cambiaria",
+     "Compra o venta de divisas del banco central para influir en el tipo de cambio."
+    ]
+   ],
+   "diagramas": [
+    "tipo-cambio",
+    "exportaciones"
+   ],
+   "rel": [
+    "dolar-6600",
+    "guarani-cae",
+    "bcp-cambiaria"
+   ],
+   "pregunta": {
+    "q": "¿Qué grupo se beneficia de un guaraní apreciado?",
+    "opts": [
+     "Los importadores y los consumidores de bienes importados",
+     "Los exportadores de soja",
+     "Los productores que compiten con importaciones",
+     "Quienes reciben remesas en dólares"
+    ],
+    "ok": 0,
+    "fb": "Con un guaraní fuerte, los bienes importados cuestan menos guaraníes; los exportadores y quienes reciben dólares pierden."
+   },
+   "evaluacion": {
+    "ganan": [
+     [
+      "Importadores y consumidores",
+      "Los productos importados y los combustibles salen más baratos en guaraníes."
+     ],
+     [
+      "Quienes tienen deudas en dólares",
+      "Necesitan menos guaraníes para pagarlas."
+     ]
+    ],
+    "pierden": [
+     [
+      "Exportadores agrícolas",
+      "Reciben menos guaraníes por cada dólar: unos US$ 1.500 millones menos, según Capeco."
+     ],
+     [
+      "Pequeños negocios ligados al agro",
+      "Se reduce el gasto que llega desde el campo."
+     ]
+    ],
+    "corto": "La reciente suba del dólar tras la crisis de Ueno mejora algo los ingresos de los exportadores en el cierre de la zafra.",
+    "largo": "Si el guaraní vuelve a apreciarse, el agro pierde competitividad; si el BCP interviene, puede moderar el tipo de cambio pero a costa de acumular reservas y presiones sobre la inflación.",
+    "supuestos": [
+     "La cifra de US$ 1.500 millones es una estimación del gremio, no un dato oficial",
+     "Que el precio internacional de la soja se mantenga",
+     "Que el tipo de cambio siga flotando"
+    ],
+    "conclusion": "La apreciación redujo los ingresos del agro, pero también abarató importaciones y contuvo la inflación. Si el BCP debía intervenir es un debate con argumentos de ambos lados."
+   },
+   "inst": [
+    "bcp"
+   ],
+   "sector": [
+    "agro",
+    "comercio"
+   ],
+   "mundo": [
+    "china",
+    "eeuu"
+   ]
+  },
+  {
+   "id": "gasto-social-nov",
+   "fecha": "2026-12-13",
+   "medio": "Última Hora",
+   "url": "https://www.ultimahora.com/a-un-mes-de-cerrar-el-ano-gasto-social-crecio-8-6-pero-su-prioridad-fiscal-se-estanco",
+   "titulo": "El gasto social crece 8,6 %, pero sigue siendo 55 de cada 100 guaraníes del Estado",
+   "unidad": "macro",
+   "tema": "3.4",
+   "kc": "equidad",
+   "resumen": "Según el Ministerio de Economía (MEF), el gasto social de la Administración Central llegó a G. 35,4 billones (unos US$ 5.637 millones) a noviembre, 8,6 % más que un año antes. Pero su prioridad fiscal sigue en 55 %: de cada G. 100 ejecutados, G. 55 van a gasto social, el mismo nivel que en 2022 (Última Hora). Salud creció 19 %, promoción y acción social 12 % (con casi 40.000 nuevos beneficiarios de la pensión de adultos mayores) y educación 8 %.",
+   "contexto": "El gasto social (educación, salud, transferencias y seguridad social) es la principal herramienta del Estado para reducir la pobreza y la desigualdad: provee bienes meritorios y redistribuye ingreso. Que crezca en guaraníes no significa que tenga más peso: si el resto del gasto crece al mismo ritmo, su prioridad no cambia. Además, parte del aumento nominal es solo inflación. El MEF destaca que el aumento en salud se fue sobre todo a sueldos de profesionales y a medicamentos.",
+   "datos": [
+    [
+     "G. 35,4 billones",
+     "Gasto social de la Administración Central a noviembre (≈ US$ 5.637 millones)"
+    ],
+    [
+     "+8,6 %",
+     "Aumento interanual del gasto social (G. 2,8 billones más)"
+    ],
+    [
+     "55 %",
+     "Prioridad fiscal: parte del gasto total que es social (igual que en 2022)"
+    ],
+    [
+     "+19 %",
+     "Aumento del gasto en salud"
+    ],
+    [
+     "33 %",
+     "Parte de educación en el gasto social (G. 11,7 billones)"
+    ],
+    [
+     "≈40.000",
+     "Nuevos beneficiarios de la pensión de adultos mayores en un año"
+    ]
+   ],
+   "clave": [
+    "55 %",
+    "del gasto público es social, igual que en 2022"
+   ],
+   "fig": {
+    "k": "barras",
+    "u": "%",
+    "rows": [
+     [
+      "Educación",
+      33,
+      1
+     ],
+     [
+      "Salud",
+      25,
+      0
+     ],
+     [
+      "Promoción y acción social",
+      22,
+      0
+     ],
+     [
+      "Seguridad social",
+      17,
+      0
+     ]
+    ]
+   },
+   "cap": "Reparto del gasto social a noviembre de 2026 según el MEF: educación es el rubro más grande, seguida por salud.",
+   "pasos": [
+    "El Estado ejecuta G. 64,2 billones hasta noviembre",
+    "G. 35,4 billones (55 %) van a gasto social",
+    "Salud, pensiones y educación crecen más rápido",
+    "Se amplía la cobertura (40.000 adultos mayores más)",
+    "Pero el peso del gasto social en el total no sube: no hay más prioridad real"
+   ],
+   "conceptos": [
+    [
+     "Gasto social",
+     "Gasto público en educación, salud, protección social y seguridad social."
+    ],
+    [
+     "Prioridad fiscal",
+     "Parte del gasto total que se destina a un fin."
+    ],
+    [
+     "Bien meritorio",
+     "Bien que el mercado ofrece menos de lo deseable, como la salud o la educación."
+    ],
+    [
+     "Transferencias",
+     "Pagos del Estado sin contraprestación, como las pensiones."
+    ]
+   ],
+   "diagramas": [
+    "lorenz",
+    "politica-fiscal"
+   ],
+   "rel": [
+    "pension-tributos",
+    "letras-tesoro-cierre-2026"
+   ],
+   "pregunta": {
+    "q": "Si el gasto social sube 8,6 % pero su prioridad fiscal sigue en 55 %, ¿qué significa?",
+    "opts": [
+     "Que el resto del gasto creció a un ritmo parecido",
+     "Que el gasto social bajó en términos reales",
+     "Que el gasto total disminuyó",
+     "Que la pobreza aumentó"
+    ],
+    "ok": 0,
+    "fb": "La prioridad es una proporción: si numerador y denominador crecen parecido, la proporción no cambia."
+   },
+   "evaluacion": {
+    "ganan": [
+     [
+      "Adultos mayores pobres",
+      "Casi 40.000 nuevos beneficiarios de la pensión."
+     ],
+     [
+      "Pacientes de hospitales públicos",
+      "Más gasto en profesionales y medicamentos."
+     ]
+    ],
+    "pierden": [
+     [
+      "Contribuyentes",
+      "Más gasto con una recaudación que crece poco aumenta el déficit."
+     ],
+     [
+      "Proyectos de inversión",
+      "Con un gasto rígido, queda menos margen para obras."
+     ]
+    ],
+    "corto": "Se mantiene la cobertura social en un año de crisis, aunque el Estado necesita deuda para pagar el cierre de 2026.",
+    "largo": "Sin más prioridad real, el gasto social difícilmente reduzca mucho la desigualdad; subirla exigiría más recaudación o recortar otros gastos.",
+    "supuestos": [
+     "Los datos son de ejecución a noviembre, no del año completo",
+     "El aumento es nominal: parte se explica por inflación",
+     "Que el gasto se ejecute con eficiencia"
+    ],
+    "conclusion": "El gasto social crece y amplía cobertura, pero su peso no cambia desde 2022; para reducir la desigualdad importa tanto la calidad del gasto como su tamaño."
+   },
+   "inst": [
+    "mef"
+   ]
+  },
   {
    "id": "ueno-perdidas-reparto",
    "fecha": "2026-12-10",
@@ -2254,155 +2638,6 @@
    ]
   },
   {
-   "id": "biocombustibles-mezcla",
-   "fecha": "2026-12-05",
-   "medio": "Última Hora",
-   "url": "https://www.ultimahora.com/biocombustibles-apuntan-a-la-ue-y-al-transporte-fluvial-para-crecer-en-2027",
-   "titulo": "La mezcla obligatoria de biodiésel sube a 8 % en 2027 y la UE abre un cupo sin arancel",
-   "unidad": "micro",
-   "tema": "2.8",
-   "kc": "sostenibilidad",
-   "resumen": "Según la cámara Biocap, entre enero y octubre de 2026 Paraguay produjo 686,87 millones de litros de etanol (220 millones exportados) y comercializó 110,49 millones de litros de biodiésel, 21,7 % más que un año antes; las exportaciones de biodiésel subieron 46,8 %. Desde el 1 de enero de 2027 la mezcla obligatoria de biodiésel en el diésel común pasa de 7 % a 8 %, y el acuerdo Mercosur-UE da a Paraguay un cupo de 50.000 toneladas al año de biodiésel sin arancel.",
-   "contexto": "Quemar diésel genera una externalidad negativa: contamina y emite gases de efecto invernadero, un costo que no paga quien lo usa. Una forma de corregirla es la regulación: obligar a mezclar el combustible fósil con biocombustibles. La Ley 7635/2026 permite una mezcla de entre 5 % y 20 %, y una resolución del MIC la fija en 8 % desde 2027; en las naftas de menos de 97 octanos la mezcla mínima de etanol es de 30 %. Biocap estima que el 8 % creará una demanda interna de 139 a 147 millones de litros por año, con una capacidad instalada de unos 293 millones en diez plantas. El sector también apuesta a vender biodiésel puro (B100) para barcos, ya reglamentado por el MIC.",
-   "datos": [
-    [
-     "7 % → 8 %",
-     "Mezcla obligatoria de biodiésel en el diésel común desde el 1 de enero de 2027"
-    ],
-    [
-     "686,87 M litros",
-     "Producción de etanol, enero-octubre 2026 (581,56 M de cereales y 105,31 M de caña)"
-    ],
-    [
-     "220 M litros",
-     "Exportaciones de etanol, enero-octubre"
-    ],
-    [
-     "110,49 M litros",
-     "Biodiésel comercializado, enero-octubre (+21,7 %)"
-    ],
-    [
-     "+46,8 %",
-     "Exportaciones de biodiésel (33,51 M litros)"
-    ],
-    [
-     "+13,3 %",
-     "Biodiésel vendido en el mercado interno (76,97 M litros)"
-    ],
-    [
-     "293 M litros",
-     "Capacidad instalada de biodiésel por año (10 plantas)"
-    ],
-    [
-     "139-147 M litros",
-     "Demanda interna anual estimada con la mezcla de 8 %"
-    ],
-    [
-     "50.000 t",
-     "Cupo anual de biodiésel sin arancel en la UE desde 2027 (≈ 57 M litros)"
-    ],
-    [
-     "30 %",
-     "Mezcla mínima de etanol en naftas de menos de 97 octanos"
-    ]
-   ],
-   "clave": [
-    "8 %",
-    "de biodiésel obligatorio en el diésel desde 2027"
-   ],
-   "fig": {
-    "k": "mercado",
-    "mueve": "D",
-    "dir": 1
-   },
-   "cap": "Mercado del biodiésel: la mezcla obligatoria más alta desplaza la demanda (D) a la derecha. Con capacidad ociosa, la oferta es bastante elástica y sube sobre todo la cantidad.",
-   "pasos": [
-    "El diésel fósil contamina: su costo social es mayor que su costo privado",
-    "El Estado obliga a mezclar más biodiésel (de 7 % a 8 %)",
-    "Sube la demanda de biodiésel y de soja y otras materias primas",
-    "Las plantas usan más de su capacidad ociosa y producen más",
-    "Se importa menos diésel fósil y bajan algo las emisiones"
-   ],
-   "conceptos": [
-    [
-     "Externalidad negativa",
-     "Costo que una actividad impone a terceros sin pagarlo."
-    ],
-    [
-     "Regulación",
-     "Norma que obliga o prohíbe algo para corregir una falla de mercado."
-    ],
-    [
-     "Contingente arancelario",
-     "Cantidad que puede entrar a un mercado con un arancel menor o cero."
-    ],
-    [
-     "Capacidad ociosa",
-     "Parte de la capacidad de producción que no se está usando."
-    ]
-   ],
-   "diagramas": [
-    "externalidad",
-    "oferta-demanda"
-   ],
-   "rel": [
-    "isc-diesel",
-    "cupos-ue-mercosur",
-    "mercosur-cumbre-montevideo"
-   ],
-   "pregunta": {
-    "q": "La mezcla obligatoria de biodiésel sube de 7 % a 8 % y las plantas usan solo la mitad de su capacidad. ¿Qué pasa en el mercado del biodiésel?",
-    "opts": [
-     "La demanda se desplaza a la derecha; como la oferta es elástica, sube sobre todo la cantidad y poco el precio",
-     "La oferta se desplaza a la izquierda y el precio sube mucho",
-     "La demanda se desplaza a la izquierda porque el diésel es más caro",
-     "No cambia nada, porque la mezcla es una norma y no un precio"
-    ],
-    "ok": 0,
-    "fb": "La norma obliga a comprar más biodiésel: la demanda se desplaza a la derecha. Con capacidad ociosa (293 M de litros frente a una demanda de 139-147 M), las plantas pueden producir más sin subir mucho sus costos: la oferta es elástica."
-   },
-   "evaluacion": {
-    "ganan": [
-     [
-      "Productores de biocombustibles",
-      "Tienen una demanda asegurada por ley y un cupo sin arancel en Europa."
-     ],
-     [
-      "Productores de soja, maíz y caña",
-      "Venden más materia prima a las plantas."
-     ],
-     [
-      "La sociedad",
-      "Se reduce algo la contaminación del diésel fósil."
-     ]
-    ],
-    "pierden": [
-     [
-      "Importadores de diésel",
-      "Venden un poco menos de combustible fósil."
-     ],
-     [
-      "Consumidores de diésel",
-      "Pagarían más si el biodiésel resulta más caro que el fósil; según Biocap, en 2026 a veces fue más barato."
-     ]
-    ],
-    "corto": "Desde enero sube la demanda interna de biodiésel y las plantas aprovechan su capacidad ociosa; las exportaciones a la UE empiezan con el cupo de 2027.",
-    "largo": "Si la mezcla sigue subiendo dentro del rango de 5 % a 20 %, el país depende menos del petróleo importado, pero más tierra se destina a cultivos para energía.",
-    "supuestos": [
-     "Que se cumplan los porcentajes de mezcla, algo que el propio gremio pide garantizar.",
-     "Que el precio del biodiésel siga cerca del precio del diésel fósil."
-    ],
-    "conclusion": "La mezcla obligatoria es una regulación sencilla para reducir una externalidad y sumar valor a la soja; su costo para el consumidor depende de los precios del petróleo, y su beneficio ambiental depende de cómo se producen las materias primas."
-   },
-   "sector": [
-    "energia",
-    "industria"
-   ],
-   "mundo": [
-    "petroleo"
-   ]
-  },
-  {
    "id": "itaipu-socioambientales",
    "fecha": "2026-12-06",
    "medio": "ABC Color",
@@ -2556,129 +2791,6 @@
    "mundo": [
     "brasil"
    ]
-  },
-  {
-   "id": "mercosur-cumbre-montevideo",
-   "fecha": "2026-12-05",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.py/politica/2026/12/05/tensa-cumbre-en-montevideo-lula-y-milei-chocan-por-el-futuro-comercial-del-mercosur/",
-   "titulo": "Cumbre del Mercosur: Brasil y Argentina chocan por negociar acuerdos por separado",
-   "unidad": "global",
-   "tema": "4.3",
-   "kc": "interdependencia",
-   "mundo": [
-    "brasil",
-    "argentina"
-   ],
-   "sector": [
-    "comercio"
-   ],
-   "resumen": "En la 69.ª Cumbre del Mercosur (Montevideo, 4 de diciembre), Lula y Milei discutieron si cada socio puede firmar acuerdos comerciales por su cuenta. Argentina y Uruguay quieren esa libertad; Brasil y Paraguay sostienen que se negocie en bloque. Lula anunció que Brasil también negociará solo si los demás siguen por separado y advirtió que revisaría las reglas de origen y reforzaría los controles en frontera, según La Nación. En el reparto de las cuotas del acuerdo con la UE, Paraguay pide 25 % para cada socio fundador; Argentina, Brasil y Uruguay prefieren repartir según la producción y las exportaciones pasadas.",
-   "contexto": "El Mercosur es una unión aduanera: sus miembros comercian casi sin aranceles entre sí y cobran un arancel externo común a terceros países. Por eso, en principio, negocian juntos con el resto del mundo. Si un socio firma un acuerdo propio, un producto de afuera podría entrar con arancel bajo por ese país y luego pasar a los demás; las reglas de origen sirven para evitarlo. Que el bloque se vuelva más flexible (más parecido a un área de libre comercio) da libertad a los países grandes, pero quita poder de negociación a los pequeños como Paraguay, que depende de Brasil y Argentina como compradores y como ruta hacia los puertos.",
-   "datos": [
-    [
-     "69.ª",
-     "Cumbre del Mercosur, Montevideo, 4 de diciembre"
-    ],
-    [
-     "25 %",
-     "Cuota de la UE que Paraguay pide para cada socio fundador"
-    ],
-    [
-     "200 M+",
-     "Consumidores del mercado brasileño, según Lula"
-    ],
-    [
-     "1991",
-     "Año de fundación del Mercosur (Tratado de Asunción)"
-    ]
-   ],
-   "clave": [
-    "25 %",
-    "la parte de las cuotas europeas que pide Paraguay"
-   ],
-   "fig": {
-    "k": "arancel"
-   },
-   "cap": "Arancel externo común: el precio interno queda por encima del precio mundial. Si un socio baja su arancel por su cuenta, los productos de afuera pueden entrar por ese país al resto del bloque.",
-   "pasos": [
-    "Argentina y Uruguay quieren negociar acuerdos comerciales por su cuenta.",
-    "Eso rompería el arancel externo común de la unión aduanera.",
-    "Brasil teme que productos de terceros entren por Argentina y le compitan a sus productores.",
-    "Lula amenaza con negociar solo y endurecer las reglas de origen y los controles.",
-    "Paraguay, más pequeño, pierde poder de negociación si el bloque se fragmenta."
-   ],
-   "conceptos": [
-    [
-     "Unión aduanera",
-     "Libre comercio entre los socios más un arancel común frente a terceros países."
-    ],
-    [
-     "Área de libre comercio",
-     "Libre comercio entre los socios, pero cada uno fija su propio arancel frente al resto."
-    ],
-    [
-     "Reglas de origen",
-     "Requisitos para que un producto se considere hecho en el bloque y reciba la preferencia arancelaria."
-    ],
-    [
-     "Cuota arancelaria",
-     "Cantidad que puede entrar con arancel bajo o nulo; lo que pasa de ese volumen paga el arancel normal."
-    ]
-   ],
-   "diagramas": [
-    "arancel",
-    "exportaciones"
-   ],
-   "rel": [
-    "cupos-ue-mercosur",
-    "carne-porcina-mercados"
-   ],
-   "pregunta": {
-    "q": "¿Por qué un socio de una unión aduanera no puede, en principio, firmar solo un acuerdo de libre comercio con otro país?",
-    "opts": [
-     "Porque todos los socios comparten un arancel externo común frente a terceros países",
-     "Porque los socios usan la misma moneda",
-     "Porque está prohibido exportar fuera del bloque",
-     "Porque los aranceles entre socios son más altos que con terceros"
-    ],
-    "ok": 0,
-    "fb": "En una unión aduanera los socios aplican el mismo arancel a los productos de afuera; si uno lo baja por su cuenta, los productos de terceros podrían entrar al bloque por ese país."
-   },
-   "evaluacion": {
-    "ganan": [
-     [
-      "Argentina y Uruguay",
-      "Si logran flexibilizar el bloque, pueden firmar acuerdos con mercados grandes (como el CPTPP) sin esperar a los demás."
-     ],
-     [
-      "Consumidores de los países que abran más",
-      "Podrían acceder a importaciones más baratas de terceros países."
-     ]
-    ],
-    "pierden": [
-     [
-      "Productores brasileños",
-      "Temen competencia de productos de terceros que entren con preferencias por Argentina."
-     ],
-     [
-      "Paraguay",
-      "Pierde poder de negociación como bloque y podría enfrentar más controles en la frontera con Brasil, su mayor socio."
-     ],
-     [
-      "Exportadores paraguayos a la UE",
-      "Si gana el reparto proporcional, reciben una parte menor de las cuotas sin arancel."
-     ]
-    ],
-    "corto": "Más incertidumbre sobre las reglas del bloque y sobre cuánta cuota europea le tocará a cada país; posibles demoras en la frontera si Brasil endurece los controles.",
-    "largo": "El Mercosur podría pasar de unión aduanera a algo más parecido a un área de libre comercio, con más acuerdos individuales y reglas de origen más estrictas.",
-    "supuestos": [
-     "Que Brasil cumpla su advertencia de negociar solo.",
-     "Que la UE acepte el reparto interno que acuerden los socios.",
-     "Que no haya un acuerdo intermedio sobre negociaciones a distintas velocidades."
-    ],
-    "conclusion": "Un bloque más flexible beneficia a quien tiene mercados propios para negociar, pero a una economía pequeña y sin litoral como Paraguay le conviene la negociación conjunta, que le da escala; por eso defiende el bloque y un reparto igualitario de las cuotas."
-   }
   },
   {
    "id": "ueno-etapa-especial",
@@ -4308,164 +4420,8 @@
    ]
   },
   {
-   "id": "dende-2027",
-   "fecha": "2026-12-04",
-   "medio": "ABC Color",
-   "url": "https://www.abc.com.py/economia/2026/11/26/en-medio-de-escenario-complejo-dende-proyecta-que-pib-crecera-por-debajo-de-4-en-2027/",
-   "titulo": "Dende prevé que la economía crecerá menos de 4 % en 2027",
-   "unidad": "macro",
-   "tema": "3.3",
-   "kc": "cambio",
-   "resumen": "En su encuentro «Perspectivas 2027», Desarrollo en Democracia (Dende) proyectó que el PIB de Paraguay crecerá entre 4,4 % y 5 % en 2026 y entre 3,5 % y 4 % en 2027, según ABC Color. El exministro de Hacienda César Barreto estimó que el dólar cerraría 2026 entre G. 6.250 y G. 6.450, y 2027 entre G. 6.350 y G. 6.550. En el último programa de su ciclo en ABC TV (ABC Color, 4 dic), Alberto Acosta y César Barreto ratificaron un crecimiento de 3,5 % a 4 % para 2027, con una inflación cerca de la meta de 3,5 % y un dólar entre G. 6.450 y G. 6.500. Según ellos, el campo y la industria sostuvieron 2026: cosecha récord de soja de 12,6 millones de toneladas, exportaciones de maquila cerca de 30 % mayores, unos US$ 1.000 millones de inversión extranjera directa neta y unos US$ 120 millones mensuales de remesas. Barreto estimó que la incertidumbre política subió el riesgo país entre 30 y 40 puntos básicos desde noviembre.",
-   "contexto": "Es una de las primeras proyecciones para 2027 después de la crisis de Ueno, y anticipa una desaceleración: la economía seguiría creciendo, pero más lento. Barreto dijo que el impacto de Ueno sobre el sistema financiero será limitado, pero que el golpe a la confianza será importante; cuando hogares y empresas confían menos, consumen e invierten menos y la demanda agregada crece más despacio. También recomendó disciplina fiscal para conservar el grado de inversión, en un momento en que el Presupuesto 2027 prevé un déficit de 3,9 % del PIB. La proyección de un dólar algo más caro refleja el cambio de tendencia del tipo de cambio desde la caída de Ueno.",
-   "datos": [
-    [
-     "3,5-4 %",
-     "Crecimiento del PIB proyectado por Dende para 2027"
-    ],
-    [
-     "4,4-5 %",
-     "Crecimiento proyectado para 2026"
-    ],
-    [
-     "G. 6.250-6.450",
-     "Dólar al cierre de 2026, según César Barreto"
-    ],
-    [
-     "G. 6.350-6.550",
-     "Dólar al cierre de 2027, según César Barreto"
-    ],
-    [
-     "12,6 M t",
-     "Cosecha récord de soja en 2026, según Dende"
-    ],
-    [
-     "≈30 %",
-     "Crecimiento de las exportaciones de maquila, según Dende"
-    ],
-    [
-     "G. 6.450-6.500",
-     "Dólar previsto para 2027 (el rango del Presupuesto)"
-    ],
-    [
-     "+30-40 pb",
-     "Suba del riesgo país por la incertidumbre política, según Barreto"
-    ]
-   ],
-   "clave": [
-    "3,5-4 %",
-    "crecimiento previsto para 2027"
-   ],
-   "fig": {
-    "k": "barras",
-    "u": "% de crecimiento del PIB",
-    "rows": [
-     [
-      "2026 (mín.)",
-      4.4
-     ],
-     [
-      "2026 (máx.)",
-      5
-     ],
-     [
-      "2027 (mín.)",
-      3.5,
-      1
-     ],
-     [
-      "2027 (máx.)",
-      4,
-      1
-     ]
-    ]
-   },
-   "cap": "Rangos de crecimiento del PIB proyectados por Dende para 2026 y 2027 (ABC Color, 26 nov).",
-   "pasos": [
-    "Cae Ueno y se debilita la confianza de hogares y empresas",
-    "El consumo y la inversión crecen más lento",
-    "La DA aumenta menos que en 2026",
-    "El crecimiento del PIB baja de 4,4-5 % a 3,5-4 %",
-    "El Gobierno necesita disciplina fiscal para no perder el grado de inversión"
-   ],
-   "conceptos": [
-    [
-     "Crecimiento económico",
-     "Aumento del PIB real de un año a otro."
-    ],
-    [
-     "Desaceleración",
-     "La economía sigue creciendo, pero a una tasa menor."
-    ],
-    [
-     "Confianza",
-     "Expectativas de hogares y empresas que influyen en el consumo y la inversión."
-    ],
-    [
-     "Grado de inversión",
-     "Calificación que indica bajo riesgo de impago y abarata la deuda del país."
-    ]
-   ],
-   "diagramas": [
-    "da-oa-da"
-   ],
-   "rel": [
-    "itau-proyeccion",
-    "pgn-suspendido",
-    "bonos-embi"
-   ],
-   "pregunta": {
-    "q": "Dende prevé que el PIB crezca 3,5-4 % en 2027, menos que en 2026. ¿Qué significa?",
-    "opts": [
-     "La economía sigue creciendo, pero más lento (desaceleración)",
-     "La economía entra en recesión",
-     "El PIB de 2027 será menor que el de 2026",
-     "La inflación será negativa"
-    ],
-    "ok": 0,
-    "fb": "Un crecimiento menor pero positivo es una desaceleración: el PIB sigue subiendo, solo que a menor ritmo. Habría recesión si el PIB real cayera."
-   },
-   "evaluacion": {
-    "ganan": [
-     [
-      "Ahorristas en dólares",
-      "Si el dólar sube como prevé Barreto, sus ahorros valen más en guaraníes."
-     ]
-    ],
-    "pierden": [
-     [
-      "Trabajadores",
-      "Con menos crecimiento se crean menos empleos."
-     ],
-     [
-      "Importadores y consumidores",
-      "Un dólar más caro encarece los productos importados."
-     ],
-     [
-      "El Estado",
-      "Menos crecimiento significa menos recaudación, con un déficit ya alto."
-     ]
-    ],
-    "corto": "El fin de 2026 todavía muestra un crecimiento alto, pero con menos confianza y consumo por el caso Ueno.",
-    "largo": "Si la confianza se recupera y se ordenan las cuentas públicas, el crecimiento podría volver a su ritmo; si no, el riesgo país y el costo de la deuda pueden subir.",
-    "supuestos": [
-     "Que no haya otra crisis bancaria.",
-     "Que el clima y los precios de la soja acompañen.",
-     "Son proyecciones de un centro de estudios, no datos oficiales."
-    ],
-    "conclusion": "Crecer 3,5-4 % sigue siendo bueno para la región, pero la caída frente a 2026 muestra que la confianza también es un factor económico; la disciplina fiscal es la herramienta para cuidarla."
-   },
-   "mas": [
-    [
-     "ABC Color",
-     "https://www.abc.com.py/economia/2026/12/04/que-sectores-sostuvieron-la-economia-paraguaya-en-2026-y-cuanto-podria-crecer-en-2027/",
-     "2026-12-04"
-    ]
-   ]
-  },
-  {
    "id": "itaipu-tarifa-2027",
-   "fecha": "2026-12-07",
+   "fecha": "2026-12-13",
    "medio": "Última Hora",
    "url": "https://www.ultimahora.com/itaipu-inicia-la-cuenta-regresiva-para-negociar-la-tarifa",
    "titulo": "Itaipú: a 36 días de que venza la tarifa, organizaciones dicen que la ANDE paga US$ 389 millones de más",
@@ -4478,12 +4434,16 @@
    "mundo": [
     "brasil"
    ],
-   "resumen": "Félix Sosa, que volvió a presidir la ANDE el lunes 9, dijo a Última Hora que urge definir la tarifa de Itaipú y el acuerdo operativo antes de que venzan el 31 de diciembre de 2026. Según el entendimiento de mayo de 2024, desde 2027 la tarifa reflejaría solo el costo estricto de operación; con la fórmula del Cecuse quedaría entre US$ 8 y US$ 10 por kW al mes. El 16 de noviembre Última Hora informó que, tras la destitución de Santiago Peña, el Ejecutivo aún no dijo públicamente quién negociará por Paraguay. Según el ingeniero Guillermo López Flores, si no hay acuerdo antes del 31 de diciembre Brasil pagaría la tarifa técnica y Paraguay perdería unos US$ 650 millones anuales para obras; para la ANDE, en cambio, la tarifa de compra bajaría entre 38 % y 48 %. El 18 de noviembre, el presidente Alliana reemplazó a Justo Zacarías Irún por el ingeniero Hugo Zárate como director general paraguayo de Itaipú, tras conocerse que la binacional tenía US$ 163,8 millones y G. 115.200 millones depositados en Ueno, según Última Hora. El canciller Rubén Ramírez Lezcano dijo que la meta es definir la tarifa antes del 31 de diciembre y negociar el Anexo C durante 2027; el equipo técnico paraguayo lo encabeza el ministro de Industria y Comercio, Marco Riquelme, y Alliana aceptó reunirse con Lula en Brasilia. El 23 de noviembre asumieron en el Consejo de Administración de Itaipú, por el Decreto 7243/2026, el expresidente Nicanor Duarte Frutos y los ministros Marco Riquelme, Rolando de Barros Barreto y Rubén Ramírez Lezcano; cobrarán solo el sueldo de consejero, que según sus declaraciones juradas es de G. 124,6 millones, informó ABC Color. Ese mismo diario anunció que el canciller de Brasil, Mauro Vieira, llega a Asunción el martes 24 para tratar Itaipú con su par paraguayo. Hoy rige una tarifa de US$ 19,28 por kW-mes; del lado brasileño, el director Enio Verri apunta a US$ 10 a US$ 12 desde 2027. El 25 de noviembre, ABC Color publicó un comunicado de cinco organizaciones (entre ellas Itaipú Causa Nacional y el Movimiento Campesino Paraguayo) que sostiene que el costo del servicio de Itaipú no debería pasar de US$ 8,87 por kW-mes y que la tarifa de US$ 19,28 le cuesta a la ANDE US$ 389 millones solo en 2026. Piden bajar la tarifa al costo, ampliar la tarifa social y exportar a Brasil la energía sobrante a por lo menos US$ 100 por MWh; advierten que bajar la tarifa sin subir la compensación por cesión de energía reduciría el precio efectivo de exportación. Según el presidente de la ANDE, Félix Sosa, Alliana pretende viajar a Brasil este año para tratar el tema. Según 5Días (4 dic), Alliana y Lula acordaron en Montevideo que el 16 de diciembre, en Brasilia, se reunirán las Altas Partes Contratantes y los equipos técnicos para negociar la tarifa y la revisión del Anexo C. ABC Color (6 dic) informó que los gastos socioambientales de Itaipú, que forman parte del costo de la tarifa, subieron 44 % en el primer semestre, a US$ 684,4 millones. Según Última Hora (7 dic), el ingeniero Ricardo Canese pide que la tarifa sea al costo y critica la energía barata a industrias electrointensivas: la ANDE firmó en octubre un contrato a 15 años con Kuntur SA para un centro de datos en Yguazú, que pagará en promedio US$ 48,91 por MWh en 220 kV, frente a una tarifa técnica de la ANDE de US$ 44,33 por MWh. El 9 de diciembre el Senado dio acuerdo a Hugo Zárate como director general paraguayo de Itaipú (28 votos a favor, 4 en contra y 2 abstenciones) y a otros tres directores, con cuestionamientos por los fondos de la binacional en Ueno; según el senador Oscar Salomón, querían que el equipo paraguayo esté completo para la reunión bilateral del 16 de diciembre (ABC Color).",
+   "resumen": "Félix Sosa, que volvió a presidir la ANDE el lunes 9, dijo a Última Hora que urge definir la tarifa de Itaipú y el acuerdo operativo antes de que venzan el 31 de diciembre de 2026. Según el entendimiento de mayo de 2024, desde 2027 la tarifa reflejaría solo el costo estricto de operación; con la fórmula del Cecuse quedaría entre US$ 8 y US$ 10 por kW al mes. El 16 de noviembre Última Hora informó que, tras la destitución de Santiago Peña, el Ejecutivo aún no dijo públicamente quién negociará por Paraguay. Según el ingeniero Guillermo López Flores, si no hay acuerdo antes del 31 de diciembre Brasil pagaría la tarifa técnica y Paraguay perdería unos US$ 650 millones anuales para obras; para la ANDE, en cambio, la tarifa de compra bajaría entre 38 % y 48 %. El 18 de noviembre, el presidente Alliana reemplazó a Justo Zacarías Irún por el ingeniero Hugo Zárate como director general paraguayo de Itaipú, tras conocerse que la binacional tenía US$ 163,8 millones y G. 115.200 millones depositados en Ueno, según Última Hora. El canciller Rubén Ramírez Lezcano dijo que la meta es definir la tarifa antes del 31 de diciembre y negociar el Anexo C durante 2027; el equipo técnico paraguayo lo encabeza el ministro de Industria y Comercio, Marco Riquelme, y Alliana aceptó reunirse con Lula en Brasilia. El 23 de noviembre asumieron en el Consejo de Administración de Itaipú, por el Decreto 7243/2026, el expresidente Nicanor Duarte Frutos y los ministros Marco Riquelme, Rolando de Barros Barreto y Rubén Ramírez Lezcano; cobrarán solo el sueldo de consejero, que según sus declaraciones juradas es de G. 124,6 millones, informó ABC Color. Ese mismo diario anunció que el canciller de Brasil, Mauro Vieira, llega a Asunción el martes 24 para tratar Itaipú con su par paraguayo. Hoy rige una tarifa de US$ 19,28 por kW-mes; del lado brasileño, el director Enio Verri apunta a US$ 10 a US$ 12 desde 2027. El 25 de noviembre, ABC Color publicó un comunicado de cinco organizaciones (entre ellas Itaipú Causa Nacional y el Movimiento Campesino Paraguayo) que sostiene que el costo del servicio de Itaipú no debería pasar de US$ 8,87 por kW-mes y que la tarifa de US$ 19,28 le cuesta a la ANDE US$ 389 millones solo en 2026. Piden bajar la tarifa al costo, ampliar la tarifa social y exportar a Brasil la energía sobrante a por lo menos US$ 100 por MWh; advierten que bajar la tarifa sin subir la compensación por cesión de energía reduciría el precio efectivo de exportación. Según el presidente de la ANDE, Félix Sosa, Alliana pretende viajar a Brasil este año para tratar el tema. Según 5Días (4 dic), Alliana y Lula acordaron en Montevideo que el 16 de diciembre, en Brasilia, se reunirán las Altas Partes Contratantes y los equipos técnicos para negociar la tarifa y la revisión del Anexo C. ABC Color (6 dic) informó que los gastos socioambientales de Itaipú, que forman parte del costo de la tarifa, subieron 44 % en el primer semestre, a US$ 684,4 millones. Según Última Hora (7 dic), el ingeniero Ricardo Canese pide que la tarifa sea al costo y critica la energía barata a industrias electrointensivas: la ANDE firmó en octubre un contrato a 15 años con Kuntur SA para un centro de datos en Yguazú, que pagará en promedio US$ 48,91 por MWh en 220 kV, frente a una tarifa técnica de la ANDE de US$ 44,33 por MWh. El 9 de diciembre el Senado dio acuerdo a Hugo Zárate como director general paraguayo de Itaipú (28 votos a favor, 4 en contra y 2 abstenciones) y a otros tres directores, con cuestionamientos por los fondos de la binacional en Ueno; según el senador Oscar Salomón, querían que el equipo paraguayo esté completo para la reunión bilateral del 16 de diciembre (ABC Color). El 13 de diciembre, Última Hora informó que el área técnica de la Aneel (regulador de Brasil) recomendó bajar 27,7 % la tarifa de transferencia (repasse) desde enero de 2027, de US$ 17,66 a US$ 12,76 por kW-mes, en forma provisional, por un menor costo unitario y porque Brasil ya no necesitaría comprar energía cedida por Paraguay. El ministro Marco Riquelme dijo que mientras duren las conversaciones «las condiciones quedarán iguales». El exconsejero Eduardo Viedma advirtió que un costo más bajo reduce los recursos de la binacional que financian royalties, compensaciones e inversión social (unos US$ 1.250 millones al año en el acuerdo 2024-2026).",
    "contexto": "Itaipú vende electricidad sin competencia: la tarifa no la fija el mercado sino un acuerdo entre Paraguay y Brasil, como en un monopolio regulado. Como la deuda de construcción se terminó de pagar en 2023, una tarifa basada solo en el costo sería mucho más baja y abarataría la energía para la ANDE, pero también reduciría los fondos que Itaipú dedica a gastos sociales. Según el artículo, la negociación la conduce el ministro Javier Giménez, y Sosa adelantó que la ANDE volverá a vender energía al mercado libre de Brasil.",
    "datos": [
     [
      "16 dic",
      "Reunión en Brasilia para negociar la tarifa 2027 y el Anexo C (5Días)"
+    ],
+    [
+     "US$ 17,66 → 12,76",
+     "Tarifa de repasse por kW-mes que propone el área técnica de la Aneel para 2027 (−27,7 %)"
     ],
     [
      "US$ 8,87",
@@ -4688,6 +4648,11 @@
      "ABC Color",
      "https://www.abc.com.py/economia/2026/12/09/senado-da-luz-verde-a-hugo-zarate-como-director-de-itaipu-entre-duros-cuestionamientos/",
      "2026-12-09"
+    ],
+    [
+     "Última Hora",
+     "https://www.ultimahora.com/en-brasil-proponen-bajar-27-7-la-tarifa-de-itaipu-y-hay-alerta-sobre-el-flujo-financiero-para-paraguay",
+     "2026-12-13"
     ]
    ]
   },
@@ -9459,6 +9424,11 @@
      "ABC Color",
      "https://www.abc.com.py/economia/2026/12/11/actividad-economica-crece-pero-a-menor-ritmo-al-mes-de-octubre/",
      "2026-12-11"
+    ],
+    [
+     "Última Hora",
+     "https://www.ultimahora.com/indicador-de-ventas-registro-una-reduccion-de-0-8-en-octubre",
+     "2026-12-14"
     ]
    ],
    "titulo": "La economía creció solo 1,5 % en octubre: se frenan el campo y los servicios",
@@ -9472,7 +9442,7 @@
     "agro",
     "industria"
    ],
-   "resumen": "Según el IMAEP del BCP, la actividad económica creció 1,5 % interanual en octubre y acumula 5,1 % en el año, menos que el 5,5 % acumulado a setiembre y el 5,9 % de octubre de 2025 (Última Hora). Crecieron la industria y la electricidad (+6,1 % el sector secundario), mientras cayeron el sector primario (−3,5 %) y los servicios (−0,5 %).",
+   "resumen": "Según el IMAEP del BCP, la actividad económica creció 1,5 % interanual en octubre y acumula 5,1 % en el año, menos que el 5,5 % acumulado a setiembre y el 5,9 % de octubre de 2025 (Última Hora). Crecieron la industria y la electricidad (+6,1 % el sector secundario), mientras cayeron el sector primario (−3,5 %) y los servicios (−0,5 %). Las ventas también se frenaron: el Estimador de Cifras de Negocios (ECN) del BCP cayó 0,8 % interanual en octubre, el primer resultado negativo en 24 meses, por menores ventas de servicios, combustibles y grandes tiendas; el acumulado del año es 3,7 % (Última Hora, 14 dic).",
    "contexto": "El IMAEP es la medición mensual más parecida al PIB: suma, a precios constantes, lo que produce la economía. Octubre muestra una desaceleración fuerte: la agricultura produjo menos maíz, trigo, algodón y yerba, la construcción cayó por menos obras públicas y privadas, y en servicios bajaron transporte, restaurantes y hoteles. Sin agricultura ni binacionales, que suelen mover mucho el número, la economía creció apenas 1 %. Octubre es además el primer mes antes de la crisis de Ueno, que estalló a inicios de noviembre, por lo que el dato no recoge todavía ese golpe.",
    "datos": [
     [
@@ -9506,6 +9476,10 @@
     [
      "1 %",
      "Crecimiento sin agricultura ni binacionales"
+    ],
+    [
+     "−0,8 %",
+     "Variación interanual de las ventas en octubre (ECN del BCP): la primera negativa en 24 meses"
     ]
    ],
    "clave": [
@@ -10376,6 +10350,17 @@
     "imaep-octubre",
     "letras-tesoro-cierre-2026"
    ]
+  },
+  "2026-12-14": {
+   "titulo": "Itaipú, el dólar y el clima marcan la semana",
+   "texto": "La semana empieza con la negociación de Itaipú: el miércoles 16 se reúnen Paraguay y Brasil, y el área técnica del regulador brasileño ya propuso bajar 27,7 % la tarifa de repasse para 2027, lo que podría reducir los recursos que recibe Paraguay. Capeco estimó que la apreciación del guaraní le costó al agro unos US$ 1.500 millones, mientras el complejo soja superaría US$ 5.000 millones exportados. Las lluvias siguen golpeando: el tomate llega a G. 20.000 el kilo y las ventas del BCP cayeron 0,8 % en octubre, la primera baja en dos años. El MEF informó que el gasto social creció 8,6 %, aunque su peso en el gasto total no cambia desde 2022.",
+   "claves": [
+    "itaipu-tarifa-2027",
+    "capeco-dolar-1500m",
+    "tomate-precio-escasez",
+    "gasto-social-nov",
+    "imaep-octubre"
+   ]
   }
  },
  "instituciones": {
@@ -10490,10 +10475,6 @@
     ]
    ],
    "agenda": [
-    [
-     "2026-12-11",
-     "Plazo para presentar ofertas en el segundo concurso de activos y pasivos de Ueno (postergado por el temporal)."
-    ],
     [
      "2026-12-15",
      "Termina la firma de contratos del segundo concurso de Ueno."
@@ -10903,6 +10884,10 @@
     [
      "2026-12-09",
      "El Senado aprueba Letras del Tesoro por hasta G. 3,1 billones (≈ US$ 490 millones) para pagar sueldos, aguinaldo y proveedores de 2026; pasa a Diputados."
+    ],
+    [
+     "2026-12-13",
+     "El MEF informa un gasto social de G. 35,4 billones a noviembre (+8,6 %), con una prioridad fiscal de 55 %."
     ]
    ],
    "enlaces": [
@@ -13134,7 +13119,8 @@
     "capadei-dolar",
     "dolar-agro",
     "maquinaria-agricola-27",
-    "dolar-6700-2027"
+    "dolar-6700-2027",
+    "capeco-dolar-1500m"
    ],
    "hitos": [
     [
@@ -13223,6 +13209,11 @@
      "2026-12-01",
      "Un análisis de UBS y Greyhound Trading proyecta un dólar a G. 6.700 en 2027; hoy baja a menos de G. 6.300.",
      "dolar-6700-2027"
+    ],
+    [
+     "2026-12-14",
+     "Capeco estima que la apreciación le costó al agro unos US$ 1.500 millones.",
+     "capeco-dolar-1500m"
     ]
    ]
   },
@@ -13256,7 +13247,8 @@
     "carne-porcina-mercados",
     "cupos-ue-mercosur",
     "avicola-exporta-2026",
-    "mercosur-cumbre-montevideo"
+    "mercosur-cumbre-montevideo",
+    "capeco-dolar-1500m"
    ],
    "hitos": [
     [
@@ -13363,6 +13355,11 @@
      "2026-12-04",
      "Cumbre del Mercosur: Lula y Milei chocan por los acuerdos individuales.",
      "mercosur-cumbre-montevideo"
+    ],
+    [
+     "2026-12-14",
+     "Capeco espera que el complejo soja supere US$ 5.000 millones exportados en 2026.",
+     "capeco-dolar-1500m"
     ]
    ]
   },
@@ -14457,7 +14454,7 @@
   "nota": "Cada hito indica su fuente. Solo se incluyen hechos con fecha confirmada; las fechas que solo indican el año o el mes son las que da la fuente."
  },
  "itaipu": {
-  "actualizado": "2026-11-09",
+  "actualizado": "2026-12-14",
   "intro": "Itaipú es la represa que Paraguay comparte con Brasil sobre el río Paraná. Es la mayor fuente de electricidad del país. Cada país es dueño de la mitad de la energía, pero Paraguay usa solo una parte de la suya y cede el resto a Brasil a cambio de una compensación. Desde 2023 se negocia el Anexo C, la parte del tratado que fija cómo se calcula la tarifa.",
   "cifras": [
    [
@@ -16759,8 +16756,8 @@
   }
  },
  "cambios": {
-  "fecha": "2026-12-11",
-  "hora": "09:30",
+  "fecha": "2026-12-14",
+  "hora": "16:02",
   "fuente": "Maxicambios (Asunción)",
   "url": "https://www.maxicambios.com.py/",
   "nota": "Precios de referencia de Maxicambios en Asunción, en guaraníes por cada unidad de moneda extranjera. Pueden variar entre casas de cambio, sucursales y a lo largo del día.",
@@ -16768,8 +16765,8 @@
    [
     "USD",
     "Dólar estadounidense",
-    5900,
-    6220
+    5800,
+    6300
    ],
    [
     "ARS",
@@ -16780,8 +16777,8 @@
    [
     "BRL",
     "Real brasileño",
-    1000,
-    1140
+    1080,
+    1150
    ],
    [
     "EUR",
@@ -16936,6 +16933,11 @@
      "2026-12-11",
      5900,
      6220
+    ],
+    [
+     "2026-12-14",
+     5800,
+     6300
     ]
    ],
    "ARS": [
@@ -17081,6 +17083,11 @@
     ],
     [
      "2026-12-11",
+     3,
+     3.8
+    ],
+    [
+     "2026-12-14",
      3,
      3.8
     ]
@@ -17230,6 +17237,11 @@
      "2026-12-11",
      1000,
      1140
+    ],
+    [
+     "2026-12-14",
+     1080,
+     1150
     ]
    ],
    "EUR": [
@@ -17375,6 +17387,11 @@
     ],
     [
      "2026-12-11",
+     5900,
+     6680
+    ],
+    [
+     "2026-12-14",
      5900,
      6680
     ]
@@ -19219,7 +19236,7 @@
     }
    }
   ],
-  "enlaces": "2026-12-11",
+  "enlaces": "2026-12-14",
   "reservas": "https://script.google.com/macros/s/AKfycbzXOrEyQdhJYrYTNBw5-G-DvkYBoUF6obGpfHGQMsS06-GmLXMW5z4EjEbcPj_3LqSouw/exec"
  }
 }
