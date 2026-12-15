@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14",
+ "actualizado": "2026-12-15",
  "indicadores": [
   {
    "n": "Tasa del BCP",
@@ -432,6 +432,11 @@
     "10 dic",
     "Por el temporal, el BCP posterga al 11 de diciembre la segunda licitación de activos de Ueno.",
     "ueno-devolucion"
+   ],
+   [
+    "14 dic",
+    "Ley de liquidación sancionada; el BCP traspasa US$ 213 millones de Ueno a 10 entidades.",
+    "ueno-devolucion"
    ]
   ],
   "lentes": [
@@ -450,6 +455,167 @@
   ]
  },
  "noticias": [
+  {
+   "id": "spotify-precios-region",
+   "fecha": "2026-12-15",
+   "medio": "ABC Color",
+   "url": "https://www.abc.com.py/economia/2026/12/15/la-plataforma-spotify-y-las-diferencias-de-su-tarifa-segun-el-poder-adquisitivo/",
+   "titulo": "Spotify cobra distinto en cada país: en Paraguay, US$ 5,99; en Argentina, US$ 2,91",
+   "unidad": "micro",
+   "tema": "2.11",
+   "kc": "eleccion",
+   "resumen": "Según un análisis de 17 mercados latinoamericanos publicado por ABC Color con datos de Bloomberg Línea, el plan Premium Individual de Spotify cuesta desde US$ 2,91 al mes en Argentina hasta US$ 8,99 en Uruguay, por el mismo servicio. En Paraguay cuesta US$ 5,99, frente a un salario mínimo de unos US$ 479. A nivel mundial la diferencia es mayor: unos US$ 1,18 en Nigeria y más de US$ 19 en Suiza.",
+   "contexto": "Cobrar precios distintos por el mismo producto a grupos de consumidores diferentes es discriminación de precios de tercer grado, y solo puede hacerla una empresa con poder de mercado. Spotify separa los mercados por país (la cuenta está ligada al lugar de pago, así que es difícil revender) y cobra más donde la demanda es menos elástica, por ejemplo donde los ingresos son mayores, y menos donde los consumidores son más sensibles al precio. Así capta más excedente del consumidor y suma usuarios que no pagarían un precio único alto. América Latina es el 21 % de sus 788 millones de usuarios activos mensuales.",
+   "datos": [
+    [
+     "US$ 5,99",
+     "Precio mensual del plan Premium Individual en Paraguay"
+    ],
+    [
+     "US$ 8,99",
+     "Precio en Uruguay, el más caro de la región"
+    ],
+    [
+     "US$ 2,91",
+     "Precio en Argentina (ARS$ 4.499), el más barato"
+    ],
+    [
+     "17",
+     "Mercados latinoamericanos comparados"
+    ],
+    [
+     "≈US$ 479",
+     "Salario mínimo de Paraguay a fines de noviembre, según el artículo"
+    ],
+    [
+     "21 %",
+     "Parte de América Latina en los 788 millones de usuarios activos de Spotify (3.er trimestre de 2026)"
+    ]
+   ],
+   "clave": [
+    "×3",
+    "diferencia de precio entre Uruguay y Argentina por el mismo servicio"
+   ],
+   "fig": {
+    "k": "barras",
+    "u": "US$/mes",
+    "rows": [
+     [
+      "Uruguay",
+      8.99,
+      0
+     ],
+     [
+      "México",
+      7.12,
+      0
+     ],
+     [
+      "Bolivia",
+      6.49,
+      0
+     ],
+     [
+      "Paraguay",
+      5.99,
+      1
+     ],
+     [
+      "Chile",
+      5.08,
+      0
+     ],
+     [
+      "Brasil",
+      4.34,
+      0
+     ],
+     [
+      "Argentina",
+      2.91,
+      0
+     ]
+    ]
+   },
+   "cap": "Precio mensual del plan Premium Individual de Spotify en algunos países de América Latina (en dólares): el mismo servicio cuesta el triple en Uruguay que en Argentina.",
+   "pasos": [
+    "Spotify tiene poder de mercado: fija su precio",
+    "Separa a los consumidores por país y evita la reventa",
+    "Estima qué tan sensible al precio es cada mercado",
+    "Cobra más donde la demanda es inelástica y menos donde es elástica",
+    "Capta más excedente del consumidor y suma más usuarios"
+   ],
+   "conceptos": [
+    [
+     "Discriminación de precios",
+     "Cobrar precios distintos por el mismo bien a distintos grupos, sin diferencia de costos."
+    ],
+    [
+     "Tercer grado",
+     "Se divide a los consumidores en grupos identificables (aquí, países)."
+    ],
+    [
+     "Elasticidad precio de la demanda",
+     "Cuánto cae la cantidad comprada si sube el precio."
+    ],
+    [
+     "Excedente del consumidor",
+     "Diferencia entre lo que el consumidor está dispuesto a pagar y lo que paga."
+    ]
+   ],
+   "diagramas": [
+    "monopolio",
+    "ped-ingreso"
+   ],
+   "rel": [
+    "salario-minimo-region"
+   ],
+   "pregunta": {
+    "q": "¿Qué condición hace falta para que Spotify pueda cobrar precios distintos según el país?",
+    "opts": [
+     "Que pueda separar los mercados y evitar que se revenda el servicio entre ellos",
+     "Que tenga los mismos costos en todos los países",
+     "Que la demanda sea igual de elástica en todos lados",
+     "Que haya competencia perfecta"
+    ],
+    "ok": 0,
+    "fb": "Sin separación de mercados, los consumidores de países caros comprarían en el país barato y la discriminación no funcionaría."
+   },
+   "evaluacion": {
+    "ganan": [
+     [
+      "Spotify",
+      "Capta más excedente del consumidor y aumenta sus ingresos totales."
+     ],
+     [
+      "Consumidores de países de menor ingreso",
+      "Pagan menos y pueden acceder a un servicio que con un precio único no podrían pagar."
+     ]
+    ],
+    "pierden": [
+     [
+      "Consumidores de países de mayor precio",
+      "Pagan más por el mismo servicio."
+     ],
+     [
+      "Competidores más chicos",
+      "Les cuesta competir con una empresa que ajusta precios en cada mercado."
+     ]
+    ],
+    "corto": "Los precios siguen variando con el tipo de cambio; en Paraguay, un guaraní más débil encarece la suscripción en moneda local.",
+    "largo": "La discriminación de precios puede ampliar el acceso, pero también concentra el mercado en pocas plataformas con más poder de fijar precios.",
+    "supuestos": [
+     "Los precios en dólares dependen del tipo de cambio del momento",
+     "La comparación con el salario mínimo no mide todo el poder adquisitivo",
+     "Que la reventa entre países siga siendo difícil"
+    ],
+    "conclusion": "La discriminación de precios de Spotify no es necesariamente mala: aumenta las ventas y el acceso en países de menor ingreso, aunque transfiere excedente de los consumidores a la empresa."
+   },
+   "mundo": [
+    "argentina",
+    "brasil"
+   ]
+  },
   {
    "id": "tomate-precio-escasez",
    "fecha": "2026-12-14",
@@ -993,16 +1159,20 @@
   },
   {
    "id": "letras-tesoro-cierre-2026",
-   "fecha": "2026-12-09",
+   "fecha": "2026-12-14",
    "medio": "Última Hora",
    "url": "https://www.ultimahora.com/senado-aprueba-emision-de-letras-del-tesoro-por-casi-usd-500-millones-para-bicicleteo",
    "titulo": "El Senado aprueba Letras del Tesoro por unos US$ 490 millones para pagar sueldos y aguinaldos",
    "unidad": "macro",
    "tema": "3.6",
    "kc": "eleccion",
-   "resumen": "El Senado aprobó con 30 votos un proyecto que autoriza emitir Letras del Tesoro por hasta G. 3,1 billones (unos US$ 489,7 millones) para cerrar el ejercicio fiscal 2026; ahora pasa a Diputados. El ministro de Economía, Oscar Lovera, explicó que en diciembre el Tesoro debe pagar G. 1,9 billones de aguinaldo y G. 500.000 millones de gratificaciones a jubilados, además de sueldos y deudas con proveedores. Al 20 de noviembre, los ingresos tributarios crecían apenas 1,3 % nominal, frente al 8 % proyectado.",
+   "resumen": "El Senado aprobó con 30 votos un proyecto que autoriza emitir Letras del Tesoro por hasta G. 3,1 billones (unos US$ 489,7 millones) para cerrar el ejercicio fiscal 2026; ahora pasa a Diputados. El ministro de Economía, Oscar Lovera, explicó que en diciembre el Tesoro debe pagar G. 1,9 billones de aguinaldo y G. 500.000 millones de gratificaciones a jubilados, además de sueldos y deudas con proveedores. Al 20 de noviembre, los ingresos tributarios crecían apenas 1,3 % nominal, frente al 8 % proyectado. El 14 de diciembre Diputados sancionó las letras (unos US$ 493,6 millones) y un nuevo préstamo del Banco Mundial: en total, casi US$ 650 millones de deuda nueva. Según la diputada Cristina Villalba, el dinero irá a proveedores de 28 entidades, entre ellas Salud (US$ 72 millones), Hambre Cero (US$ 50 millones) y el MDS (US$ 28 millones) (Última Hora).",
    "contexto": "Cuando el Estado recauda menos de lo previsto pero mantiene el gasto, se abre una brecha que debe cubrir con deuda. Según Última Hora, la caída se explica sobre todo por la apreciación del guaraní (que reduce el valor en guaraníes de los impuestos ligados al dólar) y por menores ingresos de las binacionales, que cayeron hasta 15 %. Las letras son deuda de corto plazo (máximo 12 meses): el ministro dice que se pagarán con la mayor recaudación de algunos meses de 2027. Varios senadores criticaron que la deuda financie gasto corriente y no inversión.",
    "datos": [
+    [
+     "≈US$ 650 M",
+     "Deuda nueva sancionada el 14 de diciembre: letras del Tesoro y préstamo del Banco Mundial"
+    ],
     [
      "G. 3,1 billones",
      "Monto máximo de Letras del Tesoro aprobado por el Senado (≈ US$ 489,7 millones)"
@@ -1136,6 +1306,13 @@
    "inst": [
     "mef",
     "dnit"
+   ],
+   "mas": [
+    [
+     "Última Hora",
+     "https://www.ultimahora.com/sancionan-nuevas-deudas-por-casi-usd-650-millones-para-pagar-a-proveedores",
+     "2026-12-14"
+    ]
    ]
   },
   {
@@ -2638,163 +2815,8 @@
    ]
   },
   {
-   "id": "itaipu-socioambientales",
-   "fecha": "2026-12-06",
-   "medio": "ABC Color",
-   "url": "https://www.abc.com.py/economia/2026/12/06/itaipu-destino-us-684-millones-a-programas-socioambientales-el-primer-semestre-de-2026/",
-   "titulo": "Itaipú gastó US$ 684 millones en programas socioambientales en seis meses, 44 % más",
-   "unidad": "micro",
-   "tema": "2.11",
-   "kc": "equidad",
-   "resumen": "Según los estados financieros de Itaipú al 30 de junio de 2026 que analizó ABC Color, en el primer semestre la binacional registró US$ 684,4 millones en gastos socioambientales, 44 % más que un año antes (US$ 474,1 millones). Equivalen al 45 % de sus ingresos operativos y a 2,4 veces los royalties pagados a los dos países (US$ 281,5 millones). Entre las partidas identificables, las de Brasil suman unos US$ 313 millones y las de Paraguay US$ 105,5 millones.",
-   "contexto": "Itaipú es un monopolio natural: vende toda su energía a la ANDE y a la brasileña ENBPar a una tarifa que, según el Anexo C del Tratado, se calcula para cubrir sus costos. Si los gastos socioambientales entran en esos costos, una tarifa más alta los termina pagando quien consume electricidad. Según ABC, las mayores partidas fueron el programa de viviendas brasileño Minha Casa Minha Vida (US$ 134 millones) y un apoyo de US$ 113,7 millones a ENBPar para amortiguar la tarifa en Brasil; la ANDE recibió US$ 88,4 millones. El auditor BDO dedicó un párrafo a estos programas. El tema llega a la negociación de la tarifa de 2027 y del Anexo C, prevista para el 16 de diciembre en Brasilia.",
-   "datos": [
-    [
-     "US$ 684,4 M",
-     "Gastos socioambientales de Itaipú, enero-junio 2026"
-    ],
-    [
-     "+44 %",
-     "Frente al primer semestre de 2025 (US$ 474,1 M)"
-    ],
-    [
-     "45 %",
-     "De los ingresos operativos del semestre (31 % en 2025)"
-    ],
-    [
-     "2,4 veces",
-     "Los royalties pagados a Paraguay y Brasil (US$ 281,5 M)"
-    ],
-    [
-     "US$ 134 M",
-     "Programa de viviendas Minha Casa Minha Vida (5.122 casas en Brasil)"
-    ],
-    [
-     "US$ 113,7 M",
-     "Apoyo a ENBPar para amortiguar la tarifa en Brasil"
-    ],
-    [
-     "US$ 313 M vs US$ 105,5 M",
-     "Partidas identificables de Brasil y de Paraguay"
-    ],
-    [
-     "US$ 88,4 M",
-     "Apoyo a la ANDE"
-    ],
-    [
-     "40,5 %",
-     "Peso de estos programas en el costo del periodo, según la cuenta del Anexo C (US$ 520,8 M)"
-    ]
-   ],
-   "clave": [
-    "US$ 684 M",
-    "en gastos socioambientales en seis meses"
-   ],
-   "fig": {
-    "k": "barras",
-    "u": "US$ M",
-    "rows": [
-     [
-      "Gasto socioambiental 1.er sem. 2025",
-      474.1,
-      0
-     ],
-     [
-      "Gasto socioambiental 1.er sem. 2026",
-      684.4,
-      1
-     ],
-     [
-      "Royalties a los dos países 1.er sem. 2026",
-      281.5,
-      0
-     ]
-    ]
-   },
-   "cap": "Gastos socioambientales de Itaipú en el primer semestre de 2025 y de 2026, frente a los royalties pagados a Paraguay y Brasil (ABC Color, estados financieros).",
-   "pasos": [
-    "Itaipú es un monopolio natural con una tarifa que cubre sus costos",
-    "Los gastos socioambientales se cuentan como costos de explotación",
-    "Suben 44 % en un año, sobre todo por programas en Brasil",
-    "Gastos más altos sostienen una tarifa más alta",
-    "La pagan la ANDE y, al final, los consumidores de electricidad"
-   ],
-   "conceptos": [
-    [
-     "Monopolio natural",
-     "Mercado donde una sola empresa puede producir a menor costo que varias."
-    ],
-    [
-     "Regulación por costo",
-     "La tarifa se fija para cubrir los costos de la empresa regulada."
-    ],
-    [
-     "Anexo C",
-     "Parte del Tratado de Itaipú que fija cómo se calcula la tarifa."
-    ],
-    [
-     "Royalties",
-     "Pago a los dos países por el uso del agua del río Paraná."
-    ]
-   ],
-   "diagramas": [
-    "monopolio"
-   ],
-   "rel": [
-    "itaipu-tarifa-2027",
-    "itaipu-transferencias-nov",
-    "itaipu-ueno-obras"
-   ],
-   "pregunta": {
-    "q": "Si los gastos socioambientales de Itaipú forman parte del costo que cubre la tarifa, ¿qué pasa cuando suben?",
-    "opts": [
-     "Presionan a subir la tarifa, que pagan la ANDE y los consumidores de electricidad",
-     "Bajan la tarifa porque Itaipú gasta más en la comunidad",
-     "No afectan la tarifa porque los paga el Tesoro",
-     "Solo afectan a Brasil"
-    ],
-    "ok": 0,
-    "fb": "En una regulación por costo, todo gasto que se cuenta como costo de explotación sostiene una tarifa más alta. Por eso Paraguay discute qué gastos deben entrar en la tarifa de 2027."
-   },
-   "evaluacion": {
-    "ganan": [
-     [
-      "Beneficiarios de los programas, sobre todo en Brasil",
-      "Reciben viviendas, fondos y apoyo a la tarifa."
-     ],
-     [
-      "Gobiernos de ambos países",
-      "Financian obras y programas fuera de su presupuesto."
-     ]
-    ],
-    "pierden": [
-     [
-      "ANDE y consumidores paraguayos",
-      "Pagan una tarifa que incluye gastos que en su mayoría van a Brasil."
-     ],
-     [
-      "La transparencia",
-      "El balance no permite saber cuánto va a cada país ni a qué proyectos."
-     ]
-    ],
-    "corto": "Las cifras llegan a la negociación de la tarifa y del Anexo C del 16 de diciembre, con la tarifa vigente por vencer el 31 de diciembre.",
-    "largo": "Si la tarifa de 2027 refleja solo el costo de operación, estos programas tendrían que reducirse o financiarse de otra forma.",
-    "supuestos": [
-     "Que los gastos socioambientales sigan contando como costo de la tarifa.",
-     "Que las partidas no identificadas se repartan de forma parecida entre los dos países."
-    ],
-    "conclusion": "Los programas pueden tener beneficios sociales, pero cobrarlos a través de la tarifa de un monopolio es poco transparente y reparte el costo de forma desigual; es un punto clave para la negociación del Anexo C."
-   },
-   "sector": [
-    "energia"
-   ],
-   "mundo": [
-    "brasil"
-   ]
-  },
-  {
    "id": "ueno-etapa-especial",
-   "fecha": "2026-12-03",
+   "fecha": "2026-12-14",
    "medio": "Última Hora",
    "url": "https://www.ultimahora.com/ejecutivo-propone-blindar-a-liquidador-de-ueno-y-emision-de-bonos-para-cubrir-perdidas",
    "titulo": "Ueno: el Gobierno pide una «etapa especial» de liquidación y bonos de hasta US$ 47 millones para el fondo de garantía",
@@ -2805,7 +2827,7 @@
     "bcp",
     "mef"
    ],
-   "resumen": "El 2 de diciembre entró al Senado un proyecto del presidente Pedro Alliana que modifica la ley de garantía de depósitos (Ley 2334/03). Crea una «Etapa Especial» de 180 días, prorrogables otros 180, antes de la quiebra, a cargo de un liquidador que nombra el BCP; mientras dura, nadie puede demandar a la entidad ni embargar sus activos. Además autoriza bonos del Tesoro a diez años por hasta G. 300.000 millones (unos US$ 47 millones) para cubrir la pérdida neta del fondo de garantía (FGD), según Última Hora.",
+   "resumen": "El 2 de diciembre entró al Senado un proyecto del presidente Pedro Alliana que modifica la ley de garantía de depósitos (Ley 2334/03). Crea una «Etapa Especial» de 180 días, prorrogables otros 180, antes de la quiebra, a cargo de un liquidador que nombra el BCP; mientras dura, nadie puede demandar a la entidad ni embargar sus activos. Además autoriza bonos del Tesoro a diez años por hasta G. 300.000 millones (unos US$ 47 millones) para cubrir la pérdida neta del fondo de garantía (FGD), según Última Hora. El 14 de diciembre Diputados sancionó la ley con los cambios del Senado: el liquidador no tendrá inmunidad, deberá ser economista o abogado con experiencia en finanzas, y tres tasadores designados por la Corte valuarán los activos residuales. La «etapa especial» dura 180 días, prorrogables otros 180; ahora la ley pasa al Ejecutivo para su promulgación (Última Hora).",
    "contexto": "El proyecto responde a una pregunta central: quién paga la caída de un banco privado. Su exposición de motivos dice que la pérdida debe recaer primero en el capital y en los acreedores que asumieron riesgo, no en los depósitos garantizados. Si el Estado cubre la pérdida con bonos, el costo pasa a los contribuyentes, y eso puede crear riesgo moral: si se espera un rescate, bancos y ahorristas vigilan menos el riesgo. Última Hora señala puntos débiles: el liquidador casi no puede ser llevado a juicio, un activo sin comprador puede ofrecerse al 90 % y luego al 75 % de su valor contable, y los deudores podrán pagar con créditos contra Ueno comprados con descuento. La Etapa Especial, además, quedaría para todas las entidades financieras, no solo para Ueno.",
    "datos": [
     [
@@ -2932,7 +2954,14 @@
      "Que el Congreso agregue controles sobre el liquidador"
     ],
     "conclusion": "Proteger a los depositantes evita una corrida, pero trasladar pérdidas al Estado debilita la disciplina de mercado. El proyecto será mejor cuanto más clara sea la regla de que pierden primero los dueños y los acreedores que asumieron riesgo."
-   }
+   },
+   "mas": [
+    [
+     "Última Hora",
+     "https://www.ultimahora.com/caso-ueno-diputados-sancionan-la-ley-especial-de-liquidacion",
+     "2026-12-14"
+    ]
+   ]
   },
   {
    "id": "fondos-mutuos-ueno",
@@ -3854,7 +3883,7 @@
   },
   {
    "id": "ueno-devolucion",
-   "fecha": "2026-12-10",
+   "fecha": "2026-12-14",
    "medio": "ABC Color",
    "url": "https://www.abc.com.py/economia/2026/11/04/bcp-designa-nuevo-presidente-interino-y-detalla-como-devolvera-la-plata-a-ahorristas-de-ueno/",
    "mas": [
@@ -3952,15 +3981,24 @@
      "Última Hora",
      "https://www.ultimahora.com/bcp-prorroga-presentacion-de-ofertas-para-transferencia-de-activos-y-pasivos-de-ueno",
      "2026-12-10"
+    ],
+    [
+     "ABC Color",
+     "https://www.abc.com.py/economia/2026/12/14/bcp-inicia-transferencia-de-ueno-bank-a-10-entidades-financieras/",
+     "2026-12-14"
     ]
    ],
    "titulo": "Ueno: el BCP confirma un agujero de US$ 1.900 millones y empieza a traspasar depósitos a otros bancos",
    "unidad": "micro",
    "tema": "2.10",
    "kc": "intervencion",
-   "resumen": "Con la Ley 7755/26, el fondo de garantía de depósitos (FGD) puede adelantar hasta G. 121.760.000 (40 salarios mínimos) por cliente de Ueno Bank. Según el BCP, citado por Última Hora, al vencer el plazo legal el 11 de noviembre el anticipo llegó al 100 % de los clientes: 1.812.348 personas, por G. 3,99 billones (unos US$ 644 millones). A 29.988 titulares de certificados de depósito (CDA) el dinero ya se transfirió, pero se libera después de validar sus datos en una plataforma del BCP; el resto, hasta 75 salarios mínimos, se pagará en las próximas semanas. Según ABC Color (16 nov), queda un remanente de poco más de G. 1 billón por cubrir y el lunes 16 vence el plazo del balance de exclusión; después se licitarán las carteras entre bancos y financieras, y lo obtenido servirá para pagar los 35 salarios mínimos que faltan hasta el tope de 75 (G. 228.300.000). El 20 de noviembre, tras reunirse con el presidente del BCP, Jorge Schreiner, el presidente Pedro Alliana aseguró que se devolverá el 100 % de los depósitos a la vista, a plazo y en CDA, según La Nación; el BCP detallaría el cronograma en los próximos días. El diario informó además que hay unos G. 9 billones (unos US$ 1.450 millones) en activos valuados para transferir a los bancos en lotes de US$ 60 a 80 millones, con 10 días para analizarlos. Según ABC Color (20 nov), la presidenta ejecutiva de Asoban, Liz Cramer, explicó que los depósitos de hasta 40 salarios mínimos ya fueron transferidos a los bancos, pero los ahorristas podrán usarlos cuando el BCP verifique a quién pertenecen y ordene el desbloqueo; los bancos ofrecen créditos para gastos diarios, que pueden incluir seis meses de gracia. El 26 de noviembre, el presidente del BCP, Jorge Schreiner, y los directores Pedro Acosta y Fernando Rivarola presentaron una nueva hoja de ruta, según La Nación y Última Hora: desde la semana siguiente, otros bancos asumirán los depósitos de unos 1.000 clientes (personas, mipymes y medianas empresas) con un tope inicial de G. 2.000 millones, ampliable a G. 5.000 millones, lo que alcanzaría a más del 99 % de los depositantes originales. Los bancos receptores reciben a cambio activos sanos de Ueno, sin un desembolso directo del FGD. Quedarían entre 100 y 160 grandes depositantes para una etapa posterior, y una ley de urgencia fijaría hasta 180 días para la liquidación, con metas cada 30 días. Según ABC Color (30 de noviembre), el balance de exclusión estaría listo el lunes 30 y, tras una licitación entre bancos, unos 1.100 clientes (incluidas mipymes) recibirían esta semana hasta G. 5.000 millones en otra entidad; los 160 mayores depositantes, sobre todo entidades públicas, quedan para después. El 30 de noviembre, el BCP extendió hasta el 18 de diciembre la exoneración de intereses moratorios y recargos para los deudores de Ueno, porque todavía no se definió el traspaso de las carteras de crédito; los canales para pagar esas deudas aún no están habilitados (ABC Color). El plazo para pagar el saldo del fondo de garantía vence el miércoles 2 de diciembre, y según Última Hora el BCP identificó G. 9,2 billones (unos US$ 1.500 millones) en activos para respaldar el traspaso de depósitos y créditos. El 2 de diciembre venció el plazo para que los bancos ofertaran por las carteras de Ueno, licitadas en lotes de US$ 60 a 80 millones. Según el director del BCP Pedro Acosta, citado por ABC Color, el directorio analiza las ofertas el jueves 3 y, si son satisfactorias, el traspaso de activos y pasivos empezaría el viernes 4; de las ofertas dependerá si el tope por depositante es de G. 1.000 o de G. 5.000 millones. Si un banco compra la cartera de tarjetas, los clientes conservarían su límite, saldo y tasa; si no hay venta, el BCP habilitaría bocas de cobranza. El 3 de diciembre, el BCP confirmó que los activos transferibles de Ueno suman G. 9,5 billones (unos US$ 1.500 millones), suficientes para cubrir G. 8,9 billones de depósitos del sector privado (G. 5,8 billones) y de las cajas previsionales (G. 3,1 billones), según ABC Color. Los bancos ofertaron US$ 279 millones en la primera licitación: desde el viernes 4 se transfieren depósitos de hasta G. 250 millones más por persona (unos G. 370 millones con el anticipo), y el miércoles 9 se llama a una segunda licitación por lotes para llegar a G. 5.000 millones. Sumando los depósitos públicos sin cubrir (G. 1,6 billones) y otros pasivos (G. 10,4 billones), el déficit total es de G. 12 billones, unos US$ 1.900 millones. El 4 de diciembre empezó la adjudicación y el traspaso de los primeros depósitos; el BCP lanzó ese día la segunda licitación, por el disponible del balance de exclusión (unos US$ 200 millones), que podría permitir transferir hasta US$ 400 millones, y su presidente Jorge Schreiner espera haber traspasado más del 98 % antes de la ley de etapa especial (Última Hora). Según La Nación (6 dic), desde el viernes 4 el FGD envía correos a depositantes con cuentas embargadas que cobraron el anticipo sin tener derecho (Ley 7745/26) para que lo devuelvan por un único canal oficial; el BCP no informó cuántas personas ni qué monto. El lunes 7 de diciembre, según ABC Color, el BCP hizo la primera adjudicación de activos y pasivos de Ueno a 10 bancos y financieras, por G. 1.343.022 millones en activos; los contratos se firman el 7 y 8 de diciembre y los receptores tendrán 3 días para contactar a los clientes. El 10 de diciembre se abren los sobres del segundo concurso para el resto de los activos, y la firma terminará el 15. Las cuotas de préstamos que vencían en noviembre y diciembre pasan al final del calendario, sin intereses moratorios.",
+   "resumen": "Con la Ley 7755/26, el fondo de garantía de depósitos (FGD) puede adelantar hasta G. 121.760.000 (40 salarios mínimos) por cliente de Ueno Bank. Según el BCP, citado por Última Hora, al vencer el plazo legal el 11 de noviembre el anticipo llegó al 100 % de los clientes: 1.812.348 personas, por G. 3,99 billones (unos US$ 644 millones). A 29.988 titulares de certificados de depósito (CDA) el dinero ya se transfirió, pero se libera después de validar sus datos en una plataforma del BCP; el resto, hasta 75 salarios mínimos, se pagará en las próximas semanas. Según ABC Color (16 nov), queda un remanente de poco más de G. 1 billón por cubrir y el lunes 16 vence el plazo del balance de exclusión; después se licitarán las carteras entre bancos y financieras, y lo obtenido servirá para pagar los 35 salarios mínimos que faltan hasta el tope de 75 (G. 228.300.000). El 20 de noviembre, tras reunirse con el presidente del BCP, Jorge Schreiner, el presidente Pedro Alliana aseguró que se devolverá el 100 % de los depósitos a la vista, a plazo y en CDA, según La Nación; el BCP detallaría el cronograma en los próximos días. El diario informó además que hay unos G. 9 billones (unos US$ 1.450 millones) en activos valuados para transferir a los bancos en lotes de US$ 60 a 80 millones, con 10 días para analizarlos. Según ABC Color (20 nov), la presidenta ejecutiva de Asoban, Liz Cramer, explicó que los depósitos de hasta 40 salarios mínimos ya fueron transferidos a los bancos, pero los ahorristas podrán usarlos cuando el BCP verifique a quién pertenecen y ordene el desbloqueo; los bancos ofrecen créditos para gastos diarios, que pueden incluir seis meses de gracia. El 26 de noviembre, el presidente del BCP, Jorge Schreiner, y los directores Pedro Acosta y Fernando Rivarola presentaron una nueva hoja de ruta, según La Nación y Última Hora: desde la semana siguiente, otros bancos asumirán los depósitos de unos 1.000 clientes (personas, mipymes y medianas empresas) con un tope inicial de G. 2.000 millones, ampliable a G. 5.000 millones, lo que alcanzaría a más del 99 % de los depositantes originales. Los bancos receptores reciben a cambio activos sanos de Ueno, sin un desembolso directo del FGD. Quedarían entre 100 y 160 grandes depositantes para una etapa posterior, y una ley de urgencia fijaría hasta 180 días para la liquidación, con metas cada 30 días. Según ABC Color (30 de noviembre), el balance de exclusión estaría listo el lunes 30 y, tras una licitación entre bancos, unos 1.100 clientes (incluidas mipymes) recibirían esta semana hasta G. 5.000 millones en otra entidad; los 160 mayores depositantes, sobre todo entidades públicas, quedan para después. El 30 de noviembre, el BCP extendió hasta el 18 de diciembre la exoneración de intereses moratorios y recargos para los deudores de Ueno, porque todavía no se definió el traspaso de las carteras de crédito; los canales para pagar esas deudas aún no están habilitados (ABC Color). El plazo para pagar el saldo del fondo de garantía vence el miércoles 2 de diciembre, y según Última Hora el BCP identificó G. 9,2 billones (unos US$ 1.500 millones) en activos para respaldar el traspaso de depósitos y créditos. El 2 de diciembre venció el plazo para que los bancos ofertaran por las carteras de Ueno, licitadas en lotes de US$ 60 a 80 millones. Según el director del BCP Pedro Acosta, citado por ABC Color, el directorio analiza las ofertas el jueves 3 y, si son satisfactorias, el traspaso de activos y pasivos empezaría el viernes 4; de las ofertas dependerá si el tope por depositante es de G. 1.000 o de G. 5.000 millones. Si un banco compra la cartera de tarjetas, los clientes conservarían su límite, saldo y tasa; si no hay venta, el BCP habilitaría bocas de cobranza. El 3 de diciembre, el BCP confirmó que los activos transferibles de Ueno suman G. 9,5 billones (unos US$ 1.500 millones), suficientes para cubrir G. 8,9 billones de depósitos del sector privado (G. 5,8 billones) y de las cajas previsionales (G. 3,1 billones), según ABC Color. Los bancos ofertaron US$ 279 millones en la primera licitación: desde el viernes 4 se transfieren depósitos de hasta G. 250 millones más por persona (unos G. 370 millones con el anticipo), y el miércoles 9 se llama a una segunda licitación por lotes para llegar a G. 5.000 millones. Sumando los depósitos públicos sin cubrir (G. 1,6 billones) y otros pasivos (G. 10,4 billones), el déficit total es de G. 12 billones, unos US$ 1.900 millones. El 4 de diciembre empezó la adjudicación y el traspaso de los primeros depósitos; el BCP lanzó ese día la segunda licitación, por el disponible del balance de exclusión (unos US$ 200 millones), que podría permitir transferir hasta US$ 400 millones, y su presidente Jorge Schreiner espera haber traspasado más del 98 % antes de la ley de etapa especial (Última Hora). Según La Nación (6 dic), desde el viernes 4 el FGD envía correos a depositantes con cuentas embargadas que cobraron el anticipo sin tener derecho (Ley 7745/26) para que lo devuelvan por un único canal oficial; el BCP no informó cuántas personas ni qué monto. El lunes 7 de diciembre, según ABC Color, el BCP hizo la primera adjudicación de activos y pasivos de Ueno a 10 bancos y financieras, por G. 1.343.022 millones en activos; los contratos se firman el 7 y 8 de diciembre y los receptores tendrán 3 días para contactar a los clientes. El 10 de diciembre se abren los sobres del segundo concurso para el resto de los activos, y la firma terminará el 15. Las cuotas de préstamos que vencían en noviembre y diciembre pasan al final del calendario, sin intereses moratorios. El 14 de diciembre el BCP inició la primera transferencia de activos y pasivos de Ueno a 10 bancos y financieras, por G. 1,3 billones (unos US$ 213 millones): los depósitos a la vista quedan disponibles de inmediato en la entidad receptora y los CDA se reemiten con sus vencimientos originales. Desde el 15 hay una plataforma para consultar a qué entidad pasó cada cuenta, y esta semana se prevén una segunda transferencia y un tercer llamado a ofertas (ABC Color).",
    "contexto": "La garantía de depósitos protege a los ahorristas que no pueden saber cómo maneja un banco su dinero: el banco sabe mucho más que el cliente, un caso de información asimétrica. Pero también tiene un costo: si los bancos saben que el Estado cubrirá a sus clientes, pueden asumir más riesgos (riesgo moral). Por eso la garantía tiene un tope y viene acompañada de supervisión. Unos 280.000 clientes que solo tenían cuenta en Ueno recibirán cuentas temporales por 90 días en otros bancos. El BCP informó que Ueno tenía unos G. 14,5 billones en depósitos y que el FGD cubre hasta G. 4,5 billones, el 26 %; la próxima etapa es pasar activos y pasivos a otra entidad. El FGD ya desembolsó unos US$ 644 millones, dispone de unos US$ 900 millones y pasará a figurar entre los acreedores de Ueno (La Nación). Según Última Hora, Schreiner dijo que las tasas de los CDA traspasados podrían bajar de 12 % a 7 u 8 %: el ahorrista recupera su dinero, pero con un rendimiento menor. Los 30.000 cuotapartistas de los fondos mutuos de Ueno podrán rescatar hasta G. 30 millones por semana.",
    "datos": [
+    [
+     "US$ 213 M",
+     "Activos de Ueno traspasados a 10 entidades en la primera transferencia (14 dic)"
+    ],
     [
      "US$ 1.900 M",
      "Déficit total de Ueno según el BCP (G. 12 billones)"
@@ -9279,6 +9317,11 @@
      "ABC Color",
      "https://www.abc.com.py/economia/2026/12/11/temporal-golpea-a-las-mipymes-estiman-que-el-80-del-sector-resulto-afectado/",
      "2026-12-11"
+    ],
+    [
+     "ABC Color",
+     "https://www.abc.com.py/economia/2026/12/15/restaurantes-advierten-un-escenario-critico-tras-el-temporal-y-alertan-sobre-el-pago-de-aguinaldos/",
+     "2026-12-15"
     ]
    ],
    "titulo": "El apagón tras el temporal paraliza a las mipymes en plena temporada de fin de año",
@@ -9292,7 +9335,7 @@
    "inst": [
     "dnit"
    ],
-   "resumen": "El temporal del 8 de diciembre dejó sin luz al 80 % de los usuarios de Asunción y el área metropolitana, según la ANDE (Última Hora). Dos días después la estatal decía haber repuesto el 70 %, pero 39 de los 68 barrios de la capital seguían a oscuras y unos 208 barrios no tenían agua. Fedemipymes estima que el 80 % de las mipymes fue afectado (ABC Color) y los supermercados trabajaban a alrededor del 50 %.",
+   "resumen": "El temporal del 8 de diciembre dejó sin luz al 80 % de los usuarios de Asunción y el área metropolitana, según la ANDE (Última Hora). Dos días después la estatal decía haber repuesto el 70 %, pero 39 de los 68 barrios de la capital seguían a oscuras y unos 208 barrios no tenían agua. Fedemipymes estima que el 80 % de las mipymes fue afectado (ABC Color) y los supermercados trabajaban a alrededor del 50 %. El 15 de diciembre, la Asociación de Restaurantes (ARPY) dijo a ABC Color que las mipymes gastronómicas pasaron varios días sin ingresos, devolvieron anticipos de eventos cancelados y tienen dificultades para pagar el aguinaldo; pide medidas al Ministerio de Trabajo.",
    "contexto": "Sin electricidad tampoco hay agua, internet ni pagos con tarjeta: según el presidente de Fedemipymes, entre el 80 % y el 90 % de los pagos de su sector se hacen con tarjeta, así que muchos negocios no pudieron vender aunque abrieran. El golpe llega en diciembre, el mes en que los comercios esperan recuperar con el aguinaldo lo que perdieron con la crisis de Ueno. Para la macroeconomía es un shock negativo de oferta: por unos días el país produce menos con los mismos recursos. El Gobierno declaró emergencia por 30 días en Asunción y cinco departamentos, y la DNIT pasó al 14 de diciembre los vencimientos de impuestos del 7 al 11. La Unión Industrial Paraguaya pidió mejorar la infraestructura para que esto no se repita.",
    "datos": [
     [
@@ -10353,13 +10396,13 @@
   },
   "2026-12-14": {
    "titulo": "Itaipú, el dólar y el clima marcan la semana",
-   "texto": "La semana empieza con la negociación de Itaipú: el miércoles 16 se reúnen Paraguay y Brasil, y el área técnica del regulador brasileño ya propuso bajar 27,7 % la tarifa de repasse para 2027, lo que podría reducir los recursos que recibe Paraguay. Capeco estimó que la apreciación del guaraní le costó al agro unos US$ 1.500 millones, mientras el complejo soja superaría US$ 5.000 millones exportados. Las lluvias siguen golpeando: el tomate llega a G. 20.000 el kilo y las ventas del BCP cayeron 0,8 % en octubre, la primera baja en dos años. El MEF informó que el gasto social creció 8,6 %, aunque su peso en el gasto total no cambia desde 2022.",
+   "texto": "La semana empieza con la negociación de Itaipú: el miércoles 16 se reúnen Paraguay y Brasil, y el área técnica del regulador brasileño ya propuso bajar 27,7 % la tarifa de repasse para 2027, lo que podría reducir los recursos que recibe Paraguay. Capeco estimó que la apreciación del guaraní le costó al agro unos US$ 1.500 millones, mientras el complejo soja superaría US$ 5.000 millones exportados. Las lluvias siguen golpeando: el tomate llega a G. 20.000 el kilo y las ventas del BCP cayeron 0,8 % en octubre, la primera baja en dos años. El MEF informó que el gasto social creció 8,6 %, aunque su peso en el gasto total no cambia desde 2022. El lunes, Diputados sancionó la ley de liquidación de Ueno y casi US$ 650 millones de deuda nueva para pagar a proveedores, y el BCP traspasó los primeros US$ 213 millones en activos de Ueno a 10 entidades. Un análisis regional mostró que Spotify cobra en Paraguay US$ 5,99 y en Argentina US$ 2,91 por el mismo servicio, un caso de discriminación de precios.",
    "claves": [
     "itaipu-tarifa-2027",
+    "ueno-devolucion",
+    "letras-tesoro-cierre-2026",
     "capeco-dolar-1500m",
-    "tomate-precio-escasez",
-    "gasto-social-nov",
-    "imaep-octubre"
+    "spotify-precios-region"
    ]
   }
  },
@@ -10636,6 +10679,10 @@
     [
      "2026-12-10",
      "Por el temporal, posterga al 11 de diciembre la presentación de ofertas del segundo concurso de activos y pasivos de Ueno."
+    ],
+    [
+     "2026-12-14",
+     "El BCP traspasa activos y pasivos de Ueno por G. 1,3 billones a 10 entidades; Diputados sanciona la ley de liquidación."
     ]
    ],
    "enlaces": [
@@ -10888,6 +10935,10 @@
     [
      "2026-12-13",
      "El MEF informa un gasto social de G. 35,4 billones a noviembre (+8,6 %), con una prioridad fiscal de 55 %."
+    ],
+    [
+     "2026-12-14",
+     "Diputados sanciona Letras del Tesoro por ≈ US$ 494 millones y un préstamo del Banco Mundial: casi US$ 650 millones de deuda nueva."
     ]
    ],
    "enlaces": [
@@ -12885,6 +12936,11 @@
      "2026-12-10",
      "Por el temporal, el BCP posterga al 11 de diciembre la presentación de ofertas del segundo concurso de activos de Ueno.",
      "ueno-devolucion"
+    ],
+    [
+     "2026-12-14",
+     "Diputados sanciona la ley de liquidación de Ueno; el BCP traspasa US$ 213 millones en activos a 10 entidades.",
+     "ueno-devolucion"
     ]
    ]
   },
@@ -13092,6 +13148,11 @@
     [
      "2026-12-09",
      "El Senado aprueba Letras del Tesoro por ≈ US$ 490 millones para cerrar 2026.",
+     "letras-tesoro-cierre-2026"
+    ],
+    [
+     "2026-12-14",
+     "Diputados sanciona casi US$ 650 millones de deuda nueva para pagar a proveedores.",
      "letras-tesoro-cierre-2026"
     ]
    ]
@@ -13401,6 +13462,11 @@
     [
      "2026-12-14",
      "Vencen los impuestos postergados por el temporal."
+    ],
+    [
+     "2026-12-15",
+     "Los restaurantes advierten dificultades para pagar el aguinaldo tras días sin ingresos.",
+     "apagon-ande-temporal"
     ]
    ]
   }
@@ -16756,8 +16822,8 @@
   }
  },
  "cambios": {
-  "fecha": "2026-12-14",
-  "hora": "16:02",
+  "fecha": "2026-12-15",
+  "hora": "07:04",
   "fuente": "Maxicambios (Asunción)",
   "url": "https://www.maxicambios.com.py/",
   "nota": "Precios de referencia de Maxicambios en Asunción, en guaraníes por cada unidad de moneda extranjera. Pueden variar entre casas de cambio, sucursales y a lo largo del día.",
@@ -16938,6 +17004,11 @@
      "2026-12-14",
      5800,
      6300
+    ],
+    [
+     "2026-12-15",
+     5800,
+     6300
     ]
    ],
    "ARS": [
@@ -17088,6 +17159,11 @@
     ],
     [
      "2026-12-14",
+     3,
+     3.8
+    ],
+    [
+     "2026-12-15",
      3,
      3.8
     ]
@@ -17242,6 +17318,11 @@
      "2026-12-14",
      1080,
      1150
+    ],
+    [
+     "2026-12-15",
+     1080,
+     1150
     ]
    ],
    "EUR": [
@@ -17394,6 +17475,11 @@
      "2026-12-14",
      5900,
      6680
+    ],
+    [
+     "2026-12-15",
+     5900,
+     6680
     ]
    ]
   }
@@ -17522,6 +17608,11 @@
     "G. 10,2 billones",
     "Pérdidas finales de Ueno en el escenario central de Wildo González (recupera 15 %)",
     "ueno-perdidas-reparto"
+   ],
+   [
+    "US$ 213 M",
+    "Activos de Ueno traspasados a 10 entidades en la primera transferencia",
+    "ueno-devolucion"
    ]
   ],
   "actores": [
@@ -19236,7 +19327,7 @@
     }
    }
   ],
-  "enlaces": "2026-12-14",
+  "enlaces": "2026-12-15",
   "reservas": "https://script.google.com/macros/s/AKfycbzXOrEyQdhJYrYTNBw5-G-DvkYBoUF6obGpfHGQMsS06-GmLXMW5z4EjEbcPj_3LqSouw/exec"
  }
 }

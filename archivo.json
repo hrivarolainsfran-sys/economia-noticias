@@ -1,5 +1,160 @@
 [
  {
+  "id": "itaipu-socioambientales",
+  "fecha": "2026-12-06",
+  "medio": "ABC Color",
+  "url": "https://www.abc.com.py/economia/2026/12/06/itaipu-destino-us-684-millones-a-programas-socioambientales-el-primer-semestre-de-2026/",
+  "titulo": "Itaipú gastó US$ 684 millones en programas socioambientales en seis meses, 44 % más",
+  "unidad": "micro",
+  "tema": "2.11",
+  "kc": "equidad",
+  "resumen": "Según los estados financieros de Itaipú al 30 de junio de 2026 que analizó ABC Color, en el primer semestre la binacional registró US$ 684,4 millones en gastos socioambientales, 44 % más que un año antes (US$ 474,1 millones). Equivalen al 45 % de sus ingresos operativos y a 2,4 veces los royalties pagados a los dos países (US$ 281,5 millones). Entre las partidas identificables, las de Brasil suman unos US$ 313 millones y las de Paraguay US$ 105,5 millones.",
+  "contexto": "Itaipú es un monopolio natural: vende toda su energía a la ANDE y a la brasileña ENBPar a una tarifa que, según el Anexo C del Tratado, se calcula para cubrir sus costos. Si los gastos socioambientales entran en esos costos, una tarifa más alta los termina pagando quien consume electricidad. Según ABC, las mayores partidas fueron el programa de viviendas brasileño Minha Casa Minha Vida (US$ 134 millones) y un apoyo de US$ 113,7 millones a ENBPar para amortiguar la tarifa en Brasil; la ANDE recibió US$ 88,4 millones. El auditor BDO dedicó un párrafo a estos programas. El tema llega a la negociación de la tarifa de 2027 y del Anexo C, prevista para el 16 de diciembre en Brasilia.",
+  "datos": [
+   [
+    "US$ 684,4 M",
+    "Gastos socioambientales de Itaipú, enero-junio 2026"
+   ],
+   [
+    "+44 %",
+    "Frente al primer semestre de 2025 (US$ 474,1 M)"
+   ],
+   [
+    "45 %",
+    "De los ingresos operativos del semestre (31 % en 2025)"
+   ],
+   [
+    "2,4 veces",
+    "Los royalties pagados a Paraguay y Brasil (US$ 281,5 M)"
+   ],
+   [
+    "US$ 134 M",
+    "Programa de viviendas Minha Casa Minha Vida (5.122 casas en Brasil)"
+   ],
+   [
+    "US$ 113,7 M",
+    "Apoyo a ENBPar para amortiguar la tarifa en Brasil"
+   ],
+   [
+    "US$ 313 M vs US$ 105,5 M",
+    "Partidas identificables de Brasil y de Paraguay"
+   ],
+   [
+    "US$ 88,4 M",
+    "Apoyo a la ANDE"
+   ],
+   [
+    "40,5 %",
+    "Peso de estos programas en el costo del periodo, según la cuenta del Anexo C (US$ 520,8 M)"
+   ]
+  ],
+  "clave": [
+   "US$ 684 M",
+   "en gastos socioambientales en seis meses"
+  ],
+  "fig": {
+   "k": "barras",
+   "u": "US$ M",
+   "rows": [
+    [
+     "Gasto socioambiental 1.er sem. 2025",
+     474.1,
+     0
+    ],
+    [
+     "Gasto socioambiental 1.er sem. 2026",
+     684.4,
+     1
+    ],
+    [
+     "Royalties a los dos países 1.er sem. 2026",
+     281.5,
+     0
+    ]
+   ]
+  },
+  "cap": "Gastos socioambientales de Itaipú en el primer semestre de 2025 y de 2026, frente a los royalties pagados a Paraguay y Brasil (ABC Color, estados financieros).",
+  "pasos": [
+   "Itaipú es un monopolio natural con una tarifa que cubre sus costos",
+   "Los gastos socioambientales se cuentan como costos de explotación",
+   "Suben 44 % en un año, sobre todo por programas en Brasil",
+   "Gastos más altos sostienen una tarifa más alta",
+   "La pagan la ANDE y, al final, los consumidores de electricidad"
+  ],
+  "conceptos": [
+   [
+    "Monopolio natural",
+    "Mercado donde una sola empresa puede producir a menor costo que varias."
+   ],
+   [
+    "Regulación por costo",
+    "La tarifa se fija para cubrir los costos de la empresa regulada."
+   ],
+   [
+    "Anexo C",
+    "Parte del Tratado de Itaipú que fija cómo se calcula la tarifa."
+   ],
+   [
+    "Royalties",
+    "Pago a los dos países por el uso del agua del río Paraná."
+   ]
+  ],
+  "diagramas": [
+   "monopolio"
+  ],
+  "rel": [
+   "itaipu-tarifa-2027",
+   "itaipu-transferencias-nov",
+   "itaipu-ueno-obras"
+  ],
+  "pregunta": {
+   "q": "Si los gastos socioambientales de Itaipú forman parte del costo que cubre la tarifa, ¿qué pasa cuando suben?",
+   "opts": [
+    "Presionan a subir la tarifa, que pagan la ANDE y los consumidores de electricidad",
+    "Bajan la tarifa porque Itaipú gasta más en la comunidad",
+    "No afectan la tarifa porque los paga el Tesoro",
+    "Solo afectan a Brasil"
+   ],
+   "ok": 0,
+   "fb": "En una regulación por costo, todo gasto que se cuenta como costo de explotación sostiene una tarifa más alta. Por eso Paraguay discute qué gastos deben entrar en la tarifa de 2027."
+  },
+  "evaluacion": {
+   "ganan": [
+    [
+     "Beneficiarios de los programas, sobre todo en Brasil",
+     "Reciben viviendas, fondos y apoyo a la tarifa."
+    ],
+    [
+     "Gobiernos de ambos países",
+     "Financian obras y programas fuera de su presupuesto."
+    ]
+   ],
+   "pierden": [
+    [
+     "ANDE y consumidores paraguayos",
+     "Pagan una tarifa que incluye gastos que en su mayoría van a Brasil."
+    ],
+    [
+     "La transparencia",
+     "El balance no permite saber cuánto va a cada país ni a qué proyectos."
+    ]
+   ],
+   "corto": "Las cifras llegan a la negociación de la tarifa y del Anexo C del 16 de diciembre, con la tarifa vigente por vencer el 31 de diciembre.",
+   "largo": "Si la tarifa de 2027 refleja solo el costo de operación, estos programas tendrían que reducirse o financiarse de otra forma.",
+   "supuestos": [
+    "Que los gastos socioambientales sigan contando como costo de la tarifa.",
+    "Que las partidas no identificadas se repartan de forma parecida entre los dos países."
+   ],
+   "conclusion": "Los programas pueden tener beneficios sociales, pero cobrarlos a través de la tarifa de un monopolio es poco transparente y reparte el costo de forma desigual; es un punto clave para la negociación del Anexo C."
+  },
+  "sector": [
+   "energia"
+  ],
+  "mundo": [
+   "brasil"
+  ]
+ },
+ {
   "id": "mercosur-cumbre-montevideo",
   "fecha": "2026-12-05",
   "medio": "La Nación",
