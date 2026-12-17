@@ -16324,5 +16324,590 @@
    ],
    "conclusion": "Endeudarse en una caída de la recaudación puede ser razonable para no cortar pagos en plena crisis, pero solo si viene con un plan creíble para bajar el déficit; si no, posterga el problema."
   }
+ },
+ {
+  "id": "tarjetas-mora-oct",
+  "fecha": "2026-12-07",
+  "medio": "ABC Color",
+  "url": "https://www.abc.com.py/negocios/2026/12/07/saldo-de-tarjeteo-sigue-creciendo-y-la-mora-tambien-estos-datos-revela-el-bcp-al-mes-de-octubre/",
+  "titulo": "Deuda con tarjeta: las líneas chicas crecen 34 % y su mora sube a 8,6 %",
+  "unidad": "macro",
+  "tema": "3.2",
+  "kc": "bienestar",
+  "resumen": "Según los indicadores financieros del BCP a octubre, citados por ABC Color, el saldo de las tarjetas de crédito con líneas de hasta G. 3 millones llegó a G. 1,71 billones, 34,3 % más que un año antes, aunque venía creciendo cerca de 50 %. La morosidad de esas líneas subió a 8,6 %, frente a 7,3 % en octubre de 2025. Toda la cartera de tarjetas suma G. 7,50 billones (+23,5 %) y su mora pasó de 4,7 % a 6,1 %.",
+  "contexto": "Las líneas pequeñas son las de los hogares con menos ingresos, que usan la tarjeta para llegar a fin de mes. El crédito al consumo permite gastar hoy ingresos futuros: sostiene el consumo, el mayor componente de la demanda agregada, pero aumenta la deuda de los hogares. Si la mora sigue subiendo, los bancos endurecen el crédito y el consumo cae justo cuando la economía ya sufre por Ueno. Por eso el FMI pidió al país medidas prudenciales ante el rápido crecimiento de los préstamos de consumo.",
+  "datos": [
+   [
+    "G. 1,71 billones",
+    "Saldo de tarjetas con líneas de hasta G. 3 millones (octubre 2026)"
+   ],
+   [
+    "+34,3 %",
+    "Crecimiento interanual de ese saldo (venía cerca de 50 %)"
+   ],
+   [
+    "8,6 %",
+    "Mora en líneas de hasta G. 3 millones (7,3 % un año antes, 7,6 % en septiembre)"
+   ],
+   [
+    "G. 7,50 billones",
+    "Cartera total de tarjetas, +23,5 % interanual"
+   ],
+   [
+    "6,1 %",
+    "Mora de toda la cartera de tarjetas (4,7 % un año antes)"
+   ],
+   [
+    "4,3 %",
+    "Mora de las líneas de más de G. 10 millones"
+   ]
+  ],
+  "clave": [
+   "8,6 %",
+   "mora de las tarjetas con líneas de hasta G. 3 millones"
+  ],
+  "fig": {
+   "k": "barras",
+   "u": "% de mora",
+   "rows": [
+    [
+     "Líneas hasta G. 3 M",
+     8.6,
+     1
+    ],
+    [
+     "Líneas G. 5-10 M",
+     7.1,
+     0
+    ],
+    [
+     "Líneas más de G. 10 M",
+     4.3,
+     0
+    ],
+    [
+     "Total tarjetas",
+     6.1,
+     0
+    ]
+   ]
+  },
+  "cap": "Mora de las tarjetas de crédito por tamaño de la línea, octubre de 2026: es más alta en las líneas chicas, las de los hogares más vulnerables.",
+  "pasos": [
+   "Los ingresos de muchos hogares no alcanzan",
+   "Usan la tarjeta para gastos diarios y crece la deuda",
+   "El consumo se sostiene a corto plazo",
+   "Sube la mora porque la deuda crece más que los ingresos",
+   "Los bancos pueden restringir el crédito y el consumo caería"
+  ],
+  "conceptos": [
+   [
+    "Consumo",
+    "Gasto de los hogares; el mayor componente de la demanda agregada."
+   ],
+   [
+    "Morosidad",
+    "Parte de los préstamos que se pagan con atraso."
+   ],
+   [
+    "Medidas macroprudenciales",
+    "Reglas para limitar riesgos del sistema financiero, como topes al crédito de consumo."
+   ]
+  ],
+  "diagramas": [
+   "da-oa-da",
+   "politica-monetaria"
+  ],
+  "rel": [
+   "pagos-bancard",
+   "consumo-cae",
+   "ueno-empleo-credito-2027"
+  ],
+  "pregunta": {
+   "q": "¿Por qué un aumento de la mora puede reducir la demanda agregada?",
+   "opts": [
+    "Porque los bancos prestan menos y los hogares consumen menos",
+    "Porque baja la tasa de interés",
+    "Porque aumentan las exportaciones",
+    "Porque el Estado gasta más"
+   ],
+   "ok": 0,
+   "fb": "Con más atrasos, los bancos se vuelven más cautelosos y dan menos crédito; los hogares endeudados también recortan gastos, y cae el consumo (C), parte de la DA."
+  },
+  "evaluacion": {
+   "ganan": [
+    [
+     "Bancos y emisores de tarjetas",
+     "Cobran intereses altos sobre un saldo que crece 23,5 %."
+    ],
+    [
+     "Comercios",
+     "Venden más gracias al consumo financiado."
+    ]
+   ],
+   "pierden": [
+    [
+     "Hogares de menores ingresos",
+     "Se endeudan para gastos diarios y su mora llega a 8,6 %."
+    ],
+    [
+     "Estabilidad financiera",
+     "Más mora en un año de crisis bancaria aumenta el riesgo del sistema."
+    ]
+   ],
+   "corto": "El consumo se sostiene con deuda, pero la mora sigue subiendo y el crecimiento del crédito se frena.",
+   "largo": "Si los ingresos no mejoran, más hogares sobreendeudados reducirán su consumo y los bancos endurecerán el crédito.",
+   "supuestos": [
+    "Que el empleo no empeore por la crisis de Ueno",
+    "Que las tasas de las tarjetas no suban",
+    "Que el BCP no aplique nuevas medidas prudenciales"
+   ],
+   "conclusion": "El crédito con tarjeta suaviza el consumo, pero su crecimiento con mora en alza muestra hogares frágiles; medidas prudenciales podrían reducir riesgos, aunque a costa de menos consumo a corto plazo."
+  },
+  "inst": [
+   "bcp"
+  ]
+ },
+ {
+  "id": "pension-tributos",
+  "fecha": "2026-12-07",
+  "medio": "La Nación",
+  "url": "https://www.lanacion.com.py/politica/2026/12/07/mds-planteara-excluir-de-la-ley-de-pension-universal-a-adultos-mayores-que-tributan/",
+  "titulo": "Pensión para adultos mayores: el MDS quiere excluir a quienes pagan cualquier impuesto",
+  "unidad": "macro",
+  "tema": "3.4",
+  "kc": "equidad",
+  "resumen": "El ministro de Desarrollo Social, Tadeo Rojas, dijo a Unicanal, según La Nación, que el programa de pensión universal para adultos mayores tiene 378.600 beneficiarios y sumó más de 85.000 desde 2024. Hoy la ley excluye solo a quienes pagan el IRP; el MDS propondrá excluir a quien pague cualquier tributo, como el IVA. En 2026 el programa llega a los 68 años y desde febrero quiere bajar a 67, según la caja que se le asigne; hay 30.000 personas de 66 años y 35.000 de 65.",
+  "contexto": "La pensión no contributiva es una transferencia del Estado que reduce la pobreza en la vejez y la desigualdad de ingresos. Con recursos limitados, el Gobierno debe elegir entre ampliar la cobertura (bajar la edad) o focalizar mejor para llegar a los más pobres. Usar el pago de impuestos como señal de ingresos es una forma barata de focalizar, pero puede dejar afuera a personas que pagan IVA con negocios pequeños y siguen siendo pobres. Es un caso de costo de oportunidad del gasto público y de la tensión entre eficiencia y equidad.",
+  "datos": [
+   [
+    "378.600",
+    "Beneficiarios de la pensión para adultos mayores"
+   ],
+   [
+    "85.000+",
+    "Nuevos beneficiarios desde 2024"
+   ],
+   [
+    "68 → 67 años",
+    "Edad que cubre el programa en 2026 y meta desde febrero"
+   ],
+   [
+    "30.000 / 35.000",
+    "Personas de 66 y de 65 años que se sumarían al bajar la edad"
+   ]
+  ],
+  "clave": [
+   "378.600",
+   "adultos mayores reciben la pensión"
+  ],
+  "fig": {
+   "k": "lorenz"
+  },
+  "cap": "Las transferencias a los adultos mayores pobres acercan la curva de Lorenz a la línea de igualdad.",
+  "pasos": [
+   "El Estado paga una pensión a adultos mayores sin jubilación",
+   "Sube el ingreso de los hogares más pobres",
+   "La caja es limitada y hay que elegir a quién cubrir",
+   "El MDS propone excluir a quien pague cualquier impuesto",
+   "Se libera dinero para bajar la edad de 68 a 67 años"
+  ],
+  "conceptos": [
+   [
+    "Pago de transferencia",
+    "Dinero que el Estado entrega sin recibir un bien a cambio, como una pensión."
+   ],
+   [
+    "Focalización",
+    "Dirigir un programa a quienes más lo necesitan."
+   ],
+   [
+    "Costo de oportunidad",
+    "Lo que se deja de hacer con el mismo dinero, por ejemplo cubrir a más personas."
+   ]
+  ],
+  "diagramas": [
+   "lorenz",
+   "politica-fiscal"
+  ],
+  "rel": [],
+  "pregunta": {
+   "q": "¿Cuál es el principal riesgo de excluir de la pensión a quien paga IVA?",
+   "opts": [
+    "Dejar afuera a personas pobres con pequeños negocios",
+    "Aumentar la inflación",
+    "Subir el desempleo de los jóvenes",
+    "Bajar las exportaciones"
+   ],
+   "ok": 0,
+   "fb": "Pagar IVA muestra actividad económica, pero no necesariamente ingresos altos: una pequeña despensa puede pagar IVA y su dueña seguir siendo pobre. La focalización puede cometer errores de exclusión."
+  },
+  "evaluacion": {
+   "ganan": [
+    [
+     "Adultos mayores de 67 años sin ingresos",
+     "Podrían entrar al programa con el dinero que se libera."
+    ],
+    [
+     "El Estado",
+     "Gasta mejor si la pensión llega a quienes más la necesitan."
+    ]
+   ],
+   "pierden": [
+    [
+     "Adultos mayores con pequeños negocios",
+     "Podrían perder la pensión aunque sus ingresos sean bajos."
+    ]
+   ],
+   "corto": "Si el Congreso cambia la ley, algunos beneficiarios saldrían del programa y otros de 67 años entrarían.",
+   "largo": "Una mejor focalización puede bajar la pobreza en la vejez con el mismo presupuesto, si los criterios no excluyen a pobres.",
+   "supuestos": [
+    "Que el Congreso apruebe la modificación",
+    "Que el pago de impuestos refleje bien los ingresos",
+    "Que el MDS reciba la caja para bajar la edad"
+   ],
+   "conclusion": "Focalizar mejor ayuda a la equidad con recursos escasos, pero usar cualquier impuesto como filtro es un criterio grueso: conviene medir ingresos reales para no excluir a personas pobres."
+  },
+  "inst": [
+   "mef"
+  ]
+ },
+ {
+  "id": "financiamiento-2027",
+  "fecha": "2026-12-07",
+  "medio": "ABC Color",
+  "url": "https://www.abc.com.py/economia/2026/12/07/paraguay-necesitaria-us-4700-millones-de-financiamiento-en-2027-ante-deterioro-fiscal-afirma-economista/",
+  "opinion": false,
+  "titulo": "Un economista calcula que el Estado necesitará US$ 4.730 millones en 2027 y un déficit de 4,8 % del PIB",
+  "unidad": "macro",
+  "tema": "3.6",
+  "kc": "sostenibilidad",
+  "inst": [
+   "mef"
+  ],
+  "resumen": "Según un informe del economista Wildo González que publicó ABC Color, el déficit fiscal de 2027 llegaría a 4,8 % del PIB en su escenario central (entre 4,7 % y 5 %), por encima del 3,9 % que prevé el Presupuesto y más del triple del tope de 1,5 % de la Ley de Responsabilidad Fiscal. Sumando amortizaciones (US$ 1.100 millones) y vencimientos de bonos de corto plazo, el Estado necesitaría unos US$ 4.730 millones (7,2 % del PIB), de los que unos US$ 3.500 millones saldrían de bonos. La deuda pública quedaría entre 39 % y 43 % del PIB a fines de 2027, y entre 48 % y 50 % si el dólar volviera a los G. 7.546 de 2025.",
+  "contexto": "El informe dice que el problema es anterior a la crisis de Ueno: al 20 de noviembre la recaudación crecía 1,3 % (contra 8 % presupuestado) mientras el gasto subía 10,8 %, y el faltante de ingresos llegaba a unos G. 2,5 billones. Además, unos US$ 650 millones de gasto social que hoy paga Itaipú dejarían de estar disponibles en 2027; si el Tesoro los absorbe todos, el déficit llegaría a 5,5 % del PIB. Como cerca de 70 % de la deuda está en dólares, cada depreciación de 10 % del guaraní suma unos tres puntos a la deuda sobre el PIB: es el riesgo cambiario de endeudarse en moneda extranjera. El economista advierte que si el Estado coloca demasiados bonos en el mercado local empezaría a competir con las empresas por el crédito (efecto expulsión), y que un clima adverso podría llevar el PIB a −0,5 % y el déficit a 5,4 %.",
+  "datos": [
+   [
+    "4,8 % del PIB",
+    "Déficit fiscal 2027 en el escenario central del informe (rango 4,7 %-5 %)"
+   ],
+   [
+    "3,9 %",
+    "Déficit previsto en el Presupuesto 2027"
+   ],
+   [
+    "1,5 %",
+    "Tope de déficit de la Ley de Responsabilidad Fiscal"
+   ],
+   [
+    "US$ 4.730 M",
+    "Necesidades brutas de financiamiento 2027 (7,2 % del PIB)"
+   ],
+   [
+    "US$ 1.100 M",
+    "Amortizaciones de deuda estimadas para 2027"
+   ],
+   [
+    "G. 3,1 billones",
+    "Vencimientos de bonos del Tesoro de corto plazo en 2027"
+   ],
+   [
+    "+1,3 % vs +10,8 %",
+    "Recaudación del Tesoro y gasto, al 20 de noviembre de 2026"
+   ],
+   [
+    "≈ 70 %",
+    "Parte de la deuda pública en dólares"
+   ],
+   [
+    "39 %-43 % del PIB",
+    "Deuda pública proyectada a fines de 2027 (48 %-50 % con dólar a G. 7.546)"
+   ],
+   [
+    "3,1 %",
+    "Crecimiento proyectado para 2027 (potencial: 3,8 %)"
+   ]
+  ],
+  "clave": [
+   "US$ 4.730 M",
+   "que el Estado tendría que conseguir en 2027"
+  ],
+  "fig": {
+   "k": "barras",
+   "u": "% del PIB",
+   "rows": [
+    [
+     "Tope legal (LRF)",
+     1.5,
+     0
+    ],
+    [
+     "Presupuesto 2027",
+     3.9,
+     0
+    ],
+    [
+     "Escenario central",
+     4.8,
+     1
+    ],
+    [
+     "Con clima adverso",
+     5.4,
+     0
+    ],
+    [
+     "Si el Tesoro paga todo el gasto de Itaipú",
+     5.5,
+     0
+    ]
+   ]
+  },
+  "cap": "Déficit fiscal de 2027 según el informe de Wildo González: todos los escenarios superan el 3,9 % del Presupuesto y más que triplican el tope de 1,5 % de la ley.",
+  "pasos": [
+   "La recaudación crece mucho menos que el gasto en 2026",
+   "Itaipú deja de financiar parte del gasto social y el Tesoro tiene que absorberlo",
+   "El déficit sube y hay que pagar además los vencimientos de deuda",
+   "El Estado emite más bonos, en dólares y en guaraníes",
+   "Más deuda en dólares expone las cuentas al tipo de cambio; demasiada deuda local encarece el crédito para las empresas"
+  ],
+  "conceptos": [
+   [
+    "Déficit fiscal",
+    "Cuando el gasto del Estado supera sus ingresos en un año"
+   ],
+   [
+    "Necesidades de financiamiento",
+    "Déficit más los vencimientos de deuda que hay que pagar o renovar"
+   ],
+   [
+    "Efecto expulsión (crowding out)",
+    "El Estado se endeuda en el mercado local, sube la tasa y se reduce el crédito a las empresas"
+   ],
+   [
+    "Riesgo cambiario de la deuda",
+    "Si el guaraní se deprecia, la deuda en dólares pesa más medida en guaraníes y sobre el PIB"
+   ],
+   [
+    "Regla fiscal",
+    "Límite legal al déficit, como el 1,5 % del PIB de la Ley de Responsabilidad Fiscal"
+   ]
+  ],
+  "diagramas": [
+   "politica-fiscal",
+   "bonos",
+   "da-oa-oacp"
+  ],
+  "rel": [
+   "pgn-suspendido",
+   "deficit-octubre",
+   "isc-diesel",
+   "ueno-empleo-credito-2027"
+  ],
+  "pregunta": {
+   "q": "Según el informe, ¿por qué una depreciación del guaraní empeoraría la situación fiscal?",
+   "opts": [
+    "Porque cerca de 70 % de la deuda está en dólares y pesa más medida en guaraníes y sobre el PIB",
+    "Porque baja automáticamente la recaudación del IVA",
+    "Porque obliga al BCP a subir la tasa de interés",
+    "Porque reduce las exportaciones de soja"
+   ],
+   "ok": 0,
+   "fb": "Con deuda en dólares, cada 10 % de depreciación suma unos tres puntos a la relación deuda/PIB: el mismo monto en dólares equivale a más guaraníes."
+  },
+  "evaluacion": {
+   "ganan": [
+    [
+     "Inversores en bonos del Paraguay",
+     "Con más necesidad de financiamiento el Estado debe ofrecer tasas atractivas para colocar US$ 3.500 millones en bonos"
+    ],
+    [
+     "Proveedores y contratistas del Estado",
+     "Parte del déficit financia el pago de deudas atrasadas y obras del MOPC"
+    ]
+   ],
+   "pierden": [
+    [
+     "Contribuyentes futuros",
+     "Más deuda hoy significa más intereses y amortizaciones que pagar mañana"
+    ],
+    [
+     "Empresas que piden crédito",
+     "Si el Estado coloca demasiados bonos en el mercado local, compite por los mismos fondos y encarece el crédito"
+    ],
+    [
+     "Beneficiarios del gasto social de Itaipú",
+     "Unos US$ 650 millones dejarían de estar disponibles y el Estado decidirá qué programas sigue financiando"
+    ]
+   ],
+   "corto": "El Gobierno tendría que salir a emitir bonos temprano en 2027, antes de conocer la cosecha y la decisión de Fitch, con un déficit muy por encima de la regla fiscal.",
+   "largo": "Si los déficits altos se repiten, la deuda podría acercarse al 50 % del PIB, encarecer el financiamiento y poner en riesgo el grado de inversión; una consolidación creíble, en cambio, bajaría el riesgo país.",
+   "supuestos": [
+    "Son proyecciones de un economista privado, no cifras oficiales",
+    "El escenario central supone que el Tesoro absorbe un tercio del gasto social de Itaipú",
+    "Dependen del tipo de cambio, del clima y de la demanda de los inversores por bonos paraguayos"
+   ],
+   "conclusion": "El déficit puede ser útil para sostener la demanda agregada en una crisis, pero el informe muestra que el problema es estructural (gasto rígido, recaudación débil y fin de los fondos de Itaipú); sin una corrección, el costo recae en más deuda y más riesgo cambiario."
+  }
+ },
+ {
+  "id": "mopc-licitaciones",
+  "fecha": "2026-12-07",
+  "medio": "Última Hora",
+  "url": "https://www.ultimahora.com/mopc-adjudico-a-ofertas-mas-caras-en-7-de-9-lotes-licitados-en-los-anos-2024-y-2025",
+  "mas": [
+   [
+    "Última Hora",
+    "https://www.ultimahora.com/capaco-prefiere-saldar-deudas-y-asegurar-fondos-antes-de-lanzar-licitaciones-para-2027",
+    "2026-12-05"
+   ]
+  ],
+  "opinion": false,
+  "titulo": "El MOPC eligió ofertas más caras en 7 de 9 lotes de obras licitadas en 2024 y 2025",
+  "unidad": "macro",
+  "tema": "3.6",
+  "kc": "eficiencia",
+  "inst": [
+   "mef"
+  ],
+  "resumen": "Una revisión de Última Hora de las actas de la Dirección Nacional de Contrataciones Públicas (DNCP) encontró que el MOPC adjudicó cinco licitaciones en guaraníes por G. 1,67 billones, G. 356.323 millones (27,2 %) por encima de lo que el propio ministerio había estimado, y la ruta PY10 por US$ 132,3 millones frente a US$ 111,4 millones estimados (+18,8 %). En siete de los nueve lotes no ganó la oferta más barata: la diferencia suma G. 253.503 millones y US$ 5 millones, según cálculos del diario. Al mismo tiempo, la Cámara Paraguaya de la Construcción (Capaco) estima que el Estado debe unos US$ 202 a 203 millones a las constructoras y pide asegurar fondos antes de lanzar nuevas licitaciones en 2027.",
+  "contexto": "Las licitaciones existen para que el Estado compre al menor costo: si gana una oferta más cara sin justificación, el mismo gasto produce menos obras. Según Última Hora, la norma de la DNCP obliga a pedir un desglose de precio cuando una oferta supera en más de 10 % el precio de referencia, y en la página de la DNCP no aparece ninguna de esas justificaciones; en la ruta PY03 la ganadora quedó 81,4 % por encima del estimado. El diario aclara que parte del sobreprecio se explica porque los precios de referencia se calcularon bajos, pero eso no explica por qué se descartó a quien cobraba menos. A esto se suman los atrasos: según Capaco, cuando el Estado no paga un certificado, la empresa tiene que financiar salarios, materiales y combustible con fondos propios o con crédito, lo que encarece las obras futuras.",
+  "datos": [
+   [
+    "7 de 9",
+    "Lotes en los que no ganó la oferta más barata"
+   ],
+   [
+    "+27,2 %",
+    "Sobre el estimado del MOPC en cinco licitaciones en guaraníes (G. 356.323 M más)"
+   ],
+   [
+    "G. 1,67 billones",
+    "Monto adjudicado en esas cinco licitaciones"
+   ],
+   [
+    "+81,4 %",
+    "Ganadora de la ruta PY03 sobre el precio de referencia"
+   ],
+   [
+    "G. 253.503 M + US$ 5 M",
+    "Diferencia entre lo adjudicado y las ofertas más baratas (cálculo de Última Hora)"
+   ],
+   [
+    "+10 %",
+    "Umbral desde el cual la DNCP obliga a pedir justificación del precio en obras"
+   ],
+   [
+    "US$ 202-203 M",
+    "Deuda pendiente del Estado con constructoras a octubre de 2026, según Capaco"
+   ]
+  ],
+  "clave": [
+   "7 de 9",
+   "lotes adjudicados a una oferta que no era la más barata"
+  ],
+  "fig": {
+   "k": "barras",
+   "u": "% sobre el precio de referencia",
+   "rows": [
+    [
+     "PY04 lote 1",
+     7.7,
+     0
+    ],
+    [
+     "PY10 (en dólares)",
+     18.8,
+     0
+    ],
+    [
+     "Cinco licitaciones en guaraníes",
+     27.2,
+     0
+    ],
+    [
+     "PY03 (Canindeyú)",
+     81.4,
+     1
+    ]
+   ]
+  },
+  "cap": "Cuánto por encima de su propio precio de referencia adjudicó el MOPC algunas obras de 2024 y 2025, según las actas de la DNCP revisadas por Última Hora.",
+  "pasos": [
+   "El MOPC calcula un precio de referencia para cada obra",
+   "Las empresas presentan ofertas en la licitación",
+   "En 7 de 9 lotes gana una oferta más cara que la mínima, sin justificación publicada",
+   "El Estado gasta más por cada kilómetro de ruta: hay menos obras con el mismo presupuesto",
+   "Con atrasos de pago y sobrecostos, el gasto público rinde menos y el déficit crece"
+  ],
+  "conceptos": [
+   [
+    "Eficiencia del gasto público",
+    "Obtener la mayor cantidad de bienes públicos por cada guaraní gastado"
+   ],
+   [
+    "Licitación pública",
+    "Concurso en el que el Estado elige al proveedor, normalmente por precio y calidad"
+   ],
+   [
+    "Falla del gobierno",
+    "Cuando la intervención del Estado genera un resultado peor que el que se buscaba"
+   ],
+   [
+    "Atrasos con proveedores",
+    "Deudas del Estado con empresas que ya hicieron obras y no cobraron"
+   ]
+  ],
+  "diagramas": [
+   "politica-fiscal",
+   "da-oa-oacp"
+  ],
+  "rel": [
+   "financiamiento-2027",
+   "pgn-suspendido",
+   "deficit-octubre"
+  ],
+  "pregunta": {
+   "q": "Si el Estado paga 27 % más de lo estimado por las mismas obras, ¿qué pasa con el efecto del gasto público?",
+   "opts": [
+    "Con el mismo presupuesto se construyen menos obras y el gasto rinde menos",
+    "El multiplicador del gasto sube automáticamente",
+    "La oferta agregada de largo plazo crece más rápido",
+    "El déficit fiscal baja"
+   ],
+   "ok": 0,
+   "fb": "Pagar más por la misma obra es una pérdida de eficiencia: el mismo gasto produce menos infraestructura y menos crecimiento de la capacidad productiva."
+  },
+  "evaluacion": {
+   "ganan": [
+    [
+     "Empresas adjudicadas a precios más altos",
+     "Cobran más por las mismas obras que otras ofrecían más baratas"
+    ]
+   ],
+   "pierden": [
+    [
+     "Contribuyentes",
+     "Pagan G. 253.503 millones más que con las ofertas más baratas, según Última Hora"
+    ],
+    [
+     "Constructoras con certificados impagos",
+     "Según Capaco, financian salarios e insumos con fondos propios o crédito mientras esperan cobrar"
+    ],
+    [
+     "Usuarios de rutas y hospitales",
+     "Con el mismo dinero se hacen menos obras o se demoran"
+    ]
+   ],
+   "corto": "La revelación presiona a la DNCP y al MOPC a explicar las adjudicaciones, mientras las constructoras piden pagar las deudas antes de nuevas licitaciones.",
+   "largo": "Si el gasto en infraestructura se encarece sin control, la inversión pública desplaza menos la OALP de lo que podría y aumenta la presión sobre el déficit y la deuda.",
+   "supuestos": [
+    "Las cifras son cálculos de Última Hora sobre documentos de la DNCP",
+    "Parte del sobreprecio puede deberse a precios de referencia calculados bajos",
+    "Puede haber razones técnicas no publicadas para descartar ofertas"
+   ],
+   "conclusion": "La infraestructura es una política de oferta valiosa, pero su efecto depende de cuánto se paga por ella: licitaciones poco transparentes y atrasos de pago reducen la eficiencia del gasto justo cuando el déficit está en el límite."
+  }
  }
 ]

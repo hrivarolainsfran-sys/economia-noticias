@@ -1,10 +1,10 @@
 {
- "actualizado": "2026-12-15",
+ "actualizado": "2026-12-17",
  "indicadores": [
   {
    "n": "Tasa del BCP",
    "v": "5,50 %",
-   "s": "TPM · 20 nov",
+   "s": "TPM · 17 dic",
    "k": "tpm"
   },
   {
@@ -29,7 +29,7 @@
   {
    "n": "PIB 2026",
    "v": "5,0 %",
-   "s": "Proyección del BCP"
+   "s": "Proyección del BCP · 17 dic"
   },
   {
    "n": "Riesgo país",
@@ -437,6 +437,11 @@
     "14 dic",
     "Ley de liquidación sancionada; el BCP traspasa US$ 213 millones de Ueno a 10 entidades.",
     "ueno-devolucion"
+   ],
+   [
+    "17 dic",
+    "El BCP fija el déficit de Ueno en G. 12,7 billones (≈ US$ 2.019 M).",
+    "ueno-deficit-bcp-12-7"
    ]
   ],
   "lentes": [
@@ -455,6 +460,595 @@
   ]
  },
  "noticias": [
+  {
+   "id": "tpm-diciembre",
+   "fecha": "2026-12-17",
+   "medio": "Última Hora",
+   "url": "https://www.ultimahora.com/bcp-mantiene-la-tasa-de-politica-monetaria-en-5-50-y-baja-su-proyeccion-de-inflacion-para-2026",
+   "titulo": "El BCP vuelve a dejar la tasa en 5,50 % y baja a 2,8 % la inflación que espera para 2026",
+   "unidad": "macro",
+   "tema": "3.5",
+   "kc": "intervencion",
+   "inst": [
+    "bcp"
+   ],
+   "mundo": [
+    "eeuu",
+    "petroleo",
+    "china"
+   ],
+   "resumen": "El Comité de Política Monetaria del BCP decidió por unanimidad mantener la tasa en 5,50 %, una postura que sigue llamando neutral. Revisó a la baja la inflación esperada para el cierre de 2026 (de 3,0 % a 2,8 %), mantuvo en 5,0 % el crecimiento proyectado para este año y prevé 3,5 % para 2027. La próxima reunión será el 22 de enero de 2027.",
+   "contexto": "Por dentro, todo pide una tasa más baja: la inflación interanual de noviembre fue de 2,2 %, por debajo de la meta de 3,5 %, y la economía se frenó en octubre (IMAEP +1,5 %, ventas −0,8 %) por Ueno y el clima. Por fuera, en cambio, la Reserva Federal de EE.UU. subió su tasa 0,25 puntos y el dólar global (DXY) se apreció 2,4 % en un mes. Si el BCP bajara la tasa mientras EE.UU. la sube, los activos en guaraníes rendirían menos y podría salir capital, presionando al dólar. Por eso el BCP prefiere esperar: el petróleo más barato ayuda a contener los precios y la soja sube por la demanda china.",
+   "datos": [
+    [
+     "5,50 %",
+     "Tasa de política monetaria (sin cambios, por unanimidad)"
+    ],
+    [
+     "2,8 %",
+     "Inflación esperada para el cierre de 2026 (antes 3,0 %)"
+    ],
+    [
+     "2,2 %",
+     "Inflación interanual de noviembre (núcleo IPCSAE: 2,0 %)"
+    ],
+    [
+     "5,0 %",
+     "Crecimiento proyectado para 2026 (sin cambios)"
+    ],
+    [
+     "3,5 %",
+     "Crecimiento previsto para 2027"
+    ],
+    [
+     "+0,25 pts",
+     "Suba de la tasa de la Reserva Federal de EE.UU."
+    ],
+    [
+     "2,4 %",
+     "Apreciación del dólar global (DXY) en el último mes"
+    ]
+   ],
+   "clave": [
+    "5,50 %",
+    "la tasa del BCP, por cuarta reunión igual"
+   ],
+   "fig": {
+    "k": "barras",
+    "u": "%",
+    "rows": [
+     [
+      "Tasa del BCP",
+      5.5,
+      1
+     ],
+     [
+      "Meta de inflación",
+      3.5
+     ],
+     [
+      "Inflación esperada 2026",
+      2.8
+     ],
+     [
+      "Inflación anual (nov)",
+      2.2
+     ],
+     [
+      "Crecimiento 2027",
+      3.5
+     ]
+    ]
+   },
+   "cap": "La tasa del BCP (5,50 %) frente a la meta de inflación (3,5 %), la inflación esperada para 2026 (2,8 %), la de noviembre (2,2 %) y el crecimiento previsto para 2027 (3,5 %).",
+   "pasos": [
+    "La inflación está por debajo de la meta y la economía se frena por Ueno y el clima",
+    "Eso justificaría bajar la tasa para estimular la demanda agregada",
+    "Pero la Fed sube su tasa y el dólar se fortalece en el mundo",
+    "Bajar la tasa aquí haría menos atractivo el guaraní y podría subir el dólar",
+    "El BCP mantiene la tasa en 5,50 % y espera a enero"
+   ],
+   "conceptos": [
+    [
+     "Tasa de política monetaria",
+     "Tasa que fija el banco central para influir en el crédito, la demanda agregada y la inflación."
+    ],
+    [
+     "Diferencial de tasas",
+     "Diferencia entre las tasas de dos países; mueve capitales y el tipo de cambio."
+    ],
+    [
+     "Inflación núcleo",
+     "Inflación sin alimentos ni energía, que muestra la tendencia de los precios."
+    ],
+    [
+     "Postura neutral",
+     "Una tasa que ni estimula ni frena la economía."
+    ]
+   ],
+   "diagramas": [
+    "politica-monetaria",
+    "tipo-cambio",
+    "da-oa-da"
+   ],
+   "rel": [
+    "tpm-noviembre",
+    "imaep-octubre",
+    "inflacion-nov"
+   ],
+   "pregunta": {
+    "q": "¿Por qué una suba de tasas en EE.UU. hace más difícil que el BCP baje la suya?",
+    "opts": [
+     "Porque bajar la tasa haría menos atractivos los activos en guaraníes y podría depreciar el guaraní",
+     "Porque el BCP debe copiar siempre a la Reserva Federal",
+     "Porque una tasa más baja reduce las exportaciones",
+     "Porque la inflación de Paraguay está por encima de la meta"
+    ],
+    "ok": 0,
+    "fb": "Con tasas más altas en EE.UU., si el BCP baja la suya se amplía la diferencia a favor del dólar: puede salir capital, caer la demanda de guaraníes y subir el tipo de cambio, lo que encarece las importaciones."
+   },
+   "evaluacion": {
+    "ganan": [
+     [
+      "Ahorristas en guaraníes",
+      "Siguen cobrando la misma tasa por sus depósitos."
+     ],
+     [
+      "Estabilidad cambiaria",
+      "Evitar un diferencial de tasas menor reduce la presión sobre el dólar."
+     ]
+    ],
+    "pierden": [
+     [
+      "Empresas y familias endeudadas",
+      "No reciben un abaratamiento del crédito justo cuando la economía se frena."
+     ],
+     [
+      "Sectores golpeados por Ueno y el clima",
+      "Construcción, comercio y mipymes necesitarían crédito más barato para recuperarse."
+     ]
+    ],
+    "corto": "El costo del crédito no cambia por decisión del BCP; la economía cierra el año con inflación baja y un crecimiento que se modera.",
+    "largo": "Si la inflación sigue lejos de la meta y la Fed deja de subir, el BCP tendría espacio para bajar la tasa en 2027; si las tasas de EE.UU. siguen subiendo, la política monetaria paraguaya quedará más condicionada por el exterior.",
+    "supuestos": [
+     "Que las expectativas de inflación sigan ancladas en 3,5 %",
+     "Que el petróleo no vuelva a subir por Medio Oriente"
+    ],
+    "conclusion": "Es una decisión prudente que prioriza la estabilidad del guaraní, pero deja sin estímulo monetario a una economía que pierde ritmo; muestra que un país pequeño y abierto no fija su tasa solo mirando hacia adentro."
+   }
+  },
+  {
+   "id": "deficit-2026-mef",
+   "fecha": "2026-12-17",
+   "medio": "ABC Color",
+   "url": "https://www.abc.com.py/economia/2026/12/17/paraguay-podria-cerrar-2026-con-un-deficit-fiscal-de-entre-35-y-36-del-pib-segun-mef/",
+   "mas": [
+    [
+     "Última Hora",
+     "https://www.ultimahora.com/gobierno-apura-emision-de-letras-del-tesoro-entre-diciembre-y-enero",
+     "2026-12-17"
+    ]
+   ],
+   "titulo": "El MEF admite que el déficit de 2026 llegará a 3,5 %-3,6 % del PIB: los ingresos suben 1,4 % y el gasto 9,7 %",
+   "unidad": "macro",
+   "tema": "3.6",
+   "kc": "eleccion",
+   "inst": [
+    "mef"
+   ],
+   "resumen": "El Ministerio de Economía y Finanzas revisó otra vez su previsión y ahora espera cerrar 2026 con un déficit fiscal de entre 3,5 % y 3,6 % del PIB, por encima del 3,2 % anunciado en agosto. Según ABC Color, los ingresos crecieron apenas 1,4 % y el gasto 9,7 %; el déficit anualizado llega a G. 12,3 billones (unos US$ 1.960 millones). Para pagar a proveedores, el MEF subastará Letras del Tesoro por hasta G. 3,1 billones (≈ US$ 498 millones) el 21 y 28 de diciembre y el 6 y 13 de enero, según Última Hora.",
+   "contexto": "El déficit fiscal es la diferencia entre lo que el Estado gasta y lo que recauda. El MEF lo atribuye a dos causas: el guaraní apreciado redujo la recaudación (muchos impuestos se cobran sobre valores en dólares que, convertidos, dan menos guaraníes) y el Gobierno priorizó pagar deudas atrasadas con proveedores de salud y obras. La Ley de Responsabilidad Fiscal fija un tope de 1,5 % del PIB, y el déficit 2026 duplica ese límite. Las Letras del Tesoro son deuda de corto plazo: según el MEF no cambian el déficit, solo dan liquidez para pagar antes. La deuda pública ronda el 35,5 % del PIB.",
+   "datos": [
+    [
+     "3,5 %-3,6 %",
+     "Déficit fiscal esperado para 2026 (% del PIB)"
+    ],
+    [
+     "3,2 %",
+     "Previsión anterior (agosto de 2026)"
+    ],
+    [
+     "1,4 %",
+     "Crecimiento de los ingresos públicos"
+    ],
+    [
+     "9,7 %",
+     "Crecimiento del gasto público"
+    ],
+    [
+     "G. 12,3 bill.",
+     "Déficit anualizado (≈ US$ 1.960 millones)"
+    ],
+    [
+     "G. 3,1 bill.",
+     "Tope de las Letras del Tesoro (≈ US$ 498 millones)"
+    ],
+    [
+     "≈35,5 %",
+     "Deuda del sector público sobre el PIB"
+    ]
+   ],
+   "clave": [
+    "3,6 %",
+    "del PIB: el déficit que espera el MEF para 2026"
+   ],
+   "fig": {
+    "k": "barras",
+    "u": "% del PIB",
+    "rows": [
+     [
+      "Tope de la ley",
+      1.5
+     ],
+     [
+      "Previsión de agosto",
+      3.2
+     ],
+     [
+      "Previsión de diciembre (máx.)",
+      3.6,
+      1
+     ]
+    ]
+   },
+   "cap": "El déficit esperado para 2026 (hasta 3,6 % del PIB) frente a la previsión de agosto (3,2 %) y al tope de la Ley de Responsabilidad Fiscal (1,5 %).",
+   "pasos": [
+    "El guaraní se aprecia y la recaudación crece solo 1,4 %",
+    "El Gobierno paga deudas atrasadas y el gasto sube 9,7 %",
+    "El déficit sube a 3,5 %-3,6 % del PIB",
+    "El Estado emite Letras del Tesoro y toma préstamos para financiarlo",
+    "Más deuda hoy significa más intereses y menos margen fiscal mañana"
+   ],
+   "conceptos": [
+    [
+     "Déficit fiscal",
+     "Cuando el gasto público supera a los ingresos del Estado en un año."
+    ],
+    [
+     "Letras del Tesoro",
+     "Deuda pública de corto plazo (menos de un año) para cubrir faltas de caja."
+    ],
+    [
+     "Regla fiscal",
+     "Límite legal al déficit (en Paraguay, 1,5 % del PIB) para que la deuda no crezca demasiado."
+    ],
+    [
+     "Política fiscal expansiva",
+     "Más gasto o menos impuestos para sostener la demanda agregada."
+    ]
+   ],
+   "diagramas": [
+    "politica-fiscal",
+    "da-oa-da"
+   ],
+   "rel": [
+    "deficit-octubre",
+    "letras-tesoro-cierre-2026",
+    "pgn-suspendido"
+   ],
+   "pregunta": {
+    "q": "Según el MEF, ¿por qué la apreciación del guaraní redujo la recaudación?",
+    "opts": [
+     "Porque los valores en dólares sobre los que se cobran impuestos equivalen a menos guaraníes",
+     "Porque subieron las tasas de los impuestos",
+     "Porque aumentaron mucho las importaciones",
+     "Porque bajó el gasto público"
+    ],
+    "ok": 0,
+    "fb": "Con un dólar más barato, las importaciones y otras bases valuadas en dólares se traducen en menos guaraníes, y los impuestos que se cobran sobre ellas recaudan menos."
+   },
+   "evaluacion": {
+    "ganan": [
+     [
+      "Proveedores de salud y obras",
+      "Cobran deudas atrasadas, lo que les da liquidez."
+     ],
+     [
+      "Hogares y empresas que dependen de la obra pública",
+      "El mayor gasto sostiene la demanda en un año golpeado por Ueno y el clima."
+     ]
+    ],
+    "pierden": [
+     [
+      "Contribuyentes futuros",
+      "Más deuda hoy implica más intereses y quizá más impuestos o menos gasto mañana."
+     ],
+     [
+      "Credibilidad fiscal",
+      "El déficit duplica el tope legal y se revisa al alza otra vez en pocos meses."
+     ]
+    ],
+    "corto": "El gasto extra y el pago a proveedores sostienen la demanda agregada a fin de año, financiados con Letras y préstamos.",
+    "largo": "Si el déficit no vuelve hacia 1,5 %, la deuda seguirá subiendo y crecerá el gasto en intereses, con riesgo para la calificación del país.",
+    "supuestos": [
+     "Que la recaudación se recupere en 2027, como espera el MEF",
+     "Que las tasas de interés para Paraguay no suban por Ueno"
+    ],
+    "conclusion": "Un déficit más alto puede amortiguar los golpes de este año, pero repetir desvíos frente a la regla fiscal debilita la confianza; el desafío es ordenar el gasto sin frenar la economía."
+   }
+  },
+  {
+   "id": "ueno-deficit-bcp-12-7",
+   "fecha": "2026-12-17",
+   "medio": "Última Hora",
+   "url": "https://www.ultimahora.com/el-agujero-de-ueno-bank-es-de-g-12-7-billones-y-su-cartera-se-desplomo-en-g-10-2-billones",
+   "mas": [
+    [
+     "ABC Color",
+     "https://www.abc.com.py/economia/2026/12/17/ueno-bank-bcp-confirma-un-deficit-de-us-2019-millones-tras-evaluacion-de-activos/",
+     "2026-12-17"
+    ]
+   ],
+   "titulo": "Ueno: el BCP fija el agujero en G. 12,7 billones (≈ US$ 2.019 millones) y culpa a créditos concentrados y sin garantías",
+   "unidad": "micro",
+   "tema": "2.10",
+   "kc": "eficiencia",
+   "inst": [
+    "bcp"
+   ],
+   "resumen": "El BCP informó al Ejecutivo, al Congreso y a la Contraloría que el déficit de Ueno es de unos G. 12,7 billones. El banco tenía activos por G. 25,1 billones al empezar la resolución, pero tras la evaluación solo G. 9,5 billones se consideraron transferibles, frente a obligaciones por G. 22,2 billones. La cartera de créditos perdió G. 10,2 billones de valor y las inversiones G. 2,6 billones; ABC Color lo calcula en unos US$ 2.019 millones al cambio del jueves.",
+   "contexto": "La Superintendencia de Bancos detectó créditos concentrados en pocas empresas, deudores sin capacidad de pago y falta de garantías efectivas: un caso de información asimétrica y riesgo moral, porque quienes prestaban tenían más información que los ahorristas y el regulador. El BCP aclara que el déficit no es necesariamente una pérdida definitiva, porque seguirá recuperando activos. Según el BCP, los activos elegidos alcanzan para cubrir todos los depósitos privados y de las cajas previsionales, mediante la Ley 7756/2026, promulgada el 15 de diciembre. La diferencia la absorberán otros acreedores, como los bonistas y el fondo de garantía.",
+   "datos": [
+    [
+     "G. 12,7 bill.",
+     "Déficit de Ueno (≈ US$ 2.019 millones, según ABC Color)"
+    ],
+    [
+     "G. 25,1 bill.",
+     "Activos al inicio de la resolución"
+    ],
+    [
+     "G. 9,5 bill.",
+     "Activos considerados para transferir"
+    ],
+    [
+     "G. 22,2 bill.",
+     "Obligaciones de Ueno"
+    ],
+    [
+     "G. 10,2 bill.",
+     "Caída del valor de la cartera de créditos"
+    ],
+    [
+     "G. 2,6 bill.",
+     "Caída del valor de las inversiones"
+    ]
+   ],
+   "clave": [
+    "G. 12,7 bill.",
+    "el agujero de Ueno según el BCP"
+   ],
+   "fig": {
+    "k": "barras",
+    "u": "billones de G.",
+    "rows": [
+     [
+      "Activos al inicio",
+      25.1
+     ],
+     [
+      "Obligaciones",
+      22.2
+     ],
+     [
+      "Activos transferibles",
+      9.5
+     ],
+     [
+      "Déficit",
+      12.7,
+      1
+     ]
+    ]
+   },
+   "cap": "Ueno: activos al inicio (G. 25,1 billones), obligaciones (G. 22,2 billones), activos transferibles tras la evaluación (G. 9,5 billones) y el déficit resultante (G. 12,7 billones).",
+   "pasos": [
+    "Ueno presta mucho a pocas empresas, sin garantías suficientes",
+    "Los ahorristas y el regulador no ven a tiempo el riesgo (información asimétrica)",
+    "Al revisar la cartera, gran parte de los créditos vale mucho menos",
+    "Los activos transferibles no alcanzan para cubrir las obligaciones: déficit de G. 12,7 billones",
+    "La pérdida se reparte entre acreedores no protegidos y el fondo de garantía"
+   ],
+   "conceptos": [
+    [
+     "Información asimétrica",
+     "Cuando una parte de un intercambio sabe más que la otra (el banco sabe más que el ahorrista)."
+    ],
+    [
+     "Riesgo moral",
+     "Tomar más riesgo cuando otro carga con parte de las pérdidas."
+    ],
+    [
+     "Concentración de crédito",
+     "Prestar una gran parte del dinero a pocos deudores, lo que multiplica el riesgo."
+    ],
+    [
+     "Orden de prelación",
+     "El orden en que se paga a los acreedores cuando una entidad se liquida."
+    ]
+   ],
+   "diagramas": [
+    "oferta-demanda"
+   ],
+   "rel": [
+    "ueno-devolucion",
+    "ueno-perdidas-reparto",
+    "ueno-etapa-especial"
+   ],
+   "pregunta": {
+    "q": "Ueno prestó mucho a pocas empresas vinculadas sin garantías, y los ahorristas no lo sabían. ¿Qué falla de mercado describe mejor esto?",
+    "opts": [
+     "Información asimétrica",
+     "Externalidad positiva",
+     "Bien público",
+     "Monopolio natural"
+    ],
+    "ok": 0,
+    "fb": "El banco tenía información sobre el riesgo de sus créditos que los ahorristas no tenían; por eso los bancos se regulan y supervisan."
+   },
+   "evaluacion": {
+    "ganan": [
+     [
+      "Depositantes privados y cajas previsionales",
+      "Según el BCP, los activos alcanzan para cubrir todos sus depósitos."
+     ],
+     [
+      "Bancos que reciben activos sanos",
+      "Suman clientes y cartera de calidad."
+     ]
+    ],
+    "pierden": [
+     [
+      "Bonistas y acreedores no protegidos",
+      "Están detrás en el orden de pago y pueden cobrar poco."
+     ],
+     [
+      "Fondo de garantía y contribuyentes",
+      "Cubren parte del agujero, lo que puede requerir bonos del Tesoro."
+     ],
+     [
+      "Confianza en la supervisión",
+      "Un déficit tan grande muestra que los controles fallaron."
+     ]
+    ],
+    "corto": "Sigue el traspaso de depósitos y activos a otros bancos; el monto definitivo de la pérdida dependerá de cuánto se recupere.",
+    "largo": "El caso puede llevar a reglas más estrictas sobre concentración de créditos y vinculados, y a un fondo de garantía con aportes más altos.",
+    "supuestos": [
+     "Que la recuperación de activos no empeore el déficit",
+     "Que el traspaso de depósitos siga sin corridas en otros bancos"
+    ],
+    "conclusion": "El informe confirma que el problema fue de gestión del riesgo y de supervisión; cubrir a los ahorristas evita una crisis mayor, pero el costo de la información asimétrica termina repartido entre acreedores y el Estado."
+   }
+  },
+  {
+   "id": "ueno-crisis-90",
+   "fecha": "2026-12-17",
+   "medio": "ABC Color",
+   "url": "https://www.abc.com.py/economia/2026/12/17/crisis-de-ueno-paraguay-corre-el-riesgo-de-revivir-el-estancamiento-economico-de-los-anos-90/",
+   "titulo": "¿Volverán los años 90? Un economista estima que Ueno costaría entre 1 % y 2,8 % del PIB potencial; con una segunda ola, hasta 10 %",
+   "unidad": "macro",
+   "tema": "3.2",
+   "kc": "cambio",
+   "inst": [
+    "bcp"
+   ],
+   "resumen": "En su informe «Paraguay 2027», el economista Wildo González compara la crisis de Ueno con las crisis bancarias de 1995-2002, según ABC Color. Entre 1995 y 1998 cerraron 13 bancos, un tercio del sistema, y el costo fiscal llegó al 13 % del PIB; Ueno, en cambio, tenía cerca del 8 % del crédito. González calcula una pérdida de producción de entre 1 % y 2,8 % frente a un escenario sin crisis, que podría subir a 7 %-10 % si llegan una segunda ola financiera, una mala cosecha y un corte del financiamiento.",
+   "contexto": "La pérdida de producción mide cuánto deja de producir la economía frente a lo que habría producido sin la crisis: es una brecha respecto de la tendencia, no una caída del PIB. En los 90, el problema fue la secuencia de golpes (1995, 1997, 1998, 2002) encadenados con Brasil, Argentina y crisis fiscales: entre 1996 y 2002 el crecimiento promedio fue de solo 0,2 % al año, y en 2002 el PIB real estaba 27 % por debajo de su trayectoria previa. Hoy la morosidad del sistema sin Ueno es de 2,7 % (en los 90 llegó a 8,1 %) y el costo fiscal estimado es de 0,1 % a 1,5 % del PIB. La lección del informe: una crisis aislada se absorbe; varias seguidas pueden dejar una economía estancada años.",
+   "datos": [
+    [
+     "1 %-2,8 %",
+     "Pérdida de producción estimada por Ueno frente a un escenario sin crisis"
+    ],
+    [
+     "7 %-10 %",
+     "Pérdida si hay una segunda ola, mala cosecha y corte del financiamiento"
+    ],
+    [
+     "0,1 %-1,5 %",
+     "Costo fiscal estimado de Ueno (% del PIB)"
+    ],
+    [
+     "13 %",
+     "Costo fiscal de la crisis de los 90 (% del PIB de 1998, según el FMI)"
+    ],
+    [
+     "13",
+     "Bancos cerrados entre 1995 y 1998 (un tercio del sistema)"
+    ],
+    [
+     "0,2 %",
+     "Crecimiento promedio anual entre 1996 y 2002 (4,7 % en 1991-1995)"
+    ],
+    [
+     "2,7 %",
+     "Morosidad del sistema en octubre de 2026, sin Ueno (8,1 % en los 90)"
+    ]
+   ],
+   "clave": [
+    "1 %-2,8 %",
+    "de producción perdida por Ueno, según el informe"
+   ],
+   "fig": {
+    "k": "macro",
+    "mueve": "D",
+    "dir": -1
+   },
+   "cap": "La crisis bancaria reduce el crédito y la confianza: la DA se desplaza a la izquierda y el PIB real queda por debajo del potencial (brecha recesiva).",
+   "pasos": [
+    "Un banco grande quiebra y se pierde confianza en el sistema",
+    "Los bancos prestan con más cautela y hogares y empresas gastan menos",
+    "Baja la demanda agregada: el PIB real queda por debajo del potencial",
+    "Si llegan más golpes seguidos, la caída se prolonga y se pierde inversión",
+    "La economía puede tardar años en volver a su tendencia, como en 1996-2002"
+   ],
+   "conceptos": [
+    [
+     "PIB potencial",
+     "Lo que la economía puede producir usando plenamente sus recursos."
+    ],
+    [
+     "Brecha recesiva",
+     "Cuando el PIB real está por debajo del potencial y hay recursos ociosos."
+    ],
+    [
+     "Costo fiscal de una crisis bancaria",
+     "Lo que el Estado gasta para cubrir depósitos o rescatar el sistema."
+    ],
+    [
+     "Morosidad",
+     "Parte de los créditos que no se pagan a tiempo."
+    ]
+   ],
+   "diagramas": [
+    "da-oa-oacp",
+    "da-oa-da"
+   ],
+   "rel": [
+    "ueno-empleo-credito-2027",
+    "ueno-perdidas-reparto",
+    "ueno-deficit-bcp-12-7"
+   ],
+   "pregunta": {
+    "q": "El informe estima que en 2002 el PIB real estaba 27 % por debajo de su trayectoria previa. ¿Qué significa?",
+    "opts": [
+     "Que la economía produjo mucho menos de lo que habría producido sin las crisis",
+     "Que el PIB cayó 27 % en un año",
+     "Que la inflación fue de 27 %",
+     "Que el desempleo llegó a 27 %"
+    ],
+    "ok": 0,
+    "fb": "Es una brecha frente a la tendencia: la economía no necesariamente se achicó 27 %, sino que dejó de crecer lo que habría crecido."
+   },
+   "evaluacion": {
+    "ganan": [
+     [
+      "Ahorristas de bancos sólidos",
+      "Un sistema con baja morosidad (2,7 %) les da más seguridad que en los 90."
+     ],
+     [
+      "Estado con más herramientas",
+      "Hoy hay fondo de garantía y leyes de resolución que limitan el contagio."
+     ]
+    ],
+    "pierden": [
+     [
+      "Trabajadores y empresas dependientes del crédito",
+      "Menos crédito significa menos inversión y empleo."
+     ],
+     [
+      "Contribuyentes",
+      "El costo fiscal podría llegar a 1,5 % del PIB."
+     ]
+    ],
+    "corto": "La economía crece menos que su potencial mientras se ordena el sistema financiero tras Ueno.",
+    "largo": "Si no hay nuevos golpes, la pérdida sería acotada; si se suman una mala cosecha y otra crisis, podría repetirse un estancamiento largo como el de 1996-2002.",
+    "supuestos": [
+     "Que no haya una segunda ola de problemas financieros",
+     "Que la cosecha 2027 sea normal y el financiamiento siga disponible"
+    ],
+    "conclusion": "Paraguay está mejor preparado que en los 90, pero el informe recuerda que lo peligroso es la suma de crisis; cuidar la confianza y la política fiscal es clave para que Ueno quede como un golpe aislado."
+   }
+  },
   {
    "id": "spotify-precios-region",
    "fecha": "2026-12-15",
@@ -1166,7 +1760,7 @@
    "unidad": "macro",
    "tema": "3.6",
    "kc": "eleccion",
-   "resumen": "El Senado aprobó con 30 votos un proyecto que autoriza emitir Letras del Tesoro por hasta G. 3,1 billones (unos US$ 489,7 millones) para cerrar el ejercicio fiscal 2026; ahora pasa a Diputados. El ministro de Economía, Oscar Lovera, explicó que en diciembre el Tesoro debe pagar G. 1,9 billones de aguinaldo y G. 500.000 millones de gratificaciones a jubilados, además de sueldos y deudas con proveedores. Al 20 de noviembre, los ingresos tributarios crecían apenas 1,3 % nominal, frente al 8 % proyectado. El 14 de diciembre Diputados sancionó las letras (unos US$ 493,6 millones) y un nuevo préstamo del Banco Mundial: en total, casi US$ 650 millones de deuda nueva. Según la diputada Cristina Villalba, el dinero irá a proveedores de 28 entidades, entre ellas Salud (US$ 72 millones), Hambre Cero (US$ 50 millones) y el MDS (US$ 28 millones) (Última Hora).",
+   "resumen": "El Senado aprobó con 30 votos un proyecto que autoriza emitir Letras del Tesoro por hasta G. 3,1 billones (unos US$ 489,7 millones) para cerrar el ejercicio fiscal 2026; ahora pasa a Diputados. El ministro de Economía, Oscar Lovera, explicó que en diciembre el Tesoro debe pagar G. 1,9 billones de aguinaldo y G. 500.000 millones de gratificaciones a jubilados, además de sueldos y deudas con proveedores. Al 20 de noviembre, los ingresos tributarios crecían apenas 1,3 % nominal, frente al 8 % proyectado. El 14 de diciembre Diputados sancionó las letras (unos US$ 493,6 millones) y un nuevo préstamo del Banco Mundial: en total, casi US$ 650 millones de deuda nueva. Según la diputada Cristina Villalba, el dinero irá a proveedores de 28 entidades, entre ellas Salud (US$ 72 millones), Hambre Cero (US$ 50 millones) y el MDS (US$ 28 millones) (Última Hora). El MEF publicó el calendario de subastas: 21 y 28 de diciembre y 6 y 13 de enero, con un tope de G. 3,1 billones; la gerente de Economía, Nathalia Rodríguez, dijo que todo se destinará al pago de proveedores, según Última Hora (17 dic).",
    "contexto": "Cuando el Estado recauda menos de lo previsto pero mantiene el gasto, se abre una brecha que debe cubrir con deuda. Según Última Hora, la caída se explica sobre todo por la apreciación del guaraní (que reduce el valor en guaraníes de los impuestos ligados al dólar) y por menores ingresos de las binacionales, que cayeron hasta 15 %. Las letras son deuda de corto plazo (máximo 12 meses): el ministro dice que se pagarán con la mayor recaudación de algunos meses de 2027. Varios senadores criticaron que la deuda financie gasto corriente y no inversión.",
    "datos": [
     [
@@ -1312,6 +1906,11 @@
      "Última Hora",
      "https://www.ultimahora.com/sancionan-nuevas-deudas-por-casi-usd-650-millones-para-pagar-a-proveedores",
      "2026-12-14"
+    ],
+    [
+     "Última Hora",
+     "https://www.ultimahora.com/gobierno-apura-emision-de-letras-del-tesoro-entre-diciembre-y-enero",
+     "2026-12-17"
     ]
    ]
   },
@@ -1849,149 +2448,6 @@
    ]
   },
   {
-   "id": "tarjetas-mora-oct",
-   "fecha": "2026-12-07",
-   "medio": "ABC Color",
-   "url": "https://www.abc.com.py/negocios/2026/12/07/saldo-de-tarjeteo-sigue-creciendo-y-la-mora-tambien-estos-datos-revela-el-bcp-al-mes-de-octubre/",
-   "titulo": "Deuda con tarjeta: las líneas chicas crecen 34 % y su mora sube a 8,6 %",
-   "unidad": "macro",
-   "tema": "3.2",
-   "kc": "bienestar",
-   "resumen": "Según los indicadores financieros del BCP a octubre, citados por ABC Color, el saldo de las tarjetas de crédito con líneas de hasta G. 3 millones llegó a G. 1,71 billones, 34,3 % más que un año antes, aunque venía creciendo cerca de 50 %. La morosidad de esas líneas subió a 8,6 %, frente a 7,3 % en octubre de 2025. Toda la cartera de tarjetas suma G. 7,50 billones (+23,5 %) y su mora pasó de 4,7 % a 6,1 %.",
-   "contexto": "Las líneas pequeñas son las de los hogares con menos ingresos, que usan la tarjeta para llegar a fin de mes. El crédito al consumo permite gastar hoy ingresos futuros: sostiene el consumo, el mayor componente de la demanda agregada, pero aumenta la deuda de los hogares. Si la mora sigue subiendo, los bancos endurecen el crédito y el consumo cae justo cuando la economía ya sufre por Ueno. Por eso el FMI pidió al país medidas prudenciales ante el rápido crecimiento de los préstamos de consumo.",
-   "datos": [
-    [
-     "G. 1,71 billones",
-     "Saldo de tarjetas con líneas de hasta G. 3 millones (octubre 2026)"
-    ],
-    [
-     "+34,3 %",
-     "Crecimiento interanual de ese saldo (venía cerca de 50 %)"
-    ],
-    [
-     "8,6 %",
-     "Mora en líneas de hasta G. 3 millones (7,3 % un año antes, 7,6 % en septiembre)"
-    ],
-    [
-     "G. 7,50 billones",
-     "Cartera total de tarjetas, +23,5 % interanual"
-    ],
-    [
-     "6,1 %",
-     "Mora de toda la cartera de tarjetas (4,7 % un año antes)"
-    ],
-    [
-     "4,3 %",
-     "Mora de las líneas de más de G. 10 millones"
-    ]
-   ],
-   "clave": [
-    "8,6 %",
-    "mora de las tarjetas con líneas de hasta G. 3 millones"
-   ],
-   "fig": {
-    "k": "barras",
-    "u": "% de mora",
-    "rows": [
-     [
-      "Líneas hasta G. 3 M",
-      8.6,
-      1
-     ],
-     [
-      "Líneas G. 5-10 M",
-      7.1,
-      0
-     ],
-     [
-      "Líneas más de G. 10 M",
-      4.3,
-      0
-     ],
-     [
-      "Total tarjetas",
-      6.1,
-      0
-     ]
-    ]
-   },
-   "cap": "Mora de las tarjetas de crédito por tamaño de la línea, octubre de 2026: es más alta en las líneas chicas, las de los hogares más vulnerables.",
-   "pasos": [
-    "Los ingresos de muchos hogares no alcanzan",
-    "Usan la tarjeta para gastos diarios y crece la deuda",
-    "El consumo se sostiene a corto plazo",
-    "Sube la mora porque la deuda crece más que los ingresos",
-    "Los bancos pueden restringir el crédito y el consumo caería"
-   ],
-   "conceptos": [
-    [
-     "Consumo",
-     "Gasto de los hogares; el mayor componente de la demanda agregada."
-    ],
-    [
-     "Morosidad",
-     "Parte de los préstamos que se pagan con atraso."
-    ],
-    [
-     "Medidas macroprudenciales",
-     "Reglas para limitar riesgos del sistema financiero, como topes al crédito de consumo."
-    ]
-   ],
-   "diagramas": [
-    "da-oa-da",
-    "politica-monetaria"
-   ],
-   "rel": [
-    "pagos-bancard",
-    "consumo-cae",
-    "ueno-empleo-credito-2027"
-   ],
-   "pregunta": {
-    "q": "¿Por qué un aumento de la mora puede reducir la demanda agregada?",
-    "opts": [
-     "Porque los bancos prestan menos y los hogares consumen menos",
-     "Porque baja la tasa de interés",
-     "Porque aumentan las exportaciones",
-     "Porque el Estado gasta más"
-    ],
-    "ok": 0,
-    "fb": "Con más atrasos, los bancos se vuelven más cautelosos y dan menos crédito; los hogares endeudados también recortan gastos, y cae el consumo (C), parte de la DA."
-   },
-   "evaluacion": {
-    "ganan": [
-     [
-      "Bancos y emisores de tarjetas",
-      "Cobran intereses altos sobre un saldo que crece 23,5 %."
-     ],
-     [
-      "Comercios",
-      "Venden más gracias al consumo financiado."
-     ]
-    ],
-    "pierden": [
-     [
-      "Hogares de menores ingresos",
-      "Se endeudan para gastos diarios y su mora llega a 8,6 %."
-     ],
-     [
-      "Estabilidad financiera",
-      "Más mora en un año de crisis bancaria aumenta el riesgo del sistema."
-     ]
-    ],
-    "corto": "El consumo se sostiene con deuda, pero la mora sigue subiendo y el crecimiento del crédito se frena.",
-    "largo": "Si los ingresos no mejoran, más hogares sobreendeudados reducirán su consumo y los bancos endurecerán el crédito.",
-    "supuestos": [
-     "Que el empleo no empeore por la crisis de Ueno",
-     "Que las tasas de las tarjetas no suban",
-     "Que el BCP no aplique nuevas medidas prudenciales"
-    ],
-    "conclusion": "El crédito con tarjeta suaviza el consumo, pero su crecimiento con mora en alza muestra hogares frágiles; medidas prudenciales podrían reducir riesgos, aunque a costa de menos consumo a corto plazo."
-   },
-   "inst": [
-    "bcp"
-   ]
-  },
-  {
    "id": "mercosur-ue-desafios",
    "fecha": "2026-12-08",
    "medio": "ABC Color",
@@ -2115,448 +2571,6 @@
     "brasil",
     "argentina"
    ]
-  },
-  {
-   "id": "pension-tributos",
-   "fecha": "2026-12-07",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.py/politica/2026/12/07/mds-planteara-excluir-de-la-ley-de-pension-universal-a-adultos-mayores-que-tributan/",
-   "titulo": "Pensión para adultos mayores: el MDS quiere excluir a quienes pagan cualquier impuesto",
-   "unidad": "macro",
-   "tema": "3.4",
-   "kc": "equidad",
-   "resumen": "El ministro de Desarrollo Social, Tadeo Rojas, dijo a Unicanal, según La Nación, que el programa de pensión universal para adultos mayores tiene 378.600 beneficiarios y sumó más de 85.000 desde 2024. Hoy la ley excluye solo a quienes pagan el IRP; el MDS propondrá excluir a quien pague cualquier tributo, como el IVA. En 2026 el programa llega a los 68 años y desde febrero quiere bajar a 67, según la caja que se le asigne; hay 30.000 personas de 66 años y 35.000 de 65.",
-   "contexto": "La pensión no contributiva es una transferencia del Estado que reduce la pobreza en la vejez y la desigualdad de ingresos. Con recursos limitados, el Gobierno debe elegir entre ampliar la cobertura (bajar la edad) o focalizar mejor para llegar a los más pobres. Usar el pago de impuestos como señal de ingresos es una forma barata de focalizar, pero puede dejar afuera a personas que pagan IVA con negocios pequeños y siguen siendo pobres. Es un caso de costo de oportunidad del gasto público y de la tensión entre eficiencia y equidad.",
-   "datos": [
-    [
-     "378.600",
-     "Beneficiarios de la pensión para adultos mayores"
-    ],
-    [
-     "85.000+",
-     "Nuevos beneficiarios desde 2024"
-    ],
-    [
-     "68 → 67 años",
-     "Edad que cubre el programa en 2026 y meta desde febrero"
-    ],
-    [
-     "30.000 / 35.000",
-     "Personas de 66 y de 65 años que se sumarían al bajar la edad"
-    ]
-   ],
-   "clave": [
-    "378.600",
-    "adultos mayores reciben la pensión"
-   ],
-   "fig": {
-    "k": "lorenz"
-   },
-   "cap": "Las transferencias a los adultos mayores pobres acercan la curva de Lorenz a la línea de igualdad.",
-   "pasos": [
-    "El Estado paga una pensión a adultos mayores sin jubilación",
-    "Sube el ingreso de los hogares más pobres",
-    "La caja es limitada y hay que elegir a quién cubrir",
-    "El MDS propone excluir a quien pague cualquier impuesto",
-    "Se libera dinero para bajar la edad de 68 a 67 años"
-   ],
-   "conceptos": [
-    [
-     "Pago de transferencia",
-     "Dinero que el Estado entrega sin recibir un bien a cambio, como una pensión."
-    ],
-    [
-     "Focalización",
-     "Dirigir un programa a quienes más lo necesitan."
-    ],
-    [
-     "Costo de oportunidad",
-     "Lo que se deja de hacer con el mismo dinero, por ejemplo cubrir a más personas."
-    ]
-   ],
-   "diagramas": [
-    "lorenz",
-    "politica-fiscal"
-   ],
-   "rel": [],
-   "pregunta": {
-    "q": "¿Cuál es el principal riesgo de excluir de la pensión a quien paga IVA?",
-    "opts": [
-     "Dejar afuera a personas pobres con pequeños negocios",
-     "Aumentar la inflación",
-     "Subir el desempleo de los jóvenes",
-     "Bajar las exportaciones"
-    ],
-    "ok": 0,
-    "fb": "Pagar IVA muestra actividad económica, pero no necesariamente ingresos altos: una pequeña despensa puede pagar IVA y su dueña seguir siendo pobre. La focalización puede cometer errores de exclusión."
-   },
-   "evaluacion": {
-    "ganan": [
-     [
-      "Adultos mayores de 67 años sin ingresos",
-      "Podrían entrar al programa con el dinero que se libera."
-     ],
-     [
-      "El Estado",
-      "Gasta mejor si la pensión llega a quienes más la necesitan."
-     ]
-    ],
-    "pierden": [
-     [
-      "Adultos mayores con pequeños negocios",
-      "Podrían perder la pensión aunque sus ingresos sean bajos."
-     ]
-    ],
-    "corto": "Si el Congreso cambia la ley, algunos beneficiarios saldrían del programa y otros de 67 años entrarían.",
-    "largo": "Una mejor focalización puede bajar la pobreza en la vejez con el mismo presupuesto, si los criterios no excluyen a pobres.",
-    "supuestos": [
-     "Que el Congreso apruebe la modificación",
-     "Que el pago de impuestos refleje bien los ingresos",
-     "Que el MDS reciba la caja para bajar la edad"
-    ],
-    "conclusion": "Focalizar mejor ayuda a la equidad con recursos escasos, pero usar cualquier impuesto como filtro es un criterio grueso: conviene medir ingresos reales para no excluir a personas pobres."
-   },
-   "inst": [
-    "mef"
-   ]
-  },
-  {
-   "id": "financiamiento-2027",
-   "fecha": "2026-12-07",
-   "medio": "ABC Color",
-   "url": "https://www.abc.com.py/economia/2026/12/07/paraguay-necesitaria-us-4700-millones-de-financiamiento-en-2027-ante-deterioro-fiscal-afirma-economista/",
-   "opinion": false,
-   "titulo": "Un economista calcula que el Estado necesitará US$ 4.730 millones en 2027 y un déficit de 4,8 % del PIB",
-   "unidad": "macro",
-   "tema": "3.6",
-   "kc": "sostenibilidad",
-   "inst": [
-    "mef"
-   ],
-   "resumen": "Según un informe del economista Wildo González que publicó ABC Color, el déficit fiscal de 2027 llegaría a 4,8 % del PIB en su escenario central (entre 4,7 % y 5 %), por encima del 3,9 % que prevé el Presupuesto y más del triple del tope de 1,5 % de la Ley de Responsabilidad Fiscal. Sumando amortizaciones (US$ 1.100 millones) y vencimientos de bonos de corto plazo, el Estado necesitaría unos US$ 4.730 millones (7,2 % del PIB), de los que unos US$ 3.500 millones saldrían de bonos. La deuda pública quedaría entre 39 % y 43 % del PIB a fines de 2027, y entre 48 % y 50 % si el dólar volviera a los G. 7.546 de 2025.",
-   "contexto": "El informe dice que el problema es anterior a la crisis de Ueno: al 20 de noviembre la recaudación crecía 1,3 % (contra 8 % presupuestado) mientras el gasto subía 10,8 %, y el faltante de ingresos llegaba a unos G. 2,5 billones. Además, unos US$ 650 millones de gasto social que hoy paga Itaipú dejarían de estar disponibles en 2027; si el Tesoro los absorbe todos, el déficit llegaría a 5,5 % del PIB. Como cerca de 70 % de la deuda está en dólares, cada depreciación de 10 % del guaraní suma unos tres puntos a la deuda sobre el PIB: es el riesgo cambiario de endeudarse en moneda extranjera. El economista advierte que si el Estado coloca demasiados bonos en el mercado local empezaría a competir con las empresas por el crédito (efecto expulsión), y que un clima adverso podría llevar el PIB a −0,5 % y el déficit a 5,4 %.",
-   "datos": [
-    [
-     "4,8 % del PIB",
-     "Déficit fiscal 2027 en el escenario central del informe (rango 4,7 %-5 %)"
-    ],
-    [
-     "3,9 %",
-     "Déficit previsto en el Presupuesto 2027"
-    ],
-    [
-     "1,5 %",
-     "Tope de déficit de la Ley de Responsabilidad Fiscal"
-    ],
-    [
-     "US$ 4.730 M",
-     "Necesidades brutas de financiamiento 2027 (7,2 % del PIB)"
-    ],
-    [
-     "US$ 1.100 M",
-     "Amortizaciones de deuda estimadas para 2027"
-    ],
-    [
-     "G. 3,1 billones",
-     "Vencimientos de bonos del Tesoro de corto plazo en 2027"
-    ],
-    [
-     "+1,3 % vs +10,8 %",
-     "Recaudación del Tesoro y gasto, al 20 de noviembre de 2026"
-    ],
-    [
-     "≈ 70 %",
-     "Parte de la deuda pública en dólares"
-    ],
-    [
-     "39 %-43 % del PIB",
-     "Deuda pública proyectada a fines de 2027 (48 %-50 % con dólar a G. 7.546)"
-    ],
-    [
-     "3,1 %",
-     "Crecimiento proyectado para 2027 (potencial: 3,8 %)"
-    ]
-   ],
-   "clave": [
-    "US$ 4.730 M",
-    "que el Estado tendría que conseguir en 2027"
-   ],
-   "fig": {
-    "k": "barras",
-    "u": "% del PIB",
-    "rows": [
-     [
-      "Tope legal (LRF)",
-      1.5,
-      0
-     ],
-     [
-      "Presupuesto 2027",
-      3.9,
-      0
-     ],
-     [
-      "Escenario central",
-      4.8,
-      1
-     ],
-     [
-      "Con clima adverso",
-      5.4,
-      0
-     ],
-     [
-      "Si el Tesoro paga todo el gasto de Itaipú",
-      5.5,
-      0
-     ]
-    ]
-   },
-   "cap": "Déficit fiscal de 2027 según el informe de Wildo González: todos los escenarios superan el 3,9 % del Presupuesto y más que triplican el tope de 1,5 % de la ley.",
-   "pasos": [
-    "La recaudación crece mucho menos que el gasto en 2026",
-    "Itaipú deja de financiar parte del gasto social y el Tesoro tiene que absorberlo",
-    "El déficit sube y hay que pagar además los vencimientos de deuda",
-    "El Estado emite más bonos, en dólares y en guaraníes",
-    "Más deuda en dólares expone las cuentas al tipo de cambio; demasiada deuda local encarece el crédito para las empresas"
-   ],
-   "conceptos": [
-    [
-     "Déficit fiscal",
-     "Cuando el gasto del Estado supera sus ingresos en un año"
-    ],
-    [
-     "Necesidades de financiamiento",
-     "Déficit más los vencimientos de deuda que hay que pagar o renovar"
-    ],
-    [
-     "Efecto expulsión (crowding out)",
-     "El Estado se endeuda en el mercado local, sube la tasa y se reduce el crédito a las empresas"
-    ],
-    [
-     "Riesgo cambiario de la deuda",
-     "Si el guaraní se deprecia, la deuda en dólares pesa más medida en guaraníes y sobre el PIB"
-    ],
-    [
-     "Regla fiscal",
-     "Límite legal al déficit, como el 1,5 % del PIB de la Ley de Responsabilidad Fiscal"
-    ]
-   ],
-   "diagramas": [
-    "politica-fiscal",
-    "bonos",
-    "da-oa-oacp"
-   ],
-   "rel": [
-    "pgn-suspendido",
-    "deficit-octubre",
-    "isc-diesel",
-    "ueno-empleo-credito-2027"
-   ],
-   "pregunta": {
-    "q": "Según el informe, ¿por qué una depreciación del guaraní empeoraría la situación fiscal?",
-    "opts": [
-     "Porque cerca de 70 % de la deuda está en dólares y pesa más medida en guaraníes y sobre el PIB",
-     "Porque baja automáticamente la recaudación del IVA",
-     "Porque obliga al BCP a subir la tasa de interés",
-     "Porque reduce las exportaciones de soja"
-    ],
-    "ok": 0,
-    "fb": "Con deuda en dólares, cada 10 % de depreciación suma unos tres puntos a la relación deuda/PIB: el mismo monto en dólares equivale a más guaraníes."
-   },
-   "evaluacion": {
-    "ganan": [
-     [
-      "Inversores en bonos del Paraguay",
-      "Con más necesidad de financiamiento el Estado debe ofrecer tasas atractivas para colocar US$ 3.500 millones en bonos"
-     ],
-     [
-      "Proveedores y contratistas del Estado",
-      "Parte del déficit financia el pago de deudas atrasadas y obras del MOPC"
-     ]
-    ],
-    "pierden": [
-     [
-      "Contribuyentes futuros",
-      "Más deuda hoy significa más intereses y amortizaciones que pagar mañana"
-     ],
-     [
-      "Empresas que piden crédito",
-      "Si el Estado coloca demasiados bonos en el mercado local, compite por los mismos fondos y encarece el crédito"
-     ],
-     [
-      "Beneficiarios del gasto social de Itaipú",
-      "Unos US$ 650 millones dejarían de estar disponibles y el Estado decidirá qué programas sigue financiando"
-     ]
-    ],
-    "corto": "El Gobierno tendría que salir a emitir bonos temprano en 2027, antes de conocer la cosecha y la decisión de Fitch, con un déficit muy por encima de la regla fiscal.",
-    "largo": "Si los déficits altos se repiten, la deuda podría acercarse al 50 % del PIB, encarecer el financiamiento y poner en riesgo el grado de inversión; una consolidación creíble, en cambio, bajaría el riesgo país.",
-    "supuestos": [
-     "Son proyecciones de un economista privado, no cifras oficiales",
-     "El escenario central supone que el Tesoro absorbe un tercio del gasto social de Itaipú",
-     "Dependen del tipo de cambio, del clima y de la demanda de los inversores por bonos paraguayos"
-    ],
-    "conclusion": "El déficit puede ser útil para sostener la demanda agregada en una crisis, pero el informe muestra que el problema es estructural (gasto rígido, recaudación débil y fin de los fondos de Itaipú); sin una corrección, el costo recae en más deuda y más riesgo cambiario."
-   }
-  },
-  {
-   "id": "mopc-licitaciones",
-   "fecha": "2026-12-07",
-   "medio": "Última Hora",
-   "url": "https://www.ultimahora.com/mopc-adjudico-a-ofertas-mas-caras-en-7-de-9-lotes-licitados-en-los-anos-2024-y-2025",
-   "mas": [
-    [
-     "Última Hora",
-     "https://www.ultimahora.com/capaco-prefiere-saldar-deudas-y-asegurar-fondos-antes-de-lanzar-licitaciones-para-2027",
-     "2026-12-05"
-    ]
-   ],
-   "opinion": false,
-   "titulo": "El MOPC eligió ofertas más caras en 7 de 9 lotes de obras licitadas en 2024 y 2025",
-   "unidad": "macro",
-   "tema": "3.6",
-   "kc": "eficiencia",
-   "inst": [
-    "mef"
-   ],
-   "resumen": "Una revisión de Última Hora de las actas de la Dirección Nacional de Contrataciones Públicas (DNCP) encontró que el MOPC adjudicó cinco licitaciones en guaraníes por G. 1,67 billones, G. 356.323 millones (27,2 %) por encima de lo que el propio ministerio había estimado, y la ruta PY10 por US$ 132,3 millones frente a US$ 111,4 millones estimados (+18,8 %). En siete de los nueve lotes no ganó la oferta más barata: la diferencia suma G. 253.503 millones y US$ 5 millones, según cálculos del diario. Al mismo tiempo, la Cámara Paraguaya de la Construcción (Capaco) estima que el Estado debe unos US$ 202 a 203 millones a las constructoras y pide asegurar fondos antes de lanzar nuevas licitaciones en 2027.",
-   "contexto": "Las licitaciones existen para que el Estado compre al menor costo: si gana una oferta más cara sin justificación, el mismo gasto produce menos obras. Según Última Hora, la norma de la DNCP obliga a pedir un desglose de precio cuando una oferta supera en más de 10 % el precio de referencia, y en la página de la DNCP no aparece ninguna de esas justificaciones; en la ruta PY03 la ganadora quedó 81,4 % por encima del estimado. El diario aclara que parte del sobreprecio se explica porque los precios de referencia se calcularon bajos, pero eso no explica por qué se descartó a quien cobraba menos. A esto se suman los atrasos: según Capaco, cuando el Estado no paga un certificado, la empresa tiene que financiar salarios, materiales y combustible con fondos propios o con crédito, lo que encarece las obras futuras.",
-   "datos": [
-    [
-     "7 de 9",
-     "Lotes en los que no ganó la oferta más barata"
-    ],
-    [
-     "+27,2 %",
-     "Sobre el estimado del MOPC en cinco licitaciones en guaraníes (G. 356.323 M más)"
-    ],
-    [
-     "G. 1,67 billones",
-     "Monto adjudicado en esas cinco licitaciones"
-    ],
-    [
-     "+81,4 %",
-     "Ganadora de la ruta PY03 sobre el precio de referencia"
-    ],
-    [
-     "G. 253.503 M + US$ 5 M",
-     "Diferencia entre lo adjudicado y las ofertas más baratas (cálculo de Última Hora)"
-    ],
-    [
-     "+10 %",
-     "Umbral desde el cual la DNCP obliga a pedir justificación del precio en obras"
-    ],
-    [
-     "US$ 202-203 M",
-     "Deuda pendiente del Estado con constructoras a octubre de 2026, según Capaco"
-    ]
-   ],
-   "clave": [
-    "7 de 9",
-    "lotes adjudicados a una oferta que no era la más barata"
-   ],
-   "fig": {
-    "k": "barras",
-    "u": "% sobre el precio de referencia",
-    "rows": [
-     [
-      "PY04 lote 1",
-      7.7,
-      0
-     ],
-     [
-      "PY10 (en dólares)",
-      18.8,
-      0
-     ],
-     [
-      "Cinco licitaciones en guaraníes",
-      27.2,
-      0
-     ],
-     [
-      "PY03 (Canindeyú)",
-      81.4,
-      1
-     ]
-    ]
-   },
-   "cap": "Cuánto por encima de su propio precio de referencia adjudicó el MOPC algunas obras de 2024 y 2025, según las actas de la DNCP revisadas por Última Hora.",
-   "pasos": [
-    "El MOPC calcula un precio de referencia para cada obra",
-    "Las empresas presentan ofertas en la licitación",
-    "En 7 de 9 lotes gana una oferta más cara que la mínima, sin justificación publicada",
-    "El Estado gasta más por cada kilómetro de ruta: hay menos obras con el mismo presupuesto",
-    "Con atrasos de pago y sobrecostos, el gasto público rinde menos y el déficit crece"
-   ],
-   "conceptos": [
-    [
-     "Eficiencia del gasto público",
-     "Obtener la mayor cantidad de bienes públicos por cada guaraní gastado"
-    ],
-    [
-     "Licitación pública",
-     "Concurso en el que el Estado elige al proveedor, normalmente por precio y calidad"
-    ],
-    [
-     "Falla del gobierno",
-     "Cuando la intervención del Estado genera un resultado peor que el que se buscaba"
-    ],
-    [
-     "Atrasos con proveedores",
-     "Deudas del Estado con empresas que ya hicieron obras y no cobraron"
-    ]
-   ],
-   "diagramas": [
-    "politica-fiscal",
-    "da-oa-oacp"
-   ],
-   "rel": [
-    "financiamiento-2027",
-    "pgn-suspendido",
-    "deficit-octubre"
-   ],
-   "pregunta": {
-    "q": "Si el Estado paga 27 % más de lo estimado por las mismas obras, ¿qué pasa con el efecto del gasto público?",
-    "opts": [
-     "Con el mismo presupuesto se construyen menos obras y el gasto rinde menos",
-     "El multiplicador del gasto sube automáticamente",
-     "La oferta agregada de largo plazo crece más rápido",
-     "El déficit fiscal baja"
-    ],
-    "ok": 0,
-    "fb": "Pagar más por la misma obra es una pérdida de eficiencia: el mismo gasto produce menos infraestructura y menos crecimiento de la capacidad productiva."
-   },
-   "evaluacion": {
-    "ganan": [
-     [
-      "Empresas adjudicadas a precios más altos",
-      "Cobran más por las mismas obras que otras ofrecían más baratas"
-     ]
-    ],
-    "pierden": [
-     [
-      "Contribuyentes",
-      "Pagan G. 253.503 millones más que con las ofertas más baratas, según Última Hora"
-     ],
-     [
-      "Constructoras con certificados impagos",
-      "Según Capaco, financian salarios e insumos con fondos propios o crédito mientras esperan cobrar"
-     ],
-     [
-      "Usuarios de rutas y hospitales",
-      "Con el mismo dinero se hacen menos obras o se demoran"
-     ]
-    ],
-    "corto": "La revelación presiona a la DNCP y al MOPC a explicar las adjudicaciones, mientras las constructoras piden pagar las deudas antes de nuevas licitaciones.",
-    "largo": "Si el gasto en infraestructura se encarece sin control, la inversión pública desplaza menos la OALP de lo que podría y aumenta la presión sobre el déficit y la deuda.",
-    "supuestos": [
-     "Las cifras son cálculos de Última Hora sobre documentos de la DNCP",
-     "Parte del sobreprecio puede deberse a precios de referencia calculados bajos",
-     "Puede haber razones técnicas no publicadas para descartar ofertas"
-    ],
-    "conclusion": "La infraestructura es una política de oferta valiosa, pero su efecto depende de cuánto se paga por ella: licitaciones poco transparentes y atrasos de pago reducen la eficiencia del gasto justo cuando el déficit está en el límite."
-   }
   },
   {
    "id": "cavapy-custodia",
@@ -4459,10 +4473,10 @@
   },
   {
    "id": "itaipu-tarifa-2027",
-   "fecha": "2026-12-13",
+   "fecha": "2026-12-17",
    "medio": "Última Hora",
    "url": "https://www.ultimahora.com/itaipu-inicia-la-cuenta-regresiva-para-negociar-la-tarifa",
-   "titulo": "Itaipú: a 36 días de que venza la tarifa, organizaciones dicen que la ANDE paga US$ 389 millones de más",
+   "titulo": "Itaipú: Paraguay propone mantener en 2027 la tarifa de US$ 19,28 y el acuerdo operativo; Brasil aún no responde",
    "unidad": "micro",
    "tema": "2.11",
    "kc": "interdependencia",
@@ -4472,7 +4486,7 @@
    "mundo": [
     "brasil"
    ],
-   "resumen": "Félix Sosa, que volvió a presidir la ANDE el lunes 9, dijo a Última Hora que urge definir la tarifa de Itaipú y el acuerdo operativo antes de que venzan el 31 de diciembre de 2026. Según el entendimiento de mayo de 2024, desde 2027 la tarifa reflejaría solo el costo estricto de operación; con la fórmula del Cecuse quedaría entre US$ 8 y US$ 10 por kW al mes. El 16 de noviembre Última Hora informó que, tras la destitución de Santiago Peña, el Ejecutivo aún no dijo públicamente quién negociará por Paraguay. Según el ingeniero Guillermo López Flores, si no hay acuerdo antes del 31 de diciembre Brasil pagaría la tarifa técnica y Paraguay perdería unos US$ 650 millones anuales para obras; para la ANDE, en cambio, la tarifa de compra bajaría entre 38 % y 48 %. El 18 de noviembre, el presidente Alliana reemplazó a Justo Zacarías Irún por el ingeniero Hugo Zárate como director general paraguayo de Itaipú, tras conocerse que la binacional tenía US$ 163,8 millones y G. 115.200 millones depositados en Ueno, según Última Hora. El canciller Rubén Ramírez Lezcano dijo que la meta es definir la tarifa antes del 31 de diciembre y negociar el Anexo C durante 2027; el equipo técnico paraguayo lo encabeza el ministro de Industria y Comercio, Marco Riquelme, y Alliana aceptó reunirse con Lula en Brasilia. El 23 de noviembre asumieron en el Consejo de Administración de Itaipú, por el Decreto 7243/2026, el expresidente Nicanor Duarte Frutos y los ministros Marco Riquelme, Rolando de Barros Barreto y Rubén Ramírez Lezcano; cobrarán solo el sueldo de consejero, que según sus declaraciones juradas es de G. 124,6 millones, informó ABC Color. Ese mismo diario anunció que el canciller de Brasil, Mauro Vieira, llega a Asunción el martes 24 para tratar Itaipú con su par paraguayo. Hoy rige una tarifa de US$ 19,28 por kW-mes; del lado brasileño, el director Enio Verri apunta a US$ 10 a US$ 12 desde 2027. El 25 de noviembre, ABC Color publicó un comunicado de cinco organizaciones (entre ellas Itaipú Causa Nacional y el Movimiento Campesino Paraguayo) que sostiene que el costo del servicio de Itaipú no debería pasar de US$ 8,87 por kW-mes y que la tarifa de US$ 19,28 le cuesta a la ANDE US$ 389 millones solo en 2026. Piden bajar la tarifa al costo, ampliar la tarifa social y exportar a Brasil la energía sobrante a por lo menos US$ 100 por MWh; advierten que bajar la tarifa sin subir la compensación por cesión de energía reduciría el precio efectivo de exportación. Según el presidente de la ANDE, Félix Sosa, Alliana pretende viajar a Brasil este año para tratar el tema. Según 5Días (4 dic), Alliana y Lula acordaron en Montevideo que el 16 de diciembre, en Brasilia, se reunirán las Altas Partes Contratantes y los equipos técnicos para negociar la tarifa y la revisión del Anexo C. ABC Color (6 dic) informó que los gastos socioambientales de Itaipú, que forman parte del costo de la tarifa, subieron 44 % en el primer semestre, a US$ 684,4 millones. Según Última Hora (7 dic), el ingeniero Ricardo Canese pide que la tarifa sea al costo y critica la energía barata a industrias electrointensivas: la ANDE firmó en octubre un contrato a 15 años con Kuntur SA para un centro de datos en Yguazú, que pagará en promedio US$ 48,91 por MWh en 220 kV, frente a una tarifa técnica de la ANDE de US$ 44,33 por MWh. El 9 de diciembre el Senado dio acuerdo a Hugo Zárate como director general paraguayo de Itaipú (28 votos a favor, 4 en contra y 2 abstenciones) y a otros tres directores, con cuestionamientos por los fondos de la binacional en Ueno; según el senador Oscar Salomón, querían que el equipo paraguayo esté completo para la reunión bilateral del 16 de diciembre (ABC Color). El 13 de diciembre, Última Hora informó que el área técnica de la Aneel (regulador de Brasil) recomendó bajar 27,7 % la tarifa de transferencia (repasse) desde enero de 2027, de US$ 17,66 a US$ 12,76 por kW-mes, en forma provisional, por un menor costo unitario y porque Brasil ya no necesitaría comprar energía cedida por Paraguay. El ministro Marco Riquelme dijo que mientras duren las conversaciones «las condiciones quedarán iguales». El exconsejero Eduardo Viedma advirtió que un costo más bajo reduce los recursos de la binacional que financian royalties, compensaciones e inversión social (unos US$ 1.250 millones al año en el acuerdo 2024-2026).",
+   "resumen": "Félix Sosa, que volvió a presidir la ANDE el lunes 9, dijo a Última Hora que urge definir la tarifa de Itaipú y el acuerdo operativo antes de que venzan el 31 de diciembre de 2026. Según el entendimiento de mayo de 2024, desde 2027 la tarifa reflejaría solo el costo estricto de operación; con la fórmula del Cecuse quedaría entre US$ 8 y US$ 10 por kW al mes. El 16 de noviembre Última Hora informó que, tras la destitución de Santiago Peña, el Ejecutivo aún no dijo públicamente quién negociará por Paraguay. Según el ingeniero Guillermo López Flores, si no hay acuerdo antes del 31 de diciembre Brasil pagaría la tarifa técnica y Paraguay perdería unos US$ 650 millones anuales para obras; para la ANDE, en cambio, la tarifa de compra bajaría entre 38 % y 48 %. El 18 de noviembre, el presidente Alliana reemplazó a Justo Zacarías Irún por el ingeniero Hugo Zárate como director general paraguayo de Itaipú, tras conocerse que la binacional tenía US$ 163,8 millones y G. 115.200 millones depositados en Ueno, según Última Hora. El canciller Rubén Ramírez Lezcano dijo que la meta es definir la tarifa antes del 31 de diciembre y negociar el Anexo C durante 2027; el equipo técnico paraguayo lo encabeza el ministro de Industria y Comercio, Marco Riquelme, y Alliana aceptó reunirse con Lula en Brasilia. El 23 de noviembre asumieron en el Consejo de Administración de Itaipú, por el Decreto 7243/2026, el expresidente Nicanor Duarte Frutos y los ministros Marco Riquelme, Rolando de Barros Barreto y Rubén Ramírez Lezcano; cobrarán solo el sueldo de consejero, que según sus declaraciones juradas es de G. 124,6 millones, informó ABC Color. Ese mismo diario anunció que el canciller de Brasil, Mauro Vieira, llega a Asunción el martes 24 para tratar Itaipú con su par paraguayo. Hoy rige una tarifa de US$ 19,28 por kW-mes; del lado brasileño, el director Enio Verri apunta a US$ 10 a US$ 12 desde 2027. El 25 de noviembre, ABC Color publicó un comunicado de cinco organizaciones (entre ellas Itaipú Causa Nacional y el Movimiento Campesino Paraguayo) que sostiene que el costo del servicio de Itaipú no debería pasar de US$ 8,87 por kW-mes y que la tarifa de US$ 19,28 le cuesta a la ANDE US$ 389 millones solo en 2026. Piden bajar la tarifa al costo, ampliar la tarifa social y exportar a Brasil la energía sobrante a por lo menos US$ 100 por MWh; advierten que bajar la tarifa sin subir la compensación por cesión de energía reduciría el precio efectivo de exportación. Según el presidente de la ANDE, Félix Sosa, Alliana pretende viajar a Brasil este año para tratar el tema. Según 5Días (4 dic), Alliana y Lula acordaron en Montevideo que el 16 de diciembre, en Brasilia, se reunirán las Altas Partes Contratantes y los equipos técnicos para negociar la tarifa y la revisión del Anexo C. ABC Color (6 dic) informó que los gastos socioambientales de Itaipú, que forman parte del costo de la tarifa, subieron 44 % en el primer semestre, a US$ 684,4 millones. Según Última Hora (7 dic), el ingeniero Ricardo Canese pide que la tarifa sea al costo y critica la energía barata a industrias electrointensivas: la ANDE firmó en octubre un contrato a 15 años con Kuntur SA para un centro de datos en Yguazú, que pagará en promedio US$ 48,91 por MWh en 220 kV, frente a una tarifa técnica de la ANDE de US$ 44,33 por MWh. El 9 de diciembre el Senado dio acuerdo a Hugo Zárate como director general paraguayo de Itaipú (28 votos a favor, 4 en contra y 2 abstenciones) y a otros tres directores, con cuestionamientos por los fondos de la binacional en Ueno; según el senador Oscar Salomón, querían que el equipo paraguayo esté completo para la reunión bilateral del 16 de diciembre (ABC Color). El 13 de diciembre, Última Hora informó que el área técnica de la Aneel (regulador de Brasil) recomendó bajar 27,7 % la tarifa de transferencia (repasse) desde enero de 2027, de US$ 17,66 a US$ 12,76 por kW-mes, en forma provisional, por un menor costo unitario y porque Brasil ya no necesitaría comprar energía cedida por Paraguay. El ministro Marco Riquelme dijo que mientras duren las conversaciones «las condiciones quedarán iguales». El exconsejero Eduardo Viedma advirtió que un costo más bajo reduce los recursos de la binacional que financian royalties, compensaciones e inversión social (unos US$ 1.250 millones al año en el acuerdo 2024-2026). Tras la reunión del 16 de diciembre en Brasilia, Marco Riquelme, jefe del equipo negociador, informó que Paraguay propuso extender todo 2027 el entendimiento de 2024: tarifa (CUSE) de US$ 19,28 por kW-mes, contratación de potencia por la ANDE según sus necesidades y venta de energía en el mercado libre, según Última Hora (17 dic). Si se mantiene esa tarifa, Paraguay contaría con algo más de US$ 500 millones en fondos sociales; la ANEEL de Brasil, en cambio, estima que una tarifa al costo sería de US$ 12,76. Riquelme dijo que «no hay una tarifa aún» y espera un entendimiento antes de fin de año; la tarifa la aprueba el Consejo de Administración.",
    "contexto": "Itaipú vende electricidad sin competencia: la tarifa no la fija el mercado sino un acuerdo entre Paraguay y Brasil, como en un monopolio regulado. Como la deuda de construcción se terminó de pagar en 2023, una tarifa basada solo en el costo sería mucho más baja y abarataría la energía para la ANDE, pero también reduciría los fondos que Itaipú dedica a gastos sociales. Según el artículo, la negociación la conduce el ministro Javier Giménez, y Sosa adelantó que la ANDE volverá a vender energía al mercado libre de Brasil.",
    "datos": [
     [
@@ -4691,6 +4705,11 @@
      "Última Hora",
      "https://www.ultimahora.com/en-brasil-proponen-bajar-27-7-la-tarifa-de-itaipu-y-hay-alerta-sobre-el-flujo-financiero-para-paraguay",
      "2026-12-13"
+    ],
+    [
+     "Última Hora",
+     "https://www.ultimahora.com/itaipu-paraguay-pide-mantener-el-acuerdo-operativo-durante-todo-el-2027",
+     "2026-12-17"
     ]
    ]
   },
@@ -9967,6 +9986,10 @@
     [
      "2026-11-20",
      5.5
+    ],
+    [
+     "2026-12-17",
+     5.5
     ]
    ],
    "lee": "El BCP bajó la tasa dos veces a comienzos de 2026 y desde febrero la mantiene en 5,50 %.",
@@ -9992,6 +10015,11 @@
      "2026-11-20",
      "Primera reunión tras Ueno: el BCP mantiene la tasa en 5,50 %",
      "tpm-noviembre"
+    ],
+    [
+     "2026-12-17",
+     "Con la Fed subiendo tasas, el BCP mantiene 5,50 % y baja a 2,8 % la inflación esperada",
+     "tpm-diciembre"
     ]
    ]
   },
@@ -10395,14 +10423,14 @@
    ]
   },
   "2026-12-14": {
-   "titulo": "Itaipú, el dólar y el clima marcan la semana",
-   "texto": "La semana empieza con la negociación de Itaipú: el miércoles 16 se reúnen Paraguay y Brasil, y el área técnica del regulador brasileño ya propuso bajar 27,7 % la tarifa de repasse para 2027, lo que podría reducir los recursos que recibe Paraguay. Capeco estimó que la apreciación del guaraní le costó al agro unos US$ 1.500 millones, mientras el complejo soja superaría US$ 5.000 millones exportados. Las lluvias siguen golpeando: el tomate llega a G. 20.000 el kilo y las ventas del BCP cayeron 0,8 % en octubre, la primera baja en dos años. El MEF informó que el gasto social creció 8,6 %, aunque su peso en el gasto total no cambia desde 2022. El lunes, Diputados sancionó la ley de liquidación de Ueno y casi US$ 650 millones de deuda nueva para pagar a proveedores, y el BCP traspasó los primeros US$ 213 millones en activos de Ueno a 10 entidades. Un análisis regional mostró que Spotify cobra en Paraguay US$ 5,99 y en Argentina US$ 2,91 por el mismo servicio, un caso de discriminación de precios.",
+   "titulo": "Itaipú, el agujero de Ueno y el déficit marcan la semana",
+   "texto": "La semana empezó con la ley de liquidación de Ueno y el primer traspaso de US$ 213 millones en activos a 10 entidades. El jueves 17 el BCP fijó el déficit de Ueno en G. 12,7 billones, mantuvo su tasa en 5,50 % ante la suba de tasas en EE.UU. y bajó a 2,8 % la inflación esperada para 2026. El MEF reconoció que el déficit fiscal del año llegará a 3,5 %-3,6 % del PIB y apura Letras del Tesoro para pagar a proveedores. Tras la reunión en Brasilia, Paraguay propuso mantener en 2027 la tarifa de Itaipú de US$ 19,28, mientras Capeco estimó en US$ 1.500 millones el costo del dólar bajo para el agro.",
    "claves": [
+    "ueno-deficit-bcp-12-7",
+    "tpm-diciembre",
+    "deficit-2026-mef",
     "itaipu-tarifa-2027",
-    "ueno-devolucion",
-    "letras-tesoro-cierre-2026",
-    "capeco-dolar-1500m",
-    "spotify-precios-region"
+    "ueno-devolucion"
    ]
   }
  },
@@ -10519,8 +10547,8 @@
    ],
    "agenda": [
     [
-     "2026-12-15",
-     "Termina la firma de contratos del segundo concurso de Ueno."
+     "2027-01-22",
+     "Próxima reunión del Comité de Política Monetaria (comunicado desde las 15:00)."
     ]
    ],
    "eventos": [
@@ -10683,6 +10711,14 @@
     [
      "2026-12-14",
      "El BCP traspasa activos y pasivos de Ueno por G. 1,3 billones a 10 entidades; Diputados sanciona la ley de liquidación."
+    ],
+    [
+     "2026-12-17",
+     "El CPM mantiene la tasa en 5,50 % por unanimidad; inflación esperada 2026: 2,8 %; crecimiento: 5,0 % en 2026 y 3,5 % en 2027."
+    ],
+    [
+     "2026-12-17",
+     "Informa que el déficit de Ueno es de unos G. 12,7 billones; los activos transferibles cubren los depósitos privados y previsionales."
     ]
    ],
    "enlaces": [
@@ -10781,6 +10817,22 @@
     [
      "2026-12-20",
      "Plazo del Congreso para enviar el Presupuesto 2027 al Ejecutivo."
+    ],
+    [
+     "2026-12-21",
+     "Primera subasta de Letras del Tesoro (liquidación el 23)."
+    ],
+    [
+     "2026-12-28",
+     "Segunda subasta de Letras del Tesoro."
+    ],
+    [
+     "2027-01-06",
+     "Tercera subasta de Letras del Tesoro."
+    ],
+    [
+     "2027-01-13",
+     "Cuarta subasta de Letras del Tesoro."
     ]
    ],
    "eventos": [
@@ -10939,6 +10991,10 @@
     [
      "2026-12-14",
      "Diputados sanciona Letras del Tesoro por ≈ US$ 494 millones y un préstamo del Banco Mundial: casi US$ 650 millones de deuda nueva."
+    ],
+    [
+     "2026-12-17",
+     "El MEF prevé un déficit de 3,5 %-3,6 % del PIB para 2026 (ingresos +1,4 %, gasto +9,7 %) y publica el calendario de Letras del Tesoro."
     ]
    ],
    "enlaces": [
@@ -11847,6 +11903,24 @@
     "fuente": "Última Hora"
    },
    {
+    "f": "2026-12-21",
+    "t": "Primera subasta de Letras del Tesoro",
+    "d": "El MEF busca liquidez para pagar a proveedores; tope total de G. 3,1 billones.",
+    "tipo": "MEF",
+    "tema": "3.6",
+    "url": "https://www.ultimahora.com/gobierno-apura-emision-de-letras-del-tesoro-entre-diciembre-y-enero",
+    "fuente": "Última Hora"
+   },
+   {
+    "f": "2026-12-28",
+    "t": "Segunda subasta de Letras del Tesoro",
+    "d": "Sigue el financiamiento de corto plazo del cierre fiscal 2026.",
+    "tipo": "MEF",
+    "tema": "3.6",
+    "url": "https://www.ultimahora.com/gobierno-apura-emision-de-letras-del-tesoro-entre-diciembre-y-enero",
+    "fuente": "Última Hora"
+   },
+   {
     "f": "2026-12-31",
     "t": "Termina el periodo de la tarifa acordada de Itaipú",
     "d": "La tarifa de US$ 19,28 por kW-mes se acordó para 2024-2026; lo que siga depende de la revisión del Anexo C con Brasil.",
@@ -11880,6 +11954,33 @@
     "tipo": "Energía",
     "tema": "2.8",
     "url": "https://www.ultimahora.com/biocombustibles-apuntan-a-la-ue-y-al-transporte-fluvial-para-crecer-en-2027",
+    "fuente": "Última Hora"
+   },
+   {
+    "f": "2027-01-06",
+    "t": "Tercera subasta de Letras del Tesoro",
+    "d": "Parte del plan de hasta G. 3,1 billones de la Ley 7754.",
+    "tipo": "MEF",
+    "tema": "3.6",
+    "url": "https://www.ultimahora.com/gobierno-apura-emision-de-letras-del-tesoro-entre-diciembre-y-enero",
+    "fuente": "Última Hora"
+   },
+   {
+    "f": "2027-01-13",
+    "t": "Cuarta subasta de Letras del Tesoro",
+    "d": "Última subasta prevista del calendario del MEF.",
+    "tipo": "MEF",
+    "tema": "3.6",
+    "url": "https://www.ultimahora.com/gobierno-apura-emision-de-letras-del-tesoro-entre-diciembre-y-enero",
+    "fuente": "Última Hora"
+   },
+   {
+    "f": "2027-01-22",
+    "t": "Reunión del Comité de Política Monetaria del BCP",
+    "d": "Primera decisión de tasa de 2027; hoy está en 5,50 %.",
+    "tipo": "BCP",
+    "tema": "3.5",
+    "url": "https://www.ultimahora.com/bcp-mantiene-la-tasa-de-politica-monetaria-en-5-50-y-baja-su-proyeccion-de-inflacion-para-2026",
     "fuente": "Última Hora"
    },
    {
@@ -12543,7 +12644,9 @@
     "fgd-cuota-fija",
     "cavapy-custodia",
     "ueno-empleo-credito-2027",
-    "ueno-perdidas-reparto"
+    "ueno-perdidas-reparto",
+    "ueno-deficit-bcp-12-7",
+    "ueno-crisis-90"
    ],
    "hitos": [
     [
@@ -12941,6 +13044,11 @@
      "2026-12-14",
      "Diputados sanciona la ley de liquidación de Ueno; el BCP traspasa US$ 213 millones en activos a 10 entidades.",
      "ueno-devolucion"
+    ],
+    [
+     "2026-12-17",
+     "El BCP informa un déficit de Ueno de G. 12,7 billones (≈ US$ 2.019 M) por créditos concentrados y sin garantías.",
+     "ueno-deficit-bcp-12-7"
     ]
    ]
   },
@@ -12972,7 +13080,8 @@
     "recaudacion-noviembre",
     "financiamiento-2027",
     "mopc-licitaciones",
-    "letras-tesoro-cierre-2026"
+    "letras-tesoro-cierre-2026",
+    "deficit-2026-mef"
    ],
    "hitos": [
     [
@@ -13154,6 +13263,11 @@
      "2026-12-14",
      "Diputados sanciona casi US$ 650 millones de deuda nueva para pagar a proveedores.",
      "letras-tesoro-cierre-2026"
+    ],
+    [
+     "2026-12-17",
+     "El MEF eleva a 3,5 %-3,6 % del PIB el déficit esperado para 2026.",
+     "deficit-2026-mef"
     ]
    ]
   },
@@ -15476,18 +15590,18 @@
    {
     "id": "deficit",
     "t": "Déficit fiscal 2026",
-    "v": 3.2,
+    "v": 3.6,
     "u": " % del PIB",
     "dec": 1,
-    "fecha": "2026-10-31",
+    "fecha": "2026-12-17",
     "meta": "Ley de Responsabilidad Fiscal: hasta 1,5 % (en una emergencia, nunca más de 3 %)",
     "max": [
      1.5,
      3.0
     ],
     "oficial": true,
-    "extra": "Proyección del MEF para el cierre del año. Últimos doce meses a octubre: 3,2 % (US$ 2.135 M); acumulado enero-octubre: 2,3 %. Para 2027 se proyecta 3,9 %.",
-    "fuente": "MEF (Situfin), vía Última Hora (17 nov 2026)",
+    "extra": "Proyección del MEF para el cierre de 2026: entre 3,5 % y 3,6 % (en agosto era 3,2 %). Ingresos +1,4 % y gasto +9,7 %; déficit anualizado de G. 12,3 billones (≈ US$ 1.960 M). Para 2027 se proyecta 3,9 %.",
+    "fuente": "MEF, vía ABC Color (17 dic 2026)",
     "tema": "3.6",
     "link": "#miradas",
     "por": "Un déficit alto obliga a endeudarse; la ley busca que la deuda no crezca demasiado."
@@ -16822,8 +16936,8 @@
   }
  },
  "cambios": {
-  "fecha": "2026-12-15",
-  "hora": "07:04",
+  "fecha": "2026-12-17",
+  "hora": "19:38",
   "fuente": "Maxicambios (Asunción)",
   "url": "https://www.maxicambios.com.py/",
   "nota": "Precios de referencia de Maxicambios en Asunción, en guaraníes por cada unidad de moneda extranjera. Pueden variar entre casas de cambio, sucursales y a lo largo del día.",
@@ -16831,8 +16945,8 @@
    [
     "USD",
     "Dólar estadounidense",
-    5800,
-    6300
+    5900,
+    6270
    ],
    [
     "ARS",
@@ -16843,14 +16957,14 @@
    [
     "BRL",
     "Real brasileño",
-    1080,
+    1060,
     1150
    ],
    [
     "EUR",
     "Euro",
     5900,
-    6680
+    6600
    ]
   ],
   "historial": {
@@ -17009,6 +17123,11 @@
      "2026-12-15",
      5800,
      6300
+    ],
+    [
+     "2026-12-17",
+     5900,
+     6270
     ]
    ],
    "ARS": [
@@ -17164,6 +17283,11 @@
     ],
     [
      "2026-12-15",
+     3,
+     3.8
+    ],
+    [
+     "2026-12-17",
      3,
      3.8
     ]
@@ -17323,6 +17447,11 @@
      "2026-12-15",
      1080,
      1150
+    ],
+    [
+     "2026-12-17",
+     1060,
+     1150
     ]
    ],
    "EUR": [
@@ -17480,6 +17609,11 @@
      "2026-12-15",
      5900,
      6680
+    ],
+    [
+     "2026-12-17",
+     5900,
+     6600
     ]
    ]
   }
@@ -17489,6 +17623,16 @@
   "historia": "crisis-ueno",
   "etiqueta": "Especial Ueno",
   "cifras": [
+   [
+    "G. 12,7 bill.",
+    "Déficit de Ueno según el informe técnico del BCP (≈ US$ 2.019 M)",
+    "ueno-deficit-bcp-12-7"
+   ],
+   [
+    "1 %-2,8 %",
+    "Pérdida de producción estimada por Ueno (Wildo González)",
+    "ueno-crisis-90"
+   ],
    [
     "US$ 1.900 M",
     "Déficit total de Ueno confirmado por el BCP (G. 12 billones)",
@@ -17740,6 +17884,11 @@
     "Wildo González (economista)",
     "Estimó cómo se repartirían las pérdidas de Ueno entre FGD, bancos, Estado y acreedores externos",
     "ueno-perdidas-reparto"
+   ],
+   [
+    "BCP",
+    "Envió al Ejecutivo, al Congreso y a la Contraloría el informe que fija el déficit de Ueno en G. 12,7 billones.",
+    "ueno-deficit-bcp-12-7"
    ]
   ],
   "preguntas": [
@@ -19327,7 +19476,7 @@
     }
    }
   ],
-  "enlaces": "2026-12-15",
+  "enlaces": "2026-12-17",
   "reservas": "https://script.google.com/macros/s/AKfycbzXOrEyQdhJYrYTNBw5-G-DvkYBoUF6obGpfHGQMsS06-GmLXMW5z4EjEbcPj_3LqSouw/exec"
  }
 }
