@@ -1,5 +1,352 @@
 [
  {
+  "id": "pesca-veda-subsidios",
+  "fecha": "2026-12-09",
+  "medio": "ABC Color",
+  "url": "https://www.abc.com.py/economia/2026/12/09/pese-a-los-subsidios-persiste-la-pesca-ilegal-durante-la-veda/",
+  "titulo": "Pesca ilegal en plena veda: uno de cada cuatro pescadores no la respeta, pese a los subsidios",
+  "unidad": "micro",
+  "tema": "2.8",
+  "kc": "sostenibilidad",
+  "resumen": "El Ministerio del Ambiente (Mades) informó a ABC Color que, aunque entre 70 y 75 % de los pescadores respeta la veda reproductiva, un grupo sigue pescando de noche en el río Paraná, entre Misiones, Itapúa y Ñeembucú. En los últimos operativos se incautaron cerca de 5.000 metros de espineles y más de 3.000 metros de redes. Según el responsable de Pesca, Mario Martínez, los infractores reciben subsidios del Estado; la veda termina el 21 de diciembre.",
+  "contexto": "Los peces de un río son un recurso de uso común: nadie puede excluir a otros de pescar, pero lo que pesca uno deja menos para los demás (rivalidad). Si cada pescador piensa solo en su ganancia, se pesca de más y el recurso se agota: la tragedia de los comunes. La veda prohíbe pescar en la época de reproducción, y el subsidio compensa a los pescadores para que no lo hagan. El problema es que la vigilancia en una zona tan amplia es difícil y el castigo esperado es bajo, así que a algunos les conviene incumplir.",
+  "datos": [
+   [
+    "70-75 %",
+    "Pescadores que respetan la veda, según el Mades"
+   ],
+   [
+    "≈5.000 m",
+    "Espineles incautados en los últimos operativos"
+   ],
+   [
+    "3.000+ m",
+    "Redes incautadas"
+   ],
+   [
+    "21 dic",
+    "Fin de la veda en aguas compartidas con Argentina"
+   ]
+  ],
+  "clave": [
+   "25-30 %",
+   "de los pescadores no respetaría la veda"
+  ],
+  "fig": {
+   "k": "externalidad",
+   "t": 0
+  },
+  "cap": "Cada pescador ignora el costo que su captura impone a los demás y al futuro del recurso: el costo marginal social supera al privado y se pesca más que el óptimo. La veda y el subsidio buscan acercarse a ese óptimo.",
+  "pasos": [
+   "Los peces del río son de uso común: rivales y no excluibles",
+   "Cada pescador captura sin pagar el daño a la reproducción",
+   "Sin control, la pesca supera el nivel socialmente óptimo",
+   "El Estado impone una veda y paga subsidios para compensar",
+   "Si la vigilancia es débil, algunos incumplen y el recurso se sigue agotando"
+  ],
+  "conceptos": [
+   [
+    "Recurso de uso común",
+    "Rival pero no excluible: cualquiera lo usa y lo que uno toma reduce lo de los demás."
+   ],
+   [
+    "Tragedia de los comunes",
+    "Sobreexplotación de un recurso común cuando cada uno actúa por su cuenta."
+   ],
+   [
+    "Veda",
+    "Prohibición temporal de pescar para proteger la reproducción."
+   ],
+   [
+    "Subsidio",
+    "Pago del Estado; aquí, para compensar el ingreso perdido por no pescar."
+   ]
+  ],
+  "diagramas": [
+   "externalidad"
+  ],
+  "rel": [],
+  "pregunta": {
+   "q": "¿Por qué los peces de un río se sobreexplotan sin regulación?",
+   "opts": [
+    "Porque son rivales y no excluibles: cada uno pesca sin pagar el costo que impone a los demás",
+    "Porque son bienes públicos que nadie quiere",
+    "Porque su demanda es perfectamente inelástica",
+    "Porque los pescadores tienen poder de mercado"
+   ],
+   "ok": 0,
+   "fb": "Es un recurso de uso común: nadie puede impedir que otros pesquen, pero cada pez pescado ya no está para los demás ni para reproducirse."
+  },
+  "evaluacion": {
+   "ganan": [
+    [
+     "Pescadores que respetan la veda",
+     "El recurso se recupera y podrán pescar más en el futuro."
+    ],
+    [
+     "Pescadores ilegales (a corto plazo)",
+     "Venden pescado cuando hay menos oferta, sin pagar el costo para el resto."
+    ]
+   ],
+   "pierden": [
+    [
+     "El ecosistema y las generaciones futuras",
+     "Pescar en época reproductiva reduce la población de peces."
+    ],
+    [
+     "El Estado",
+     "Paga subsidios y vigilancia que no logran todo el cumplimiento."
+    ]
+   ],
+   "corto": "La pesca ilegal reduce la reproducción de esta temporada; los decomisos aumentan el costo de incumplir.",
+   "largo": "Si el incumplimiento sigue, bajan las capturas futuras y el ingreso de todos los pescadores; condicionar el subsidio al cumplimiento y mejorar el control lo haría más eficaz.",
+   "supuestos": [
+    "Que el porcentaje de cumplimiento informado por el Mades sea representativo",
+    "Que el subsidio alcance para compensar el ingreso perdido",
+    "Que los decomisos sean un castigo creíble"
+   ],
+   "conclusion": "La veda con subsidio es una buena respuesta a un recurso común, pero funciona solo si incumplir es más caro que cumplir; sin vigilancia suficiente, parte del subsidio se paga sin lograr su objetivo."
+  },
+  "sector": [
+   "agro"
+  ]
+ },
+ {
+  "id": "mercosur-ue-desafios",
+  "fecha": "2026-12-08",
+  "medio": "ABC Color",
+  "url": "https://www.abc.com.py/economia/2026/12/08/acuerdo-mercosur-ue-el-desafio-de-paraguay-para-no-quedar-relegado-frente-a-brasil-y-argentina/",
+  "titulo": "Acuerdo Mercosur-UE: abrirse solo sumaría 0,1 % al PIB; con reformas, 1,1 %",
+  "unidad": "global",
+  "tema": "4.4",
+  "kc": "interdependencia",
+  "resumen": "Gustavo Rojas, investigador de Cadep, dijo a ABC Color que Paraguay corre el riesgo de que Brasil se quede con buena parte de los beneficios del acuerdo Mercosur-UE, cuyo pilar comercial rige de forma provisional desde el 1 de mayo de 2026. La UE libera 74 % del comercio de inmediato y 92 % en diez años, mientras el Mercosur abre 72 % en diez años y 91 % en 15. Según escenarios del BID citados en su investigación, la apertura sola elevaría el PIB paraguayo cerca de 0,1 %, y combinada con reformas de productividad e integración regional, hasta 1,1 %.",
+  "contexto": "Un acuerdo de libre comercio baja aranceles entre los socios y crea comercio, pero sus beneficios no se reparten por igual: las economías grandes atraen más inversión. Paraguay, sin salida al mar, depende de rutas de Argentina y Brasil y debe cumplir exigencias técnicas europeas que no se resuelven solo bajando aranceles. El calendario asimétrico le da al Mercosur 10 a 15 años para preparar a sus industrias antes de abrirse a los productos europeos. Además, el bloque todavía no acordó cómo repartir los cupos de carne y miel, y Paraguay pide un reparto equitativo.",
+  "datos": [
+   [
+    "0,1 % → 1,1 %",
+    "Aumento del PIB paraguayo: solo con apertura frente a apertura con reformas (BID)"
+   ],
+   [
+    "74 % / 92 %",
+    "Comercio que la UE libera de inmediato y en 10 años"
+   ],
+   [
+    "72 % / 91 %",
+    "Comercio que el Mercosur libera en 10 y en 15 años"
+   ],
+   [
+    "1 de mayo de 2026",
+    "Inicio de la aplicación provisional del pilar comercial"
+   ],
+   [
+    "75 %",
+    "Medidas técnicas de ambos bloques que presentan diferencias (BID)"
+   ]
+  ],
+  "clave": [
+   "1,1 %",
+   "más de PIB si la apertura va con reformas (BID)"
+  ],
+  "fig": {
+   "k": "exportaciones"
+  },
+  "cap": "Con el arancel europeo más bajo, el precio que reciben los exportadores paraguayos sube hacia el precio mundial y se exporta más (cantidad entre Q₁ y Q₂).",
+  "pasos": [
+   "La UE baja sus aranceles a productos del Mercosur",
+   "Las exportaciones paraguayas pueden competir mejor en Europa",
+   "Pero las economías más grandes atraen más inversión europea",
+   "Sin infraestructura ni cumplimiento técnico, Paraguay aprovecha poco (0,1 % del PIB)",
+   "Con reformas de productividad e integración, el beneficio sube a 1,1 %"
+  ],
+  "conceptos": [
+   [
+    "Acuerdo de libre comercio",
+    "Los socios eliminan aranceles entre sí, pero cada uno mantiene su arancel frente a terceros."
+   ],
+   [
+    "Creación de comercio",
+    "Se pasa a comprar a un socio más eficiente gracias a la baja del arancel."
+   ],
+   [
+    "Barreras no arancelarias",
+    "Normas técnicas y sanitarias que limitan el comercio aunque no haya arancel."
+   ],
+   [
+    "Cupo arancelario",
+    "Cantidad que entra con arancel bajo; lo que excede paga el arancel completo."
+   ]
+  ],
+  "diagramas": [
+   "exportaciones",
+   "arancel"
+  ],
+  "rel": [
+   "cupos-ue-mercosur",
+   "mercosur-cumbre-montevideo",
+   "biocombustibles-mezcla"
+  ],
+  "pregunta": {
+   "q": "¿Por qué la sola baja de aranceles podría aumentar poco el PIB de Paraguay?",
+   "opts": [
+    "Porque persisten barreras no arancelarias y problemas de infraestructura",
+    "Porque la UE no compra carne",
+    "Porque el acuerdo sube los aranceles",
+    "Porque Paraguay no exporta biocombustibles"
+   ],
+   "ok": 0,
+   "fb": "Las exigencias técnicas, la condición de país sin litoral y la falta de escala limitan cuánto se puede exportar aunque baje el arancel; por eso el BID estima 0,1 % sin reformas y 1,1 % con ellas."
+  },
+  "evaluacion": {
+   "ganan": [
+    [
+     "Exportadores de carne y biocombustibles",
+     "Acceden a un mercado grande con aranceles más bajos o cupos."
+    ],
+    [
+     "Consumidores paraguayos (a largo plazo)",
+     "Tendrán productos europeos más baratos cuando el Mercosur se abra."
+    ]
+   ],
+   "pierden": [
+    [
+     "Industrias paraguayas que compiten con Europa",
+     "Enfrentarán más competencia cuando se abra el mercado en 10 a 15 años."
+    ],
+    [
+     "Paraguay frente a Brasil",
+     "Puede quedar relegado en inversión y en el reparto de cupos."
+    ]
+   ],
+   "corto": "Pocos cambios: el pilar comercial recién se aplica y los cupos todavía no se reparten.",
+   "largo": "Si Paraguay mejora infraestructura, normas y productividad, puede integrarse a cadenas de valor regionales y ganar hasta 1,1 % del PIB.",
+   "supuestos": [
+    "Que el acuerdo se ratifique por completo",
+    "Que Paraguay logre un reparto equitativo de los cupos",
+    "Que se hagan las reformas de productividad"
+   ],
+   "conclusion": "El acuerdo abre una oportunidad, pero el beneficio depende menos de los aranceles que de la capacidad del país para competir; sin políticas de oferta, el mayor provecho quedaría en Brasil."
+  },
+  "sector": [
+   "agro",
+   "comercio"
+  ],
+  "mundo": [
+   "brasil",
+   "argentina"
+  ]
+ },
+ {
+  "id": "cavapy-custodia",
+  "fecha": "2026-12-07",
+  "medio": "Última Hora",
+  "url": "https://www.ultimahora.com/adelanto-lunes-infraestructura-del-mercado-de-valores-permitio-identificar-activos-de-fondos-de-ueno-afirman",
+  "opinion": false,
+  "titulo": "Ueno: la custodia separada de la Caja de Valores permitió ubicar los activos de los fondos mutuos",
+  "unidad": "micro",
+  "tema": "2.10",
+  "kc": "intervencion",
+  "inst": [
+   "bolsa"
+  ],
+  "resumen": "El superintendente de Valores, Rodrigo Ruiz, y el presidente de la Caja de Valores del Paraguay (Cavapy), César Barreto, dijeron en una charla de la Superintendencia de Valores (SIV) que la infraestructura actual del mercado permitió verificar que existían las inversiones de los fondos mutuos de Ueno y a nombre de quién estaban, según Última Hora. La SIV comparó los informes diarios de la administradora de fondos con los registros de Cavapy. Ruiz lo contrastó con 2002, cuando los inversores de los fondos del Banco Alemán perdieron su dinero.",
+  "contexto": "En los mercados financieros el inversor sabe mucho menos que quien administra su dinero: es información asimétrica. Una forma de corregirla es separar funciones: la bolsa es donde se negocian los títulos y una entidad independiente, la Caja de Valores, registra y custodia quién es dueño de cada uno. Según Barreto, esa separación (antes la Bolsa hacía las dos cosas) funcionó en este caso, aunque reconoció que hubo afectados. Ambos señalaron como lecciones la necesidad de mecanismos de liquidez y de información estandarizada. La regulación no elimina el riesgo de invertir, pero reduce el riesgo de que los activos simplemente no existan.",
+  "datos": [
+   [
+    "2002",
+    "Año en que los inversores de fondos mutuos del Banco Alemán perdieron su dinero"
+   ],
+   [
+    "Cavapy",
+    "Entidad que registra y custodia los títulos, separada de la Bolsa donde se negocian"
+   ]
+  ],
+  "clave": [
+   "Custodia separada",
+   "la Caja de Valores certifica que las inversiones existen y quién es su dueño"
+  ],
+  "fig": {
+   "k": "mercado",
+   "mueve": "D",
+   "dir": 1
+  },
+  "cap": "Mercado de fondos de inversión: si los inversores confían en que sus activos están registrados y custodiados por un tercero, la demanda (D) se desplaza a la derecha; sin esa garantía, la desconfianza la achica.",
+  "pasos": [
+   "El administrador del fondo sabe más que el inversor sobre dónde está el dinero",
+   "Sin control externo, el inversor no puede verificar si los activos existen",
+   "La ley separa la negociación (Bolsa) de la custodia (Caja de Valores)",
+   "En la crisis de Ueno, la SIV cruzó los datos del fondo con los registros de Cavapy",
+   "Los inversores recuperan parte de su dinero y la confianza en el mercado sufre menos que en 2002"
+  ],
+  "conceptos": [
+   [
+    "Información asimétrica",
+    "Una de las partes de un intercambio sabe más que la otra"
+   ],
+   [
+    "Custodia de valores",
+    "Registro independiente de quién es dueño de cada título"
+   ],
+   [
+    "Fondo mutuo",
+    "Fondo que reúne el dinero de muchos inversores y lo invierte en varios activos"
+   ],
+   [
+    "Regulación",
+    "Normas del Estado para corregir fallas de mercado"
+   ]
+  ],
+  "diagramas": [
+   "oferta-demanda",
+   "bonos"
+  ],
+  "rel": [
+   "bonistas-ueno",
+   "fgd-cuota-fija",
+   "ueno-devolucion"
+  ],
+  "pregunta": {
+   "q": "¿Qué falla de mercado corrige principalmente una caja de valores independiente?",
+   "opts": [
+    "La información asimétrica entre el administrador del fondo y el inversor",
+    "Una externalidad negativa de la producción",
+    "El poder de monopolio de la Bolsa",
+    "La falta de bienes públicos"
+   ],
+   "ok": 0,
+   "fb": "La custodia independiente permite verificar que los activos existen y a quién pertenecen: reduce la ventaja de información del administrador."
+  },
+  "evaluacion": {
+   "ganan": [
+    [
+     "Inversores de los fondos mutuos de Ueno",
+     "Pudieron comprobar que sus activos existían y empezar a cobrar, a diferencia de 2002"
+    ],
+    [
+     "Mercado de valores",
+     "Una crisis sin pérdida total de activos protege la confianza en los fondos y en la bolsa"
+    ]
+   ],
+   "pierden": [
+    [
+     "Inversores afectados",
+     "Según Barreto hubo gente afectada: los fondos se rescataron con pérdidas de valor"
+    ],
+    [
+     "Entidades del mercado",
+     "Más controles y requisitos de información aumentan sus costos"
+    ]
+   ],
+   "corto": "Los fondos de Ueno siguen pagando rescates y la SIV gana argumentos para exigir más información estandarizada y mecanismos de liquidez.",
+   "largo": "Si la regulación se fortalece, el mercado de capitales puede crecer con más confianza; si no se corrigen los fallos de supervisión del grupo, la desconfianza puede frenar la inversión.",
+   "supuestos": [
+    "Es la opinión de las propias autoridades del mercado, citadas por Última Hora",
+    "La custodia prueba que los activos existen, no que valgan lo mismo"
+   ],
+   "conclusion": "La separación entre negociación y custodia mostró su valor como respuesta a la información asimétrica, pero el caso también deja claro que la regulación reduce el riesgo, no lo elimina."
+  }
+ },
+ {
   "id": "itaipu-socioambientales",
   "fecha": "2026-12-06",
   "medio": "ABC Color",

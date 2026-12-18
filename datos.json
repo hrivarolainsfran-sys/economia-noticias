@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17",
+ "actualizado": "2026-12-18",
  "indicadores": [
   {
    "n": "Tasa del BCP",
@@ -460,6 +460,460 @@
   ]
  },
  "noticias": [
+  {
+   "id": "certificado-origen-nov",
+   "fecha": "2026-12-17",
+   "medio": "Última Hora",
+   "url": "https://www.ultimahora.com/envios-bajo-certificado-de-origen-totalizaron-mas-de-usd-800-millones-en-noviembre",
+   "titulo": "Exportaciones con certificado de origen: más de US$ 800 millones en noviembre, sobre todo a la región",
+   "unidad": "global",
+   "tema": "4.3",
+   "kc": "interdependencia",
+   "resumen": "El Ministerio de Industria y Comercio (MIC) informó que las exportaciones con certificado de origen superaron US$ 800 millones en noviembre (1.267.883 toneladas), según la Ventanilla Única de Exportación. América compró US$ 600 millones, con Brasil (US$ 226 millones), Argentina (US$ 154 millones) y Chile (US$ 82 millones) a la cabeza; Asia, más de US$ 100 millones, y Europa, US$ 89 millones (Última Hora).",
+   "contexto": "El certificado de origen prueba en qué país se produjo un bien y es la llave para pagar aranceles más bajos dentro de un acuerdo comercial, como el Mercosur o los acuerdos con Chile y otros países. Por eso las reglas de origen son clave en los bloques comerciales: evitan que un país de afuera use a un socio como puerta de entrada sin pagar aranceles. Que tres cuartas partes de estas exportaciones vayan a América muestra cuánto depende Paraguay del comercio regional y de la economía de Brasil y Argentina.",
+   "datos": [
+    [
+     "US$ 800 M+",
+     "Exportaciones con certificado de origen en noviembre (MIC, VUE)"
+    ],
+    [
+     "1.267.883 t",
+     "Volumen exportado con certificado de origen en noviembre"
+    ],
+    [
+     "US$ 600 M",
+     "Exportaciones a América (≈ 75 % del total)"
+    ],
+    [
+     "US$ 226 M",
+     "Exportaciones a Brasil, el primer destino"
+    ],
+    [
+     "US$ 154 M",
+     "Exportaciones a Argentina"
+    ],
+    [
+     "US$ 89 M",
+     "Exportaciones a Europa (Países Bajos: US$ 36 millones)"
+    ]
+   ],
+   "clave": [
+    "US$ 600 M",
+    "de US$ 800 M fueron a América"
+   ],
+   "fig": {
+    "k": "barras",
+    "u": "US$ M",
+    "rows": [
+     [
+      "Brasil",
+      226,
+      1
+     ],
+     [
+      "Argentina",
+      154,
+      0
+     ],
+     [
+      "Chile",
+      82,
+      0
+     ],
+     [
+      "EE.UU.",
+      37,
+      0
+     ],
+     [
+      "Perú",
+      36,
+      0
+     ],
+     [
+      "Uruguay",
+      22,
+      0
+     ]
+    ]
+   },
+   "cap": "Principales destinos de las exportaciones con certificado de origen en noviembre de 2026 (MIC): Brasil y Argentina concentran casi la mitad.",
+   "pasos": [
+    "Un exportador pide el certificado de origen en la VUE",
+    "El certificado prueba que el bien se produjo en Paraguay",
+    "En el país de destino accede al arancel preferencial del acuerdo",
+    "Exportar a socios del bloque es más barato que a otros mercados",
+    "El comercio se concentra en la región: más interdependencia"
+   ],
+   "conceptos": [
+    [
+     "Certificado de origen",
+     "Documento que acredita dónde se produjo un bien."
+    ],
+    [
+     "Reglas de origen",
+     "Condiciones para que un bien se considere del bloque y pague menos arancel."
+    ],
+    [
+     "Bloque comercial",
+     "Acuerdo entre países para reducir barreras al comercio entre ellos."
+    ],
+    [
+     "Creación y desviación de comercio",
+     "Efectos de un bloque: más comercio eficiente entre socios o compras a socios menos eficientes."
+    ]
+   ],
+   "diagramas": [
+    "exportaciones",
+    "arancel"
+   ],
+   "rel": [
+    "mercosur-ue-desafios",
+    "carne-usda-2027"
+   ],
+   "pregunta": {
+    "q": "¿Para qué sirven las reglas de origen en un bloque comercial como el Mercosur?",
+    "opts": [
+     "Para que solo los bienes producidos en el bloque accedan a los aranceles preferenciales",
+     "Para fijar el tipo de cambio entre los socios",
+     "Para prohibir las importaciones de fuera del bloque",
+     "Para subir los aranceles entre los socios"
+    ],
+    "ok": 0,
+    "fb": "Sin reglas de origen, un bien de afuera podría entrar por el socio con el arancel externo más bajo y circular libremente por todo el bloque."
+   },
+   "evaluacion": {
+    "ganan": [
+     [
+      "Exportadores paraguayos",
+      "Pagan aranceles más bajos en los mercados con los que hay acuerdo."
+     ],
+     [
+      "Consumidores de los países socios",
+      "Acceden a productos paraguayos más baratos."
+     ]
+    ],
+    "pierden": [
+     [
+      "Productores de los países socios que compiten",
+      "Enfrentan más competencia de los bienes paraguayos."
+     ],
+     [
+      "La diversificación de mercados",
+      "Depender tanto de la región expone a Paraguay a las crisis de Brasil y Argentina."
+     ]
+    ],
+    "corto": "Las exportaciones regionales sostienen la actividad mientras el agro sufre por el clima y el dólar bajo.",
+    "largo": "Nuevos acuerdos, como el de Mercosur y la Unión Europea, podrían ampliar los destinos si Paraguay cumple sus reglas de origen y sanitarias.",
+    "supuestos": [
+     "Los datos cubren solo las exportaciones con certificado de origen, no todas",
+     "Que los acuerdos regionales sigan vigentes",
+     "Que no cambien las barreras no arancelarias"
+    ],
+    "conclusion": "El certificado de origen permite aprovechar los acuerdos comerciales, pero la alta concentración en la región hace a Paraguay vulnerable; diversificar destinos reduciría ese riesgo."
+   },
+   "sector": [
+    "comercio"
+   ],
+   "mundo": [
+    "brasil",
+    "argentina"
+   ]
+  },
+  {
+   "id": "empleo-circular-espana",
+   "fecha": "2026-12-17",
+   "medio": "Última Hora",
+   "url": "https://www.ultimahora.com/empleo-circular-200-seleccionados-firman-contrato-para-trabajar-en-espana",
+   "titulo": "Migración laboral circular: 300 paraguayos trabajarán en el campo español en 2027",
+   "unidad": "global",
+   "tema": "4.9",
+   "kc": "interdependencia",
+   "resumen": "El Ministerio de Trabajo (MTESS) informó que 200 trabajadores firmaron contratos del Programa de Migración Laboral Circular Paraguay-España para la temporada agrícola 2027, sobre todo en la recolección de frutos rojos. Se suman a los 100 de la primera edición, que renovaron: en total viajarán 300. Los contratos son formales, de 6 a 9 meses, con retorno garantizado y posibilidad de renovar durante cuatro años (Última Hora).",
+   "contexto": "La migración laboral temporal es una estrategia de desarrollo: los trabajadores ganan salarios más altos que en su país, envían remesas a sus familias y vuelven con nuevas habilidades (capital humano). El programa busca, según el MTESS, que esos conocimientos fortalezcan la agricultura familiar al regresar. Que sea circular y con contrato reduce los riesgos de la migración irregular y la pérdida permanente de trabajadores (fuga de cerebros). Su escala todavía es pequeña frente al tamaño del mercado laboral.",
+   "datos": [
+    [
+     "200",
+     "Nuevos trabajadores seleccionados para la temporada 2027"
+    ],
+    [
+     "300",
+     "Total de paraguayos que viajarán en 2027 (incluye 100 que renovaron)"
+    ],
+    [
+     "6-9 meses",
+     "Duración de cada contrato de temporada"
+    ],
+    [
+     "4 años",
+     "Plazo durante el que se puede renovar el contrato"
+    ]
+   ],
+   "clave": [
+    "300",
+    "paraguayos con empleo temporal formal en España en 2027"
+   ],
+   "fig": {
+    "k": "barras",
+    "u": "trabajadores",
+    "rows": [
+     [
+      "Primera edición (2026)",
+      100,
+      0
+     ],
+     [
+      "Temporada 2027",
+      300,
+      1
+     ]
+    ]
+   },
+   "cap": "El programa de migración laboral circular con España pasa de 100 a 300 trabajadores paraguayos.",
+   "pasos": [
+    "España necesita mano de obra para su cosecha",
+    "Paraguay selecciona trabajadores rurales con contrato formal",
+    "Trabajan 6-9 meses con salarios más altos",
+    "Envían remesas y ahorran",
+    "Vuelven con experiencia que pueden usar en la agricultura familiar"
+   ],
+   "conceptos": [
+    [
+     "Remesas",
+     "Dinero que los migrantes envían a sus familias en su país de origen."
+    ],
+    [
+     "Capital humano",
+     "Conocimientos y habilidades que aumentan la productividad de una persona."
+    ],
+    [
+     "Fuga de cerebros",
+     "Pérdida de trabajadores capacitados que emigran sin volver."
+    ],
+    [
+     "Migración circular",
+     "Migración temporal con retorno, que se repite por temporadas."
+    ]
+   ],
+   "diagramas": [
+    "politicas-oferta"
+   ],
+   "rel": [
+    "salario-minimo-region"
+   ],
+   "pregunta": {
+    "q": "¿Por qué la migración laboral circular puede favorecer el desarrollo de Paraguay?",
+    "opts": [
+     "Porque genera remesas y los trabajadores vuelven con más capital humano",
+     "Porque reduce las exportaciones",
+     "Porque aumenta la población del país",
+     "Porque elimina el desempleo"
+    ],
+    "ok": 0,
+    "fb": "El ingreso extra llega como remesas y, al volver, los trabajadores aplican lo aprendido; sin retorno, el país perdería esa mano de obra."
+   },
+   "evaluacion": {
+    "ganan": [
+     [
+      "Trabajadores rurales y sus familias",
+      "Obtienen empleo formal con mejores salarios y pueden enviar remesas."
+     ],
+     [
+      "Agricultores españoles",
+      "Cubren su necesidad de mano de obra en la cosecha."
+     ]
+    ],
+    "pierden": [
+     [
+      "Productores locales que pierden mano de obra temporal",
+      "Algunos trabajadores rurales no están disponibles durante la temporada."
+     ],
+     [
+      "Las familias que se separan",
+      "Pasan varios meses lejos de los trabajadores."
+     ]
+    ],
+    "corto": "Más ingresos para 300 familias rurales en 2027, con un impacto todavía pequeño a nivel nacional.",
+    "largo": "Si se amplía y los trabajadores invierten lo ganado y aprendido, puede mejorar la productividad de la agricultura familiar.",
+    "supuestos": [
+     "Que los trabajadores efectivamente vuelvan y apliquen lo aprendido",
+     "Que las condiciones laborales en España se cumplan",
+     "Que el programa siga ampliándose"
+    ],
+    "conclusion": "Es una estrategia de desarrollo con bajo riesgo y beneficios claros para quienes participan, pero su escala es muy chica para cambiar la economía rural por sí sola."
+   },
+   "mundo": [
+    "espana"
+   ],
+   "sector": [
+    "agro"
+   ]
+  },
+  {
+   "id": "indice-inversion-paraguay",
+   "fecha": "2026-12-18",
+   "medio": "ABC Color",
+   "url": "https://www.abc.com.py/economia/2026/12/18/paraguay-se-posiciona-como-el-destino-mas-atractivo-para-invertir/",
+   "titulo": "Un índice ubica a Paraguay como el destino más recomendado para invertir en Iberoamérica",
+   "unidad": "global",
+   "tema": "4.8",
+   "kc": "cambio",
+   "resumen": "Según el Índice Internacional de Riesgo País 2026 del Adam Smith Center for Economic Freedom, publicado por Bloomberg y citado por ABC Color, Paraguay tuvo en noviembre 77 % de recomendaciones favorables para invertir entre 18 economías de Iberoamérica, por delante de República Dominicana y Chile (68 %). El estudio consultó a 1.649 especialistas. Argentina obtuvo 47 % (60 % en junio), Brasil 18 % y México 10 %.",
+   "contexto": "La inversión extranjera directa (IED) aporta capital, tecnología y empleo, y es una fuente de crecimiento para economías chicas. Según el estudio, Paraguay atrae por su impuesto a la renta empresarial de 10 %, su crecimiento sostenido y su energía hidroeléctrica renovable; los sectores con más potencial serían la agroindustria, la manufactura, las energías renovables y el sector forestal. Pero un impuesto bajo también significa menos recaudación para infraestructura y servicios, y el atractivo depende de la seguridad jurídica, un punto sensible tras la crisis de Ueno.",
+   "datos": [
+    [
+     "77 %",
+     "Recomendaciones favorables para invertir en Paraguay (noviembre de 2026)"
+    ],
+    [
+     "68 %",
+     "República Dominicana y Chile, segundos"
+    ],
+    [
+     "47 %",
+     "Argentina (60 % en junio)"
+    ],
+    [
+     "18 %",
+     "Brasil"
+    ],
+    [
+     "10 %",
+     "Tasa general del Impuesto a la Renta Empresarial en Paraguay"
+    ],
+    [
+     "1.649",
+     "Especialistas consultados por el estudio"
+    ]
+   ],
+   "clave": [
+    "77 %",
+    "de recomendaciones favorables para invertir"
+   ],
+   "fig": {
+    "k": "barras",
+    "u": "%",
+    "rows": [
+     [
+      "Paraguay",
+      77,
+      1
+     ],
+     [
+      "Rep. Dominicana",
+      68,
+      0
+     ],
+     [
+      "Chile",
+      68,
+      0
+     ],
+     [
+      "Perú",
+      64,
+      0
+     ],
+     [
+      "Argentina",
+      47,
+      0
+     ],
+     [
+      "Brasil",
+      18,
+      0
+     ],
+     [
+      "México",
+      10,
+      0
+     ]
+    ]
+   },
+   "cap": "Porcentaje de especialistas que recomiendan invertir en cada país (Índice Internacional de Riesgo País 2026, noviembre).",
+   "pasos": [
+    "Impuestos bajos, crecimiento y energía barata hacen atractivo al país",
+    "Los inversores extranjeros recomiendan Paraguay más que a sus vecinos",
+    "Llega más inversión extranjera directa",
+    "Aumentan el capital, el empleo y las exportaciones",
+    "La OALP se desplaza a la derecha si la inversión es productiva"
+   ],
+   "conceptos": [
+    [
+     "Inversión extranjera directa (IED)",
+     "Inversión de empresas extranjeras en plantas o negocios en otro país."
+    ],
+    [
+     "Competencia fiscal",
+     "Atraer inversiones con impuestos más bajos que otros países."
+    ],
+    [
+     "Seguridad jurídica",
+     "Confianza en que las reglas y los contratos se respetan."
+    ],
+    [
+     "Diversificación productiva",
+     "Depender de más sectores y no solo de pocos productos primarios."
+    ]
+   ],
+   "diagramas": [
+    "politicas-oferta",
+    "da-oa-oacp"
+   ],
+   "rel": [
+    "ueno-crisis-90"
+   ],
+   "pregunta": {
+    "q": "¿Qué desventaja puede tener atraer inversión con un impuesto a la renta empresarial muy bajo?",
+    "opts": [
+     "El Estado recauda menos para financiar infraestructura y servicios",
+     "Sube la inflación de inmediato",
+     "Las empresas producen menos",
+     "Se aprecia el guaraní y desaparecen las exportaciones"
+    ],
+    "ok": 0,
+    "fb": "La competencia fiscal atrae capital, pero reduce los ingresos públicos que también hacen falta para que la inversión sea productiva."
+   },
+   "evaluacion": {
+    "ganan": [
+     [
+      "Trabajadores",
+      "Más inversión puede generar empleo formal en agroindustria y manufactura."
+     ],
+     [
+      "Sectores con energía y tierra",
+      "Agroindustria, energías renovables y forestal atraen capital."
+     ]
+    ],
+    "pierden": [
+     [
+      "El fisco",
+      "Un impuesto bajo deja menos recursos para infraestructura y servicios."
+     ],
+     [
+      "Productores locales sin escala",
+      "Enfrentan más competencia de empresas extranjeras."
+     ]
+    ],
+    "corto": "El índice mejora la imagen del país justo después de la crisis de Ueno, aunque una encuesta no garantiza nuevas inversiones.",
+    "largo": "Si la inversión se concreta en industria y energía, puede diversificar la economía y aumentar la producción potencial.",
+    "supuestos": [
+     "Se trata de una encuesta de opinión de especialistas, no de flujos reales de inversión",
+     "Que se mantenga la estabilidad macroeconómica",
+     "Que la crisis bancaria no dañe la confianza"
+    ],
+    "conclusion": "Paraguay tiene ventajas reales para atraer inversión, pero la encuesta mide percepciones; para que se traduzca en desarrollo hacen falta seguridad jurídica, infraestructura y capital humano."
+   },
+   "sector": [
+    "industria",
+    "energia"
+   ],
+   "mundo": [
+    "brasil",
+    "argentina"
+   ]
+  },
   {
    "id": "tpm-diciembre",
    "fecha": "2026-12-17",
@@ -2046,118 +2500,6 @@
    ]
   },
   {
-   "id": "pesca-veda-subsidios",
-   "fecha": "2026-12-09",
-   "medio": "ABC Color",
-   "url": "https://www.abc.com.py/economia/2026/12/09/pese-a-los-subsidios-persiste-la-pesca-ilegal-durante-la-veda/",
-   "titulo": "Pesca ilegal en plena veda: uno de cada cuatro pescadores no la respeta, pese a los subsidios",
-   "unidad": "micro",
-   "tema": "2.8",
-   "kc": "sostenibilidad",
-   "resumen": "El Ministerio del Ambiente (Mades) informó a ABC Color que, aunque entre 70 y 75 % de los pescadores respeta la veda reproductiva, un grupo sigue pescando de noche en el río Paraná, entre Misiones, Itapúa y Ñeembucú. En los últimos operativos se incautaron cerca de 5.000 metros de espineles y más de 3.000 metros de redes. Según el responsable de Pesca, Mario Martínez, los infractores reciben subsidios del Estado; la veda termina el 21 de diciembre.",
-   "contexto": "Los peces de un río son un recurso de uso común: nadie puede excluir a otros de pescar, pero lo que pesca uno deja menos para los demás (rivalidad). Si cada pescador piensa solo en su ganancia, se pesca de más y el recurso se agota: la tragedia de los comunes. La veda prohíbe pescar en la época de reproducción, y el subsidio compensa a los pescadores para que no lo hagan. El problema es que la vigilancia en una zona tan amplia es difícil y el castigo esperado es bajo, así que a algunos les conviene incumplir.",
-   "datos": [
-    [
-     "70-75 %",
-     "Pescadores que respetan la veda, según el Mades"
-    ],
-    [
-     "≈5.000 m",
-     "Espineles incautados en los últimos operativos"
-    ],
-    [
-     "3.000+ m",
-     "Redes incautadas"
-    ],
-    [
-     "21 dic",
-     "Fin de la veda en aguas compartidas con Argentina"
-    ]
-   ],
-   "clave": [
-    "25-30 %",
-    "de los pescadores no respetaría la veda"
-   ],
-   "fig": {
-    "k": "externalidad",
-    "t": 0
-   },
-   "cap": "Cada pescador ignora el costo que su captura impone a los demás y al futuro del recurso: el costo marginal social supera al privado y se pesca más que el óptimo. La veda y el subsidio buscan acercarse a ese óptimo.",
-   "pasos": [
-    "Los peces del río son de uso común: rivales y no excluibles",
-    "Cada pescador captura sin pagar el daño a la reproducción",
-    "Sin control, la pesca supera el nivel socialmente óptimo",
-    "El Estado impone una veda y paga subsidios para compensar",
-    "Si la vigilancia es débil, algunos incumplen y el recurso se sigue agotando"
-   ],
-   "conceptos": [
-    [
-     "Recurso de uso común",
-     "Rival pero no excluible: cualquiera lo usa y lo que uno toma reduce lo de los demás."
-    ],
-    [
-     "Tragedia de los comunes",
-     "Sobreexplotación de un recurso común cuando cada uno actúa por su cuenta."
-    ],
-    [
-     "Veda",
-     "Prohibición temporal de pescar para proteger la reproducción."
-    ],
-    [
-     "Subsidio",
-     "Pago del Estado; aquí, para compensar el ingreso perdido por no pescar."
-    ]
-   ],
-   "diagramas": [
-    "externalidad"
-   ],
-   "rel": [],
-   "pregunta": {
-    "q": "¿Por qué los peces de un río se sobreexplotan sin regulación?",
-    "opts": [
-     "Porque son rivales y no excluibles: cada uno pesca sin pagar el costo que impone a los demás",
-     "Porque son bienes públicos que nadie quiere",
-     "Porque su demanda es perfectamente inelástica",
-     "Porque los pescadores tienen poder de mercado"
-    ],
-    "ok": 0,
-    "fb": "Es un recurso de uso común: nadie puede impedir que otros pesquen, pero cada pez pescado ya no está para los demás ni para reproducirse."
-   },
-   "evaluacion": {
-    "ganan": [
-     [
-      "Pescadores que respetan la veda",
-      "El recurso se recupera y podrán pescar más en el futuro."
-     ],
-     [
-      "Pescadores ilegales (a corto plazo)",
-      "Venden pescado cuando hay menos oferta, sin pagar el costo para el resto."
-     ]
-    ],
-    "pierden": [
-     [
-      "El ecosistema y las generaciones futuras",
-      "Pescar en época reproductiva reduce la población de peces."
-     ],
-     [
-      "El Estado",
-      "Paga subsidios y vigilancia que no logran todo el cumplimiento."
-     ]
-    ],
-    "corto": "La pesca ilegal reduce la reproducción de esta temporada; los decomisos aumentan el costo de incumplir.",
-    "largo": "Si el incumplimiento sigue, bajan las capturas futuras y el ingreso de todos los pescadores; condicionar el subsidio al cumplimiento y mejorar el control lo haría más eficaz.",
-    "supuestos": [
-     "Que el porcentaje de cumplimiento informado por el Mades sea representativo",
-     "Que el subsidio alcance para compensar el ingreso perdido",
-     "Que los decomisos sean un castigo creíble"
-    ],
-    "conclusion": "La veda con subsidio es una buena respuesta a un recurso común, pero funciona solo si incumplir es más caro que cumplir; sin vigilancia suficiente, parte del subsidio se paga sin lograr su objetivo."
-   },
-   "sector": [
-    "agro"
-   ]
-  },
-  {
    "id": "temporal-comercio-seguros",
    "fecha": "2026-12-09",
    "medio": "ABC Color",
@@ -2446,241 +2788,6 @@
    "inst": [
     "bcp"
    ]
-  },
-  {
-   "id": "mercosur-ue-desafios",
-   "fecha": "2026-12-08",
-   "medio": "ABC Color",
-   "url": "https://www.abc.com.py/economia/2026/12/08/acuerdo-mercosur-ue-el-desafio-de-paraguay-para-no-quedar-relegado-frente-a-brasil-y-argentina/",
-   "titulo": "Acuerdo Mercosur-UE: abrirse solo sumaría 0,1 % al PIB; con reformas, 1,1 %",
-   "unidad": "global",
-   "tema": "4.4",
-   "kc": "interdependencia",
-   "resumen": "Gustavo Rojas, investigador de Cadep, dijo a ABC Color que Paraguay corre el riesgo de que Brasil se quede con buena parte de los beneficios del acuerdo Mercosur-UE, cuyo pilar comercial rige de forma provisional desde el 1 de mayo de 2026. La UE libera 74 % del comercio de inmediato y 92 % en diez años, mientras el Mercosur abre 72 % en diez años y 91 % en 15. Según escenarios del BID citados en su investigación, la apertura sola elevaría el PIB paraguayo cerca de 0,1 %, y combinada con reformas de productividad e integración regional, hasta 1,1 %.",
-   "contexto": "Un acuerdo de libre comercio baja aranceles entre los socios y crea comercio, pero sus beneficios no se reparten por igual: las economías grandes atraen más inversión. Paraguay, sin salida al mar, depende de rutas de Argentina y Brasil y debe cumplir exigencias técnicas europeas que no se resuelven solo bajando aranceles. El calendario asimétrico le da al Mercosur 10 a 15 años para preparar a sus industrias antes de abrirse a los productos europeos. Además, el bloque todavía no acordó cómo repartir los cupos de carne y miel, y Paraguay pide un reparto equitativo.",
-   "datos": [
-    [
-     "0,1 % → 1,1 %",
-     "Aumento del PIB paraguayo: solo con apertura frente a apertura con reformas (BID)"
-    ],
-    [
-     "74 % / 92 %",
-     "Comercio que la UE libera de inmediato y en 10 años"
-    ],
-    [
-     "72 % / 91 %",
-     "Comercio que el Mercosur libera en 10 y en 15 años"
-    ],
-    [
-     "1 de mayo de 2026",
-     "Inicio de la aplicación provisional del pilar comercial"
-    ],
-    [
-     "75 %",
-     "Medidas técnicas de ambos bloques que presentan diferencias (BID)"
-    ]
-   ],
-   "clave": [
-    "1,1 %",
-    "más de PIB si la apertura va con reformas (BID)"
-   ],
-   "fig": {
-    "k": "exportaciones"
-   },
-   "cap": "Con el arancel europeo más bajo, el precio que reciben los exportadores paraguayos sube hacia el precio mundial y se exporta más (cantidad entre Q₁ y Q₂).",
-   "pasos": [
-    "La UE baja sus aranceles a productos del Mercosur",
-    "Las exportaciones paraguayas pueden competir mejor en Europa",
-    "Pero las economías más grandes atraen más inversión europea",
-    "Sin infraestructura ni cumplimiento técnico, Paraguay aprovecha poco (0,1 % del PIB)",
-    "Con reformas de productividad e integración, el beneficio sube a 1,1 %"
-   ],
-   "conceptos": [
-    [
-     "Acuerdo de libre comercio",
-     "Los socios eliminan aranceles entre sí, pero cada uno mantiene su arancel frente a terceros."
-    ],
-    [
-     "Creación de comercio",
-     "Se pasa a comprar a un socio más eficiente gracias a la baja del arancel."
-    ],
-    [
-     "Barreras no arancelarias",
-     "Normas técnicas y sanitarias que limitan el comercio aunque no haya arancel."
-    ],
-    [
-     "Cupo arancelario",
-     "Cantidad que entra con arancel bajo; lo que excede paga el arancel completo."
-    ]
-   ],
-   "diagramas": [
-    "exportaciones",
-    "arancel"
-   ],
-   "rel": [
-    "cupos-ue-mercosur",
-    "mercosur-cumbre-montevideo",
-    "biocombustibles-mezcla"
-   ],
-   "pregunta": {
-    "q": "¿Por qué la sola baja de aranceles podría aumentar poco el PIB de Paraguay?",
-    "opts": [
-     "Porque persisten barreras no arancelarias y problemas de infraestructura",
-     "Porque la UE no compra carne",
-     "Porque el acuerdo sube los aranceles",
-     "Porque Paraguay no exporta biocombustibles"
-    ],
-    "ok": 0,
-    "fb": "Las exigencias técnicas, la condición de país sin litoral y la falta de escala limitan cuánto se puede exportar aunque baje el arancel; por eso el BID estima 0,1 % sin reformas y 1,1 % con ellas."
-   },
-   "evaluacion": {
-    "ganan": [
-     [
-      "Exportadores de carne y biocombustibles",
-      "Acceden a un mercado grande con aranceles más bajos o cupos."
-     ],
-     [
-      "Consumidores paraguayos (a largo plazo)",
-      "Tendrán productos europeos más baratos cuando el Mercosur se abra."
-     ]
-    ],
-    "pierden": [
-     [
-      "Industrias paraguayas que compiten con Europa",
-      "Enfrentarán más competencia cuando se abra el mercado en 10 a 15 años."
-     ],
-     [
-      "Paraguay frente a Brasil",
-      "Puede quedar relegado en inversión y en el reparto de cupos."
-     ]
-    ],
-    "corto": "Pocos cambios: el pilar comercial recién se aplica y los cupos todavía no se reparten.",
-    "largo": "Si Paraguay mejora infraestructura, normas y productividad, puede integrarse a cadenas de valor regionales y ganar hasta 1,1 % del PIB.",
-    "supuestos": [
-     "Que el acuerdo se ratifique por completo",
-     "Que Paraguay logre un reparto equitativo de los cupos",
-     "Que se hagan las reformas de productividad"
-    ],
-    "conclusion": "El acuerdo abre una oportunidad, pero el beneficio depende menos de los aranceles que de la capacidad del país para competir; sin políticas de oferta, el mayor provecho quedaría en Brasil."
-   },
-   "sector": [
-    "agro",
-    "comercio"
-   ],
-   "mundo": [
-    "brasil",
-    "argentina"
-   ]
-  },
-  {
-   "id": "cavapy-custodia",
-   "fecha": "2026-12-07",
-   "medio": "Última Hora",
-   "url": "https://www.ultimahora.com/adelanto-lunes-infraestructura-del-mercado-de-valores-permitio-identificar-activos-de-fondos-de-ueno-afirman",
-   "opinion": false,
-   "titulo": "Ueno: la custodia separada de la Caja de Valores permitió ubicar los activos de los fondos mutuos",
-   "unidad": "micro",
-   "tema": "2.10",
-   "kc": "intervencion",
-   "inst": [
-    "bolsa"
-   ],
-   "resumen": "El superintendente de Valores, Rodrigo Ruiz, y el presidente de la Caja de Valores del Paraguay (Cavapy), César Barreto, dijeron en una charla de la Superintendencia de Valores (SIV) que la infraestructura actual del mercado permitió verificar que existían las inversiones de los fondos mutuos de Ueno y a nombre de quién estaban, según Última Hora. La SIV comparó los informes diarios de la administradora de fondos con los registros de Cavapy. Ruiz lo contrastó con 2002, cuando los inversores de los fondos del Banco Alemán perdieron su dinero.",
-   "contexto": "En los mercados financieros el inversor sabe mucho menos que quien administra su dinero: es información asimétrica. Una forma de corregirla es separar funciones: la bolsa es donde se negocian los títulos y una entidad independiente, la Caja de Valores, registra y custodia quién es dueño de cada uno. Según Barreto, esa separación (antes la Bolsa hacía las dos cosas) funcionó en este caso, aunque reconoció que hubo afectados. Ambos señalaron como lecciones la necesidad de mecanismos de liquidez y de información estandarizada. La regulación no elimina el riesgo de invertir, pero reduce el riesgo de que los activos simplemente no existan.",
-   "datos": [
-    [
-     "2002",
-     "Año en que los inversores de fondos mutuos del Banco Alemán perdieron su dinero"
-    ],
-    [
-     "Cavapy",
-     "Entidad que registra y custodia los títulos, separada de la Bolsa donde se negocian"
-    ]
-   ],
-   "clave": [
-    "Custodia separada",
-    "la Caja de Valores certifica que las inversiones existen y quién es su dueño"
-   ],
-   "fig": {
-    "k": "mercado",
-    "mueve": "D",
-    "dir": 1
-   },
-   "cap": "Mercado de fondos de inversión: si los inversores confían en que sus activos están registrados y custodiados por un tercero, la demanda (D) se desplaza a la derecha; sin esa garantía, la desconfianza la achica.",
-   "pasos": [
-    "El administrador del fondo sabe más que el inversor sobre dónde está el dinero",
-    "Sin control externo, el inversor no puede verificar si los activos existen",
-    "La ley separa la negociación (Bolsa) de la custodia (Caja de Valores)",
-    "En la crisis de Ueno, la SIV cruzó los datos del fondo con los registros de Cavapy",
-    "Los inversores recuperan parte de su dinero y la confianza en el mercado sufre menos que en 2002"
-   ],
-   "conceptos": [
-    [
-     "Información asimétrica",
-     "Una de las partes de un intercambio sabe más que la otra"
-    ],
-    [
-     "Custodia de valores",
-     "Registro independiente de quién es dueño de cada título"
-    ],
-    [
-     "Fondo mutuo",
-     "Fondo que reúne el dinero de muchos inversores y lo invierte en varios activos"
-    ],
-    [
-     "Regulación",
-     "Normas del Estado para corregir fallas de mercado"
-    ]
-   ],
-   "diagramas": [
-    "oferta-demanda",
-    "bonos"
-   ],
-   "rel": [
-    "bonistas-ueno",
-    "fgd-cuota-fija",
-    "ueno-devolucion"
-   ],
-   "pregunta": {
-    "q": "¿Qué falla de mercado corrige principalmente una caja de valores independiente?",
-    "opts": [
-     "La información asimétrica entre el administrador del fondo y el inversor",
-     "Una externalidad negativa de la producción",
-     "El poder de monopolio de la Bolsa",
-     "La falta de bienes públicos"
-    ],
-    "ok": 0,
-    "fb": "La custodia independiente permite verificar que los activos existen y a quién pertenecen: reduce la ventaja de información del administrador."
-   },
-   "evaluacion": {
-    "ganan": [
-     [
-      "Inversores de los fondos mutuos de Ueno",
-      "Pudieron comprobar que sus activos existían y empezar a cobrar, a diferencia de 2002"
-     ],
-     [
-      "Mercado de valores",
-      "Una crisis sin pérdida total de activos protege la confianza en los fondos y en la bolsa"
-     ]
-    ],
-    "pierden": [
-     [
-      "Inversores afectados",
-      "Según Barreto hubo gente afectada: los fondos se rescataron con pérdidas de valor"
-     ],
-     [
-      "Entidades del mercado",
-      "Más controles y requisitos de información aumentan sus costos"
-     ]
-    ],
-    "corto": "Los fondos de Ueno siguen pagando rescates y la SIV gana argumentos para exigir más información estandarizada y mecanismos de liquidez.",
-    "largo": "Si la regulación se fortalece, el mercado de capitales puede crecer con más confianza; si no se corrigen los fallos de supervisión del grupo, la desconfianza puede frenar la inversión.",
-    "supuestos": [
-     "Es la opinión de las propias autoridades del mercado, citadas por Última Hora",
-     "La custodia prueba que los activos existen, no que valgan lo mismo"
-    ],
-    "conclusion": "La separación entre negociación y custodia mostró su valor como respuesta a la información asimétrica, pero el caso también deja claro que la regulación reduce el riesgo, no lo elimina."
-   }
   },
   {
    "id": "fgd-cuota-fija",
@@ -10424,7 +10531,7 @@
   },
   "2026-12-14": {
    "titulo": "Itaipú, el agujero de Ueno y el déficit marcan la semana",
-   "texto": "La semana empezó con la ley de liquidación de Ueno y el primer traspaso de US$ 213 millones en activos a 10 entidades. El jueves 17 el BCP fijó el déficit de Ueno en G. 12,7 billones, mantuvo su tasa en 5,50 % ante la suba de tasas en EE.UU. y bajó a 2,8 % la inflación esperada para 2026. El MEF reconoció que el déficit fiscal del año llegará a 3,5 %-3,6 % del PIB y apura Letras del Tesoro para pagar a proveedores. Tras la reunión en Brasilia, Paraguay propuso mantener en 2027 la tarifa de Itaipú de US$ 19,28, mientras Capeco estimó en US$ 1.500 millones el costo del dólar bajo para el agro.",
+   "texto": "La semana empezó con la ley de liquidación de Ueno y el primer traspaso de US$ 213 millones en activos a 10 entidades. El jueves 17 el BCP fijó el déficit de Ueno en G. 12,7 billones, mantuvo su tasa en 5,50 % ante la suba de tasas en EE.UU. y bajó a 2,8 % la inflación esperada para 2026. El MEF reconoció que el déficit fiscal del año llegará a 3,5 %-3,6 % del PIB y apura Letras del Tesoro para pagar a proveedores. Tras la reunión en Brasilia, Paraguay propuso mantener en 2027 la tarifa de Itaipú de US$ 19,28, mientras Capeco estimó en US$ 1.500 millones el costo del dólar bajo para el agro. Cerrando la semana, el MIC informó más de US$ 800 millones en exportaciones con certificado de origen en noviembre, 300 paraguayos tendrán empleo temporal en el campo español en 2027 y un índice internacional ubicó a Paraguay como el destino más recomendado para invertir en Iberoamérica.",
    "claves": [
     "ueno-deficit-bcp-12-7",
     "tpm-diciembre",
@@ -13423,7 +13530,8 @@
     "cupos-ue-mercosur",
     "avicola-exporta-2026",
     "mercosur-cumbre-montevideo",
-    "capeco-dolar-1500m"
+    "capeco-dolar-1500m",
+    "certificado-origen-nov"
    ],
    "hitos": [
     [
@@ -13535,6 +13643,11 @@
      "2026-12-14",
      "Capeco espera que el complejo soja supere US$ 5.000 millones exportados en 2026.",
      "capeco-dolar-1500m"
+    ],
+    [
+     "2026-12-17",
+     "Las exportaciones con certificado de origen superan US$ 800 millones en noviembre; Brasil es el primer destino.",
+     "certificado-origen-nov"
     ]
    ]
   },
@@ -16936,8 +17049,8 @@
   }
  },
  "cambios": {
-  "fecha": "2026-12-17",
-  "hora": "19:38",
+  "fecha": "2026-12-18",
+  "hora": "09:51",
   "fuente": "Maxicambios (Asunción)",
   "url": "https://www.maxicambios.com.py/",
   "nota": "Precios de referencia de Maxicambios en Asunción, en guaraníes por cada unidad de moneda extranjera. Pueden variar entre casas de cambio, sucursales y a lo largo del día.",
@@ -16946,7 +17059,7 @@
     "USD",
     "Dólar estadounidense",
     5900,
-    6270
+    6250
    ],
    [
     "ARS",
@@ -17128,6 +17241,11 @@
      "2026-12-17",
      5900,
      6270
+    ],
+    [
+     "2026-12-18",
+     5900,
+     6250
     ]
    ],
    "ARS": [
@@ -17288,6 +17406,11 @@
     ],
     [
      "2026-12-17",
+     3,
+     3.8
+    ],
+    [
+     "2026-12-18",
      3,
      3.8
     ]
@@ -17452,6 +17575,11 @@
      "2026-12-17",
      1060,
      1150
+    ],
+    [
+     "2026-12-18",
+     1060,
+     1150
     ]
    ],
    "EUR": [
@@ -17612,6 +17740,11 @@
     ],
     [
      "2026-12-17",
+     5900,
+     6600
+    ],
+    [
+     "2026-12-18",
      5900,
      6600
     ]
@@ -19476,7 +19609,7 @@
     }
    }
   ],
-  "enlaces": "2026-12-17",
+  "enlaces": "2026-12-18",
   "reservas": "https://script.google.com/macros/s/AKfycbzXOrEyQdhJYrYTNBw5-G-DvkYBoUF6obGpfHGQMsS06-GmLXMW5z4EjEbcPj_3LqSouw/exec"
  }
 }
