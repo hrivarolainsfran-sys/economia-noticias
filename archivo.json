@@ -1,5 +1,987 @@
 [
  {
+  "id": "temporal-comercio-seguros",
+  "fecha": "2026-12-09",
+  "medio": "ABC Color",
+  "url": "https://www.abc.com.py/economia/2026/12/09/temporal-en-paraguay-siniestro-de-gran-magnitud-vuelve-a-poner-a-prueba-al-sector-asegurador/",
+  "mas": [
+   [
+    "Última Hora",
+    "https://www.ultimahora.com/por-temporal-y-cortes-de-energia-supermercados-operan-al-50",
+    "2026-12-09"
+   ],
+   [
+    "ABC Color",
+    "https://www.abc.com.py/economia/2026/12/09/feprinco-reporta-impacto-comercial-por-temporal-y-pide-tolerancia-con-trabajadores/",
+    "2026-12-09"
+   ]
+  ],
+  "titulo": "El temporal frena el comercio y muestra que casi nadie asegura su casa contra tormentas",
+  "unidad": "micro",
+  "tema": "2.4",
+  "kc": "eleccion",
+  "resumen": "El temporal del 8 de diciembre causó cortes masivos de luz e internet: los supermercados operaron al 50 %, según la Cámara Paraguaya de Supermercados (Última Hora), y Feprinco dijo que muchos comercios no pudieron abrir justo cuando esperaban repuntar las ventas de diciembre (ABC Color). Las aseguradoras recibieron muchos reclamos, pero según la Asociación de Agentes de Seguros, la póliza de incendio y afines (que cubre vendavales y tormentas) es solo alrededor de 6 % del mercado, frente a 42 % de los seguros de auto.",
+  "contexto": "Un seguro contra tormentas es barato y protege de una pérdida grande, así que la teoría clásica predice que muchas familias lo comprarían. La gremial de agentes de seguros atribuye la baja cobertura al desconocimiento o falta de interés: es un ejemplo de racionalidad limitada y sesgo de optimismo, que la economía del comportamiento estudia. Un choque así también es un shock de oferta temporal: se pierden horas de trabajo, mercadería y ventas, y la actividad se frena unos días. Feprinco advierte que eventos similares podrían repetirse hasta marzo por El Niño.",
+  "datos": [
+   [
+    "50 %",
+    "Nivel de operación de los supermercados por los cortes de luz (Capasu, vía Última Hora)"
+   ],
+   [
+    "74",
+    "Líneas de media tensión de la ANDE fuera de servicio en Asunción y Central"
+   ],
+   [
+    "≈US$ 700 M",
+    "Primaje (capital asegurado) del mercado de seguros, según la AASP"
+   ],
+   [
+    "42 %",
+    "Parte del mercado que corresponde al seguro de automóviles"
+   ],
+   [
+    "≈6 %",
+    "Parte de la póliza de incendio y afines, que cubre vendavales y tormentas"
+   ],
+   [
+    "35",
+    "Compañías de seguros supervisadas por la Superintendencia de Seguros del BCP"
+   ]
+  ],
+  "clave": [
+   "≈6 %",
+   "del mercado asegurador cubre tormentas e incendios"
+  ],
+  "fig": {
+   "k": "barras",
+   "u": "%",
+   "rows": [
+    [
+     "Automóviles",
+     42,
+     0
+    ],
+    [
+     "Incendio y afines (tormentas)",
+     6,
+     1
+    ]
+   ]
+  },
+  "cap": "Composición del mercado asegurador según la AASP: el seguro de auto pesa 42 %; la póliza que cubre vendavales y tormentas, apenas 6 %.",
+  "pasos": [
+   "Una tormenta severa daña casas, comercios, autos y la red eléctrica",
+   "Los comercios cierran o trabajan a media marcha: caen las ventas",
+   "Quien tenía seguro recupera parte de la pérdida; la mayoría no lo tenía",
+   "Por sesgo de optimismo o desconocimiento, pocos contratan pólizas contra tormentas",
+   "La pérdida recae sobre los hogares y empresas, o termina pidiendo ayuda al Estado"
+  ],
+  "conceptos": [
+   [
+    "Racionalidad limitada",
+    "Las personas deciden con información y tiempo limitados, y no siempre eligen lo óptimo."
+   ],
+   [
+    "Sesgo de optimismo",
+    "Creer que a uno no le pasará lo malo, y por eso no protegerse."
+   ],
+   [
+    "Seguro",
+    "Pago de una prima para trasladar el riesgo de una pérdida grande a una aseguradora."
+   ],
+   [
+    "Shock de oferta",
+    "Hecho que reduce de golpe la capacidad de producir y vender."
+   ]
+  ],
+  "diagramas": [
+   "oferta-demanda",
+   "da-oa-oacp"
+  ],
+  "rel": [
+   "consumo-cae"
+  ],
+  "pregunta": {
+   "q": "Según la economía del comportamiento, ¿por qué pocas familias aseguran su casa contra tormentas aunque el seguro sea barato?",
+   "opts": [
+    "Por sesgo de optimismo y falta de información: subestiman el riesgo",
+    "Porque el seguro es un bien inferior",
+    "Porque la demanda de seguros es perfectamente elástica",
+    "Porque las aseguradoras tienen poder de monopolio"
+   ],
+   "ok": 0,
+   "fb": "La teoría del consumidor racional predice que se aseguraría; en la práctica, la gente subestima los riesgos poco frecuentes o no conoce las pólizas."
+  },
+  "evaluacion": {
+   "ganan": [
+    [
+     "Hogares y comercios asegurados",
+     "Recuperan parte de las pérdidas por la póliza."
+    ],
+    [
+     "Ferreterías y servicios de reparación",
+     "Sube la demanda para reponer techos, ventanas y estructuras."
+    ]
+   ],
+   "pierden": [
+    [
+     "Comercios y supermercados",
+     "Perdieron ventas en un día clave de diciembre y mercadería perecedera."
+    ],
+    [
+     "Hogares sin seguro",
+     "Asumen solos el costo de reparar."
+    ],
+    [
+     "Trabajadores",
+     "Algunos no pudieron llegar a trabajar o perdieron ingresos."
+    ]
+   ],
+   "corto": "Caen las ventas y la actividad durante unos días, hasta que se repone la energía y las telecomunicaciones.",
+   "largo": "Si estos eventos se repiten, podría subir la demanda de seguros y las primas; también aumenta la presión para invertir en una red eléctrica más resistente.",
+   "supuestos": [
+    "Que la actividad se normalice en pocos días, como estima Feprinco",
+    "Los porcentajes del mercado asegurador son los que da la gremial",
+    "Que no haya nuevos temporales seguidos"
+   ],
+   "conclusion": "El golpe económico del temporal parece corto, pero dejó a la vista un problema de decisión: pocos se protegen contra riesgos poco frecuentes. Informar mejor o usar opciones por defecto (nudges) podría ser más eficaz que esperar que cada familia decida sola."
+  },
+  "sector": [
+   "comercio",
+   "energia"
+  ]
+ },
+ {
+  "id": "salario-minimo-region",
+  "fecha": "2026-12-10",
+  "medio": "ABC Color",
+  "url": "https://www.abc.com.py/economia/2026/12/10/paraguay-mantendra-salario-minimo-de-us-482-por-debajo-de-chile-y-ecuador-en-2027/",
+  "titulo": "El salario mínimo de Paraguay (unos US$ 482) seguirá sin cambios hasta julio de 2027",
+  "unidad": "micro",
+  "tema": "2.7",
+  "kc": "equidad",
+  "resumen": "El salario mínimo paraguayo seguirá en G. 3.044.000 al mes (unos US$ 482) durante el primer semestre de 2027: el último reajuste, de 5 %, rige desde el 1 de julio de 2026 (Decreto 6225). Según un material de MF Economía publicado por ABC Color con datos de Bloomberg Línea, queda por debajo de Chile (US$ 542) y Ecuador (US$ 500), y por encima de Perú (US$ 352), Brasil (US$ 311 proyectados) y Argentina (US$ 256 en enero).",
+  "contexto": "El salario mínimo es un precio mínimo en el mercado de trabajo: si se fija por encima del equilibrio, sube el ingreso de quienes conservan su empleo pero puede reducir la contratación formal. Por eso Paraguay lo ajusta cada año según la inflación, con recomendación del Consejo Nacional de Salarios Mínimos (Conasam). Comparar montos en dólares entre países es engañoso: dependen del tipo de cambio y del costo de vida, y no miden el poder adquisitivo. El artículo resume el dilema: preservar el poder de compra sin encarecer demasiado el empleo formal.",
+  "datos": [
+   [
+    "G. 3.044.000",
+    "Salario mínimo mensual vigente (≈ US$ 482), sin cambios hasta julio de 2027"
+   ],
+   [
+    "5 %",
+    "Reajuste aplicado desde el 1 de julio de 2026 (Decreto 6225)"
+   ],
+   [
+    "US$ 542",
+    "Salario mínimo de Chile (553.553 pesos chilenos), con ajuste en enero"
+   ],
+   [
+    "US$ 500",
+    "Salario básico de Ecuador para 2027 (+3,7 %)"
+   ],
+   [
+    "US$ 352",
+    "Remuneración mínima de Perú desde octubre de 2026"
+   ],
+   [
+    "US$ 311",
+    "Salario mínimo proyectado de Brasil para 2027 (falta aprobar el presupuesto)"
+   ],
+   [
+    "US$ 256",
+    "Salario mínimo de Argentina en enero de 2027"
+   ]
+  ],
+  "clave": [
+   "US$ 482",
+   "salario mínimo paraguayo en dólares"
+  ],
+  "fig": {
+   "k": "minimo"
+  },
+  "cap": "El salario mínimo funciona como un precio mínimo por encima del salario de equilibrio: la cantidad de trabajo ofrecida supera la demandada y aparece desempleo (o empleo informal).",
+  "pasos": [
+   "El Conasam recomienda un reajuste según la inflación",
+   "El Gobierno fija el salario mínimo por decreto (5 % en julio de 2026)",
+   "Sube el costo de contratar trabajadores formales",
+   "Las empresas contratan menos formales o pasan a la informalidad si el mínimo supera el equilibrio",
+   "Los que conservan el empleo ganan más poder de compra"
+  ],
+  "conceptos": [
+   [
+    "Precio mínimo",
+    "Precio fijado por ley por encima del de equilibrio."
+   ],
+   [
+    "Salario real",
+    "Salario nominal ajustado por inflación: mide el poder de compra."
+   ],
+   [
+    "Informalidad",
+    "Empleo sin contrato ni seguridad social; donde el mínimo no se cumple."
+   ],
+   [
+    "Tipo de cambio",
+    "Al convertir salarios a dólares, el resultado cambia con la cotización."
+   ]
+  ],
+  "diagramas": [
+   "salario-minimo",
+   "oferta-demanda"
+  ],
+  "rel": [
+   "indemnizacion-vazquez",
+   "ueno-empleo-credito-2027"
+  ],
+  "pregunta": {
+   "q": "¿Por qué comparar salarios mínimos en dólares no mide bien el poder de compra?",
+   "opts": [
+    "Porque depende del tipo de cambio y no considera el costo de vida de cada país",
+    "Porque los dólares no se usan en Paraguay",
+    "Porque todos los países tienen la misma inflación",
+    "Porque el salario mínimo no es un precio"
+   ],
+   "ok": 0,
+   "fb": "Un mismo monto en dólares compra cosas distintas en cada país y cambia con la cotización; para comparar poder de compra hay que ajustar por precios."
+  },
+  "evaluacion": {
+   "ganan": [
+    [
+     "Empresas formales",
+     "No enfrentan un aumento de costos laborales hasta julio de 2027."
+    ],
+    [
+     "Trabajadores con empleo formal",
+     "Conservan el aumento de 5 % de julio, superior a la inflación de 2,2 %."
+    ]
+   ],
+   "pierden": [
+    [
+     "Trabajadores que cobran el mínimo",
+     "Si la inflación se acelera en 2027, su poder de compra cae hasta el próximo reajuste."
+    ],
+    [
+     "Trabajadores informales",
+     "El mínimo no los alcanza: en Paraguay la informalidad es alta."
+    ]
+   ],
+   "corto": "Sin reajuste hasta julio, el salario real depende de la inflación del primer semestre de 2027.",
+   "largo": "Un mínimo que sube más que la productividad puede empujar más empleo a la informalidad; uno que sube menos que la inflación reduce el bienestar de los trabajadores formales.",
+   "supuestos": [
+    "Que el salario mínimo esté por encima del de equilibrio en algunos sectores",
+    "Que la inflación siga cerca de la meta del BCP",
+    "Las comparaciones en dólares dependen del tipo de cambio usado"
+   ],
+   "conclusion": "El mínimo paraguayo está en un nivel medio de la región, pero lo importante es su poder de compra y su efecto sobre el empleo formal; el reajuste según la inflación busca un equilibrio entre ambos."
+  },
+  "inst": [
+   "mef"
+  ],
+  "mundo": [
+   "brasil",
+   "argentina"
+  ]
+ },
+ {
+  "id": "carne-usda-2027",
+  "fecha": "2026-12-11",
+  "medio": "ABC Color",
+  "url": "https://www.abc.com.py/economia/2026/12/11/entre-5-paises-de-alc-que-concentran-el-45-de-exportaciones-mundiales-de-carne/",
+  "titulo": "El USDA prevé que Paraguay exporte 400.000 toneladas de carne en 2027, aún 17 % menos que en 2025",
+  "unidad": "global",
+  "tema": "4.1",
+  "kc": "interdependencia",
+  "sector": [
+   "agro"
+  ],
+  "mundo": [
+   "brasil",
+   "eeuu"
+  ],
+  "resumen": "Según proyecciones del Departamento de Agricultura de EE.UU. (USDA) publicadas por ABC Color, Paraguay exportaría 400.000 toneladas de carne bovina en 2027, 5,3 % más que en 2026, pero 17,2 % menos que las 483.000 de 2025. Brasil, Argentina, Uruguay, México y Paraguay concentrarían cerca del 45 % de las exportaciones mundiales, que bajarían 0,6 %.",
+  "contexto": "El análisis, elaborado por MF Economía e Inversiones para ABC Color, muestra que la carne paraguaya compite en un mercado mundial en el que la región tiene ventaja comparativa por su abundancia de tierra y ganado. Brasil, el mayor exportador, enviaría 1,2 % menos y enfrenta restricciones en China y la Unión Europea, lo que abre espacio a Paraguay, aunque podría desviar su carne a otros mercados y aumentar la competencia. Estados Unidos sigue siendo un destino clave, pero el USDA no supone que sigan las ampliaciones de cupos con menos arancel de 2026. El texto concluye que el desafío es ganar productividad, trazabilidad y nuevos destinos.",
+  "datos": [
+   [
+    "400.000 t",
+    "Exportaciones de carne bovina de Paraguay proyectadas para 2027 (equivalente carcasa)"
+   ],
+   [
+    "+5,3 %",
+    "Frente a las 380.000 t estimadas para 2026"
+   ],
+   [
+    "−17,2 %",
+    "Frente a las 483.000 t de 2025"
+   ],
+   [
+    "2,9 %",
+    "Participación de Paraguay en las exportaciones mundiales (puesto 11)"
+   ],
+   [
+    "≈45 %",
+    "Parte de las exportaciones mundiales de Brasil, Argentina, Uruguay, México y Paraguay"
+   ],
+   [
+    "−0,6 %",
+    "Variación de las exportaciones mundiales de 2026 a 2027"
+   ],
+   [
+    "460.000 t",
+    "Proyección más optimista del informe del USDA de setiembre sobre Paraguay"
+   ]
+  ],
+  "clave": [
+   "400.000 t",
+   "de carne exportaría Paraguay en 2027, según el USDA"
+  ],
+  "fig": {
+   "k": "barras",
+   "u": "miles de t",
+   "rows": [
+    [
+     "Brasil",
+     4100,
+     0
+    ],
+    [
+     "Argentina",
+     800,
+     0
+    ],
+    [
+     "Uruguay",
+     515,
+     0
+    ],
+    [
+     "México",
+     430,
+     0
+    ],
+    [
+     "Paraguay",
+     400,
+     1
+    ]
+   ]
+  },
+  "cap": "Exportaciones de carne bovina proyectadas para 2027 por el USDA, en miles de toneladas equivalente carcasa (ABC Color). Paraguay es el quinto de la región.",
+  "pasos": [
+   "Paraguay tiene ventaja comparativa en la producción de carne",
+   "Se recupera el hato ganadero y sube la producción",
+   "Brasil exporta menos y tiene trabas en China y la UE",
+   "Paraguay puede vender más afuera: entran más divisas",
+   "El resultado depende de los precios, los costos y el acceso a mercados"
+  ],
+  "conceptos": [
+   [
+    "Ventaja comparativa",
+    "Producir un bien con menor costo de oportunidad que otros países"
+   ],
+   [
+    "Contingente arancelario",
+    "Cupo de importación que paga un arancel menor; lo que pasa el cupo paga más"
+   ],
+   [
+    "Equivalente carcasa",
+    "Medida que convierte cortes y carne procesada al peso del animal faenado"
+   ]
+  ],
+  "diagramas": [
+   "exportaciones",
+   "arancel"
+  ],
+  "rel": [
+   "mercosur-ue-desafios"
+  ],
+  "pregunta": {
+   "q": "Según la teoría del comercio, ¿por qué Paraguay exporta carne?",
+   "opts": [
+    "Porque tiene ventaja comparativa: la produce con menor costo de oportunidad",
+    "Porque el Estado obliga a exportar",
+    "Porque en Paraguay no se consume carne",
+    "Porque la carne no tiene aranceles en ningún país"
+   ],
+   "ok": 0,
+   "fb": "Con mucha tierra y ganado, Paraguay produce carne con un costo de oportunidad menor que muchos países; especializarse y exportar le permite ganar con el comercio."
+  },
+  "evaluacion": {
+   "ganan": [
+    [
+     "Frigoríficos y ganaderos",
+     "Más exportaciones significan más demanda de ganado y más divisas"
+    ],
+    [
+     "Trabajadores de la industria cárnica",
+     "La faena y el procesamiento generan empleo"
+    ]
+   ],
+   "pierden": [
+    [
+     "Consumidores locales",
+     "Si se exporta más, el precio interno de la carne tiende a subir"
+    ],
+    [
+     "Competidores de Brasil",
+     "Pierden espacio si Paraguay gana mercados"
+    ]
+   ],
+   "corto": "En 2027 las exportaciones se recuperarían en parte, pero seguirían por debajo de 2025.",
+   "largo": "Con más productividad, trazabilidad y nuevos mercados (como el cupo con la UE), Paraguay podría ganar participación mundial.",
+   "supuestos": [
+    "Que se cumplan las proyecciones del USDA",
+    "Que no se cierren mercados por temas sanitarios",
+    "Que los precios internacionales se mantengan"
+   ],
+   "conclusion": "La carne sigue siendo una ventaja comparativa clara, pero la recuperación es parcial y depende de factores externos. Diversificar destinos reduce el riesgo de depender de pocos compradores."
+  }
+ },
+ {
+  "id": "gasto-social-nov",
+  "fecha": "2026-12-13",
+  "medio": "Última Hora",
+  "url": "https://www.ultimahora.com/a-un-mes-de-cerrar-el-ano-gasto-social-crecio-8-6-pero-su-prioridad-fiscal-se-estanco",
+  "titulo": "El gasto social crece 8,6 %, pero sigue siendo 55 de cada 100 guaraníes del Estado",
+  "unidad": "macro",
+  "tema": "3.4",
+  "kc": "equidad",
+  "resumen": "Según el Ministerio de Economía (MEF), el gasto social de la Administración Central llegó a G. 35,4 billones (unos US$ 5.637 millones) a noviembre, 8,6 % más que un año antes. Pero su prioridad fiscal sigue en 55 %: de cada G. 100 ejecutados, G. 55 van a gasto social, el mismo nivel que en 2022 (Última Hora). Salud creció 19 %, promoción y acción social 12 % (con casi 40.000 nuevos beneficiarios de la pensión de adultos mayores) y educación 8 %.",
+  "contexto": "El gasto social (educación, salud, transferencias y seguridad social) es la principal herramienta del Estado para reducir la pobreza y la desigualdad: provee bienes meritorios y redistribuye ingreso. Que crezca en guaraníes no significa que tenga más peso: si el resto del gasto crece al mismo ritmo, su prioridad no cambia. Además, parte del aumento nominal es solo inflación. El MEF destaca que el aumento en salud se fue sobre todo a sueldos de profesionales y a medicamentos.",
+  "datos": [
+   [
+    "G. 35,4 billones",
+    "Gasto social de la Administración Central a noviembre (≈ US$ 5.637 millones)"
+   ],
+   [
+    "+8,6 %",
+    "Aumento interanual del gasto social (G. 2,8 billones más)"
+   ],
+   [
+    "55 %",
+    "Prioridad fiscal: parte del gasto total que es social (igual que en 2022)"
+   ],
+   [
+    "+19 %",
+    "Aumento del gasto en salud"
+   ],
+   [
+    "33 %",
+    "Parte de educación en el gasto social (G. 11,7 billones)"
+   ],
+   [
+    "≈40.000",
+    "Nuevos beneficiarios de la pensión de adultos mayores en un año"
+   ]
+  ],
+  "clave": [
+   "55 %",
+   "del gasto público es social, igual que en 2022"
+  ],
+  "fig": {
+   "k": "barras",
+   "u": "%",
+   "rows": [
+    [
+     "Educación",
+     33,
+     1
+    ],
+    [
+     "Salud",
+     25,
+     0
+    ],
+    [
+     "Promoción y acción social",
+     22,
+     0
+    ],
+    [
+     "Seguridad social",
+     17,
+     0
+    ]
+   ]
+  },
+  "cap": "Reparto del gasto social a noviembre de 2026 según el MEF: educación es el rubro más grande, seguida por salud.",
+  "pasos": [
+   "El Estado ejecuta G. 64,2 billones hasta noviembre",
+   "G. 35,4 billones (55 %) van a gasto social",
+   "Salud, pensiones y educación crecen más rápido",
+   "Se amplía la cobertura (40.000 adultos mayores más)",
+   "Pero el peso del gasto social en el total no sube: no hay más prioridad real"
+  ],
+  "conceptos": [
+   [
+    "Gasto social",
+    "Gasto público en educación, salud, protección social y seguridad social."
+   ],
+   [
+    "Prioridad fiscal",
+    "Parte del gasto total que se destina a un fin."
+   ],
+   [
+    "Bien meritorio",
+    "Bien que el mercado ofrece menos de lo deseable, como la salud o la educación."
+   ],
+   [
+    "Transferencias",
+    "Pagos del Estado sin contraprestación, como las pensiones."
+   ]
+  ],
+  "diagramas": [
+   "lorenz",
+   "politica-fiscal"
+  ],
+  "rel": [
+   "pension-tributos",
+   "letras-tesoro-cierre-2026"
+  ],
+  "pregunta": {
+   "q": "Si el gasto social sube 8,6 % pero su prioridad fiscal sigue en 55 %, ¿qué significa?",
+   "opts": [
+    "Que el resto del gasto creció a un ritmo parecido",
+    "Que el gasto social bajó en términos reales",
+    "Que el gasto total disminuyó",
+    "Que la pobreza aumentó"
+   ],
+   "ok": 0,
+   "fb": "La prioridad es una proporción: si numerador y denominador crecen parecido, la proporción no cambia."
+  },
+  "evaluacion": {
+   "ganan": [
+    [
+     "Adultos mayores pobres",
+     "Casi 40.000 nuevos beneficiarios de la pensión."
+    ],
+    [
+     "Pacientes de hospitales públicos",
+     "Más gasto en profesionales y medicamentos."
+    ]
+   ],
+   "pierden": [
+    [
+     "Contribuyentes",
+     "Más gasto con una recaudación que crece poco aumenta el déficit."
+    ],
+    [
+     "Proyectos de inversión",
+     "Con un gasto rígido, queda menos margen para obras."
+    ]
+   ],
+   "corto": "Se mantiene la cobertura social en un año de crisis, aunque el Estado necesita deuda para pagar el cierre de 2026.",
+   "largo": "Sin más prioridad real, el gasto social difícilmente reduzca mucho la desigualdad; subirla exigiría más recaudación o recortar otros gastos.",
+   "supuestos": [
+    "Los datos son de ejecución a noviembre, no del año completo",
+    "El aumento es nominal: parte se explica por inflación",
+    "Que el gasto se ejecute con eficiencia"
+   ],
+   "conclusion": "El gasto social crece y amplía cobertura, pero su peso no cambia desde 2022; para reducir la desigualdad importa tanto la calidad del gasto como su tamaño."
+  },
+  "inst": [
+   "mef"
+  ]
+ },
+ {
+  "id": "tomate-precio-escasez",
+  "fecha": "2026-12-14",
+  "medio": "ABC Color",
+  "url": "https://www.abc.com.py/economia/2026/12/14/productores-aseguran-que-el-elevado-precio-del-tomate-se-debe-a-la-falta-de-apoyo-estatal/",
+  "titulo": "El tomate llega a G. 20.000 el kilo: las lluvias y pocos productores reducen la oferta",
+  "unidad": "micro",
+  "tema": "2.6",
+  "kc": "escasez",
+  "resumen": "En el mercado municipal de Coronel Oviedo el kilo de tomate se vende entre G. 17.000 y G. 20.000, y otros productos de la huerta entre G. 10.000 y G. 11.000, según ABC Color. Un productor atribuye la escasez a que pocos agricultores cultivan tomate por falta de apoyo del MAG (semillas, invernaderos, asistencia técnica) y a las lluvias, que dañaron invernaderos. El MAG atribuye la suba al clima, que retrasa la cosecha, y asegura que hay tomate suficiente y que no se está importando.",
+  "contexto": "El tomate es un caso típico de oferta inelástica a corto plazo: una vez plantado, no se puede cosechar más de un día para otro, así que cuando la lluvia reduce la cosecha el precio sube mucho. A más largo plazo la oferta es más elástica, porque los productores pueden sembrar más o invertir en invernaderos, y por eso piden apoyo estatal para producir todo el año. La demanda también es bastante inelástica (es un producto de consumo diario), lo que amplifica la suba. El productor reconoce que el precio alto beneficia a quienes tienen cosecha, pero perjudica a los consumidores.",
+  "datos": [
+   [
+    "G. 17.000-20.000",
+    "Precio del kilo de tomate en el mercado municipal de Coronel Oviedo"
+   ],
+   [
+    "G. 10.000-11.000",
+    "Precio del kilo de otros productos hortícolas"
+   ],
+   [
+    "≈3 años",
+    "Tiempo desde que los productores pidieron semillas e infraestructura al MAG, según uno de ellos"
+   ]
+  ],
+  "clave": [
+   "G. 20.000",
+   "por kilo de tomate en Coronel Oviedo"
+  ],
+  "fig": {
+   "k": "mercado",
+   "mueve": "O",
+   "dir": -1
+  },
+  "cap": "Las lluvias y la menor cantidad de productores desplazan la oferta de O₁ a O₂ (a la izquierda): con una oferta y una demanda poco elásticas, el precio del tomate sube mucho y la cantidad vendida baja poco.",
+  "pasos": [
+   "Lluvias constantes dañan invernaderos y retrasan la cosecha",
+   "Pocos productores cultivan tomate por falta de apoyo",
+   "La oferta se desplaza a la izquierda",
+   "Como la oferta es inelástica a corto plazo y la demanda también, el precio sube mucho",
+   "Los productores con cosecha ganan; los consumidores pagan más"
+  ],
+  "conceptos": [
+   [
+    "Elasticidad precio de la oferta (EPO)",
+    "Cuánto responde la cantidad ofrecida a un cambio de precio."
+   ],
+   [
+    "Oferta inelástica a corto plazo",
+    "En la agricultura, la producción no puede aumentar rápido aunque suba el precio."
+   ],
+   [
+    "Desplazamiento de la oferta",
+    "Un cambio en costos o en el clima mueve toda la curva."
+   ],
+   [
+    "Subsidio a la producción",
+    "Ayuda estatal (semillas, infraestructura) que baja costos y desplaza la oferta a la derecha."
+   ]
+  ],
+  "diagramas": [
+   "oferta-demanda"
+  ],
+  "rel": [
+   "inflacion-nov",
+   "temporal-comercio-seguros"
+  ],
+  "pregunta": {
+   "q": "¿Por qué una pequeña caída en la cosecha de tomate puede hacer subir mucho su precio?",
+   "opts": [
+    "Porque la oferta y la demanda de tomate son inelásticas a corto plazo",
+    "Porque la demanda es perfectamente elástica",
+    "Porque el tomate es un bien inferior",
+    "Porque el Estado fija un precio mínimo"
+   ],
+   "ok": 0,
+   "fb": "Si ni los productores pueden aumentar rápido la cosecha ni los consumidores dejan fácilmente de comprar, el ajuste se hace casi todo por el precio."
+  },
+  "evaluacion": {
+   "ganan": [
+    [
+     "Productores con cosecha disponible",
+     "Venden a precios mucho más altos, como reconoce el propio productor."
+    ],
+    [
+     "Importadores (si se habilitara importar)",
+     "Tendrían un mercado con precios altos; hoy el MAG dice que no se importa."
+    ]
+   ],
+   "pierden": [
+    [
+     "Consumidores",
+     "Pagan hasta G. 20.000 por kilo de un producto de consumo diario."
+    ],
+    [
+     "Productores afectados por las lluvias",
+     "Perdieron cosecha e invernaderos, así que no aprovechan el precio alto."
+    ]
+   ],
+   "corto": "El precio seguirá alto hasta que haya varios días de sol y se normalice la cosecha, según el MAG.",
+   "largo": "Si el Estado apoyara con semillas e invernaderos, la oferta sería más estable y elástica durante todo el año; sin apoyo, las subas se repetirán en cada temporada de lluvias.",
+   "supuestos": [
+    "Que la escasez sea temporal, como dice el MAG",
+    "Que no se habiliten importaciones",
+    "Los precios son de un mercado (Coronel Oviedo), no un promedio nacional"
+   ],
+   "conclusion": "La suba se explica sobre todo por una oferta poco elástica golpeada por el clima. Un apoyo a la producción podría reducir la volatilidad, pero tiene un costo fiscal y su eficacia depende de cómo se diseñe."
+  },
+  "sector": [
+   "agro"
+  ]
+ },
+ {
+  "id": "capeco-dolar-1500m",
+  "fecha": "2026-12-14",
+  "medio": "ABC Color",
+  "url": "https://www.abc.com.py/negocios/abc-campo/2026/12/14/caida-del-dolar-estiman-que-us-1500-millones-del-sector-agroexportador-no-ingresaron-a-la-economia/",
+  "titulo": "Capeco: la caída del dólar le costó al agro unos US$ 1.500 millones",
+  "unidad": "global",
+  "tema": "4.5",
+  "kc": "interdependencia",
+  "resumen": "En su evaluación anual, la Cámara Paraguaya de Exportadores de Cereales y Oleaginosas (Capeco) estimó que la apreciación del guaraní hizo que unos US$ 1.500 millones del sector agroexportador no ingresaran a la economía, solo por la diferencia de cambio. Según ABC Color, el dólar pasó de cerca de G. 8.000 en abril de 2025 a aproximarse a G. 5.000 en 2026. El presidente de Capeco, José Berea, dijo que la corrección llegó recién a fines de 2026, tras la crisis de Ueno, y anunció que el complejo soja podría superar US$ 5.000 millones exportados en 2026.",
+  "contexto": "Cuando el guaraní se aprecia, cada dólar que gana un exportador se convierte en menos guaraníes: sus ingresos en moneda local caen aunque venda lo mismo. Como los exportadores gastan esos guaraníes en salarios, insumos y servicios, menos ingreso en guaraníes también reduce el efecto multiplicador sobre el resto de la economía. Del otro lado, un guaraní fuerte abarata las importaciones y ayuda a mantener baja la inflación. Por eso los exportadores pedían que el BCP interviniera comprando dólares, una decisión que tiene costos y beneficios.",
+  "datos": [
+   [
+    "US$ 1.500 M",
+    "Ingresos que el agro dejó de volcar a la economía por la diferencia de cambio, según Capeco"
+   ],
+   [
+    "≈G. 8.000 → ≈G. 5.000",
+    "Dólar en abril de 2025 y su nivel más bajo en 2026"
+   ],
+   [
+    "US$ 5.000 M+",
+    "Exportaciones esperadas del complejo soja (grano, harina y aceite) en 2026"
+   ],
+   [
+    "≈2×",
+    "Apreciación del guaraní frente a la de otros países de la región, según Berea"
+   ]
+  ],
+  "clave": [
+   "US$ 1.500 M",
+   "dejó de ingresar al agro por el dólar bajo"
+  ],
+  "fig": {
+   "k": "divisas",
+   "mueve": "D",
+   "dir": 1
+  },
+  "cap": "Más demanda de guaraníes (por ejemplo, por exportaciones y entrada de capitales) desplaza la demanda a la derecha: el guaraní se aprecia y cada dólar exportado vale menos guaraníes.",
+  "pasos": [
+   "Entran muchos dólares y sube la demanda de guaraníes",
+   "El guaraní se aprecia: el dólar baja de G. 8.000 a cerca de G. 5.000",
+   "Cada dólar exportado rinde menos guaraníes",
+   "Caen los ingresos en moneda local de productores y exportadores",
+   "Se gasta menos en la economía interna: menor efecto multiplicador"
+  ],
+  "conceptos": [
+   [
+    "Apreciación",
+    "Aumento del valor de una moneda frente a otra en un tipo de cambio flotante."
+   ],
+   [
+    "Competitividad exportadora",
+    "Capacidad de vender afuera; un guaraní fuerte la reduce."
+   ],
+   [
+    "Efecto multiplicador",
+    "Un gasto inicial genera ingresos y más gasto en otros sectores."
+   ],
+   [
+    "Intervención cambiaria",
+    "Compra o venta de divisas del banco central para influir en el tipo de cambio."
+   ]
+  ],
+  "diagramas": [
+   "tipo-cambio",
+   "exportaciones"
+  ],
+  "rel": [
+   "dolar-6600",
+   "guarani-cae",
+   "bcp-cambiaria"
+  ],
+  "pregunta": {
+   "q": "¿Qué grupo se beneficia de un guaraní apreciado?",
+   "opts": [
+    "Los importadores y los consumidores de bienes importados",
+    "Los exportadores de soja",
+    "Los productores que compiten con importaciones",
+    "Quienes reciben remesas en dólares"
+   ],
+   "ok": 0,
+   "fb": "Con un guaraní fuerte, los bienes importados cuestan menos guaraníes; los exportadores y quienes reciben dólares pierden."
+  },
+  "evaluacion": {
+   "ganan": [
+    [
+     "Importadores y consumidores",
+     "Los productos importados y los combustibles salen más baratos en guaraníes."
+    ],
+    [
+     "Quienes tienen deudas en dólares",
+     "Necesitan menos guaraníes para pagarlas."
+    ]
+   ],
+   "pierden": [
+    [
+     "Exportadores agrícolas",
+     "Reciben menos guaraníes por cada dólar: unos US$ 1.500 millones menos, según Capeco."
+    ],
+    [
+     "Pequeños negocios ligados al agro",
+     "Se reduce el gasto que llega desde el campo."
+    ]
+   ],
+   "corto": "La reciente suba del dólar tras la crisis de Ueno mejora algo los ingresos de los exportadores en el cierre de la zafra.",
+   "largo": "Si el guaraní vuelve a apreciarse, el agro pierde competitividad; si el BCP interviene, puede moderar el tipo de cambio pero a costa de acumular reservas y presiones sobre la inflación.",
+   "supuestos": [
+    "La cifra de US$ 1.500 millones es una estimación del gremio, no un dato oficial",
+    "Que el precio internacional de la soja se mantenga",
+    "Que el tipo de cambio siga flotando"
+   ],
+   "conclusion": "La apreciación redujo los ingresos del agro, pero también abarató importaciones y contuvo la inflación. Si el BCP debía intervenir es un debate con argumentos de ambos lados."
+  },
+  "inst": [
+   "bcp"
+  ],
+  "sector": [
+   "agro",
+   "comercio"
+  ],
+  "mundo": [
+   "china",
+   "eeuu"
+  ]
+ },
+ {
+  "id": "spotify-precios-region",
+  "fecha": "2026-12-15",
+  "medio": "ABC Color",
+  "url": "https://www.abc.com.py/economia/2026/12/15/la-plataforma-spotify-y-las-diferencias-de-su-tarifa-segun-el-poder-adquisitivo/",
+  "titulo": "Spotify cobra distinto en cada país: en Paraguay, US$ 5,99; en Argentina, US$ 2,91",
+  "unidad": "micro",
+  "tema": "2.11",
+  "kc": "eleccion",
+  "resumen": "Según un análisis de 17 mercados latinoamericanos publicado por ABC Color con datos de Bloomberg Línea, el plan Premium Individual de Spotify cuesta desde US$ 2,91 al mes en Argentina hasta US$ 8,99 en Uruguay, por el mismo servicio. En Paraguay cuesta US$ 5,99, frente a un salario mínimo de unos US$ 479. A nivel mundial la diferencia es mayor: unos US$ 1,18 en Nigeria y más de US$ 19 en Suiza.",
+  "contexto": "Cobrar precios distintos por el mismo producto a grupos de consumidores diferentes es discriminación de precios de tercer grado, y solo puede hacerla una empresa con poder de mercado. Spotify separa los mercados por país (la cuenta está ligada al lugar de pago, así que es difícil revender) y cobra más donde la demanda es menos elástica, por ejemplo donde los ingresos son mayores, y menos donde los consumidores son más sensibles al precio. Así capta más excedente del consumidor y suma usuarios que no pagarían un precio único alto. América Latina es el 21 % de sus 788 millones de usuarios activos mensuales.",
+  "datos": [
+   [
+    "US$ 5,99",
+    "Precio mensual del plan Premium Individual en Paraguay"
+   ],
+   [
+    "US$ 8,99",
+    "Precio en Uruguay, el más caro de la región"
+   ],
+   [
+    "US$ 2,91",
+    "Precio en Argentina (ARS$ 4.499), el más barato"
+   ],
+   [
+    "17",
+    "Mercados latinoamericanos comparados"
+   ],
+   [
+    "≈US$ 479",
+    "Salario mínimo de Paraguay a fines de noviembre, según el artículo"
+   ],
+   [
+    "21 %",
+    "Parte de América Latina en los 788 millones de usuarios activos de Spotify (3.er trimestre de 2026)"
+   ]
+  ],
+  "clave": [
+   "×3",
+   "diferencia de precio entre Uruguay y Argentina por el mismo servicio"
+  ],
+  "fig": {
+   "k": "barras",
+   "u": "US$/mes",
+   "rows": [
+    [
+     "Uruguay",
+     8.99,
+     0
+    ],
+    [
+     "México",
+     7.12,
+     0
+    ],
+    [
+     "Bolivia",
+     6.49,
+     0
+    ],
+    [
+     "Paraguay",
+     5.99,
+     1
+    ],
+    [
+     "Chile",
+     5.08,
+     0
+    ],
+    [
+     "Brasil",
+     4.34,
+     0
+    ],
+    [
+     "Argentina",
+     2.91,
+     0
+    ]
+   ]
+  },
+  "cap": "Precio mensual del plan Premium Individual de Spotify en algunos países de América Latina (en dólares): el mismo servicio cuesta el triple en Uruguay que en Argentina.",
+  "pasos": [
+   "Spotify tiene poder de mercado: fija su precio",
+   "Separa a los consumidores por país y evita la reventa",
+   "Estima qué tan sensible al precio es cada mercado",
+   "Cobra más donde la demanda es inelástica y menos donde es elástica",
+   "Capta más excedente del consumidor y suma más usuarios"
+  ],
+  "conceptos": [
+   [
+    "Discriminación de precios",
+    "Cobrar precios distintos por el mismo bien a distintos grupos, sin diferencia de costos."
+   ],
+   [
+    "Tercer grado",
+    "Se divide a los consumidores en grupos identificables (aquí, países)."
+   ],
+   [
+    "Elasticidad precio de la demanda",
+    "Cuánto cae la cantidad comprada si sube el precio."
+   ],
+   [
+    "Excedente del consumidor",
+    "Diferencia entre lo que el consumidor está dispuesto a pagar y lo que paga."
+   ]
+  ],
+  "diagramas": [
+   "monopolio",
+   "ped-ingreso"
+  ],
+  "rel": [
+   "salario-minimo-region"
+  ],
+  "pregunta": {
+   "q": "¿Qué condición hace falta para que Spotify pueda cobrar precios distintos según el país?",
+   "opts": [
+    "Que pueda separar los mercados y evitar que se revenda el servicio entre ellos",
+    "Que tenga los mismos costos en todos los países",
+    "Que la demanda sea igual de elástica en todos lados",
+    "Que haya competencia perfecta"
+   ],
+   "ok": 0,
+   "fb": "Sin separación de mercados, los consumidores de países caros comprarían en el país barato y la discriminación no funcionaría."
+  },
+  "evaluacion": {
+   "ganan": [
+    [
+     "Spotify",
+     "Capta más excedente del consumidor y aumenta sus ingresos totales."
+    ],
+    [
+     "Consumidores de países de menor ingreso",
+     "Pagan menos y pueden acceder a un servicio que con un precio único no podrían pagar."
+    ]
+   ],
+   "pierden": [
+    [
+     "Consumidores de países de mayor precio",
+     "Pagan más por el mismo servicio."
+    ],
+    [
+     "Competidores más chicos",
+     "Les cuesta competir con una empresa que ajusta precios en cada mercado."
+    ]
+   ],
+   "corto": "Los precios siguen variando con el tipo de cambio; en Paraguay, un guaraní más débil encarece la suscripción en moneda local.",
+   "largo": "La discriminación de precios puede ampliar el acceso, pero también concentra el mercado en pocas plataformas con más poder de fijar precios.",
+   "supuestos": [
+    "Los precios en dólares dependen del tipo de cambio del momento",
+    "La comparación con el salario mínimo no mide todo el poder adquisitivo",
+    "Que la reventa entre países siga siendo difícil"
+   ],
+   "conclusion": "La discriminación de precios de Spotify no es necesariamente mala: aumenta las ventas y el acceso en países de menor ingreso, aunque transfiere excedente de los consumidores a la empresa."
+  },
+  "mundo": [
+   "argentina",
+   "brasil"
+  ]
+ },
+ {
   "id": "pesca-veda-subsidios",
   "fecha": "2026-12-09",
   "medio": "ABC Color",

@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18",
+ "actualizado": "2026-12-19",
  "indicadores": [
   {
    "n": "Tasa del BCP",
@@ -442,6 +442,11 @@
     "17 dic",
     "El BCP fija el déficit de Ueno en G. 12,7 billones (≈ US$ 2.019 M).",
     "ueno-deficit-bcp-12-7"
+   ],
+   [
+    "18 dic",
+    "Informe del BCP: el 51,8 % de los créditos de Ueno estaba mal clasificado; la confianza del consumidor toca su mínimo histórico.",
+    "ueno-cartera-mal-clasificada"
    ]
   ],
   "lentes": [
@@ -460,6 +465,958 @@
   ]
  },
  "noticias": [
+  {
+   "id": "confianza-consumidor-nov",
+   "fecha": "2026-12-18",
+   "medio": "ABC Color",
+   "url": "https://www.abc.com.py/economia/2026/12/18/caso-ueno-desplomo-el-indice-de-confianza-del-consumidor-que-registro-minimo-historico-en-noviembre/",
+   "titulo": "La confianza del consumidor cae a su mínimo histórico tras Ueno: 28,94 puntos en noviembre",
+   "unidad": "macro",
+   "tema": "3.2",
+   "kc": "cambio",
+   "inst": [
+    "bcp",
+    "ine"
+   ],
+   "resumen": "El Índice de Confianza del Consumidor (ICC) que elaboran el BCP y el INE bajó a 28,94 puntos en noviembre, el nivel más bajo desde que se publica (julio de 2020), según ABC Color. Cayó 16,36 puntos frente a octubre (45,30) y 23,61 puntos frente a noviembre de 2025 (52,55). Solo el 9,5 % de los encuestados dice estar dispuesto a ahorrar y bajó la intención de comprar bienes durables en todas las categorías.",
+   "contexto": "Por encima de 50 puntos el índice indica optimismo y por debajo, pesimismo; noviembre quedó incluso por debajo de los 42,6 puntos de la pandemia. ABC Color vincula la caída con la quiebra de Ueno, que dejó dinero atrapado y salpicó a las autoridades económicas, y también con el atraso en los pagos a proveedores y el déficit fiscal. La confianza importa porque mueve el consumo y la inversión, los dos componentes privados más grandes de la demanda agregada. Si los hogares posponen compras de bienes durables y las empresas sus proyectos, la DA puede frenarse aunque el año cierre con un crecimiento cercano al 5 %.",
+   "datos": [
+    [
+     "28,94",
+     "Puntos del ICC en noviembre: mínimo desde julio de 2020"
+    ],
+    [
+     "−16,36",
+     "Caída en puntos frente a octubre (45,30)"
+    ],
+    [
+     "52,55",
+     "Puntos de noviembre de 2025"
+    ],
+    [
+     "17,34",
+     "Índice de Situación Económica (percepción actual)"
+    ],
+    [
+     "40,54",
+     "Índice de Expectativas Económicas (futuro)"
+    ],
+    [
+     "9,5 %",
+     "Encuestados dispuestos a ahorrar (−7,5 pp en un mes)"
+    ],
+    [
+     "50",
+     "Umbral neutral: por debajo hay pesimismo"
+    ]
+   ],
+   "clave": [
+    "28,94",
+    "puntos: la confianza del consumidor más baja desde 2020"
+   ],
+   "fig": {
+    "k": "macro",
+    "mueve": "D",
+    "dir": -1
+   },
+   "cap": "Caída de la confianza: hogares y empresas gastan menos (C e I bajan), la DA se desplaza a la izquierda y bajan la producción real y la presión sobre los precios.",
+   "pasos": [
+    "La quiebra de Ueno y las dudas sobre la supervisión dañan la confianza",
+    "El ICC cae a 28,94 puntos, en zona de pesimismo",
+    "Los hogares posponen compras de bienes durables y las empresas, inversiones",
+    "Bajan el consumo (C) y la inversión (I): la DA se desplaza a la izquierda",
+    "Crecen menos la producción y el empleo en 2027"
+   ],
+   "conceptos": [
+    [
+     "Confianza del consumidor",
+     "Percepción de los hogares sobre su situación económica y la del país, actual y futura"
+    ],
+    [
+     "Demanda agregada",
+     "Gasto total en bienes y servicios finales: C + I + G + (X − M)"
+    ],
+    [
+     "Bienes durables",
+     "Bienes que se usan varios años (autos, electrodomésticos); su compra es la primera que se posterga"
+    ],
+    [
+     "Expectativas",
+     "Lo que los agentes creen que pasará; influyen en sus decisiones de gasto hoy"
+    ]
+   ],
+   "diagramas": [
+    "da-oa-da",
+    "da-oa-oacp"
+   ],
+   "rel": [
+    "consumo-cae",
+    "ueno-empleo-credito-2027",
+    "pagos-bancard"
+   ],
+   "pregunta": {
+    "q": "Si la caída de la confianza reduce el consumo y la inversión, ¿qué ocurre en el modelo DA-OA?",
+    "opts": [
+     "La DA se desplaza a la izquierda y baja el PIB real",
+     "La OACP se desplaza a la izquierda y suben los precios",
+     "La DA se desplaza a la derecha por el mayor ahorro",
+     "No pasa nada porque la confianza no es parte de la DA"
+    ],
+    "ok": 0,
+    "fb": "La confianza no es un componente de la DA, pero determina el consumo y la inversión. Si caen, la DA se mueve a la izquierda: menos producción real y menor presión inflacionaria."
+   },
+   "evaluacion": {
+    "ganan": [
+     [
+      "Hogares que sí ahorran en bancos sólidos",
+      "Los bancos compiten por depósitos y la menor demanda modera los precios"
+     ]
+    ],
+    "pierden": [
+     [
+      "Comercios de bienes durables",
+      "Los hogares posponen compras de autos, electrodomésticos y muebles"
+     ],
+     [
+      "Trabajadores del comercio y los servicios",
+      "Menos ventas pueden traducirse en menos empleo"
+     ],
+     [
+      "El Estado",
+      "Menos consumo implica menos recaudación de IVA en un año con déficit alto"
+     ]
+    ],
+    "corto": "En los próximos meses el consumo y la inversión pueden seguir débiles, sobre todo en bienes durables y crédito, aunque las fiestas de fin de año den un alivio pasajero.",
+    "largo": "Si la confianza se recupera con una solución creíble a Ueno y mejor supervisión, la DA vuelve a crecer; si no, la economía podría crecer menos de lo previsto por varios años.",
+    "supuestos": [
+     "Que la confianza medida en la encuesta se traduzca en decisiones reales de gasto",
+     "Que no haya un estímulo fiscal o monetario que compense la caída de la DA"
+    ],
+    "conclusion": "La caída del ICC es una señal de alerta para la demanda agregada, pero su efecto depende de cuánto dure: con una salida ordenada de la crisis de Ueno puede ser un golpe temporal."
+   }
+  },
+  {
+   "id": "caja-fiscal-nov",
+   "fecha": "2026-12-18",
+   "medio": "ABC Color",
+   "url": "https://www.abc.com.py/economia/2026/12/18/agujero-de-la-caja-fiscal-crece-y-llego-a-us-361-millones-en-once-meses/",
+   "titulo": "La Caja Fiscal pierde US$ 1,1 millones por día: el déficit ya suma G. 2,26 billones en once meses",
+   "unidad": "macro",
+   "tema": "3.6",
+   "kc": "equidad",
+   "inst": [
+    "mef"
+   ],
+   "resumen": "Según un informe del MEF citado por ABC Color, la caja de jubilaciones del sector público (Caja Fiscal) acumuló de enero a noviembre un déficit de G. 2,26 billones (unos US$ 361 millones): los aportes sumaron G. 3,64 billones y los pagos, G. 5,90 billones. En noviembre el saldo negativo fue de G. 197.811 millones, apenas menor que en octubre. Además, unos US$ 40 millones del fondo estaban invertidos en Ueno.",
+   "contexto": "La Caja Fiscal paga las jubilaciones de funcionarios públicos, docentes, militares y policías; como los aportes no alcanzan, la diferencia se cubre con impuestos generales del Presupuesto. Los sectores más deficitarios son militares (72 %), policías (59 %) y magisterio (45 %). La reforma aplicada este año redujo un poco la brecha (del 43 % en mayo al 38 % acumulado), pero el déficit diario sigue en US$ 1,1 millones. En dólares el agujero creció 8 % frente a 2025 porque el guaraní se apreció, aunque en guaraníes es algo menor (G. 2,33 billones un año antes). Para la política fiscal es un gasto difícil de recortar que presiona el déficit y la deuda.",
+   "datos": [
+    [
+     "G. 2,26 billones",
+     "Déficit de la Caja Fiscal de enero a noviembre (≈ US$ 361 M)"
+    ],
+    [
+     "G. 3,64 billones",
+     "Aportes acumulados"
+    ],
+    [
+     "G. 5,90 billones",
+     "Pagos acumulados"
+    ],
+    [
+     "38 %",
+     "Brecha entre aportes y pagos en el año (43 % en mayo)"
+    ],
+    [
+     "US$ 1,1 M",
+     "Déficit por día"
+    ],
+    [
+     "≈ US$ 40 M",
+     "Excedentes del fondo invertidos en Ueno"
+    ],
+    [
+     "243.820",
+     "Funcionarios activos que aportan"
+    ],
+    [
+     "87.340",
+     "Jubilados (74.881) y pensionados (12.459)"
+    ]
+   ],
+   "clave": [
+    "US$ 1,1 M",
+    "pierde por día la caja de jubilaciones públicas"
+   ],
+   "fig": {
+    "k": "barras",
+    "u": "G. mil M",
+    "rows": [
+     [
+      "Junio",
+      207.8,
+      0
+     ],
+     [
+      "Julio",
+      177.7,
+      0
+     ],
+     [
+      "Agosto",
+      174.4,
+      0
+     ],
+     [
+      "Setiembre",
+      193.2,
+      0
+     ],
+     [
+      "Octubre",
+      200.0,
+      0
+     ],
+     [
+      "Noviembre",
+      197.8,
+      1
+     ]
+    ]
+   },
+   "cap": "Déficit mensual de la Caja Fiscal en miles de millones de guaraníes, junio-noviembre de 2026 (MEF, vía ABC Color). Cada mes los pagos superan a los aportes en casi G. 200.000 millones.",
+   "pasos": [
+    "Los aportes de los funcionarios no cubren las jubilaciones que se pagan",
+    "El Tesoro cubre la diferencia con impuestos generales",
+    "Ese gasto obligatorio suma al déficit fiscal",
+    "Para financiarlo, el Estado se endeuda o recorta otros gastos",
+    "Hay menos espacio para inversión pública y gasto social"
+   ],
+   "conceptos": [
+    [
+     "Sistema de reparto",
+     "Los aportes de los trabajadores activos pagan las jubilaciones de los pasivos"
+    ],
+    [
+     "Déficit fiscal",
+     "Gasto público mayor que los ingresos del Estado en un año"
+    ],
+    [
+     "Gasto obligatorio",
+     "Gasto fijado por ley que el Gobierno no puede recortar fácilmente"
+    ],
+    [
+     "Costo de oportunidad",
+     "Lo que se deja de financiar (escuelas, salud, rutas) para cubrir el déficit"
+    ]
+   ],
+   "diagramas": [
+    "politica-fiscal"
+   ],
+   "rel": [
+    "deficit-2026-mef",
+    "gasto-social-nov",
+    "letras-tesoro-cierre-2026"
+   ],
+   "pregunta": {
+    "q": "¿Por qué el déficit de la Caja Fiscal afecta a todos los contribuyentes y no solo a los funcionarios?",
+    "opts": [
+     "Porque la diferencia entre pagos y aportes se cubre con impuestos generales del Presupuesto",
+     "Porque los jubilados pagan más IVA que el resto",
+     "Porque el BCP imprime dinero para pagar las jubilaciones",
+     "Porque el déficit lo cubren los bancos privados"
+    ],
+    "ok": 0,
+    "fb": "Cuando los aportes no alcanzan, el Tesoro pone la diferencia con recursos del Presupuesto: impuestos de todos o deuda que se pagará con impuestos futuros."
+   },
+   "evaluacion": {
+    "ganan": [
+     [
+      "Jubilados del sector público",
+      "Cobran haberes que superan lo que aportaron, garantizados por el Estado"
+     ]
+    ],
+    "pierden": [
+     [
+      "Contribuyentes en general",
+      "Financian con impuestos un déficit de US$ 1,1 millones por día"
+     ],
+     [
+      "Quienes dependen del gasto social e inversión pública",
+      "Ese dinero no puede usarse en salud, educación u obras"
+     ],
+     [
+      "Futuros jubilados",
+      "Si el fondo no se ordena, pueden enfrentar más ajustes"
+     ]
+    ],
+    "corto": "El déficit de 2026 cerrará cerca de lo acumulado, presionando un resultado fiscal ya alejado de la meta; la recuperación de los US$ 40 millones en Ueno es incierta.",
+    "largo": "Con más jubilados por cada aportante, el déficit tiende a crecer salvo nuevas reformas (edad, tasas de aporte, cálculo del haber), que son políticamente costosas.",
+    "supuestos": [
+     "Que la cantidad de jubilados siga creciendo más rápido que la de aportantes",
+     "Que el Gobierno no aumente los aportes ni cambie los beneficios"
+    ],
+    "conclusion": "La reforma de 2026 redujo un poco la brecha, pero no la cierra: es un problema de equidad entre generaciones y de sostenibilidad fiscal que exige decisiones más profundas."
+   }
+  },
+  {
+   "id": "ueno-cartera-mal-clasificada",
+   "fecha": "2026-12-18",
+   "medio": "ABC Color",
+   "url": "https://www.abc.com.py/economia/2026/12/18/informe-del-bcp-revela-grosero-maquillaje-en-cartera-de-creditos-de-ueno-bank/",
+   "titulo": "Ueno: más de la mitad de sus créditos estaba clasificada como de bajo riesgo sin serlo",
+   "unidad": "micro",
+   "tema": "2.10",
+   "kc": "intervencion",
+   "inst": [
+    "bcp"
+   ],
+   "resumen": "Un informe técnico del BCP, citado por ABC Color, muestra que Ueno tenía G. 8,42 billones en créditos clasificados en las categorías de menor riesgo (1 y 2) que, al revisarlos, pasaron a las de mayor riesgo (4, 5 y 6): el 51,8 % de una cartera de G. 16,27 billones. La caída del valor de la cartera, G. 10,2 billones, es el rubro que más explica el déficit del banco. Además, 22 empresas pasaron directamente de la categoría 1 a la 6, con previsión del 100 %.",
+   "contexto": "Los bancos deben clasificar a sus deudores según su capacidad de pago y guardar previsiones (reservas) para las pérdidas probables: si un crédito figura como de bajo riesgo, casi no requiere previsión y el balance se ve más sano. El BCP encontró créditos concentrados en pocas empresas, sin capital suficiente, vinculadas a accionistas o directivos del banco y cuyo dinero se desviaba a otras empresas del grupo. Es un caso de información asimétrica: los depositantes, las calificadoras y el Estado no podían ver el verdadero riesgo. El informe se envió al presidente, al Congreso y a la Contraloría tras pedidos de informes del Congreso.",
+   "datos": [
+    [
+     "51,8 %",
+     "Parte de la cartera de Ueno mal clasificada"
+    ],
+    [
+     "G. 8,42 billones",
+     "Créditos reclasificados de riesgo bajo a alto"
+    ],
+    [
+     "G. 16,27 billones",
+     "Cartera total de créditos según inventario"
+    ],
+    [
+     "G. 10,2 billones",
+     "Caída del valor de la cartera: el rubro que más explica el déficit"
+    ],
+    [
+     "82 %",
+     "Parte de esa caída que corresponde a créditos mal evaluados"
+    ],
+    [
+     "22",
+     "Empresas que pasaron de la categoría 1 a la 6"
+    ]
+   ],
+   "clave": [
+    "51,8 %",
+    "de los créditos de Ueno figuraba con menos riesgo del real"
+   ],
+   "fig": {
+    "k": "barras",
+    "u": "G. billones",
+    "rows": [
+     [
+      "Cartera total",
+      16.27,
+      0
+     ],
+     [
+      "Caída de valor de la cartera",
+      10.2,
+      0
+     ],
+     [
+      "Créditos mal clasificados",
+      8.42,
+      1
+     ]
+    ]
+   },
+   "cap": "Cartera de créditos de Ueno, en billones de guaraníes, según el informe técnico del BCP (vía ABC Color). Más de la mitad estaba en categorías de bajo riesgo que no le correspondían.",
+   "pasos": [
+    "Ueno presta mucho a pocas empresas, algunas vinculadas a sus dueños",
+    "Clasifica esos créditos como de bajo riesgo y casi no guarda previsiones",
+    "El balance muestra un banco sano y atrae depósitos, incluso del Estado",
+    "Al revisar la cartera, el BCP reclasifica G. 8,42 billones a alto riesgo",
+    "Las previsiones necesarias revelan un enorme déficit que pagan otros"
+   ],
+   "conceptos": [
+    [
+     "Información asimétrica",
+     "Una parte de la transacción sabe más que la otra; aquí, el banco sobre el riesgo de sus créditos"
+    ],
+    [
+     "Riesgo moral",
+     "Quien no paga las consecuencias de su riesgo tiende a asumir más riesgo"
+    ],
+    [
+     "Previsión",
+     "Reserva que el banco guarda para cubrir pérdidas esperadas de sus créditos"
+    ],
+    [
+     "Créditos vinculados",
+     "Préstamos a empresas relacionadas con los dueños o directivos del banco"
+    ]
+   ],
+   "diagramas": [
+    "oferta-demanda"
+   ],
+   "rel": [
+    "ueno-deficit-bcp-12-7",
+    "ueno-morosidad",
+    "calificadoras-ueno"
+   ],
+   "pregunta": {
+    "q": "¿Qué falla de mercado ilustra mejor que el 51,8 % de los créditos de Ueno figurara con un riesgo menor al real?",
+    "opts": [
+     "Información asimétrica",
+     "Externalidad positiva de consumo",
+     "Bien público",
+     "Monopolio natural"
+    ],
+    "ok": 0,
+    "fb": "El banco conocía el riesgo real de sus créditos y los depositantes, calificadoras y supervisores no lo veían: es información asimétrica, que la regulación y la supervisión intentan corregir."
+   },
+   "evaluacion": {
+    "ganan": [
+     [
+      "Empresas vinculadas que recibieron créditos",
+      "Obtuvieron financiamiento que no hubieran conseguido con una evaluación correcta"
+     ]
+    ],
+    "pierden": [
+     [
+      "Depositantes y bonistas",
+      "Su dinero respaldaba créditos que no se iban a cobrar"
+     ],
+     [
+      "El Estado y los contribuyentes",
+      "Deben cubrir parte del agujero y tenían fondos públicos en el banco"
+     ],
+     [
+      "El sistema financiero",
+      "Pierde confianza y enfrenta reglas más estrictas"
+     ]
+    ],
+    "corto": "El informe alimenta las investigaciones del Congreso y la Contraloría y respalda la cifra del déficit; puede endurecer la supervisión de los demás bancos.",
+    "largo": "Si se corrigen las reglas sobre créditos vinculados y la supervisión, se reduce la información asimétrica; si no, el riesgo moral puede repetirse en otras entidades.",
+    "supuestos": [
+     "Que la reclasificación del BCP sea correcta y no sobreestime las pérdidas",
+     "Que la supervisión no hubiera podido detectarlo antes (algo que el propio caso pone en duda)"
+    ],
+    "conclusion": "El informe muestra por qué el mercado bancario necesita regulación: sin información confiable, los depositantes no pueden elegir bien. La pregunta abierta es por qué la supervisión no lo vio a tiempo."
+   }
+  },
+  {
+   "id": "uip-industria-2026",
+   "fecha": "2026-12-18",
+   "medio": "Última Hora",
+   "url": "https://www.ultimahora.com/uip-reporta-crecimiento-industrial-del-4-5-y-preve-un-2027-positivo-pero-con-adversidades",
+   "titulo": "La industria crece 4,5 % en 2026, pero el temporal le quita días de producción en diciembre",
+   "unidad": "macro",
+   "tema": "3.1",
+   "kc": "cambio",
+   "sector": [
+    "industria"
+   ],
+   "resumen": "El presidente de la Unión Industrial Paraguaya (UIP), Enrique Duarte, informó que el sector industrial crecerá cerca de 4,5 % en 2026, según Última Hora. Advirtió que el temporal golpeó al área metropolitana, donde se concentra entre el 50 % y el 60 % de la producción industrial, justo en diciembre, el mes de recuperación del año. Para 2027 prevé un año positivo pero con adversidades por El Niño, que seguiría hasta el otoño.",
+   "contexto": "Duarte recordó que el PIB ronda los US$ 60.000 millones y que la manufactura representa cerca del 20 %. Los días perdidos por lluvias y cortes de luz reducen la producción posible de la economía en el corto plazo: es un shock de oferta negativo, porque sube el costo de producir y baja lo que se puede producir con los mismos recursos. Duarte dijo además que las inversiones en marcha siguen su curso (una planta de inteligencia artificial, proyectos de energía por PPP y del sector porcino) y pidió una burocracia más eficiente para atraer capitales.",
+   "datos": [
+    [
+     "4,5 %",
+     "Crecimiento estimado de la industria en 2026 (UIP)"
+    ],
+    [
+     "≈ US$ 60.000 M",
+     "PIB de Paraguay, según la UIP"
+    ],
+    [
+     "≈ 20 %",
+     "Parte de la manufactura en el PIB"
+    ],
+    [
+     "50-60 %",
+     "Producción industrial concentrada en el área metropolitana"
+    ]
+   ],
+   "clave": [
+    "4,5 %",
+    "crece la industria en 2026, según la UIP"
+   ],
+   "fig": {
+    "k": "macro",
+    "mueve": "O",
+    "dir": -1
+   },
+   "cap": "El temporal es un shock de oferta negativo de corto plazo: la OACP se desplaza a la izquierda, baja la producción real y suben los costos y precios.",
+   "pasos": [
+    "Las lluvias y los cortes de luz paralizan fábricas del área metropolitana",
+    "Se pierden días de trabajo en diciembre, el mes fuerte del año",
+    "Sube el costo de producir y baja lo que se produce: la OACP se mueve a la izquierda",
+    "Caen la producción, el ingreso y el empleo de corto plazo",
+    "Si se reparan la red y las rutas, la producción vuelve a su nivel"
+   ],
+   "conceptos": [
+    [
+     "Shock de oferta",
+     "Hecho que cambia los costos o la capacidad de producir y desplaza la OACP"
+    ],
+    [
+     "Sector secundario",
+     "Industria manufacturera, electricidad, agua y construcción"
+    ],
+    [
+     "PIB real",
+     "Valor de la producción a precios constantes"
+    ],
+    [
+     "Productividad",
+     "Producción por trabajador o por hora trabajada"
+    ]
+   ],
+   "diagramas": [
+    "da-oa-oacp",
+    "politicas-oferta"
+   ],
+   "rel": [
+    "imaep-octubre",
+    "apagon-ande-temporal",
+    "temporal-comercio-seguros"
+   ],
+   "pregunta": {
+    "q": "¿Cómo se representa en el modelo DA-OA la pérdida de días de producción por el temporal?",
+    "opts": [
+     "La OACP se desplaza a la izquierda",
+     "La DA se desplaza a la derecha",
+     "La OALP se desplaza a la derecha",
+     "Un movimiento a lo largo de la DA sin desplazamientos"
+    ],
+    "ok": 0,
+    "fb": "El temporal reduce lo que las empresas pueden producir a cada nivel de precios: es un shock de oferta negativo de corto plazo, que mueve la OACP a la izquierda."
+   },
+   "evaluacion": {
+    "ganan": [
+     [
+      "Empresas de reparación, construcción y energía",
+      "Aumenta la demanda de obras y equipos para reponer daños"
+     ]
+    ],
+    "pierden": [
+     [
+      "Industrias del área metropolitana",
+      "Pierden días de producción en el mes de más ventas"
+     ],
+     [
+      "Trabajadores",
+      "Menos horas y riesgo para el empleo, según la UIP"
+     ],
+     [
+      "Consumidores",
+      "Menos oferta y costos más altos pueden subir algunos precios"
+     ]
+    ],
+    "corto": "La producción industrial de diciembre será menor de lo esperado y el crecimiento del año puede quedar algo por debajo del 4,5 % anunciado.",
+    "largo": "Si las inversiones anunciadas siguen y se refuerza la red eléctrica, la capacidad productiva (OALP) puede crecer; si los cortes se repiten, frenan la inversión.",
+    "supuestos": [
+     "Que el 4,5 % sea una estimación de la UIP y no un dato oficial del BCP",
+     "Que el daño del temporal sea transitorio y no destruya capital de forma permanente"
+    ],
+    "conclusion": "La industria tuvo un buen año, pero el temporal muestra que la infraestructura (energía y rutas) es una restricción de oferta: invertir en ella es una política de oferta clave."
+   }
+  },
+  {
+   "id": "carne-faena-appec",
+   "fecha": "2026-12-18",
+   "medio": "Última Hora",
+   "url": "https://www.ultimahora.com/sector-carnico-faena-disminuye-y-vaticinan-un-complicado-2027",
+   "titulo": "Carne: la faena más baja en diez años y los ganaderos acusan a los frigoríficos de no trasladar los precios",
+   "unidad": "micro",
+   "tema": "2.11",
+   "kc": "equidad",
+   "sector": [
+    "agro"
+   ],
+   "inst": [
+    "bcp"
+   ],
+   "resumen": "La Asociación Paraguaya de Productores y Exportadores de Carne (APPEC) informó que 2026 cerrará con la faena más baja de la última década, aunque con el mayor número de mercados abiertos y el precio de exportación más alto de la historia, según Última Hora. Los ganaderos se quejan de que esos precios no llegan completos al productor cuando los frigoríficos faenan menos y compiten poco por el ganado. Prevén un 2027 difícil por las inundaciones y piden más control de la Conacom y previsibilidad cambiaria al BCP.",
+   "contexto": "Pocos frigoríficos compran el ganado de miles de productores: es un mercado con poder de compra concentrado (oligopsonio). La APPEC dice que en setiembre y noviembre, cuando las plantas cerraron o faenaron animales propios, el precio al productor cayó, y en octubre, cuando compitieron, subió; cita un estudio de la Conacom sobre 2021-2025. Además, los costos en dólares subieron más que el precio del ganado y el gremio culpa a la baja del dólar, que reduce los ingresos en guaraníes de los exportadores. Las inundaciones pueden aumentar la mortandad y bajar la preñez, lo que reduciría la oferta de terneros en los próximos años.",
+   "datos": [
+    [
+     "10 años",
+     "La faena de 2026 es la más baja de la década (APPEC)"
+    ],
+    [
+     "Récord",
+     "Precio de exportación de la carne paraguaya en 2026"
+    ],
+    [
+     "2021-2025",
+     "Periodo del estudio de la Conacom sobre el mercado de ganado"
+    ],
+    [
+     "3 meses",
+     "De caídas del precio al productor en 2026, según la APPEC"
+    ]
+   ],
+   "clave": [
+    "10 años",
+    "sin una faena tan baja como la de 2026"
+   ],
+   "fig": {
+    "k": "mercado",
+    "mueve": "D",
+    "dir": -1
+   },
+   "cap": "Mercado de ganado gordo: cuando los frigoríficos faenan menos o usan hacienda propia, cae la demanda de ganado de los productores (D a la izquierda) y baja el precio que cobra el ganadero, aunque el precio de exportación sea alto.",
+   "pasos": [
+    "Pocos frigoríficos compran el ganado de muchos productores",
+    "En algunos meses las plantas faenan menos o usan animales propios",
+    "Cae la demanda de ganado y el precio al productor baja",
+    "El precio alto de exportación queda en manos de la industria",
+    "Los ganaderos ganan menos, invierten menos y la oferta futura se reduce"
+   ],
+   "conceptos": [
+    [
+     "Oligopsonio",
+     "Mercado con pocos compradores que pueden influir en el precio que pagan"
+    ],
+    [
+     "Poder de mercado",
+     "Capacidad de una empresa de fijar precios distintos a los de competencia perfecta"
+    ],
+    [
+     "Integración vertical",
+     "Cuando una empresa controla varias etapas de la cadena, como frigoríficos que crían su propio ganado"
+    ],
+    [
+     "Autoridad de competencia",
+     "Organismo (la Conacom) que vigila y sanciona prácticas que reducen la competencia"
+    ]
+   ],
+   "diagramas": [
+    "oferta-demanda",
+    "monopolio"
+   ],
+   "rel": [
+    "carne-usda-2027",
+    "capeco-dolar-1500m"
+   ],
+   "pregunta": {
+    "q": "Según la APPEC, ¿por qué el precio récord de exportación no llega completo al ganadero?",
+    "opts": [
+     "Porque hay pocos frigoríficos y, cuando compiten menos por el ganado, pagan menos al productor",
+     "Porque el Gobierno fija un precio máximo para el ganado",
+     "Porque la demanda mundial de carne cayó en 2026",
+     "Porque el arancel de exportación absorbe la diferencia"
+    ],
+    "ok": 0,
+    "fb": "La concentración de compradores da poder de mercado a los frigoríficos: cuando faenan menos o usan ganado propio, la demanda de hacienda cae y el precio al productor baja aunque el de exportación sea alto."
+   },
+   "evaluacion": {
+    "ganan": [
+     [
+      "Frigoríficos exportadores",
+      "Venden a precios récord y, según la APPEC, pagan menos por el ganado cuando compiten poco"
+     ]
+    ],
+    "pierden": [
+     [
+      "Ganaderos",
+      "Reciben menos que lo que justificaría el precio de exportación y enfrentan costos en dólares más altos"
+     ],
+     [
+      "Trabajadores de la industria cárnica",
+      "Menos faena significa menos jornadas en las plantas"
+     ]
+    ],
+    "corto": "Las inundaciones complican la logística y pueden reducir la faena de enero; luego, al reabrirse caminos, podría llegar mucho ganado de golpe y bajar el precio.",
+    "largo": "Menos terneros y menor inversión ganadera reducirían la oferta de carne y las exportaciones; más competencia entre plantas transmitiría mejor los precios.",
+    "supuestos": [
+     "Que la queja de la APPEC refleje poder de mercado y no solo cambios de oferta y demanda",
+     "Que la demanda mundial de carne se mantenga alta en 2027"
+    ],
+    "conclusion": "Es un ejemplo de poder de mercado en una cadena exportadora, pero se basa en la versión de los productores: la evaluación de la Conacom es clave para saber si hay abuso o solo un mercado concentrado."
+   }
+  },
+  {
+   "id": "catedral-farmacenter-conacom",
+   "fecha": "2026-12-19",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.py/negocios_edicion_impresa/2026/12/19/catedral-y-farmacenter-con-luz-verde-de-la-conacom/",
+   "titulo": "La Conacom aprueba sin condiciones la fusión de Farmacias Catedral y Farmacenter",
+   "unidad": "micro",
+   "tema": "2.11",
+   "kc": "intervencion",
+   "sector": [
+    "comercio"
+   ],
+   "resumen": "La Comisión Nacional de la Competencia (Conacom) autorizó sin condiciones la concentración entre Farmacias Catedral y Farmacenter mediante la Resolución D/AL n.º 106/2026, según La Nación. Las dos cadenas operarán como una sola empresa con más de 500 sucursales y más de 3.000 empleados en todo el país. La empresa promete más variedad de productos y la unificación de sus programas de beneficios.",
+   "contexto": "Las fusiones grandes deben pasar por el control de concentraciones de la Conacom, que analiza si la operación reduce la competencia hasta el punto de perjudicar a los consumidores. Una cadena más grande puede lograr economías de escala (comprar más barato, logística común) y trasladar parte del ahorro a los precios; pero también gana poder de mercado y podría subir precios o reducir la atención donde queda sin competidores. Los medicamentos tienen demanda inelástica, porque son necesarios, lo que hace más importante vigilar la competencia. La información publicada viene en buena parte de la propia empresa; la resolución completa está en el sitio de la Conacom.",
+   "datos": [
+    [
+     "+500",
+     "Sucursales de la empresa fusionada"
+    ],
+    [
+     "+3.000",
+     "Colaboradores"
+    ],
+    [
+     "N.º 106/2026",
+     "Resolución de la Conacom que autoriza la fusión sin condiciones"
+    ],
+    [
+     "+120 años",
+     "Historia de Farmacias Catedral"
+    ]
+   ],
+   "clave": [
+    "+500",
+    "sucursales tendrá la cadena fusionada"
+   ],
+   "fig": {
+    "k": "monopolio"
+   },
+   "cap": "Si la fusión da poder de mercado, la empresa produce donde IMg = CMg y cobra un precio mayor que en competencia; si genera economías de escala, el costo baja y el efecto sobre el precio puede compensarse.",
+   "pasos": [
+    "Dos de las cadenas de farmacias más grandes se fusionan",
+    "La Conacom analiza si la operación reduce demasiado la competencia",
+    "La aprueba sin condiciones",
+    "La nueva empresa puede ahorrar costos por escala, pero también gana poder de mercado",
+    "El efecto sobre los precios depende de la competencia que quede en cada zona"
+   ],
+   "conceptos": [
+    [
+     "Fusión (concentración)",
+     "Unión de dos empresas en una sola"
+    ],
+    [
+     "Economías de escala",
+     "Baja del costo medio al producir o vender más"
+    ],
+    [
+     "Poder de mercado",
+     "Capacidad de fijar precios por encima del costo marginal"
+    ],
+    [
+     "Control de concentraciones",
+     "Revisión de la autoridad de competencia antes de autorizar una fusión"
+    ]
+   ],
+   "diagramas": [
+    "monopolio",
+    "ped-ingreso"
+   ],
+   "rel": [
+    "carne-faena-appec"
+   ],
+   "pregunta": {
+    "q": "¿Qué argumento podría justificar que la Conacom apruebe una fusión entre dos grandes cadenas?",
+    "opts": [
+     "Que las economías de escala bajen los costos y no se reduzca la competencia de forma significativa",
+     "Que la demanda de medicamentos es muy elástica",
+     "Que toda fusión baja los precios automáticamente",
+     "Que las farmacias son un monopolio natural"
+    ],
+    "ok": 0,
+    "fb": "Una fusión puede aprobarse si los ahorros de costos (economías de escala) y la competencia que queda en el mercado hacen poco probable que los consumidores paguen más."
+   },
+   "evaluacion": {
+    "ganan": [
+     [
+      "Accionistas de las cadenas",
+      "Pueden ahorrar costos y ganar participación de mercado"
+     ],
+     [
+      "Consumidores, si se trasladan los ahorros",
+      "Más variedad y beneficios unificados, según la empresa"
+     ]
+    ],
+    "pierden": [
+     [
+      "Farmacias independientes",
+      "Compiten con una cadena más grande con mejores condiciones de compra"
+     ],
+     [
+      "Consumidores en zonas con poca competencia",
+      "Podrían enfrentar precios más altos por la demanda inelástica de medicamentos"
+     ],
+     [
+      "Algunos trabajadores",
+      "Las fusiones suelen cerrar sucursales superpuestas"
+     ]
+    ],
+    "corto": "La integración será gradual y la empresa asegura que no se interrumpirá la atención; los precios no deberían cambiar mucho al inicio.",
+    "largo": "Si la cadena gana mucho poder de mercado, podría subir márgenes; si aprovecha la escala y sigue habiendo competencia, puede bajar costos y precios.",
+    "supuestos": [
+     "Que la Conacom haya medido bien la competencia en cada zona del país",
+     "Que las promesas de la empresa (más variedad y beneficios) se cumplan"
+    ],
+    "conclusion": "La aprobación muestra cómo el Estado vigila el poder de mercado, pero el resultado para los consumidores dependerá de que la competencia siga viva; conviene leer la resolución completa de la Conacom."
+   }
+  },
+  {
+   "id": "inflacion-region-nov",
+   "fecha": "2026-12-19",
+   "medio": "ABC Color",
+   "url": "https://www.abc.com.py/economia/2026/12/19/paraguay-registra-la-tercera-inflacion-mas-reducida-de-la-region-con-22/",
+   "titulo": "Con 2,2 %, Paraguay tiene la inflación más baja del Mercosur y la tercera de América Latina",
+   "unidad": "macro",
+   "tema": "3.4",
+   "kc": "interdependencia",
+   "mundo": [
+    "brasil",
+    "argentina"
+   ],
+   "resumen": "Un análisis de MF Economía publicado por ABC Color, con datos recopilados por Bloomberg, ubica a Paraguay como la tercera economía con menor inflación entre 16 países de América Latina en noviembre (2,2 % interanual), detrás de Costa Rica (0,78 %) y Ecuador (2 %). Es la más baja del Mercosur: Brasil tuvo 4,82 %, Uruguay 5,04 %, Bolivia 7,83 % y Argentina 31,9 %. En Brasil, Chile, Colombia, México y Perú la inflación se aceleró, sobre todo por los combustibles.",
+   "contexto": "La inflación baja y estable da previsibilidad a empresas y hogares y protege el poder de compra. Pero el análisis advierte que la suba de precios en los socios comerciales es un riesgo: Paraguay importa bienes, insumos y combustibles, y esa inflación puede llegar por los precios de importación (inflación importada), según cómo se mueva el tipo de cambio. Si en la región los bancos centrales mantienen tasas altas para frenar los precios, el crédito se encarece y la demanda de los vecinos crece menos. En Argentina la inflación mensual bajó a 1,5 %, la menor del año, aunque la anual sigue en 31,9 %.",
+   "datos": [
+    [
+     "2,2 %",
+     "Inflación interanual de Paraguay en noviembre"
+    ],
+    [
+     "3.º",
+     "Lugar de Paraguay entre 16 países (de menor a mayor inflación)"
+    ],
+    [
+     "4,82 %",
+     "Brasil"
+    ],
+    [
+     "5,04 %",
+     "Uruguay"
+    ],
+    [
+     "7,83 %",
+     "Bolivia"
+    ],
+    [
+     "31,9 %",
+     "Argentina (1,5 % mensual, la menor del año)"
+    ],
+    [
+     "6,27 %",
+     "Perú, con meta de 2 %"
+    ]
+   ],
+   "clave": [
+    "2,2 %",
+    "la inflación más baja del Mercosur en noviembre"
+   ],
+   "fig": {
+    "k": "barras",
+    "u": "%",
+    "rows": [
+     [
+      "Costa Rica",
+      0.78,
+      0
+     ],
+     [
+      "Ecuador",
+      2.0,
+      0
+     ],
+     [
+      "Paraguay",
+      2.2,
+      1
+     ],
+     [
+      "México",
+      3.88,
+      0
+     ],
+     [
+      "Chile",
+      4.8,
+      0
+     ],
+     [
+      "Brasil",
+      4.82,
+      0
+     ],
+     [
+      "Uruguay",
+      5.04,
+      0
+     ],
+     [
+      "Bolivia",
+      7.83,
+      0
+     ]
+    ]
+   },
+   "cap": "Inflación interanual de noviembre de 2026 en países seleccionados (Bloomberg, vía ABC Color). Argentina (31,9 %) y Venezuela (306,8 %) no se dibujan por escala.",
+   "pasos": [
+    "En la región suben los combustibles y se acelera la inflación",
+    "Los bancos centrales vecinos mantienen tasas altas",
+    "Paraguay importa bienes, insumos y combustibles de esos países",
+    "Si el guaraní se debilita, esos precios llegan a Paraguay: inflación importada",
+    "El BCP debe cuidar que la inflación siga cerca de su meta"
+   ],
+   "conceptos": [
+    [
+     "Inflación interanual",
+     "Variación del nivel de precios frente al mismo mes del año anterior"
+    ],
+    [
+     "Inflación importada",
+     "Suba de precios internos causada por bienes importados más caros"
+    ],
+    [
+     "Meta de inflación",
+     "Nivel de inflación que el banco central se compromete a alcanzar (en Paraguay, 3,5 %)"
+    ],
+    [
+     "Inflación por costos",
+     "Suba de precios causada por mayores costos de producción, como los combustibles"
+    ]
+   ],
+   "diagramas": [
+    "da-oa-oacp",
+    "tipo-cambio"
+   ],
+   "rel": [
+    "inflacion-nov",
+    "tpm-diciembre"
+   ],
+   "pregunta": {
+    "q": "¿Por qué la aceleración de la inflación en Brasil y Chile puede afectar a Paraguay aunque su inflación sea baja?",
+    "opts": [
+     "Porque Paraguay importa bienes, insumos y combustibles cuyos precios pueden subir",
+     "Porque el BCP debe copiar las tasas de esos países",
+     "Porque la inflación de un país siempre es igual a la de sus vecinos",
+     "Porque sube la demanda de guaraníes y el guaraní se deprecia"
+    ],
+    "ok": 0,
+    "fb": "Con economías abiertas, la suba de precios de los socios entra por las importaciones (inflación importada), sobre todo si el guaraní se deprecia."
+   },
+   "evaluacion": {
+    "ganan": [
+     [
+      "Hogares paraguayos",
+      "Una inflación baja protege su poder de compra"
+     ],
+     [
+      "Importadores",
+      "Compran en un entorno de precios estables y guaraní fuerte"
+     ]
+    ],
+    "pierden": [
+     [
+      "Exportadores a la región",
+      "Si los vecinos frenan su demanda por tasas altas, venden menos"
+     ],
+     [
+      "Deudores en la región",
+      "Las tasas altas encarecen el crédito en los países vecinos"
+     ]
+    ],
+    "corto": "La inflación paraguaya debería seguir cerca del 2 %-3 % en los próximos meses, pero los combustibles y el tipo de cambio son el principal riesgo.",
+    "largo": "Mantener la inflación baja sostiene la credibilidad del BCP y la inversión; si la región sigue con inflación alta, la presión importada puede crecer.",
+    "supuestos": [
+     "Que el guaraní no se deprecie con fuerza",
+     "Que los precios internacionales de los combustibles no sigan subiendo"
+    ],
+    "conclusion": "La inflación baja es una fortaleza de Paraguay frente a la región, pero no lo aísla: como economía abierta, depende de lo que pase con los combustibles, el dólar y sus vecinos."
+   }
+  },
   {
    "id": "certificado-origen-nov",
    "fecha": "2026-12-17",
@@ -1504,551 +2461,6 @@
    }
   },
   {
-   "id": "spotify-precios-region",
-   "fecha": "2026-12-15",
-   "medio": "ABC Color",
-   "url": "https://www.abc.com.py/economia/2026/12/15/la-plataforma-spotify-y-las-diferencias-de-su-tarifa-segun-el-poder-adquisitivo/",
-   "titulo": "Spotify cobra distinto en cada país: en Paraguay, US$ 5,99; en Argentina, US$ 2,91",
-   "unidad": "micro",
-   "tema": "2.11",
-   "kc": "eleccion",
-   "resumen": "Según un análisis de 17 mercados latinoamericanos publicado por ABC Color con datos de Bloomberg Línea, el plan Premium Individual de Spotify cuesta desde US$ 2,91 al mes en Argentina hasta US$ 8,99 en Uruguay, por el mismo servicio. En Paraguay cuesta US$ 5,99, frente a un salario mínimo de unos US$ 479. A nivel mundial la diferencia es mayor: unos US$ 1,18 en Nigeria y más de US$ 19 en Suiza.",
-   "contexto": "Cobrar precios distintos por el mismo producto a grupos de consumidores diferentes es discriminación de precios de tercer grado, y solo puede hacerla una empresa con poder de mercado. Spotify separa los mercados por país (la cuenta está ligada al lugar de pago, así que es difícil revender) y cobra más donde la demanda es menos elástica, por ejemplo donde los ingresos son mayores, y menos donde los consumidores son más sensibles al precio. Así capta más excedente del consumidor y suma usuarios que no pagarían un precio único alto. América Latina es el 21 % de sus 788 millones de usuarios activos mensuales.",
-   "datos": [
-    [
-     "US$ 5,99",
-     "Precio mensual del plan Premium Individual en Paraguay"
-    ],
-    [
-     "US$ 8,99",
-     "Precio en Uruguay, el más caro de la región"
-    ],
-    [
-     "US$ 2,91",
-     "Precio en Argentina (ARS$ 4.499), el más barato"
-    ],
-    [
-     "17",
-     "Mercados latinoamericanos comparados"
-    ],
-    [
-     "≈US$ 479",
-     "Salario mínimo de Paraguay a fines de noviembre, según el artículo"
-    ],
-    [
-     "21 %",
-     "Parte de América Latina en los 788 millones de usuarios activos de Spotify (3.er trimestre de 2026)"
-    ]
-   ],
-   "clave": [
-    "×3",
-    "diferencia de precio entre Uruguay y Argentina por el mismo servicio"
-   ],
-   "fig": {
-    "k": "barras",
-    "u": "US$/mes",
-    "rows": [
-     [
-      "Uruguay",
-      8.99,
-      0
-     ],
-     [
-      "México",
-      7.12,
-      0
-     ],
-     [
-      "Bolivia",
-      6.49,
-      0
-     ],
-     [
-      "Paraguay",
-      5.99,
-      1
-     ],
-     [
-      "Chile",
-      5.08,
-      0
-     ],
-     [
-      "Brasil",
-      4.34,
-      0
-     ],
-     [
-      "Argentina",
-      2.91,
-      0
-     ]
-    ]
-   },
-   "cap": "Precio mensual del plan Premium Individual de Spotify en algunos países de América Latina (en dólares): el mismo servicio cuesta el triple en Uruguay que en Argentina.",
-   "pasos": [
-    "Spotify tiene poder de mercado: fija su precio",
-    "Separa a los consumidores por país y evita la reventa",
-    "Estima qué tan sensible al precio es cada mercado",
-    "Cobra más donde la demanda es inelástica y menos donde es elástica",
-    "Capta más excedente del consumidor y suma más usuarios"
-   ],
-   "conceptos": [
-    [
-     "Discriminación de precios",
-     "Cobrar precios distintos por el mismo bien a distintos grupos, sin diferencia de costos."
-    ],
-    [
-     "Tercer grado",
-     "Se divide a los consumidores en grupos identificables (aquí, países)."
-    ],
-    [
-     "Elasticidad precio de la demanda",
-     "Cuánto cae la cantidad comprada si sube el precio."
-    ],
-    [
-     "Excedente del consumidor",
-     "Diferencia entre lo que el consumidor está dispuesto a pagar y lo que paga."
-    ]
-   ],
-   "diagramas": [
-    "monopolio",
-    "ped-ingreso"
-   ],
-   "rel": [
-    "salario-minimo-region"
-   ],
-   "pregunta": {
-    "q": "¿Qué condición hace falta para que Spotify pueda cobrar precios distintos según el país?",
-    "opts": [
-     "Que pueda separar los mercados y evitar que se revenda el servicio entre ellos",
-     "Que tenga los mismos costos en todos los países",
-     "Que la demanda sea igual de elástica en todos lados",
-     "Que haya competencia perfecta"
-    ],
-    "ok": 0,
-    "fb": "Sin separación de mercados, los consumidores de países caros comprarían en el país barato y la discriminación no funcionaría."
-   },
-   "evaluacion": {
-    "ganan": [
-     [
-      "Spotify",
-      "Capta más excedente del consumidor y aumenta sus ingresos totales."
-     ],
-     [
-      "Consumidores de países de menor ingreso",
-      "Pagan menos y pueden acceder a un servicio que con un precio único no podrían pagar."
-     ]
-    ],
-    "pierden": [
-     [
-      "Consumidores de países de mayor precio",
-      "Pagan más por el mismo servicio."
-     ],
-     [
-      "Competidores más chicos",
-      "Les cuesta competir con una empresa que ajusta precios en cada mercado."
-     ]
-    ],
-    "corto": "Los precios siguen variando con el tipo de cambio; en Paraguay, un guaraní más débil encarece la suscripción en moneda local.",
-    "largo": "La discriminación de precios puede ampliar el acceso, pero también concentra el mercado en pocas plataformas con más poder de fijar precios.",
-    "supuestos": [
-     "Los precios en dólares dependen del tipo de cambio del momento",
-     "La comparación con el salario mínimo no mide todo el poder adquisitivo",
-     "Que la reventa entre países siga siendo difícil"
-    ],
-    "conclusion": "La discriminación de precios de Spotify no es necesariamente mala: aumenta las ventas y el acceso en países de menor ingreso, aunque transfiere excedente de los consumidores a la empresa."
-   },
-   "mundo": [
-    "argentina",
-    "brasil"
-   ]
-  },
-  {
-   "id": "tomate-precio-escasez",
-   "fecha": "2026-12-14",
-   "medio": "ABC Color",
-   "url": "https://www.abc.com.py/economia/2026/12/14/productores-aseguran-que-el-elevado-precio-del-tomate-se-debe-a-la-falta-de-apoyo-estatal/",
-   "titulo": "El tomate llega a G. 20.000 el kilo: las lluvias y pocos productores reducen la oferta",
-   "unidad": "micro",
-   "tema": "2.6",
-   "kc": "escasez",
-   "resumen": "En el mercado municipal de Coronel Oviedo el kilo de tomate se vende entre G. 17.000 y G. 20.000, y otros productos de la huerta entre G. 10.000 y G. 11.000, según ABC Color. Un productor atribuye la escasez a que pocos agricultores cultivan tomate por falta de apoyo del MAG (semillas, invernaderos, asistencia técnica) y a las lluvias, que dañaron invernaderos. El MAG atribuye la suba al clima, que retrasa la cosecha, y asegura que hay tomate suficiente y que no se está importando.",
-   "contexto": "El tomate es un caso típico de oferta inelástica a corto plazo: una vez plantado, no se puede cosechar más de un día para otro, así que cuando la lluvia reduce la cosecha el precio sube mucho. A más largo plazo la oferta es más elástica, porque los productores pueden sembrar más o invertir en invernaderos, y por eso piden apoyo estatal para producir todo el año. La demanda también es bastante inelástica (es un producto de consumo diario), lo que amplifica la suba. El productor reconoce que el precio alto beneficia a quienes tienen cosecha, pero perjudica a los consumidores.",
-   "datos": [
-    [
-     "G. 17.000-20.000",
-     "Precio del kilo de tomate en el mercado municipal de Coronel Oviedo"
-    ],
-    [
-     "G. 10.000-11.000",
-     "Precio del kilo de otros productos hortícolas"
-    ],
-    [
-     "≈3 años",
-     "Tiempo desde que los productores pidieron semillas e infraestructura al MAG, según uno de ellos"
-    ]
-   ],
-   "clave": [
-    "G. 20.000",
-    "por kilo de tomate en Coronel Oviedo"
-   ],
-   "fig": {
-    "k": "mercado",
-    "mueve": "O",
-    "dir": -1
-   },
-   "cap": "Las lluvias y la menor cantidad de productores desplazan la oferta de O₁ a O₂ (a la izquierda): con una oferta y una demanda poco elásticas, el precio del tomate sube mucho y la cantidad vendida baja poco.",
-   "pasos": [
-    "Lluvias constantes dañan invernaderos y retrasan la cosecha",
-    "Pocos productores cultivan tomate por falta de apoyo",
-    "La oferta se desplaza a la izquierda",
-    "Como la oferta es inelástica a corto plazo y la demanda también, el precio sube mucho",
-    "Los productores con cosecha ganan; los consumidores pagan más"
-   ],
-   "conceptos": [
-    [
-     "Elasticidad precio de la oferta (EPO)",
-     "Cuánto responde la cantidad ofrecida a un cambio de precio."
-    ],
-    [
-     "Oferta inelástica a corto plazo",
-     "En la agricultura, la producción no puede aumentar rápido aunque suba el precio."
-    ],
-    [
-     "Desplazamiento de la oferta",
-     "Un cambio en costos o en el clima mueve toda la curva."
-    ],
-    [
-     "Subsidio a la producción",
-     "Ayuda estatal (semillas, infraestructura) que baja costos y desplaza la oferta a la derecha."
-    ]
-   ],
-   "diagramas": [
-    "oferta-demanda"
-   ],
-   "rel": [
-    "inflacion-nov",
-    "temporal-comercio-seguros"
-   ],
-   "pregunta": {
-    "q": "¿Por qué una pequeña caída en la cosecha de tomate puede hacer subir mucho su precio?",
-    "opts": [
-     "Porque la oferta y la demanda de tomate son inelásticas a corto plazo",
-     "Porque la demanda es perfectamente elástica",
-     "Porque el tomate es un bien inferior",
-     "Porque el Estado fija un precio mínimo"
-    ],
-    "ok": 0,
-    "fb": "Si ni los productores pueden aumentar rápido la cosecha ni los consumidores dejan fácilmente de comprar, el ajuste se hace casi todo por el precio."
-   },
-   "evaluacion": {
-    "ganan": [
-     [
-      "Productores con cosecha disponible",
-      "Venden a precios mucho más altos, como reconoce el propio productor."
-     ],
-     [
-      "Importadores (si se habilitara importar)",
-      "Tendrían un mercado con precios altos; hoy el MAG dice que no se importa."
-     ]
-    ],
-    "pierden": [
-     [
-      "Consumidores",
-      "Pagan hasta G. 20.000 por kilo de un producto de consumo diario."
-     ],
-     [
-      "Productores afectados por las lluvias",
-      "Perdieron cosecha e invernaderos, así que no aprovechan el precio alto."
-     ]
-    ],
-    "corto": "El precio seguirá alto hasta que haya varios días de sol y se normalice la cosecha, según el MAG.",
-    "largo": "Si el Estado apoyara con semillas e invernaderos, la oferta sería más estable y elástica durante todo el año; sin apoyo, las subas se repetirán en cada temporada de lluvias.",
-    "supuestos": [
-     "Que la escasez sea temporal, como dice el MAG",
-     "Que no se habiliten importaciones",
-     "Los precios son de un mercado (Coronel Oviedo), no un promedio nacional"
-    ],
-    "conclusion": "La suba se explica sobre todo por una oferta poco elástica golpeada por el clima. Un apoyo a la producción podría reducir la volatilidad, pero tiene un costo fiscal y su eficacia depende de cómo se diseñe."
-   },
-   "sector": [
-    "agro"
-   ]
-  },
-  {
-   "id": "capeco-dolar-1500m",
-   "fecha": "2026-12-14",
-   "medio": "ABC Color",
-   "url": "https://www.abc.com.py/negocios/abc-campo/2026/12/14/caida-del-dolar-estiman-que-us-1500-millones-del-sector-agroexportador-no-ingresaron-a-la-economia/",
-   "titulo": "Capeco: la caída del dólar le costó al agro unos US$ 1.500 millones",
-   "unidad": "global",
-   "tema": "4.5",
-   "kc": "interdependencia",
-   "resumen": "En su evaluación anual, la Cámara Paraguaya de Exportadores de Cereales y Oleaginosas (Capeco) estimó que la apreciación del guaraní hizo que unos US$ 1.500 millones del sector agroexportador no ingresaran a la economía, solo por la diferencia de cambio. Según ABC Color, el dólar pasó de cerca de G. 8.000 en abril de 2025 a aproximarse a G. 5.000 en 2026. El presidente de Capeco, José Berea, dijo que la corrección llegó recién a fines de 2026, tras la crisis de Ueno, y anunció que el complejo soja podría superar US$ 5.000 millones exportados en 2026.",
-   "contexto": "Cuando el guaraní se aprecia, cada dólar que gana un exportador se convierte en menos guaraníes: sus ingresos en moneda local caen aunque venda lo mismo. Como los exportadores gastan esos guaraníes en salarios, insumos y servicios, menos ingreso en guaraníes también reduce el efecto multiplicador sobre el resto de la economía. Del otro lado, un guaraní fuerte abarata las importaciones y ayuda a mantener baja la inflación. Por eso los exportadores pedían que el BCP interviniera comprando dólares, una decisión que tiene costos y beneficios.",
-   "datos": [
-    [
-     "US$ 1.500 M",
-     "Ingresos que el agro dejó de volcar a la economía por la diferencia de cambio, según Capeco"
-    ],
-    [
-     "≈G. 8.000 → ≈G. 5.000",
-     "Dólar en abril de 2025 y su nivel más bajo en 2026"
-    ],
-    [
-     "US$ 5.000 M+",
-     "Exportaciones esperadas del complejo soja (grano, harina y aceite) en 2026"
-    ],
-    [
-     "≈2×",
-     "Apreciación del guaraní frente a la de otros países de la región, según Berea"
-    ]
-   ],
-   "clave": [
-    "US$ 1.500 M",
-    "dejó de ingresar al agro por el dólar bajo"
-   ],
-   "fig": {
-    "k": "divisas",
-    "mueve": "D",
-    "dir": 1
-   },
-   "cap": "Más demanda de guaraníes (por ejemplo, por exportaciones y entrada de capitales) desplaza la demanda a la derecha: el guaraní se aprecia y cada dólar exportado vale menos guaraníes.",
-   "pasos": [
-    "Entran muchos dólares y sube la demanda de guaraníes",
-    "El guaraní se aprecia: el dólar baja de G. 8.000 a cerca de G. 5.000",
-    "Cada dólar exportado rinde menos guaraníes",
-    "Caen los ingresos en moneda local de productores y exportadores",
-    "Se gasta menos en la economía interna: menor efecto multiplicador"
-   ],
-   "conceptos": [
-    [
-     "Apreciación",
-     "Aumento del valor de una moneda frente a otra en un tipo de cambio flotante."
-    ],
-    [
-     "Competitividad exportadora",
-     "Capacidad de vender afuera; un guaraní fuerte la reduce."
-    ],
-    [
-     "Efecto multiplicador",
-     "Un gasto inicial genera ingresos y más gasto en otros sectores."
-    ],
-    [
-     "Intervención cambiaria",
-     "Compra o venta de divisas del banco central para influir en el tipo de cambio."
-    ]
-   ],
-   "diagramas": [
-    "tipo-cambio",
-    "exportaciones"
-   ],
-   "rel": [
-    "dolar-6600",
-    "guarani-cae",
-    "bcp-cambiaria"
-   ],
-   "pregunta": {
-    "q": "¿Qué grupo se beneficia de un guaraní apreciado?",
-    "opts": [
-     "Los importadores y los consumidores de bienes importados",
-     "Los exportadores de soja",
-     "Los productores que compiten con importaciones",
-     "Quienes reciben remesas en dólares"
-    ],
-    "ok": 0,
-    "fb": "Con un guaraní fuerte, los bienes importados cuestan menos guaraníes; los exportadores y quienes reciben dólares pierden."
-   },
-   "evaluacion": {
-    "ganan": [
-     [
-      "Importadores y consumidores",
-      "Los productos importados y los combustibles salen más baratos en guaraníes."
-     ],
-     [
-      "Quienes tienen deudas en dólares",
-      "Necesitan menos guaraníes para pagarlas."
-     ]
-    ],
-    "pierden": [
-     [
-      "Exportadores agrícolas",
-      "Reciben menos guaraníes por cada dólar: unos US$ 1.500 millones menos, según Capeco."
-     ],
-     [
-      "Pequeños negocios ligados al agro",
-      "Se reduce el gasto que llega desde el campo."
-     ]
-    ],
-    "corto": "La reciente suba del dólar tras la crisis de Ueno mejora algo los ingresos de los exportadores en el cierre de la zafra.",
-    "largo": "Si el guaraní vuelve a apreciarse, el agro pierde competitividad; si el BCP interviene, puede moderar el tipo de cambio pero a costa de acumular reservas y presiones sobre la inflación.",
-    "supuestos": [
-     "La cifra de US$ 1.500 millones es una estimación del gremio, no un dato oficial",
-     "Que el precio internacional de la soja se mantenga",
-     "Que el tipo de cambio siga flotando"
-    ],
-    "conclusion": "La apreciación redujo los ingresos del agro, pero también abarató importaciones y contuvo la inflación. Si el BCP debía intervenir es un debate con argumentos de ambos lados."
-   },
-   "inst": [
-    "bcp"
-   ],
-   "sector": [
-    "agro",
-    "comercio"
-   ],
-   "mundo": [
-    "china",
-    "eeuu"
-   ]
-  },
-  {
-   "id": "gasto-social-nov",
-   "fecha": "2026-12-13",
-   "medio": "Última Hora",
-   "url": "https://www.ultimahora.com/a-un-mes-de-cerrar-el-ano-gasto-social-crecio-8-6-pero-su-prioridad-fiscal-se-estanco",
-   "titulo": "El gasto social crece 8,6 %, pero sigue siendo 55 de cada 100 guaraníes del Estado",
-   "unidad": "macro",
-   "tema": "3.4",
-   "kc": "equidad",
-   "resumen": "Según el Ministerio de Economía (MEF), el gasto social de la Administración Central llegó a G. 35,4 billones (unos US$ 5.637 millones) a noviembre, 8,6 % más que un año antes. Pero su prioridad fiscal sigue en 55 %: de cada G. 100 ejecutados, G. 55 van a gasto social, el mismo nivel que en 2022 (Última Hora). Salud creció 19 %, promoción y acción social 12 % (con casi 40.000 nuevos beneficiarios de la pensión de adultos mayores) y educación 8 %.",
-   "contexto": "El gasto social (educación, salud, transferencias y seguridad social) es la principal herramienta del Estado para reducir la pobreza y la desigualdad: provee bienes meritorios y redistribuye ingreso. Que crezca en guaraníes no significa que tenga más peso: si el resto del gasto crece al mismo ritmo, su prioridad no cambia. Además, parte del aumento nominal es solo inflación. El MEF destaca que el aumento en salud se fue sobre todo a sueldos de profesionales y a medicamentos.",
-   "datos": [
-    [
-     "G. 35,4 billones",
-     "Gasto social de la Administración Central a noviembre (≈ US$ 5.637 millones)"
-    ],
-    [
-     "+8,6 %",
-     "Aumento interanual del gasto social (G. 2,8 billones más)"
-    ],
-    [
-     "55 %",
-     "Prioridad fiscal: parte del gasto total que es social (igual que en 2022)"
-    ],
-    [
-     "+19 %",
-     "Aumento del gasto en salud"
-    ],
-    [
-     "33 %",
-     "Parte de educación en el gasto social (G. 11,7 billones)"
-    ],
-    [
-     "≈40.000",
-     "Nuevos beneficiarios de la pensión de adultos mayores en un año"
-    ]
-   ],
-   "clave": [
-    "55 %",
-    "del gasto público es social, igual que en 2022"
-   ],
-   "fig": {
-    "k": "barras",
-    "u": "%",
-    "rows": [
-     [
-      "Educación",
-      33,
-      1
-     ],
-     [
-      "Salud",
-      25,
-      0
-     ],
-     [
-      "Promoción y acción social",
-      22,
-      0
-     ],
-     [
-      "Seguridad social",
-      17,
-      0
-     ]
-    ]
-   },
-   "cap": "Reparto del gasto social a noviembre de 2026 según el MEF: educación es el rubro más grande, seguida por salud.",
-   "pasos": [
-    "El Estado ejecuta G. 64,2 billones hasta noviembre",
-    "G. 35,4 billones (55 %) van a gasto social",
-    "Salud, pensiones y educación crecen más rápido",
-    "Se amplía la cobertura (40.000 adultos mayores más)",
-    "Pero el peso del gasto social en el total no sube: no hay más prioridad real"
-   ],
-   "conceptos": [
-    [
-     "Gasto social",
-     "Gasto público en educación, salud, protección social y seguridad social."
-    ],
-    [
-     "Prioridad fiscal",
-     "Parte del gasto total que se destina a un fin."
-    ],
-    [
-     "Bien meritorio",
-     "Bien que el mercado ofrece menos de lo deseable, como la salud o la educación."
-    ],
-    [
-     "Transferencias",
-     "Pagos del Estado sin contraprestación, como las pensiones."
-    ]
-   ],
-   "diagramas": [
-    "lorenz",
-    "politica-fiscal"
-   ],
-   "rel": [
-    "pension-tributos",
-    "letras-tesoro-cierre-2026"
-   ],
-   "pregunta": {
-    "q": "Si el gasto social sube 8,6 % pero su prioridad fiscal sigue en 55 %, ¿qué significa?",
-    "opts": [
-     "Que el resto del gasto creció a un ritmo parecido",
-     "Que el gasto social bajó en términos reales",
-     "Que el gasto total disminuyó",
-     "Que la pobreza aumentó"
-    ],
-    "ok": 0,
-    "fb": "La prioridad es una proporción: si numerador y denominador crecen parecido, la proporción no cambia."
-   },
-   "evaluacion": {
-    "ganan": [
-     [
-      "Adultos mayores pobres",
-      "Casi 40.000 nuevos beneficiarios de la pensión."
-     ],
-     [
-      "Pacientes de hospitales públicos",
-      "Más gasto en profesionales y medicamentos."
-     ]
-    ],
-    "pierden": [
-     [
-      "Contribuyentes",
-      "Más gasto con una recaudación que crece poco aumenta el déficit."
-     ],
-     [
-      "Proyectos de inversión",
-      "Con un gasto rígido, queda menos margen para obras."
-     ]
-    ],
-    "corto": "Se mantiene la cobertura social en un año de crisis, aunque el Estado necesita deuda para pagar el cierre de 2026.",
-    "largo": "Sin más prioridad real, el gasto social difícilmente reduzca mucho la desigualdad; subirla exigiría más recaudación o recortar otros gastos.",
-    "supuestos": [
-     "Los datos son de ejecución a noviembre, no del año completo",
-     "El aumento es nominal: parte se explica por inflación",
-     "Que el gasto se ejecute con eficiencia"
-    ],
-    "conclusion": "El gasto social crece y amplía cobertura, pero su peso no cambia desde 2022; para reducir la desigualdad importa tanto la calidad del gasto como su tamaño."
-   },
-   "inst": [
-    "mef"
-   ]
-  },
-  {
    "id": "ueno-perdidas-reparto",
    "fecha": "2026-12-10",
    "medio": "ABC Color",
@@ -2366,289 +2778,6 @@
      "https://www.ultimahora.com/gobierno-apura-emision-de-letras-del-tesoro-entre-diciembre-y-enero",
      "2026-12-17"
     ]
-   ]
-  },
-  {
-   "id": "salario-minimo-region",
-   "fecha": "2026-12-10",
-   "medio": "ABC Color",
-   "url": "https://www.abc.com.py/economia/2026/12/10/paraguay-mantendra-salario-minimo-de-us-482-por-debajo-de-chile-y-ecuador-en-2027/",
-   "titulo": "El salario mínimo de Paraguay (unos US$ 482) seguirá sin cambios hasta julio de 2027",
-   "unidad": "micro",
-   "tema": "2.7",
-   "kc": "equidad",
-   "resumen": "El salario mínimo paraguayo seguirá en G. 3.044.000 al mes (unos US$ 482) durante el primer semestre de 2027: el último reajuste, de 5 %, rige desde el 1 de julio de 2026 (Decreto 6225). Según un material de MF Economía publicado por ABC Color con datos de Bloomberg Línea, queda por debajo de Chile (US$ 542) y Ecuador (US$ 500), y por encima de Perú (US$ 352), Brasil (US$ 311 proyectados) y Argentina (US$ 256 en enero).",
-   "contexto": "El salario mínimo es un precio mínimo en el mercado de trabajo: si se fija por encima del equilibrio, sube el ingreso de quienes conservan su empleo pero puede reducir la contratación formal. Por eso Paraguay lo ajusta cada año según la inflación, con recomendación del Consejo Nacional de Salarios Mínimos (Conasam). Comparar montos en dólares entre países es engañoso: dependen del tipo de cambio y del costo de vida, y no miden el poder adquisitivo. El artículo resume el dilema: preservar el poder de compra sin encarecer demasiado el empleo formal.",
-   "datos": [
-    [
-     "G. 3.044.000",
-     "Salario mínimo mensual vigente (≈ US$ 482), sin cambios hasta julio de 2027"
-    ],
-    [
-     "5 %",
-     "Reajuste aplicado desde el 1 de julio de 2026 (Decreto 6225)"
-    ],
-    [
-     "US$ 542",
-     "Salario mínimo de Chile (553.553 pesos chilenos), con ajuste en enero"
-    ],
-    [
-     "US$ 500",
-     "Salario básico de Ecuador para 2027 (+3,7 %)"
-    ],
-    [
-     "US$ 352",
-     "Remuneración mínima de Perú desde octubre de 2026"
-    ],
-    [
-     "US$ 311",
-     "Salario mínimo proyectado de Brasil para 2027 (falta aprobar el presupuesto)"
-    ],
-    [
-     "US$ 256",
-     "Salario mínimo de Argentina en enero de 2027"
-    ]
-   ],
-   "clave": [
-    "US$ 482",
-    "salario mínimo paraguayo en dólares"
-   ],
-   "fig": {
-    "k": "minimo"
-   },
-   "cap": "El salario mínimo funciona como un precio mínimo por encima del salario de equilibrio: la cantidad de trabajo ofrecida supera la demandada y aparece desempleo (o empleo informal).",
-   "pasos": [
-    "El Conasam recomienda un reajuste según la inflación",
-    "El Gobierno fija el salario mínimo por decreto (5 % en julio de 2026)",
-    "Sube el costo de contratar trabajadores formales",
-    "Las empresas contratan menos formales o pasan a la informalidad si el mínimo supera el equilibrio",
-    "Los que conservan el empleo ganan más poder de compra"
-   ],
-   "conceptos": [
-    [
-     "Precio mínimo",
-     "Precio fijado por ley por encima del de equilibrio."
-    ],
-    [
-     "Salario real",
-     "Salario nominal ajustado por inflación: mide el poder de compra."
-    ],
-    [
-     "Informalidad",
-     "Empleo sin contrato ni seguridad social; donde el mínimo no se cumple."
-    ],
-    [
-     "Tipo de cambio",
-     "Al convertir salarios a dólares, el resultado cambia con la cotización."
-    ]
-   ],
-   "diagramas": [
-    "salario-minimo",
-    "oferta-demanda"
-   ],
-   "rel": [
-    "indemnizacion-vazquez",
-    "ueno-empleo-credito-2027"
-   ],
-   "pregunta": {
-    "q": "¿Por qué comparar salarios mínimos en dólares no mide bien el poder de compra?",
-    "opts": [
-     "Porque depende del tipo de cambio y no considera el costo de vida de cada país",
-     "Porque los dólares no se usan en Paraguay",
-     "Porque todos los países tienen la misma inflación",
-     "Porque el salario mínimo no es un precio"
-    ],
-    "ok": 0,
-    "fb": "Un mismo monto en dólares compra cosas distintas en cada país y cambia con la cotización; para comparar poder de compra hay que ajustar por precios."
-   },
-   "evaluacion": {
-    "ganan": [
-     [
-      "Empresas formales",
-      "No enfrentan un aumento de costos laborales hasta julio de 2027."
-     ],
-     [
-      "Trabajadores con empleo formal",
-      "Conservan el aumento de 5 % de julio, superior a la inflación de 2,2 %."
-     ]
-    ],
-    "pierden": [
-     [
-      "Trabajadores que cobran el mínimo",
-      "Si la inflación se acelera en 2027, su poder de compra cae hasta el próximo reajuste."
-     ],
-     [
-      "Trabajadores informales",
-      "El mínimo no los alcanza: en Paraguay la informalidad es alta."
-     ]
-    ],
-    "corto": "Sin reajuste hasta julio, el salario real depende de la inflación del primer semestre de 2027.",
-    "largo": "Un mínimo que sube más que la productividad puede empujar más empleo a la informalidad; uno que sube menos que la inflación reduce el bienestar de los trabajadores formales.",
-    "supuestos": [
-     "Que el salario mínimo esté por encima del de equilibrio en algunos sectores",
-     "Que la inflación siga cerca de la meta del BCP",
-     "Las comparaciones en dólares dependen del tipo de cambio usado"
-    ],
-    "conclusion": "El mínimo paraguayo está en un nivel medio de la región, pero lo importante es su poder de compra y su efecto sobre el empleo formal; el reajuste según la inflación busca un equilibrio entre ambos."
-   },
-   "inst": [
-    "mef"
-   ],
-   "mundo": [
-    "brasil",
-    "argentina"
-   ]
-  },
-  {
-   "id": "temporal-comercio-seguros",
-   "fecha": "2026-12-09",
-   "medio": "ABC Color",
-   "url": "https://www.abc.com.py/economia/2026/12/09/temporal-en-paraguay-siniestro-de-gran-magnitud-vuelve-a-poner-a-prueba-al-sector-asegurador/",
-   "mas": [
-    [
-     "Última Hora",
-     "https://www.ultimahora.com/por-temporal-y-cortes-de-energia-supermercados-operan-al-50",
-     "2026-12-09"
-    ],
-    [
-     "ABC Color",
-     "https://www.abc.com.py/economia/2026/12/09/feprinco-reporta-impacto-comercial-por-temporal-y-pide-tolerancia-con-trabajadores/",
-     "2026-12-09"
-    ]
-   ],
-   "titulo": "El temporal frena el comercio y muestra que casi nadie asegura su casa contra tormentas",
-   "unidad": "micro",
-   "tema": "2.4",
-   "kc": "eleccion",
-   "resumen": "El temporal del 8 de diciembre causó cortes masivos de luz e internet: los supermercados operaron al 50 %, según la Cámara Paraguaya de Supermercados (Última Hora), y Feprinco dijo que muchos comercios no pudieron abrir justo cuando esperaban repuntar las ventas de diciembre (ABC Color). Las aseguradoras recibieron muchos reclamos, pero según la Asociación de Agentes de Seguros, la póliza de incendio y afines (que cubre vendavales y tormentas) es solo alrededor de 6 % del mercado, frente a 42 % de los seguros de auto.",
-   "contexto": "Un seguro contra tormentas es barato y protege de una pérdida grande, así que la teoría clásica predice que muchas familias lo comprarían. La gremial de agentes de seguros atribuye la baja cobertura al desconocimiento o falta de interés: es un ejemplo de racionalidad limitada y sesgo de optimismo, que la economía del comportamiento estudia. Un choque así también es un shock de oferta temporal: se pierden horas de trabajo, mercadería y ventas, y la actividad se frena unos días. Feprinco advierte que eventos similares podrían repetirse hasta marzo por El Niño.",
-   "datos": [
-    [
-     "50 %",
-     "Nivel de operación de los supermercados por los cortes de luz (Capasu, vía Última Hora)"
-    ],
-    [
-     "74",
-     "Líneas de media tensión de la ANDE fuera de servicio en Asunción y Central"
-    ],
-    [
-     "≈US$ 700 M",
-     "Primaje (capital asegurado) del mercado de seguros, según la AASP"
-    ],
-    [
-     "42 %",
-     "Parte del mercado que corresponde al seguro de automóviles"
-    ],
-    [
-     "≈6 %",
-     "Parte de la póliza de incendio y afines, que cubre vendavales y tormentas"
-    ],
-    [
-     "35",
-     "Compañías de seguros supervisadas por la Superintendencia de Seguros del BCP"
-    ]
-   ],
-   "clave": [
-    "≈6 %",
-    "del mercado asegurador cubre tormentas e incendios"
-   ],
-   "fig": {
-    "k": "barras",
-    "u": "%",
-    "rows": [
-     [
-      "Automóviles",
-      42,
-      0
-     ],
-     [
-      "Incendio y afines (tormentas)",
-      6,
-      1
-     ]
-    ]
-   },
-   "cap": "Composición del mercado asegurador según la AASP: el seguro de auto pesa 42 %; la póliza que cubre vendavales y tormentas, apenas 6 %.",
-   "pasos": [
-    "Una tormenta severa daña casas, comercios, autos y la red eléctrica",
-    "Los comercios cierran o trabajan a media marcha: caen las ventas",
-    "Quien tenía seguro recupera parte de la pérdida; la mayoría no lo tenía",
-    "Por sesgo de optimismo o desconocimiento, pocos contratan pólizas contra tormentas",
-    "La pérdida recae sobre los hogares y empresas, o termina pidiendo ayuda al Estado"
-   ],
-   "conceptos": [
-    [
-     "Racionalidad limitada",
-     "Las personas deciden con información y tiempo limitados, y no siempre eligen lo óptimo."
-    ],
-    [
-     "Sesgo de optimismo",
-     "Creer que a uno no le pasará lo malo, y por eso no protegerse."
-    ],
-    [
-     "Seguro",
-     "Pago de una prima para trasladar el riesgo de una pérdida grande a una aseguradora."
-    ],
-    [
-     "Shock de oferta",
-     "Hecho que reduce de golpe la capacidad de producir y vender."
-    ]
-   ],
-   "diagramas": [
-    "oferta-demanda",
-    "da-oa-oacp"
-   ],
-   "rel": [
-    "consumo-cae"
-   ],
-   "pregunta": {
-    "q": "Según la economía del comportamiento, ¿por qué pocas familias aseguran su casa contra tormentas aunque el seguro sea barato?",
-    "opts": [
-     "Por sesgo de optimismo y falta de información: subestiman el riesgo",
-     "Porque el seguro es un bien inferior",
-     "Porque la demanda de seguros es perfectamente elástica",
-     "Porque las aseguradoras tienen poder de monopolio"
-    ],
-    "ok": 0,
-    "fb": "La teoría del consumidor racional predice que se aseguraría; en la práctica, la gente subestima los riesgos poco frecuentes o no conoce las pólizas."
-   },
-   "evaluacion": {
-    "ganan": [
-     [
-      "Hogares y comercios asegurados",
-      "Recuperan parte de las pérdidas por la póliza."
-     ],
-     [
-      "Ferreterías y servicios de reparación",
-      "Sube la demanda para reponer techos, ventanas y estructuras."
-     ]
-    ],
-    "pierden": [
-     [
-      "Comercios y supermercados",
-      "Perdieron ventas en un día clave de diciembre y mercadería perecedera."
-     ],
-     [
-      "Hogares sin seguro",
-      "Asumen solos el costo de reparar."
-     ],
-     [
-      "Trabajadores",
-      "Algunos no pudieron llegar a trabajar o perdieron ingresos."
-     ]
-    ],
-    "corto": "Caen las ventas y la actividad durante unos días, hasta que se repone la energía y las telecomunicaciones.",
-    "largo": "Si estos eventos se repiten, podría subir la demanda de seguros y las primas; también aumenta la presión para invertir en una red eléctrica más resistente.",
-    "supuestos": [
-     "Que la actividad se normalice en pocos días, como estima Feprinco",
-     "Los porcentajes del mercado asegurador son los que da la gremial",
-     "Que no haya nuevos temporales seguidos"
-    ],
-    "conclusion": "El golpe económico del temporal parece corto, pero dejó a la vista un problema de decisión: pocos se protegen contra riesgos poco frecuentes. Informar mejor o usar opciones por defecto (nudges) podría ser más eficaz que esperar que cada familia decida sola."
-   },
-   "sector": [
-    "comercio",
-    "energia"
    ]
   },
   {
@@ -4580,7 +4709,7 @@
   },
   {
    "id": "itaipu-tarifa-2027",
-   "fecha": "2026-12-17",
+   "fecha": "2026-12-18",
    "medio": "Última Hora",
    "url": "https://www.ultimahora.com/itaipu-inicia-la-cuenta-regresiva-para-negociar-la-tarifa",
    "titulo": "Itaipú: Paraguay propone mantener en 2027 la tarifa de US$ 19,28 y el acuerdo operativo; Brasil aún no responde",
@@ -4593,7 +4722,7 @@
    "mundo": [
     "brasil"
    ],
-   "resumen": "Félix Sosa, que volvió a presidir la ANDE el lunes 9, dijo a Última Hora que urge definir la tarifa de Itaipú y el acuerdo operativo antes de que venzan el 31 de diciembre de 2026. Según el entendimiento de mayo de 2024, desde 2027 la tarifa reflejaría solo el costo estricto de operación; con la fórmula del Cecuse quedaría entre US$ 8 y US$ 10 por kW al mes. El 16 de noviembre Última Hora informó que, tras la destitución de Santiago Peña, el Ejecutivo aún no dijo públicamente quién negociará por Paraguay. Según el ingeniero Guillermo López Flores, si no hay acuerdo antes del 31 de diciembre Brasil pagaría la tarifa técnica y Paraguay perdería unos US$ 650 millones anuales para obras; para la ANDE, en cambio, la tarifa de compra bajaría entre 38 % y 48 %. El 18 de noviembre, el presidente Alliana reemplazó a Justo Zacarías Irún por el ingeniero Hugo Zárate como director general paraguayo de Itaipú, tras conocerse que la binacional tenía US$ 163,8 millones y G. 115.200 millones depositados en Ueno, según Última Hora. El canciller Rubén Ramírez Lezcano dijo que la meta es definir la tarifa antes del 31 de diciembre y negociar el Anexo C durante 2027; el equipo técnico paraguayo lo encabeza el ministro de Industria y Comercio, Marco Riquelme, y Alliana aceptó reunirse con Lula en Brasilia. El 23 de noviembre asumieron en el Consejo de Administración de Itaipú, por el Decreto 7243/2026, el expresidente Nicanor Duarte Frutos y los ministros Marco Riquelme, Rolando de Barros Barreto y Rubén Ramírez Lezcano; cobrarán solo el sueldo de consejero, que según sus declaraciones juradas es de G. 124,6 millones, informó ABC Color. Ese mismo diario anunció que el canciller de Brasil, Mauro Vieira, llega a Asunción el martes 24 para tratar Itaipú con su par paraguayo. Hoy rige una tarifa de US$ 19,28 por kW-mes; del lado brasileño, el director Enio Verri apunta a US$ 10 a US$ 12 desde 2027. El 25 de noviembre, ABC Color publicó un comunicado de cinco organizaciones (entre ellas Itaipú Causa Nacional y el Movimiento Campesino Paraguayo) que sostiene que el costo del servicio de Itaipú no debería pasar de US$ 8,87 por kW-mes y que la tarifa de US$ 19,28 le cuesta a la ANDE US$ 389 millones solo en 2026. Piden bajar la tarifa al costo, ampliar la tarifa social y exportar a Brasil la energía sobrante a por lo menos US$ 100 por MWh; advierten que bajar la tarifa sin subir la compensación por cesión de energía reduciría el precio efectivo de exportación. Según el presidente de la ANDE, Félix Sosa, Alliana pretende viajar a Brasil este año para tratar el tema. Según 5Días (4 dic), Alliana y Lula acordaron en Montevideo que el 16 de diciembre, en Brasilia, se reunirán las Altas Partes Contratantes y los equipos técnicos para negociar la tarifa y la revisión del Anexo C. ABC Color (6 dic) informó que los gastos socioambientales de Itaipú, que forman parte del costo de la tarifa, subieron 44 % en el primer semestre, a US$ 684,4 millones. Según Última Hora (7 dic), el ingeniero Ricardo Canese pide que la tarifa sea al costo y critica la energía barata a industrias electrointensivas: la ANDE firmó en octubre un contrato a 15 años con Kuntur SA para un centro de datos en Yguazú, que pagará en promedio US$ 48,91 por MWh en 220 kV, frente a una tarifa técnica de la ANDE de US$ 44,33 por MWh. El 9 de diciembre el Senado dio acuerdo a Hugo Zárate como director general paraguayo de Itaipú (28 votos a favor, 4 en contra y 2 abstenciones) y a otros tres directores, con cuestionamientos por los fondos de la binacional en Ueno; según el senador Oscar Salomón, querían que el equipo paraguayo esté completo para la reunión bilateral del 16 de diciembre (ABC Color). El 13 de diciembre, Última Hora informó que el área técnica de la Aneel (regulador de Brasil) recomendó bajar 27,7 % la tarifa de transferencia (repasse) desde enero de 2027, de US$ 17,66 a US$ 12,76 por kW-mes, en forma provisional, por un menor costo unitario y porque Brasil ya no necesitaría comprar energía cedida por Paraguay. El ministro Marco Riquelme dijo que mientras duren las conversaciones «las condiciones quedarán iguales». El exconsejero Eduardo Viedma advirtió que un costo más bajo reduce los recursos de la binacional que financian royalties, compensaciones e inversión social (unos US$ 1.250 millones al año en el acuerdo 2024-2026). Tras la reunión del 16 de diciembre en Brasilia, Marco Riquelme, jefe del equipo negociador, informó que Paraguay propuso extender todo 2027 el entendimiento de 2024: tarifa (CUSE) de US$ 19,28 por kW-mes, contratación de potencia por la ANDE según sus necesidades y venta de energía en el mercado libre, según Última Hora (17 dic). Si se mantiene esa tarifa, Paraguay contaría con algo más de US$ 500 millones en fondos sociales; la ANEEL de Brasil, en cambio, estima que una tarifa al costo sería de US$ 12,76. Riquelme dijo que «no hay una tarifa aún» y espera un entendimiento antes de fin de año; la tarifa la aprueba el Consejo de Administración.",
+   "resumen": "Félix Sosa, que volvió a presidir la ANDE el lunes 9, dijo a Última Hora que urge definir la tarifa de Itaipú y el acuerdo operativo antes de que venzan el 31 de diciembre de 2026. Según el entendimiento de mayo de 2024, desde 2027 la tarifa reflejaría solo el costo estricto de operación; con la fórmula del Cecuse quedaría entre US$ 8 y US$ 10 por kW al mes. El 16 de noviembre Última Hora informó que, tras la destitución de Santiago Peña, el Ejecutivo aún no dijo públicamente quién negociará por Paraguay. Según el ingeniero Guillermo López Flores, si no hay acuerdo antes del 31 de diciembre Brasil pagaría la tarifa técnica y Paraguay perdería unos US$ 650 millones anuales para obras; para la ANDE, en cambio, la tarifa de compra bajaría entre 38 % y 48 %. El 18 de noviembre, el presidente Alliana reemplazó a Justo Zacarías Irún por el ingeniero Hugo Zárate como director general paraguayo de Itaipú, tras conocerse que la binacional tenía US$ 163,8 millones y G. 115.200 millones depositados en Ueno, según Última Hora. El canciller Rubén Ramírez Lezcano dijo que la meta es definir la tarifa antes del 31 de diciembre y negociar el Anexo C durante 2027; el equipo técnico paraguayo lo encabeza el ministro de Industria y Comercio, Marco Riquelme, y Alliana aceptó reunirse con Lula en Brasilia. El 23 de noviembre asumieron en el Consejo de Administración de Itaipú, por el Decreto 7243/2026, el expresidente Nicanor Duarte Frutos y los ministros Marco Riquelme, Rolando de Barros Barreto y Rubén Ramírez Lezcano; cobrarán solo el sueldo de consejero, que según sus declaraciones juradas es de G. 124,6 millones, informó ABC Color. Ese mismo diario anunció que el canciller de Brasil, Mauro Vieira, llega a Asunción el martes 24 para tratar Itaipú con su par paraguayo. Hoy rige una tarifa de US$ 19,28 por kW-mes; del lado brasileño, el director Enio Verri apunta a US$ 10 a US$ 12 desde 2027. El 25 de noviembre, ABC Color publicó un comunicado de cinco organizaciones (entre ellas Itaipú Causa Nacional y el Movimiento Campesino Paraguayo) que sostiene que el costo del servicio de Itaipú no debería pasar de US$ 8,87 por kW-mes y que la tarifa de US$ 19,28 le cuesta a la ANDE US$ 389 millones solo en 2026. Piden bajar la tarifa al costo, ampliar la tarifa social y exportar a Brasil la energía sobrante a por lo menos US$ 100 por MWh; advierten que bajar la tarifa sin subir la compensación por cesión de energía reduciría el precio efectivo de exportación. Según el presidente de la ANDE, Félix Sosa, Alliana pretende viajar a Brasil este año para tratar el tema. Según 5Días (4 dic), Alliana y Lula acordaron en Montevideo que el 16 de diciembre, en Brasilia, se reunirán las Altas Partes Contratantes y los equipos técnicos para negociar la tarifa y la revisión del Anexo C. ABC Color (6 dic) informó que los gastos socioambientales de Itaipú, que forman parte del costo de la tarifa, subieron 44 % en el primer semestre, a US$ 684,4 millones. Según Última Hora (7 dic), el ingeniero Ricardo Canese pide que la tarifa sea al costo y critica la energía barata a industrias electrointensivas: la ANDE firmó en octubre un contrato a 15 años con Kuntur SA para un centro de datos en Yguazú, que pagará en promedio US$ 48,91 por MWh en 220 kV, frente a una tarifa técnica de la ANDE de US$ 44,33 por MWh. El 9 de diciembre el Senado dio acuerdo a Hugo Zárate como director general paraguayo de Itaipú (28 votos a favor, 4 en contra y 2 abstenciones) y a otros tres directores, con cuestionamientos por los fondos de la binacional en Ueno; según el senador Oscar Salomón, querían que el equipo paraguayo esté completo para la reunión bilateral del 16 de diciembre (ABC Color). El 13 de diciembre, Última Hora informó que el área técnica de la Aneel (regulador de Brasil) recomendó bajar 27,7 % la tarifa de transferencia (repasse) desde enero de 2027, de US$ 17,66 a US$ 12,76 por kW-mes, en forma provisional, por un menor costo unitario y porque Brasil ya no necesitaría comprar energía cedida por Paraguay. El ministro Marco Riquelme dijo que mientras duren las conversaciones «las condiciones quedarán iguales». El exconsejero Eduardo Viedma advirtió que un costo más bajo reduce los recursos de la binacional que financian royalties, compensaciones e inversión social (unos US$ 1.250 millones al año en el acuerdo 2024-2026). Tras la reunión del 16 de diciembre en Brasilia, Marco Riquelme, jefe del equipo negociador, informó que Paraguay propuso extender todo 2027 el entendimiento de 2024: tarifa (CUSE) de US$ 19,28 por kW-mes, contratación de potencia por la ANDE según sus necesidades y venta de energía en el mercado libre, según Última Hora (17 dic). Si se mantiene esa tarifa, Paraguay contaría con algo más de US$ 500 millones en fondos sociales; la ANEEL de Brasil, en cambio, estima que una tarifa al costo sería de US$ 12,76. Riquelme dijo que «no hay una tarifa aún» y espera un entendimiento antes de fin de año; la tarifa la aprueba el Consejo de Administración. El 18 de diciembre, el ministro Marco Riquelme, jefe del equipo negociador, dijo a Última Hora que la respuesta de Brasil llegaría «seguramente la semana que viene»; Paraguay pide mantener las condiciones de 2024 y comprar 5 % más de potencia, y advirtió que Itaipú podría empezar 2027 sin tarifa ni presupuesto. La ANEEL de Brasil estima que una tarifa al costo rondaría US$ 12.",
    "contexto": "Itaipú vende electricidad sin competencia: la tarifa no la fija el mercado sino un acuerdo entre Paraguay y Brasil, como en un monopolio regulado. Como la deuda de construcción se terminó de pagar en 2023, una tarifa basada solo en el costo sería mucho más baja y abarataría la energía para la ANDE, pero también reduciría los fondos que Itaipú dedica a gastos sociales. Según el artículo, la negociación la conduce el ministro Javier Giménez, y Sosa adelantó que la ANDE volverá a vender energía al mercado libre de Brasil.",
    "datos": [
     [
@@ -4667,6 +4796,10 @@
     [
      "US$ 48,91 vs 44,33",
      "Precio por MWh del contrato de la ANDE con un centro de datos frente a su tarifa técnica (Última Hora)"
+    ],
+    [
+     "≈ US$ 12",
+     "Tarifa al costo según la ANEEL de Brasil (Última Hora, 18 dic)"
     ]
    ],
    "clave": [
@@ -4817,6 +4950,11 @@
      "Última Hora",
      "https://www.ultimahora.com/itaipu-paraguay-pide-mantener-el-acuerdo-operativo-durante-todo-el-2027",
      "2026-12-17"
+    ],
+    [
+     "Última Hora",
+     "https://www.ultimahora.com/itaipu-el-gobierno-espera-la-respuesta-de-brasil-la-proxima-semana",
+     "2026-12-18"
     ]
    ]
   },
@@ -9769,160 +9907,6 @@
     ],
     "conclusion": "La economía todavía crece, pero mucho más despacio y con una base estrecha: la industria y la energía compensan al campo y a los servicios. El dato de octubre no refleja aún el golpe de Ueno."
    }
-  },
-  {
-   "id": "carne-usda-2027",
-   "fecha": "2026-12-11",
-   "medio": "ABC Color",
-   "url": "https://www.abc.com.py/economia/2026/12/11/entre-5-paises-de-alc-que-concentran-el-45-de-exportaciones-mundiales-de-carne/",
-   "titulo": "El USDA prevé que Paraguay exporte 400.000 toneladas de carne en 2027, aún 17 % menos que en 2025",
-   "unidad": "global",
-   "tema": "4.1",
-   "kc": "interdependencia",
-   "sector": [
-    "agro"
-   ],
-   "mundo": [
-    "brasil",
-    "eeuu"
-   ],
-   "resumen": "Según proyecciones del Departamento de Agricultura de EE.UU. (USDA) publicadas por ABC Color, Paraguay exportaría 400.000 toneladas de carne bovina en 2027, 5,3 % más que en 2026, pero 17,2 % menos que las 483.000 de 2025. Brasil, Argentina, Uruguay, México y Paraguay concentrarían cerca del 45 % de las exportaciones mundiales, que bajarían 0,6 %.",
-   "contexto": "El análisis, elaborado por MF Economía e Inversiones para ABC Color, muestra que la carne paraguaya compite en un mercado mundial en el que la región tiene ventaja comparativa por su abundancia de tierra y ganado. Brasil, el mayor exportador, enviaría 1,2 % menos y enfrenta restricciones en China y la Unión Europea, lo que abre espacio a Paraguay, aunque podría desviar su carne a otros mercados y aumentar la competencia. Estados Unidos sigue siendo un destino clave, pero el USDA no supone que sigan las ampliaciones de cupos con menos arancel de 2026. El texto concluye que el desafío es ganar productividad, trazabilidad y nuevos destinos.",
-   "datos": [
-    [
-     "400.000 t",
-     "Exportaciones de carne bovina de Paraguay proyectadas para 2027 (equivalente carcasa)"
-    ],
-    [
-     "+5,3 %",
-     "Frente a las 380.000 t estimadas para 2026"
-    ],
-    [
-     "−17,2 %",
-     "Frente a las 483.000 t de 2025"
-    ],
-    [
-     "2,9 %",
-     "Participación de Paraguay en las exportaciones mundiales (puesto 11)"
-    ],
-    [
-     "≈45 %",
-     "Parte de las exportaciones mundiales de Brasil, Argentina, Uruguay, México y Paraguay"
-    ],
-    [
-     "−0,6 %",
-     "Variación de las exportaciones mundiales de 2026 a 2027"
-    ],
-    [
-     "460.000 t",
-     "Proyección más optimista del informe del USDA de setiembre sobre Paraguay"
-    ]
-   ],
-   "clave": [
-    "400.000 t",
-    "de carne exportaría Paraguay en 2027, según el USDA"
-   ],
-   "fig": {
-    "k": "barras",
-    "u": "miles de t",
-    "rows": [
-     [
-      "Brasil",
-      4100,
-      0
-     ],
-     [
-      "Argentina",
-      800,
-      0
-     ],
-     [
-      "Uruguay",
-      515,
-      0
-     ],
-     [
-      "México",
-      430,
-      0
-     ],
-     [
-      "Paraguay",
-      400,
-      1
-     ]
-    ]
-   },
-   "cap": "Exportaciones de carne bovina proyectadas para 2027 por el USDA, en miles de toneladas equivalente carcasa (ABC Color). Paraguay es el quinto de la región.",
-   "pasos": [
-    "Paraguay tiene ventaja comparativa en la producción de carne",
-    "Se recupera el hato ganadero y sube la producción",
-    "Brasil exporta menos y tiene trabas en China y la UE",
-    "Paraguay puede vender más afuera: entran más divisas",
-    "El resultado depende de los precios, los costos y el acceso a mercados"
-   ],
-   "conceptos": [
-    [
-     "Ventaja comparativa",
-     "Producir un bien con menor costo de oportunidad que otros países"
-    ],
-    [
-     "Contingente arancelario",
-     "Cupo de importación que paga un arancel menor; lo que pasa el cupo paga más"
-    ],
-    [
-     "Equivalente carcasa",
-     "Medida que convierte cortes y carne procesada al peso del animal faenado"
-    ]
-   ],
-   "diagramas": [
-    "exportaciones",
-    "arancel"
-   ],
-   "rel": [
-    "mercosur-ue-desafios"
-   ],
-   "pregunta": {
-    "q": "Según la teoría del comercio, ¿por qué Paraguay exporta carne?",
-    "opts": [
-     "Porque tiene ventaja comparativa: la produce con menor costo de oportunidad",
-     "Porque el Estado obliga a exportar",
-     "Porque en Paraguay no se consume carne",
-     "Porque la carne no tiene aranceles en ningún país"
-    ],
-    "ok": 0,
-    "fb": "Con mucha tierra y ganado, Paraguay produce carne con un costo de oportunidad menor que muchos países; especializarse y exportar le permite ganar con el comercio."
-   },
-   "evaluacion": {
-    "ganan": [
-     [
-      "Frigoríficos y ganaderos",
-      "Más exportaciones significan más demanda de ganado y más divisas"
-     ],
-     [
-      "Trabajadores de la industria cárnica",
-      "La faena y el procesamiento generan empleo"
-     ]
-    ],
-    "pierden": [
-     [
-      "Consumidores locales",
-      "Si se exporta más, el precio interno de la carne tiende a subir"
-     ],
-     [
-      "Competidores de Brasil",
-      "Pierden espacio si Paraguay gana mercados"
-     ]
-    ],
-    "corto": "En 2027 las exportaciones se recuperarían en parte, pero seguirían por debajo de 2025.",
-    "largo": "Con más productividad, trazabilidad y nuevos mercados (como el cupo con la UE), Paraguay podría ganar participación mundial.",
-    "supuestos": [
-     "Que se cumplan las proyecciones del USDA",
-     "Que no se cierren mercados por temas sanitarios",
-     "Que los precios internacionales se mantengan"
-    ],
-    "conclusion": "La carne sigue siendo una ventaja comparativa clara, pero la recuperación es parcial y depende de factores externos. Diversificar destinos reduce el riesgo de depender de pocos compradores."
-   }
   }
  ],
  "historial": {
@@ -10373,7 +10357,7 @@
   }
  },
  "region": {
-  "actualizado": "2026-12-05",
+  "actualizado": "2026-12-19",
   "paises": [
    "Paraguay",
    "Argentina",
@@ -10406,15 +10390,17 @@
     "k": "inflacion",
     "t": "Inflación interanual",
     "u": "%",
-    "fuente": "BCP (oct), INDEC (sep), IPCA 12 meses (sep), INE Uruguay (oct), INE Chile (oct)",
+    "fuente": "Bloomberg, vía ABC Color (19 dic 2026): datos oficiales de noviembre",
     "v": {
-     "Paraguay": 1.7,
-     "Argentina": 33.4,
-     "Brasil": 4.58,
-     "Uruguay": 4.87,
-     "Chile": 4.5
+     "Paraguay": 2.2,
+     "Argentina": 31.9,
+     "Brasil": 4.82,
+     "Uruguay": 5.04,
+     "Chile": 4.8,
+     "Bolivia": 7.83
     },
-    "nota": "Argentina, septiembre; Brasil, 12 meses a septiembre; el resto, octubre."
+    "nota": "Todos los países, noviembre de 2026.",
+    "url": "https://www.abc.com.py/economia/2026/12/19/paraguay-registra-la-tercera-inflacion-mas-reducida-de-la-region-con-22/"
    },
    {
     "k": "tasa",
@@ -10457,8 +10443,8 @@
   ],
   "lecturas": [
    "Paraguay es el país con más crecimiento proyectado y menos inflación del grupo: según la CEPAL crecerá 4,5 % en 2026, más del doble que la región (2,0 %).",
-   "La tasa de interés real (tasa del banco central menos inflación) muestra cuán restrictiva es la política monetaria: Brasil ≈ 9,2 puntos, Paraguay ≈ 3,8, Uruguay ≈ 1,1 y Chile ≈ 0.",
-   "Argentina tiene la inflación más alta (33,4 % anual), aunque bajó mucho frente a años anteriores.",
+   "La tasa de interés real (tasa del banco central menos inflación) muestra cuán restrictiva es la política monetaria: con la inflación de noviembre, Brasil ≈ 8,9 puntos, Paraguay ≈ 3,3, Uruguay ≈ 1,0 y Chile ≈ −0,3.",
+   "Argentina tiene la inflación más alta (31,9 % anual en noviembre, con 1,5 % mensual, la menor del año), aunque bajó mucho frente a años anteriores; Bolivia ya está en 7,83 %.",
    "Uruguay (84 pb) y Chile (110) tienen menos riesgo país que Paraguay (139 a noviembre) pese a crecer menos: los inversores miran la historia de pagos y la solidez de las instituciones. Paraguay sigue 80 puntos por debajo del promedio latinoamericano (219), mientras Argentina (973) y Bolivia (601) siguen siendo los más riesgosos."
   ]
  },
@@ -10531,13 +10517,13 @@
   },
   "2026-12-14": {
    "titulo": "Itaipú, el agujero de Ueno y el déficit marcan la semana",
-   "texto": "La semana empezó con la ley de liquidación de Ueno y el primer traspaso de US$ 213 millones en activos a 10 entidades. El jueves 17 el BCP fijó el déficit de Ueno en G. 12,7 billones, mantuvo su tasa en 5,50 % ante la suba de tasas en EE.UU. y bajó a 2,8 % la inflación esperada para 2026. El MEF reconoció que el déficit fiscal del año llegará a 3,5 %-3,6 % del PIB y apura Letras del Tesoro para pagar a proveedores. Tras la reunión en Brasilia, Paraguay propuso mantener en 2027 la tarifa de Itaipú de US$ 19,28, mientras Capeco estimó en US$ 1.500 millones el costo del dólar bajo para el agro. Cerrando la semana, el MIC informó más de US$ 800 millones en exportaciones con certificado de origen en noviembre, 300 paraguayos tendrán empleo temporal en el campo español en 2027 y un índice internacional ubicó a Paraguay como el destino más recomendado para invertir en Iberoamérica.",
+   "texto": "La semana empezó con la ley de liquidación de Ueno y el primer traspaso de US$ 213 millones en activos a 10 entidades. El jueves 17 el BCP fijó el déficit de Ueno en G. 12,7 billones, mantuvo su tasa en 5,50 % ante la suba de tasas en EE.UU. y bajó a 2,8 % la inflación esperada para 2026. El MEF reconoció que el déficit fiscal del año llegará a 3,5 %-3,6 % del PIB y apura Letras del Tesoro para pagar a proveedores. Tras la reunión en Brasilia, Paraguay propuso mantener en 2027 la tarifa de Itaipú de US$ 19,28, mientras Capeco estimó en US$ 1.500 millones el costo del dólar bajo para el agro. Cerrando la semana, el MIC informó más de US$ 800 millones en exportaciones con certificado de origen en noviembre, 300 paraguayos tendrán empleo temporal en el campo español en 2027 y un índice internacional ubicó a Paraguay como el destino más recomendado para invertir en Iberoamérica. El viernes 18, un informe técnico del BCP reveló que el 51,8 % de la cartera de Ueno estaba clasificada con menos riesgo del real y la confianza del consumidor cayó a su mínimo histórico (28,94 puntos); además, la Caja Fiscal acumuló un déficit de G. 2,26 billones y la Conacom aprobó la fusión de Farmacias Catedral y Farmacenter.",
    "claves": [
     "ueno-deficit-bcp-12-7",
     "tpm-diciembre",
     "deficit-2026-mef",
     "itaipu-tarifa-2027",
-    "ueno-devolucion"
+    "ueno-cartera-mal-clasificada"
    ]
   }
  },
@@ -10826,6 +10812,14 @@
     [
      "2026-12-17",
      "Informa que el déficit de Ueno es de unos G. 12,7 billones; los activos transferibles cubren los depósitos privados y previsionales."
+    ],
+    [
+     "2026-12-18",
+     "Publica el informe técnico del déficit de Ueno: el 51,8 % de la cartera (G. 8,42 billones) estaba mal clasificada; lo envía al Ejecutivo, al Congreso y a la Contraloría."
+    ],
+    [
+     "2026-12-18",
+     "El Índice de Confianza del Consumidor (BCP-INE) cae a 28,94 puntos en noviembre, mínimo desde 2020."
     ]
    ],
    "enlaces": [
@@ -11102,6 +11096,10 @@
     [
      "2026-12-17",
      "El MEF prevé un déficit de 3,5 %-3,6 % del PIB para 2026 (ingresos +1,4 %, gasto +9,7 %) y publica el calendario de Letras del Tesoro."
+    ],
+    [
+     "2026-12-18",
+     "Informe de la Caja Fiscal: déficit de G. 2,26 billones (≈ US$ 361 M) de enero a noviembre."
     ]
    ],
    "enlaces": [
@@ -12753,7 +12751,9 @@
     "ueno-empleo-credito-2027",
     "ueno-perdidas-reparto",
     "ueno-deficit-bcp-12-7",
-    "ueno-crisis-90"
+    "ueno-crisis-90",
+    "ueno-cartera-mal-clasificada",
+    "confianza-consumidor-nov"
    ],
    "hitos": [
     [
@@ -13156,6 +13156,16 @@
      "2026-12-17",
      "El BCP informa un déficit de Ueno de G. 12,7 billones (≈ US$ 2.019 M) por créditos concentrados y sin garantías.",
      "ueno-deficit-bcp-12-7"
+    ],
+    [
+     "2026-12-18",
+     "Informe del BCP: el 51,8 % de la cartera de Ueno (G. 8,42 billones) estaba clasificada con menos riesgo del real.",
+     "ueno-cartera-mal-clasificada"
+    ],
+    [
+     "2026-12-18",
+     "La confianza del consumidor cae a 28,94 puntos en noviembre, el mínimo desde 2020.",
+     "confianza-consumidor-nov"
     ]
    ]
   },
@@ -13663,7 +13673,8 @@
    ],
    "noticias": [
     "temporal-comercio-seguros",
-    "apagon-ande-temporal"
+    "apagon-ande-temporal",
+    "uip-industria-2026"
    ],
    "hitos": [
     [
@@ -13694,6 +13705,11 @@
      "2026-12-15",
      "Los restaurantes advierten dificultades para pagar el aguinaldo tras días sin ingresos.",
      "apagon-ande-temporal"
+    ],
+    [
+     "2026-12-18",
+     "La UIP estima que la industria crece 4,5 % en 2026, pero el temporal le quita días de producción en diciembre.",
+     "uip-industria-2026"
     ]
    ]
   }
@@ -14092,7 +14108,7 @@
   "nota": "No hay un dato reciente y confiable de acceso a agua potable; se agregará cuando se publique."
  },
  "mundo": {
-  "actualizado": "2026-12-11",
+  "actualizado": "2026-12-19",
   "intro": "Paraguay es una economía pequeña y abierta: lo que pasa con el petróleo, sus vecinos, China o las tasas de Estados Unidos llega rápido a los precios, al dólar y a las exportaciones. Cada tarjeta explica por qué importa y por dónde llega el efecto.",
   "actores": [
    {
@@ -14142,6 +14158,10 @@
       "Tasa Selic (4 nov 2026)"
      ],
      [
+      "4,82 %",
+      "Inflación interanual (noviembre; ABC Color, 19 dic)"
+     ],
+     [
       "2,1 %",
       "Crecimiento proyectado 2026 (CEPAL)"
      ],
@@ -14174,8 +14194,8 @@
       "Parte de la soja paraguaya enviada a Argentina"
      ],
      [
-      "33,4 %",
-      "Inflación interanual (septiembre)"
+      "31,9 %",
+      "Inflación interanual (noviembre; 1,5 % mensual, la menor del año; ABC Color, 19 dic)"
      ],
      [
       "1,9 %",
@@ -17049,8 +17069,8 @@
   }
  },
  "cambios": {
-  "fecha": "2026-12-18",
-  "hora": "09:51",
+  "fecha": "2026-12-19",
+  "hora": "11:00",
   "fuente": "Maxicambios (Asunción)",
   "url": "https://www.maxicambios.com.py/",
   "nota": "Precios de referencia de Maxicambios en Asunción, en guaraníes por cada unidad de moneda extranjera. Pueden variar entre casas de cambio, sucursales y a lo largo del día.",
@@ -17064,7 +17084,7 @@
    [
     "ARS",
     "Peso argentino",
-    3,
+    3.2,
     3.8
    ],
    [
@@ -17246,6 +17266,11 @@
      "2026-12-18",
      5900,
      6250
+    ],
+    [
+     "2026-12-19",
+     5900,
+     6250
     ]
    ],
    "ARS": [
@@ -17413,6 +17438,11 @@
      "2026-12-18",
      3,
      3.8
+    ],
+    [
+     "2026-12-19",
+     3.2,
+     3.8
     ]
    ],
    "BRL": [
@@ -17578,6 +17608,11 @@
     ],
     [
      "2026-12-18",
+     1060,
+     1150
+    ],
+    [
+     "2026-12-19",
      1060,
      1150
     ]
@@ -17747,6 +17782,11 @@
      "2026-12-18",
      5900,
      6600
+    ],
+    [
+     "2026-12-19",
+     5900,
+     6600
     ]
    ]
   }
@@ -17890,6 +17930,16 @@
     "US$ 213 M",
     "Activos de Ueno traspasados a 10 entidades en la primera transferencia",
     "ueno-devolucion"
+   ],
+   [
+    "51,8 %",
+    "De la cartera de Ueno estaba clasificada con menos riesgo del real (informe del BCP)",
+    "ueno-cartera-mal-clasificada"
+   ],
+   [
+    "28,94",
+    "Puntos del Índice de Confianza del Consumidor en noviembre: mínimo desde 2020",
+    "confianza-consumidor-nov"
    ]
   ],
   "actores": [
@@ -19609,7 +19659,7 @@
     }
    }
   ],
-  "enlaces": "2026-12-18",
+  "enlaces": "2026-12-19",
   "reservas": "https://script.google.com/macros/s/AKfycbzXOrEyQdhJYrYTNBw5-G-DvkYBoUF6obGpfHGQMsS06-GmLXMW5z4EjEbcPj_3LqSouw/exec"
  }
 }
