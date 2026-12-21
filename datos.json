@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19",
+ "actualizado": "2026-12-21",
  "indicadores": [
   {
    "n": "Tasa del BCP",
@@ -466,296 +466,817 @@
  },
  "noticias": [
   {
-   "id": "confianza-consumidor-nov",
-   "fecha": "2026-12-18",
+   "id": "frutihorticolas-inundacion-importacion",
+   "fecha": "2026-12-21",
    "medio": "ABC Color",
-   "url": "https://www.abc.com.py/economia/2026/12/18/caso-ueno-desplomo-el-indice-de-confianza-del-consumidor-que-registro-minimo-historico-en-noviembre/",
-   "titulo": "La confianza del consumidor cae a su mínimo histórico tras Ueno: 28,94 puntos en noviembre",
-   "unidad": "macro",
-   "tema": "3.2",
-   "kc": "cambio",
-   "inst": [
-    "bcp",
-    "ine"
+   "url": "https://www.abc.com.py/economia/2026/12/21/escasez-y-suba-de-precios-en-el-abasto-por-inundacion-denuncian-falta-de-sensibilidad-del-mag/",
+   "mas": [
+    [
+     "ABC Color",
+     "https://www.abc.com.py/economia/2026/12/21/que-pasa-con-las-frutas-y-verduras-importadores-advierten-sobre-el-abastecimiento/",
+     "2026-12-21"
+    ],
+    [
+     "ABC Color",
+     "https://www.abc.com.py/economia/2026/12/21/cierre-de-puerto-falcon-estas-son-las-medidas-de-la-dnit-para-el-comercio-exterior/",
+     "2026-12-21"
+    ],
+    [
+     "Última Hora",
+     "https://www.ultimahora.com/el-nino-complica-el-transporte-de-cargas-y-genera-sobrecostos-en-exportaciones-e-importaciones",
+     "2026-12-20"
+    ]
    ],
-   "resumen": "El Índice de Confianza del Consumidor (ICC) que elaboran el BCP y el INE bajó a 28,94 puntos en noviembre, el nivel más bajo desde que se publica (julio de 2020), según ABC Color. Cayó 16,36 puntos frente a octubre (45,30) y 23,61 puntos frente a noviembre de 2025 (52,55). Solo el 9,5 % de los encuestados dice estar dispuesto a ahorrar y bajó la intención de comprar bienes durables en todas las categorías.",
-   "contexto": "Por encima de 50 puntos el índice indica optimismo y por debajo, pesimismo; noviembre quedó incluso por debajo de los 42,6 puntos de la pandemia. ABC Color vincula la caída con la quiebra de Ueno, que dejó dinero atrapado y salpicó a las autoridades económicas, y también con el atraso en los pagos a proveedores y el déficit fiscal. La confianza importa porque mueve el consumo y la inversión, los dos componentes privados más grandes de la demanda agregada. Si los hogares posponen compras de bienes durables y las empresas sus proyectos, la DA puede frenarse aunque el año cierre con un crecimiento cercano al 5 %.",
+   "titulo": "Faltan tomate, cebolla y naranja en el Abasto: la inundación cierra fronteras y las trabas a la importación agravan la escasez",
+   "unidad": "global",
+   "tema": "4.2",
+   "kc": "intervencion",
+   "inst": [
+    "dnit"
+   ],
+   "sector": [
+    "agro",
+    "comercio"
+   ],
+   "mundo": [
+    "argentina",
+    "brasil"
+   ],
+   "resumen": "Los importadores del Mercado de Abasto denuncian falta de frutas y verduras y precios en alza justo antes de las fiestas. La crecida del Pilcomayo cerró el puente Loyola (Puerto Falcón–Clorinda) y, según ABC Color, 16 de 22 pasos fronterizos afectados están totalmente clausurados. Además, el MAG mantiene restricciones para importar tomate, cebolla, naranja, batata, limón y lechuga; según la asociación de importadores, el 95 % de la cebolla que se vende hoy es de contrabando.",
+   "contexto": "Dos frenos actúan a la vez sobre la oferta de frutihortícolas. El primero es físico: las inundaciones de El Niño cortan rutas y puentes, y los camiones deben desviarse a Encarnación–Posadas, con más tiempo y más flete. El segundo es una política: los permisos de importación funcionan como un cupo que protege a los productores nacionales, pero cuando la cosecha local se atrasa por las lluvias, el cupo deja al mercado sin oferta suficiente y el precio sube. La DNIT y el Senave dieron prioridad al despacho de perecederos, pero el MAG sostiene que hay cebolla en el campo y que el problema es el secado. Es un ejemplo claro del costo de la protección comercial para los consumidores.",
    "datos": [
     [
-     "28,94",
-     "Puntos del ICC en noviembre: mínimo desde julio de 2020"
+     "16 de 22",
+     "Pasos fronterizos afectados que están totalmente cerrados"
     ],
     [
-     "−16,36",
-     "Caída en puntos frente a octubre (45,30)"
+     "14",
+     "Puentes clausurados en el interior del país"
     ],
     [
-     "52,55",
-     "Puntos de noviembre de 2025"
+     "95 %",
+     "Cebolla vendida hoy que es de contrabando, según los importadores"
     ],
     [
-     "17,34",
-     "Índice de Situación Económica (percepción actual)"
+     "80 %",
+     "Frutihortícolas con restricciones a la importación, según Asicofru"
     ],
     [
-     "40,54",
-     "Índice de Expectativas Económicas (futuro)"
-    ],
-    [
-     "9,5 %",
-     "Encuestados dispuestos a ahorrar (−7,5 pp en un mes)"
-    ],
-    [
-     "50",
-     "Umbral neutral: por debajo hay pesimismo"
+     "7",
+     "Productos que faltan en el Abasto (naranja, cebolla, tomate, locote, batata, limón y lechuga)"
     ]
    ],
    "clave": [
-    "28,94",
-    "puntos: la confianza del consumidor más baja desde 2020"
+    "16 de 22",
+    "pasos fronterizos afectados están cerrados"
    ],
    "fig": {
-    "k": "macro",
-    "mueve": "D",
+    "k": "mercado",
+    "mueve": "O",
     "dir": -1
    },
-   "cap": "Caída de la confianza: hogares y empresas gastan menos (C e I bajan), la DA se desplaza a la izquierda y bajan la producción real y la presión sobre los precios.",
+   "cap": "La inundación y las trabas a la importación desplazan la oferta (O) de frutihortícolas a la izquierda: el precio de equilibrio sube y la cantidad baja.",
    "pasos": [
-    "La quiebra de Ueno y las dudas sobre la supervisión dañan la confianza",
-    "El ICC cae a 28,94 puntos, en zona de pesimismo",
-    "Los hogares posponen compras de bienes durables y las empresas, inversiones",
-    "Bajan el consumo (C) y la inversión (I): la DA se desplaza a la izquierda",
-    "Crecen menos la producción y el empleo en 2027"
+    "La crecida de los ríos cierra puentes y pasos de frontera",
+    "Las lluvias atrasan la cosecha nacional de tomate y cebolla",
+    "Los permisos del MAG limitan la importación (funcionan como un cupo)",
+    "La oferta en el Abasto cae y el precio sube en plenas fiestas",
+    "Parte de la demanda se cubre con contrabando"
    ],
    "conceptos": [
     [
-     "Confianza del consumidor",
-     "Percepción de los hogares sobre su situación económica y la del país, actual y futura"
+     "Cupo de importación",
+     "Límite a la cantidad que se puede importar; protege a los productores locales pero sube el precio interno."
     ],
     [
-     "Demanda agregada",
-     "Gasto total en bienes y servicios finales: C + I + G + (X − M)"
+     "Barrera no arancelaria",
+     "Traba al comercio que no es un impuesto, como un permiso o un requisito sanitario."
     ],
     [
-     "Bienes durables",
-     "Bienes que se usan varios años (autos, electrodomésticos); su compra es la primera que se posterga"
+     "Shock de oferta",
+     "Hecho externo que reduce la cantidad que los productores pueden vender a cada precio."
     ],
     [
-     "Expectativas",
-     "Lo que los agentes creen que pasará; influyen en sus decisiones de gasto hoy"
+     "Mercado informal",
+     "Comercio que evade controles e impuestos, como el contrabando."
     ]
    ],
    "diagramas": [
-    "da-oa-da",
-    "da-oa-oacp"
+    "arancel",
+    "oferta-demanda"
    ],
    "rel": [
-    "consumo-cae",
-    "ueno-empleo-credito-2027",
-    "pagos-bancard"
+    "tomate-precio-escasez",
+    "temporal-comercio-seguros"
    ],
    "pregunta": {
-    "q": "Si la caída de la confianza reduce el consumo y la inversión, ¿qué ocurre en el modelo DA-OA?",
+    "q": "Si el MAG flexibiliza los permisos para importar tomate, ¿qué se espera en el mercado interno?",
     "opts": [
-     "La DA se desplaza a la izquierda y baja el PIB real",
-     "La OACP se desplaza a la izquierda y suben los precios",
-     "La DA se desplaza a la derecha por el mayor ahorro",
-     "No pasa nada porque la confianza no es parte de la DA"
+     "Aumenta la oferta, baja el precio y suben las compras de los consumidores",
+     "Sube el precio porque llega más tomate",
+     "No cambia nada porque la demanda es inelástica",
+     "Aumenta la producción nacional"
     ],
     "ok": 0,
-    "fb": "La confianza no es un componente de la DA, pero determina el consumo y la inversión. Si caen, la DA se mueve a la izquierda: menos producción real y menor presión inflacionaria."
+    "fb": "Al quitar el cupo entra más oferta importada: el precio interno baja hacia el precio mundial y los consumidores compran más, aunque los productores nacionales venden menos."
    },
    "evaluacion": {
     "ganan": [
      [
-      "Hogares que sí ahorran en bancos sólidos",
-      "Los bancos compiten por depósitos y la menor demanda modera los precios"
+      "Productores nacionales con cosecha",
+      "Venden a precios más altos sin competencia importada."
+     ],
+     [
+      "Contrabandistas",
+      "La restricción legal les deja el mercado de la cebolla."
      ]
     ],
     "pierden": [
      [
-      "Comercios de bienes durables",
-      "Los hogares posponen compras de autos, electrodomésticos y muebles"
+      "Consumidores",
+      "Pagan más y encuentran menos productos en las fiestas."
      ],
      [
-      "Trabajadores del comercio y los servicios",
-      "Menos ventas pueden traducirse en menos empleo"
+      "Importadores formales y supermercados",
+      "Tienen camiones varados, más fletes y góndolas vacías."
      ],
      [
-      "El Estado",
-      "Menos consumo implica menos recaudación de IVA en un año con déficit alto"
+      "Estado",
+      "El contrabando no paga impuestos ni pasa controles sanitarios."
      ]
     ],
-    "corto": "En los próximos meses el consumo y la inversión pueden seguir débiles, sobre todo en bienes durables y crédito, aunque las fiestas de fin de año den un alivio pasajero.",
-    "largo": "Si la confianza se recupera con una solución creíble a Ueno y mejor supervisión, la DA vuelve a crecer; si no, la economía podría crecer menos de lo previsto por varios años.",
+    "corto": "Mientras sigan cerrados los pasos y vigentes los permisos, los precios de frutas y verduras seguirán altos en diciembre y enero.",
+    "largo": "Si la protección se mantiene sin flexibilidad ante shocks climáticos, los precios serán más volátiles y el contrabando seguirá creciendo; mejores rutas y cupos que se ajusten a la cosecha reducirían el problema.",
     "supuestos": [
-     "Que la confianza medida en la encuesta se traduzca en decisiones reales de gasto",
-     "Que no haya un estímulo fiscal o monetario que compense la caída de la DA"
+     "Que la cosecha nacional realmente se atrase por el clima",
+     "Que el precio en Brasil sea menor que el interno, como dicen los importadores"
     ],
-    "conclusion": "La caída del ICC es una señal de alerta para la demanda agregada, pero su efecto depende de cuánto dure: con una salida ordenada de la crisis de Ueno puede ser un golpe temporal."
+    "conclusion": "La inundación explica parte de la escasez, pero las trabas a la importación la agravan: proteger al productor tiene un costo visible para el consumidor cuando la oferta local falla."
    }
   },
   {
-   "id": "caja-fiscal-nov",
-   "fecha": "2026-12-18",
-   "medio": "ABC Color",
-   "url": "https://www.abc.com.py/economia/2026/12/18/agujero-de-la-caja-fiscal-crece-y-llego-a-us-361-millones-en-once-meses/",
-   "titulo": "La Caja Fiscal pierde US$ 1,1 millones por día: el déficit ya suma G. 2,26 billones en once meses",
-   "unidad": "macro",
-   "tema": "3.6",
-   "kc": "equidad",
-   "inst": [
-    "mef"
+   "id": "maquila-nov-2026",
+   "fecha": "2026-12-21",
+   "medio": "Última Hora",
+   "url": "https://www.ultimahora.com/exportaciones-maquiladoras-superan-los-usd-1-430-millones-entre-enero-y-noviembre",
+   "titulo": "La maquila exporta un récord de US$ 1.430 millones hasta noviembre, un 23 % más que en 2025",
+   "unidad": "global",
+   "tema": "4.1",
+   "kc": "interdependencia",
+   "sector": [
+    "industria",
+    "comercio"
    ],
-   "resumen": "Según un informe del MEF citado por ABC Color, la caja de jubilaciones del sector público (Caja Fiscal) acumuló de enero a noviembre un déficit de G. 2,26 billones (unos US$ 361 millones): los aportes sumaron G. 3,64 billones y los pagos, G. 5,90 billones. En noviembre el saldo negativo fue de G. 197.811 millones, apenas menor que en octubre. Además, unos US$ 40 millones del fondo estaban invertidos en Ueno.",
-   "contexto": "La Caja Fiscal paga las jubilaciones de funcionarios públicos, docentes, militares y policías; como los aportes no alcanzan, la diferencia se cubre con impuestos generales del Presupuesto. Los sectores más deficitarios son militares (72 %), policías (59 %) y magisterio (45 %). La reforma aplicada este año redujo un poco la brecha (del 43 % en mayo al 38 % acumulado), pero el déficit diario sigue en US$ 1,1 millones. En dólares el agujero creció 8 % frente a 2025 porque el guaraní se apreció, aunque en guaraníes es algo menor (G. 2,33 billones un año antes). Para la política fiscal es un gasto difícil de recortar que presiona el déficit y la deuda.",
+   "mundo": [
+    "brasil",
+    "argentina"
+   ],
+   "resumen": "Según el MIC y el CNIME, las exportaciones de la maquila sumaron US$ 1.430 millones entre enero y noviembre de 2026, un 23 % más que un año antes (US$ 267 millones más). Las importaciones del régimen fueron US$ 746 millones, con un superávit de US$ 684 millones. Brasil compra el 60 % y el sector emplea a 35.840 personas, 45 % mujeres.",
+   "contexto": "La maquila importa insumos sin aranceles, los transforma en Paraguay y vende el producto afuera, sobre todo a Brasil. Paraguay aprovecha su ventaja comparativa en costos (energía, impuestos y salarios más bajos que en Brasil) y la integración del Mercosur. Autopartes, confecciones, bebidas y aluminio explican el 68 % de las ventas. El crecimiento diversifica las exportaciones más allá de la soja y la carne, aunque la fuerte dependencia de un solo comprador expone al sector a la economía y al tipo de cambio de Brasil. El empleo creció mucho menos que las ventas (512 puestos más), señal de un sector más productivo pero también más automatizado.",
    "datos": [
     [
-     "G. 2,26 billones",
-     "Déficit de la Caja Fiscal de enero a noviembre (≈ US$ 361 M)"
+     "US$ 1.430 M",
+     "Exportaciones de maquila (enero-noviembre 2026), récord"
     ],
     [
-     "G. 3,64 billones",
-     "Aportes acumulados"
+     "+23 %",
+     "Frente al mismo periodo de 2025"
     ],
     [
-     "G. 5,90 billones",
-     "Pagos acumulados"
+     "US$ 684 M",
+     "Superávit comercial del régimen"
     ],
     [
-     "38 %",
-     "Brecha entre aportes y pagos en el año (43 % en mayo)"
+     "60 %",
+     "Ventas que van a Brasil (Mercosur: 75 %)"
     ],
     [
-     "US$ 1,1 M",
-     "Déficit por día"
+     "35.840",
+     "Empleos al cierre de noviembre (+512)"
     ],
     [
-     "≈ US$ 40 M",
-     "Excedentes del fondo invertidos en Ueno"
-    ],
-    [
-     "243.820",
-     "Funcionarios activos que aportan"
-    ],
-    [
-     "87.340",
-     "Jubilados (74.881) y pensionados (12.459)"
+     "30 %",
+     "Participación de las autopartes"
     ]
    ],
    "clave": [
-    "US$ 1,1 M",
-    "pierde por día la caja de jubilaciones públicas"
+    "US$ 1.430 M",
+    "exportó la maquila hasta noviembre"
    ],
    "fig": {
     "k": "barras",
-    "u": "G. mil M",
+    "u": "%",
     "rows": [
      [
-      "Junio",
-      207.8,
-      0
+      "Brasil",
+      60,
+      1
      ],
      [
-      "Julio",
-      177.7,
-      0
+      "Argentina",
+      14
      ],
      [
-      "Agosto",
-      174.4,
-      0
+      "Países Bajos",
+      10
      ],
      [
-      "Setiembre",
-      193.2,
-      0
+      "EE.UU.",
+      5
      ],
      [
-      "Octubre",
-      200.0,
-      0
+      "Bolivia",
+      3
      ],
      [
-      "Noviembre",
-      197.8,
+      "Chile",
+      3
+     ]
+    ]
+   },
+   "cap": "Destino de las exportaciones de maquila (enero-noviembre 2026, % del total): Brasil concentra el 60 %.",
+   "pasos": [
+    "Empresas extranjeras traen insumos sin aranceles bajo el régimen de maquila",
+    "Aprovechan costos más bajos en Paraguay que en Brasil",
+    "Producen autopartes, ropa, bebidas y aluminio",
+    "Exportan sobre todo al Mercosur",
+    "Suben las exportaciones, el superávit y el empleo formal"
+   ],
+   "conceptos": [
+    [
+     "Ventaja comparativa",
+     "Producir un bien con menor costo de oportunidad que otro país."
+    ],
+    [
+     "Maquila",
+     "Régimen que permite importar insumos sin impuestos para transformarlos y exportar."
+    ],
+    [
+     "Diversificación de exportaciones",
+     "Vender más tipos de bienes para depender menos de pocos productos."
+    ],
+    [
+     "Concentración de mercados",
+     "Depender de pocos compradores, lo que aumenta el riesgo."
+    ]
+   ],
+   "diagramas": [
+    "exportaciones",
+    "tipo-cambio"
+   ],
+   "rel": [
+    "maquila",
+    "certificado-origen-nov",
+    "uip-industria-2026"
+   ],
+   "pregunta": {
+    "q": "¿Qué riesgo tiene que el 60 % de la maquila se venda a Brasil?",
+    "opts": [
+     "Una recesión o una devaluación en Brasil reduciría mucho las ventas del sector",
+     "Brasil puede fijar el tipo de cambio paraguayo",
+     "Paraguay pierde su ventaja comparativa automáticamente",
+     "Las importaciones de insumos pagarían más aranceles"
+    ],
+    "ok": 0,
+    "fb": "Con un comprador tan dominante, la demanda de la maquila depende del ingreso y del real brasileño: si Brasil se frena o el real se deprecia, los productos paraguayos se venden menos."
+   },
+   "evaluacion": {
+    "ganan": [
+     [
+      "Trabajadores de la maquila",
+      "35.840 empleos formales, casi la mitad de mujeres."
+     ],
+     [
+      "Economía paraguaya",
+      "Más divisas y exportaciones industriales, menos dependencia de la soja."
+     ]
+    ],
+    "pierden": [
+     [
+      "Industria brasileña competidora",
+      "Parte de la producción se traslada a Paraguay."
+     ],
+     [
+      "Estado (a corto plazo)",
+      "Renuncia a aranceles e impuestos sobre los insumos importados."
+     ]
+    ],
+    "corto": "El sector cierra 2026 con récord y superávit; el empleo crece poco porque las ventas suben más rápido que las contrataciones.",
+    "largo": "Si se diversifican los destinos y se mejora la energía y la logística, la maquila puede ser un motor de industrialización; si depende solo de costos bajos y de Brasil, es vulnerable a cambios en ese país.",
+    "supuestos": [
+     "Que Brasil mantenga su demanda y el real no se deprecie fuerte",
+     "Que Paraguay conserve sus ventajas de costos y de energía"
+    ],
+    "conclusion": "La maquila muestra los beneficios del comercio basado en la ventaja comparativa, pero su concentración en Brasil y su bajo efecto en el empleo piden prudencia."
+   }
+  },
+  {
+   "id": "atome-ciadi-enero",
+   "fecha": "2026-12-21",
+   "medio": "ABC Color",
+   "url": "https://www.abc.com.py/economia/2026/12/21/atome-demandara-al-paraguay-por-derogar-decretos-de-energia-a-mediados-de-enero-anuncia/",
+   "mas": [
+    [
+     "Última Hora",
+     "https://www.ultimahora.com/atome-lanza-un-ultimatum-al-gobierno-en-enero-presentara-arbitraje-internacional",
+     "2026-12-21"
+    ]
+   ],
+   "titulo": "Atome anuncia que demandará a Paraguay ante el CIADI a mediados de enero por la derogación de sus decretos",
+   "unidad": "global",
+   "tema": "4.10",
+   "kc": "cambio",
+   "sector": [
+    "energia",
+    "industria"
+   ],
+   "resumen": "La británica Atome PLC informó que terminó el plazo de consultas del Tratado Bilateral de Inversiones con el Reino Unido y que a mediados de enero de 2027 pedirá un arbitraje ante el CIADI, en Washington, con una indemnización «sustancial». Reclama por la derogación, en junio, de los decretos 5306 y 5307 que sostenían su planta de fertilizantes verdes en Villeta. En mayo había cerrado un financiamiento de US$ 665 millones y, según la empresa, el proyecto iba a crear unos 4.000 empleos.",
+   "contexto": "La inversión extranjera directa es una de las estrategias de desarrollo más usadas: trae capital, tecnología y empleo. Pero los inversores miran sobre todo la seguridad jurídica, es decir, que las reglas no cambien después de invertir. Los tratados bilaterales de inversión permiten a las empresas demandar a un Estado ante tribunales internacionales si creen que fueron perjudicadas. Un arbitraje costoso puede pesar sobre las finanzas públicas y sobre la imagen del país ante otros inversores, justo cuando Paraguay busca atraerlos con su energía. Del otro lado, el Gobierno había cuestionado el precio de la energía que recibía el proyecto.",
+   "datos": [
+    [
+     "US$ 665 M",
+     "Financiamiento que Atome cerró en mayo para la planta de Villeta"
+    ],
+    [
+     "4.000",
+     "Empleos que, según la empresa, iba a crear el proyecto"
+    ],
+    [
+     "6 meses",
+     "Desde la derogación de los decretos (junio) sin acuerdo"
+    ],
+    [
+     "Enero 2027",
+     "Fecha prevista para presentar el arbitraje ante el CIADI"
+    ]
+   ],
+   "clave": [
+    "US$ 665 M",
+    "financiamiento de un proyecto hoy frenado"
+   ],
+   "fig": {
+    "k": "barras",
+    "u": "US$ M",
+    "rows": [
+     [
+      "Financiamiento de Atome",
+      665,
       1
      ]
     ]
    },
-   "cap": "Déficit mensual de la Caja Fiscal en miles de millones de guaraníes, junio-noviembre de 2026 (MEF, vía ABC Color). Cada mes los pagos superan a los aportes en casi G. 200.000 millones.",
+   "cap": "El financiamiento de US$ 665 millones que Atome había cerrado para su planta de Villeta, hoy frenada por la derogación de los decretos.",
    "pasos": [
-    "Los aportes de los funcionarios no cubren las jubilaciones que se pagan",
-    "El Tesoro cubre la diferencia con impuestos generales",
-    "Ese gasto obligatorio suma al déficit fiscal",
-    "Para financiarlo, el Estado se endeuda o recorta otros gastos",
-    "Hay menos espacio para inversión pública y gasto social"
+    "Atome cierra el financiamiento de una planta de fertilizantes en Villeta",
+    "En junio el Gobierno deroga los decretos que la sostenían",
+    "Se abre un plazo de consultas de seis meses sin acuerdo",
+    "Atome anuncia un arbitraje internacional por daños",
+    "Otros inversores evalúan la seguridad jurídica del país"
    ],
    "conceptos": [
     [
-     "Sistema de reparto",
-     "Los aportes de los trabajadores activos pagan las jubilaciones de los pasivos"
+     "Inversión extranjera directa (IED)",
+     "Inversión de empresas de otro país para producir en el país receptor."
     ],
     [
-     "Déficit fiscal",
-     "Gasto público mayor que los ingresos del Estado en un año"
+     "Seguridad jurídica",
+     "Confianza en que las reglas y contratos se respetarán en el tiempo."
     ],
     [
-     "Gasto obligatorio",
-     "Gasto fijado por ley que el Gobierno no puede recortar fácilmente"
+     "Tratado bilateral de inversiones",
+     "Acuerdo entre dos países que protege a sus inversores y prevé arbitraje."
     ],
     [
-     "Costo de oportunidad",
-     "Lo que se deja de financiar (escuelas, salud, rutas) para cubrir el déficit"
+     "CIADI",
+     "Tribunal del Banco Mundial que resuelve disputas entre inversores y Estados."
     ]
    ],
    "diagramas": [
-    "politica-fiscal"
+    "politicas-oferta",
+    "da-oa-oacp"
    ],
    "rel": [
-    "deficit-2026-mef",
-    "gasto-social-nov",
-    "letras-tesoro-cierre-2026"
+    "atome-tarifa",
+    "indice-inversion-paraguay"
    ],
    "pregunta": {
-    "q": "¿Por qué el déficit de la Caja Fiscal afecta a todos los contribuyentes y no solo a los funcionarios?",
+    "q": "¿Por qué un arbitraje como el de Atome puede afectar la llegada de otra inversión extranjera?",
     "opts": [
-     "Porque la diferencia entre pagos y aportes se cubre con impuestos generales del Presupuesto",
-     "Porque los jubilados pagan más IVA que el resto",
-     "Porque el BCP imprime dinero para pagar las jubilaciones",
-     "Porque el déficit lo cubren los bancos privados"
+     "Porque aumenta la incertidumbre sobre si las reglas se mantendrán después de invertir",
+     "Porque obliga a subir la tasa de interés del BCP",
+     "Porque prohíbe a otras empresas británicas invertir",
+     "Porque reduce automáticamente las exportaciones"
     ],
     "ok": 0,
-    "fb": "Cuando los aportes no alcanzan, el Tesoro pone la diferencia con recursos del Presupuesto: impuestos de todos o deuda que se pagará con impuestos futuros."
+    "fb": "La IED depende de la confianza: si un inversor ve que un proyecto aprobado pierde sus condiciones, exigirá más rentabilidad o elegirá otro país."
    },
    "evaluacion": {
     "ganan": [
      [
-      "Jubilados del sector público",
-      "Cobran haberes que superan lo que aportaron, garantizados por el Estado"
+      "Contribuyentes (si el Gobierno tenía razón)",
+      "Se evita vender energía a un precio que el Gobierno consideraba demasiado bajo."
+     ],
+     [
+      "Accionistas de Atome (si gana el arbitraje)",
+      "Podrían recuperar parte de lo invertido con una indemnización."
      ]
     ],
     "pierden": [
      [
-      "Contribuyentes en general",
-      "Financian con impuestos un déficit de US$ 1,1 millones por día"
+      "Trabajadores",
+      "Se pierden los empleos que prometía el proyecto."
      ],
      [
-      "Quienes dependen del gasto social e inversión pública",
-      "Ese dinero no puede usarse en salud, educación u obras"
+      "Estado paraguayo",
+      "Enfrenta un juicio costoso y una posible indemnización."
      ],
      [
-      "Futuros jubilados",
-      "Si el fondo no se ordena, pueden enfrentar más ajustes"
+      "Atracción de inversiones",
+      "Otros inversores pueden percibir más riesgo regulatorio."
      ]
     ],
-    "corto": "El déficit de 2026 cerrará cerca de lo acumulado, presionando un resultado fiscal ya alejado de la meta; la recuperación de los US$ 40 millones en Ueno es incierta.",
-    "largo": "Con más jubilados por cada aportante, el déficit tiende a crecer salvo nuevas reformas (edad, tasas de aporte, cálculo del haber), que son políticamente costosas.",
+    "corto": "Se abre un proceso largo y caro; el proyecto de Villeta sigue parado y aún hay margen para negociar antes de enero.",
+    "largo": "Un fallo en contra podría costar dinero público y reputación; un acuerdo podría reactivar la inversión. El caso influirá en cómo Paraguay usa su energía para atraer industrias.",
     "supuestos": [
-     "Que la cantidad de jubilados siga creciendo más rápido que la de aportantes",
-     "Que el Gobierno no aumente los aportes ni cambie los beneficios"
+     "Que el tribunal acepte el caso bajo el tratado",
+     "Que las condiciones del proyecto fueran o no ventajosas para el país, algo que las partes discuten"
     ],
-    "conclusion": "La reforma de 2026 redujo un poco la brecha, pero no la cierra: es un problema de equidad entre generaciones y de sostenibilidad fiscal que exige decisiones más profundas."
+    "conclusion": "El caso muestra el dilema de la IED: atraer grandes proyectos exige reglas estables, pero el Estado también debe cuidar el precio de sus recursos; cambiar las reglas a mitad de camino tiene costos para ambos lados."
+   }
+  },
+  {
+   "id": "ande-regulador-ceal",
+   "fecha": "2026-12-21",
+   "medio": "ABC Color",
+   "url": "https://www.abc.com.py/economia/2026/12/21/ceal-piden-al-viceministro-de-minas-y-energia-un-ente-regulador-independiente-de-la-ande/",
+   "titulo": "Empresarios piden un regulador eléctrico independiente de la ANDE tras el apagón",
+   "unidad": "micro",
+   "tema": "2.11",
+   "kc": "intervencion",
+   "sector": [
+    "energia"
+   ],
+   "resumen": "El capítulo paraguayo del Consejo Empresarial de América Latina (CEAL), que reúne a unos 700 empresarios, pidió al viceministro de Minas y Energía, Daniel Ríos, separar los roles de operador y regulador del sistema eléctrico. Según su presidente, Rubén Jacks, el apagón de cuatro días expuso un sistema con «un solo jugador» y 12 días después todavía hay gente sin luz. Propone un ente con autoridades elegidas por el Senado e ingresos propios; Ríos dijo que no se discutió ningún proyecto concreto.",
+   "contexto": "La ANDE es un monopolio estatal: genera, transmite, distribuye y además fija buena parte de las reglas del sector. La distribución eléctrica es un monopolio natural, porque una sola red es más barata que varias, pero sin competencia el operador tiene pocos incentivos para invertir y mejorar la calidad. Por eso muchos países crean un regulador independiente que controla tarifas, calidad y permite la entrada de generadores privados, como los solares. Según el CEAL, los inversores en energía se van cuando el interlocutor es el mismo operador estatal.",
+   "datos": [
+    [
+     "700",
+     "Empresarios que reúne el CEAL en la región"
+    ],
+    [
+     "4 días",
+     "Duración del corte de luz tras el temporal, según el CEAL"
+    ],
+    [
+     "12 días",
+     "Tiempo después del temporal en que todavía había gente sin luz"
+    ]
+   ],
+   "clave": [
+    "1",
+    "solo operador controla el sistema eléctrico"
+   ],
+   "fig": {
+    "k": "monopolio",
+    "cap": 120
+   },
+   "cap": "Un monopolio fija un precio mayor y produce menos que en competencia; un regulador puede imponer un precio máximo (línea) y exigir calidad e inversión.",
+   "pasos": [
+    "La ANDE opera el sistema y a la vez lo regula",
+    "Sin competencia ni control externo hay pocos incentivos para invertir",
+    "El temporal deja días de apagón y expone la falta de inversión",
+    "Los empresarios piden un regulador independiente",
+    "Un regulador podría exigir calidad y abrir espacio a generadores privados"
+   ],
+   "conceptos": [
+    [
+     "Monopolio natural",
+     "Mercado donde una sola empresa abastece a menor costo que varias, por los altos costos fijos."
+    ],
+    [
+     "Regulación",
+     "Reglas del Estado sobre precios, calidad o entrada en un mercado con poder de mercado."
+    ],
+    [
+     "Ente regulador independiente",
+     "Organismo que controla un sector sin depender del operador ni de un solo poder político."
+    ],
+    [
+     "Barreras de entrada",
+     "Obstáculos que impiden que nuevas empresas compitan."
+    ]
+   ],
+   "diagramas": [
+    "monopolio"
+   ],
+   "rel": [
+    "apagon-ande-temporal",
+    "ande-tarifa"
+   ],
+   "pregunta": {
+    "q": "¿Por qué conviene que el regulador eléctrico sea independiente del operador (ANDE)?",
+    "opts": [
+     "Porque quien controla la calidad y las tarifas no debe ser el mismo que presta el servicio",
+     "Porque así la ANDE podrá subir las tarifas libremente",
+     "Porque elimina el monopolio natural de la red",
+     "Porque obliga a privatizar la ANDE"
+    ],
+    "ok": 0,
+    "fb": "Si el operador se controla a sí mismo hay un conflicto de interés; un regulador independiente puede exigir inversión y calidad y dar reglas claras a nuevos generadores, aunque la red siga siendo un monopolio natural."
+   },
+   "evaluacion": {
+    "ganan": [
+     [
+      "Consumidores",
+      "Podrían tener un servicio más confiable y reglas de calidad exigibles."
+     ],
+     [
+      "Inversores en generación (solar, eólica)",
+      "Tendrían un interlocutor neutral y reglas claras para entrar."
+     ]
+    ],
+    "pierden": [
+     [
+      "ANDE",
+      "Perdería poder para fijar sus propias reglas y sería controlada."
+     ],
+     [
+      "Estado (a corto plazo)",
+      "Tendría que financiar y dotar de técnicos a un nuevo organismo."
+     ]
+    ],
+    "corto": "Por ahora es un reclamo del sector privado; el Gobierno no confirmó un proyecto de ley.",
+    "largo": "Un regulador independiente podría atraer inversión en generación y mejorar la calidad; si queda capturado por la política o por la ANDE, no cambiaría nada.",
+    "supuestos": [
+     "Que el regulador tenga autonomía real y técnicos capacitados",
+     "Que haya interés privado en invertir en generación"
+    ],
+    "conclusion": "Separar operador y regulador es una respuesta clásica al poder de mercado de un monopolio natural, pero su éxito depende de que el nuevo ente sea realmente independiente."
+   }
+  },
+  {
+   "id": "cavapy-custodia-nov",
+   "fecha": "2026-12-21",
+   "medio": "Última Hora",
+   "url": "https://www.ultimahora.com/pese-a-la-caida-de-noviembre-la-custodia-de-titulos-se-ubico-en-usd-6-631-millones",
+   "titulo": "Ueno frena el mercado de valores: la custodia de títulos cae y el mercado secundario se reduce 52 % en noviembre",
+   "unidad": "macro",
+   "tema": "3.5",
+   "kc": "cambio",
+   "inst": [
+    "bolsa"
+   ],
+   "resumen": "La Caja de Valores (Cavapy) cerró noviembre con US$ 6.631 millones en custodia; la custodia física cayó 28,8 % (de unos US$ 1.300 a US$ 924 millones) porque se vendieron CDA para pagar rescates de fondos mutuos. Las liquidaciones bajaron 15,8 % frente a octubre: el mercado secundario se redujo 52,1 % y los repos subieron 5,2 %. Su gerente, Marcelo Prono, prevé que las emisiones primarias (US$ 1.100 millones en 2026) estarán «muy afectadas» en 2027.",
+   "contexto": "Tras la caída de Ueno, muchos ahorristas retiraron su dinero de los fondos mutuos y estos tuvieron que vender títulos para pagarles. Cuando todos quieren liquidez a la vez, «nadie compra, nadie vende», como dijo Prono: el mercado secundario se seca y crece el uso de repos, préstamos de corto plazo con títulos como garantía. Si los inversores exigen más rendimiento por el riesgo, las empresas que quieran emitir bonos tendrán que pagar tasas más altas o postergar sus emisiones, lo que frena la inversión. Aun así, la cantidad de titulares creció 22,7 % en el año, hasta 49.316.",
+   "datos": [
+    [
+     "US$ 6.631 M",
+     "Activos en custodia de Cavapy (noviembre 2026)"
+    ],
+    [
+     "−28,8 %",
+     "Caída de la custodia física en noviembre"
+    ],
+    [
+     "−52,1 %",
+     "Caída del mercado secundario frente a octubre"
+    ],
+    [
+     "+5,2 %",
+     "Aumento de las operaciones de reporto (repos)"
+    ],
+    [
+     "US$ 1.100 M",
+     "Emisiones primarias de 2026 (US$ 1.300 M en 2025)"
+    ],
+    [
+     "49.316",
+     "Titulares registrados (+22,7 % en el año)"
+    ]
+   ],
+   "clave": [
+    "−52,1 %",
+    "cayó el mercado secundario en noviembre"
+   ],
+   "fig": {
+    "k": "bono",
+    "r": 12
+   },
+   "cap": "Cuando muchos venden títulos a la vez, su precio cae y la tasa (rendimiento) sube: emitir deuda nueva se vuelve más caro.",
+   "pasos": [
+    "La caída de Ueno genera desconfianza en los fondos mutuos",
+    "Los ahorristas piden rescates y los fondos venden CDA",
+    "El mercado secundario se paraliza y crecen los repos para conseguir liquidez",
+    "Los inversores exigen más rendimiento por el riesgo",
+    "Las empresas emiten menos bonos y frenan inversiones en 2027"
+   ],
+   "conceptos": [
+    [
+     "Mercado secundario",
+     "Donde se compran y venden títulos ya emitidos."
+    ],
+    [
+     "Emisión primaria",
+     "Primera venta de un bono o acción, con la que la empresa obtiene fondos."
+    ],
+    [
+     "Repo (reporto)",
+     "Préstamo de corto plazo en el que se entrega un título como garantía."
+    ],
+    [
+     "Liquidez",
+     "Facilidad para convertir un activo en dinero sin perder valor."
+    ]
+   ],
+   "diagramas": [
+    "bonos",
+    "politica-monetaria"
+   ],
+   "rel": [
+    "cavapy-custodia",
+    "bonistas-ueno"
+   ],
+   "pregunta": {
+    "q": "Si los inversores exigen más rendimiento por miedo al riesgo, ¿qué pasa con las empresas que quieren emitir bonos?",
+    "opts": [
+     "Tienen que pagar tasas más altas o postergar la emisión",
+     "Pagan tasas más bajas porque hay más ahorristas",
+     "No les afecta porque el BCP fija la tasa de los bonos",
+     "Pueden emitir más bonos a menor costo"
+    ],
+    "ok": 0,
+    "fb": "El precio de un bono y su rendimiento se mueven al revés: si cae la demanda de bonos, para venderlos hay que ofrecer más tasa, y eso encarece el financiamiento de las empresas."
+   },
+   "evaluacion": {
+    "ganan": [
+     [
+      "Inversores con liquidez",
+      "Pueden comprar títulos más baratos y con más rendimiento."
+     ],
+     [
+      "Operadores de repo",
+      "Crece la demanda de préstamos de corto plazo con garantía."
+     ]
+    ],
+    "pierden": [
+     [
+      "Empresas que buscan financiarse",
+      "Tendrán más difícil y caro emitir bonos en 2027."
+     ],
+     [
+      "Ahorristas de fondos mutuos",
+      "Rescataron con pérdidas o en un mercado sin compradores."
+     ]
+    ],
+    "corto": "El mercado de valores sigue con poca actividad y más demanda de liquidez mientras se resuelve Ueno.",
+    "largo": "Si vuelve la confianza, el mercado puede retomar su crecimiento (cada vez hay más titulares); si no, las empresas dependerán más del crédito bancario.",
+    "supuestos": [
+     "Que no aparezcan nuevos impagos de emisores",
+     "Que el BCP y la Superintendencia de Valores refuercen la supervisión"
+    ],
+    "conclusion": "El golpe de Ueno se transmite del sistema bancario al mercado de capitales; es temporal si se recupera la confianza, pero puede encarecer la inversión de 2027."
+   }
+  },
+  {
+   "id": "recaudacion-sectores-2026",
+   "fecha": "2026-12-21",
+   "medio": "Última Hora",
+   "url": "https://www.ultimahora.com/comercios-y-servicios-concentraron-el-71-de-la-recaudacion-de-impuestos",
+   "titulo": "Comercio y servicios aportan el 71 % de los impuestos internos; el campo, solo el 8 %",
+   "unidad": "macro",
+   "tema": "3.6",
+   "kc": "equidad",
+   "inst": [
+    "dnit"
+   ],
+   "sector": [
+    "agro",
+    "comercio"
+   ],
+   "resumen": "Según la DNIT, entre enero y noviembre de 2026 el sector terciario (comercio y servicios) aportó el 71 % de los impuestos internos, unos G. 17,7 billones (US$ 2.818 millones). La industria y la energía aportaron el 21 % (G. 5,4 billones) y el sector primario, apenas el 8 % (G. 2 billones), del cual la agricultura es el 80 %. En el terciario, los impuestos indirectos fueron el 53 % y los directos, el 47 %.",
+   "contexto": "La estructura de la recaudación muestra quién financia al Estado. El agro produce una parte importante del PIB y de las exportaciones, pero aporta solo el 8 % de los impuestos internos, en parte porque las exportaciones no pagan IVA y por sus regímenes especiales. En cambio, el comercio y los servicios concentran la recaudación, y más de la mitad de lo que se cobra en todos los sectores son impuestos indirectos como el IVA, que pesan más sobre los hogares de menos ingresos. Esto alimenta el debate sobre la equidad del sistema tributario y sobre cómo reducir el déficit fiscal.",
+   "datos": [
+    [
+     "71 %",
+     "Parte de los impuestos internos que aporta comercio y servicios (ene-nov 2026)"
+    ],
+    [
+     "G. 17,7 bill.",
+     "Aporte del sector terciario (≈ US$ 2.818 M)"
+    ],
+    [
+     "21 %",
+     "Aporte del sector secundario (G. 5,4 billones)"
+    ],
+    [
+     "8 %",
+     "Aporte del sector primario (G. 2 billones)"
+    ],
+    [
+     "36 %",
+     "Participación del comercio en el total del terciario"
+    ],
+    [
+     "62 %",
+     "Peso de los impuestos indirectos en el sector secundario"
+    ]
+   ],
+   "clave": [
+    "8 %",
+    "de los impuestos internos aporta el campo"
+   ],
+   "fig": {
+    "k": "barras",
+    "u": "%",
+    "rows": [
+     [
+      "Comercio y servicios",
+      71,
+      1
+     ],
+     [
+      "Industria, energía y construcción",
+      21
+     ],
+     [
+      "Agro y ganadería",
+      8
+     ]
+    ]
+   },
+   "cap": "Participación de cada sector en la recaudación de impuestos internos de la DNIT (enero-noviembre 2026).",
+   "pasos": [
+    "El Estado necesita ingresos para financiar su gasto",
+    "La DNIT cobra impuestos directos (renta) e indirectos (IVA, selectivos)",
+    "Comercio y servicios aportan el 71 %; el agro, el 8 %",
+    "La mayor parte de lo cobrado son impuestos indirectos",
+    "Se abre el debate sobre equidad y sobre cómo cerrar el déficit"
+   ],
+   "conceptos": [
+    [
+     "Impuesto directo",
+     "Grava el ingreso o la riqueza de quien lo paga (por ejemplo, el IRE o el IRP)."
+    ],
+    [
+     "Impuesto indirecto",
+     "Grava el gasto en bienes y servicios (por ejemplo, el IVA)."
+    ],
+    [
+     "Impuesto regresivo",
+     "Pesa proporcionalmente más sobre los ingresos bajos."
+    ],
+    [
+     "Presión tributaria",
+     "Recaudación de impuestos como porcentaje del PIB."
+    ]
+   ],
+   "diagramas": [
+    "politica-fiscal",
+    "lorenz"
+   ],
+   "rel": [
+    "recaudacion-noviembre",
+    "deficit-2026-mef"
+   ],
+   "pregunta": {
+    "q": "¿Por qué un sistema que recauda sobre todo con impuestos indirectos suele considerarse regresivo?",
+    "opts": [
+     "Porque los hogares de menores ingresos gastan una parte mayor de su ingreso en consumo gravado",
+     "Porque los ricos pagan más IVA en porcentaje de su ingreso",
+     "Porque los impuestos indirectos solo los pagan las empresas",
+     "Porque reducen la demanda agregada"
+    ],
+    "ok": 0,
+    "fb": "El IVA es igual para todos, pero los hogares pobres consumen casi todo su ingreso, así que pagan una proporción mayor que los ricos, que ahorran más."
+   },
+   "evaluacion": {
+    "ganan": [
+     [
+      "Productores agropecuarios",
+      "Aportan una parte de los impuestos menor que su peso en la economía."
+     ],
+     [
+      "Estado",
+      "Recauda de forma simple y segura a través del consumo."
+     ]
+    ],
+    "pierden": [
+     [
+      "Hogares de menores ingresos",
+      "Cargan con los impuestos indirectos, que pesan más en su presupuesto."
+     ],
+     [
+      "Comercio y servicios formales",
+      "Concentran la carga tributaria y compiten con la informalidad."
+     ]
+    ],
+    "corto": "Con un déficit de 3,5 %-3,6 % del PIB, la estructura de la recaudación será parte del debate sobre nuevos ingresos en 2027.",
+    "largo": "Una base tributaria más amplia y más peso de los impuestos directos podría mejorar la equidad y las finanzas públicas, aunque gravar más al agro podría afectar su competitividad exportadora.",
+    "supuestos": [
+     "Que los datos por actividad del RUC reflejen bien el origen real de los ingresos",
+     "Que el agro no pague otros tributos fuera de la DNIT que cambien el cuadro"
+    ],
+    "conclusion": "La recaudación se apoya en el consumo y en el comercio más que en el agro; es eficiente para cobrar, pero plantea dudas de equidad que el debate fiscal no puede ignorar."
    }
   },
   {
@@ -896,123 +1417,6 @@
      "Que la supervisión no hubiera podido detectarlo antes (algo que el propio caso pone en duda)"
     ],
     "conclusion": "El informe muestra por qué el mercado bancario necesita regulación: sin información confiable, los depositantes no pueden elegir bien. La pregunta abierta es por qué la supervisión no lo vio a tiempo."
-   }
-  },
-  {
-   "id": "uip-industria-2026",
-   "fecha": "2026-12-18",
-   "medio": "Última Hora",
-   "url": "https://www.ultimahora.com/uip-reporta-crecimiento-industrial-del-4-5-y-preve-un-2027-positivo-pero-con-adversidades",
-   "titulo": "La industria crece 4,5 % en 2026, pero el temporal le quita días de producción en diciembre",
-   "unidad": "macro",
-   "tema": "3.1",
-   "kc": "cambio",
-   "sector": [
-    "industria"
-   ],
-   "resumen": "El presidente de la Unión Industrial Paraguaya (UIP), Enrique Duarte, informó que el sector industrial crecerá cerca de 4,5 % en 2026, según Última Hora. Advirtió que el temporal golpeó al área metropolitana, donde se concentra entre el 50 % y el 60 % de la producción industrial, justo en diciembre, el mes de recuperación del año. Para 2027 prevé un año positivo pero con adversidades por El Niño, que seguiría hasta el otoño.",
-   "contexto": "Duarte recordó que el PIB ronda los US$ 60.000 millones y que la manufactura representa cerca del 20 %. Los días perdidos por lluvias y cortes de luz reducen la producción posible de la economía en el corto plazo: es un shock de oferta negativo, porque sube el costo de producir y baja lo que se puede producir con los mismos recursos. Duarte dijo además que las inversiones en marcha siguen su curso (una planta de inteligencia artificial, proyectos de energía por PPP y del sector porcino) y pidió una burocracia más eficiente para atraer capitales.",
-   "datos": [
-    [
-     "4,5 %",
-     "Crecimiento estimado de la industria en 2026 (UIP)"
-    ],
-    [
-     "≈ US$ 60.000 M",
-     "PIB de Paraguay, según la UIP"
-    ],
-    [
-     "≈ 20 %",
-     "Parte de la manufactura en el PIB"
-    ],
-    [
-     "50-60 %",
-     "Producción industrial concentrada en el área metropolitana"
-    ]
-   ],
-   "clave": [
-    "4,5 %",
-    "crece la industria en 2026, según la UIP"
-   ],
-   "fig": {
-    "k": "macro",
-    "mueve": "O",
-    "dir": -1
-   },
-   "cap": "El temporal es un shock de oferta negativo de corto plazo: la OACP se desplaza a la izquierda, baja la producción real y suben los costos y precios.",
-   "pasos": [
-    "Las lluvias y los cortes de luz paralizan fábricas del área metropolitana",
-    "Se pierden días de trabajo en diciembre, el mes fuerte del año",
-    "Sube el costo de producir y baja lo que se produce: la OACP se mueve a la izquierda",
-    "Caen la producción, el ingreso y el empleo de corto plazo",
-    "Si se reparan la red y las rutas, la producción vuelve a su nivel"
-   ],
-   "conceptos": [
-    [
-     "Shock de oferta",
-     "Hecho que cambia los costos o la capacidad de producir y desplaza la OACP"
-    ],
-    [
-     "Sector secundario",
-     "Industria manufacturera, electricidad, agua y construcción"
-    ],
-    [
-     "PIB real",
-     "Valor de la producción a precios constantes"
-    ],
-    [
-     "Productividad",
-     "Producción por trabajador o por hora trabajada"
-    ]
-   ],
-   "diagramas": [
-    "da-oa-oacp",
-    "politicas-oferta"
-   ],
-   "rel": [
-    "imaep-octubre",
-    "apagon-ande-temporal",
-    "temporal-comercio-seguros"
-   ],
-   "pregunta": {
-    "q": "¿Cómo se representa en el modelo DA-OA la pérdida de días de producción por el temporal?",
-    "opts": [
-     "La OACP se desplaza a la izquierda",
-     "La DA se desplaza a la derecha",
-     "La OALP se desplaza a la derecha",
-     "Un movimiento a lo largo de la DA sin desplazamientos"
-    ],
-    "ok": 0,
-    "fb": "El temporal reduce lo que las empresas pueden producir a cada nivel de precios: es un shock de oferta negativo de corto plazo, que mueve la OACP a la izquierda."
-   },
-   "evaluacion": {
-    "ganan": [
-     [
-      "Empresas de reparación, construcción y energía",
-      "Aumenta la demanda de obras y equipos para reponer daños"
-     ]
-    ],
-    "pierden": [
-     [
-      "Industrias del área metropolitana",
-      "Pierden días de producción en el mes de más ventas"
-     ],
-     [
-      "Trabajadores",
-      "Menos horas y riesgo para el empleo, según la UIP"
-     ],
-     [
-      "Consumidores",
-      "Menos oferta y costos más altos pueden subir algunos precios"
-     ]
-    ],
-    "corto": "La producción industrial de diciembre será menor de lo esperado y el crecimiento del año puede quedar algo por debajo del 4,5 % anunciado.",
-    "largo": "Si las inversiones anunciadas siguen y se refuerza la red eléctrica, la capacidad productiva (OALP) puede crecer; si los cortes se repiten, frenan la inversión.",
-    "supuestos": [
-     "Que el 4,5 % sea una estimación de la UIP y no un dato oficial del BCP",
-     "Que el daño del temporal sea transitorio y no destruya capital de forma permanente"
-    ],
-    "conclusion": "La industria tuvo un buen año, pero el temporal muestra que la infraestructura (energía y rutas) es una restricción de oferta: invertir en ella es una política de oferta clave."
    }
   },
   {
@@ -1416,295 +1820,6 @@
     ],
     "conclusion": "La inflación baja es una fortaleza de Paraguay frente a la región, pero no lo aísla: como economía abierta, depende de lo que pase con los combustibles, el dólar y sus vecinos."
    }
-  },
-  {
-   "id": "certificado-origen-nov",
-   "fecha": "2026-12-17",
-   "medio": "Última Hora",
-   "url": "https://www.ultimahora.com/envios-bajo-certificado-de-origen-totalizaron-mas-de-usd-800-millones-en-noviembre",
-   "titulo": "Exportaciones con certificado de origen: más de US$ 800 millones en noviembre, sobre todo a la región",
-   "unidad": "global",
-   "tema": "4.3",
-   "kc": "interdependencia",
-   "resumen": "El Ministerio de Industria y Comercio (MIC) informó que las exportaciones con certificado de origen superaron US$ 800 millones en noviembre (1.267.883 toneladas), según la Ventanilla Única de Exportación. América compró US$ 600 millones, con Brasil (US$ 226 millones), Argentina (US$ 154 millones) y Chile (US$ 82 millones) a la cabeza; Asia, más de US$ 100 millones, y Europa, US$ 89 millones (Última Hora).",
-   "contexto": "El certificado de origen prueba en qué país se produjo un bien y es la llave para pagar aranceles más bajos dentro de un acuerdo comercial, como el Mercosur o los acuerdos con Chile y otros países. Por eso las reglas de origen son clave en los bloques comerciales: evitan que un país de afuera use a un socio como puerta de entrada sin pagar aranceles. Que tres cuartas partes de estas exportaciones vayan a América muestra cuánto depende Paraguay del comercio regional y de la economía de Brasil y Argentina.",
-   "datos": [
-    [
-     "US$ 800 M+",
-     "Exportaciones con certificado de origen en noviembre (MIC, VUE)"
-    ],
-    [
-     "1.267.883 t",
-     "Volumen exportado con certificado de origen en noviembre"
-    ],
-    [
-     "US$ 600 M",
-     "Exportaciones a América (≈ 75 % del total)"
-    ],
-    [
-     "US$ 226 M",
-     "Exportaciones a Brasil, el primer destino"
-    ],
-    [
-     "US$ 154 M",
-     "Exportaciones a Argentina"
-    ],
-    [
-     "US$ 89 M",
-     "Exportaciones a Europa (Países Bajos: US$ 36 millones)"
-    ]
-   ],
-   "clave": [
-    "US$ 600 M",
-    "de US$ 800 M fueron a América"
-   ],
-   "fig": {
-    "k": "barras",
-    "u": "US$ M",
-    "rows": [
-     [
-      "Brasil",
-      226,
-      1
-     ],
-     [
-      "Argentina",
-      154,
-      0
-     ],
-     [
-      "Chile",
-      82,
-      0
-     ],
-     [
-      "EE.UU.",
-      37,
-      0
-     ],
-     [
-      "Perú",
-      36,
-      0
-     ],
-     [
-      "Uruguay",
-      22,
-      0
-     ]
-    ]
-   },
-   "cap": "Principales destinos de las exportaciones con certificado de origen en noviembre de 2026 (MIC): Brasil y Argentina concentran casi la mitad.",
-   "pasos": [
-    "Un exportador pide el certificado de origen en la VUE",
-    "El certificado prueba que el bien se produjo en Paraguay",
-    "En el país de destino accede al arancel preferencial del acuerdo",
-    "Exportar a socios del bloque es más barato que a otros mercados",
-    "El comercio se concentra en la región: más interdependencia"
-   ],
-   "conceptos": [
-    [
-     "Certificado de origen",
-     "Documento que acredita dónde se produjo un bien."
-    ],
-    [
-     "Reglas de origen",
-     "Condiciones para que un bien se considere del bloque y pague menos arancel."
-    ],
-    [
-     "Bloque comercial",
-     "Acuerdo entre países para reducir barreras al comercio entre ellos."
-    ],
-    [
-     "Creación y desviación de comercio",
-     "Efectos de un bloque: más comercio eficiente entre socios o compras a socios menos eficientes."
-    ]
-   ],
-   "diagramas": [
-    "exportaciones",
-    "arancel"
-   ],
-   "rel": [
-    "mercosur-ue-desafios",
-    "carne-usda-2027"
-   ],
-   "pregunta": {
-    "q": "¿Para qué sirven las reglas de origen en un bloque comercial como el Mercosur?",
-    "opts": [
-     "Para que solo los bienes producidos en el bloque accedan a los aranceles preferenciales",
-     "Para fijar el tipo de cambio entre los socios",
-     "Para prohibir las importaciones de fuera del bloque",
-     "Para subir los aranceles entre los socios"
-    ],
-    "ok": 0,
-    "fb": "Sin reglas de origen, un bien de afuera podría entrar por el socio con el arancel externo más bajo y circular libremente por todo el bloque."
-   },
-   "evaluacion": {
-    "ganan": [
-     [
-      "Exportadores paraguayos",
-      "Pagan aranceles más bajos en los mercados con los que hay acuerdo."
-     ],
-     [
-      "Consumidores de los países socios",
-      "Acceden a productos paraguayos más baratos."
-     ]
-    ],
-    "pierden": [
-     [
-      "Productores de los países socios que compiten",
-      "Enfrentan más competencia de los bienes paraguayos."
-     ],
-     [
-      "La diversificación de mercados",
-      "Depender tanto de la región expone a Paraguay a las crisis de Brasil y Argentina."
-     ]
-    ],
-    "corto": "Las exportaciones regionales sostienen la actividad mientras el agro sufre por el clima y el dólar bajo.",
-    "largo": "Nuevos acuerdos, como el de Mercosur y la Unión Europea, podrían ampliar los destinos si Paraguay cumple sus reglas de origen y sanitarias.",
-    "supuestos": [
-     "Los datos cubren solo las exportaciones con certificado de origen, no todas",
-     "Que los acuerdos regionales sigan vigentes",
-     "Que no cambien las barreras no arancelarias"
-    ],
-    "conclusion": "El certificado de origen permite aprovechar los acuerdos comerciales, pero la alta concentración en la región hace a Paraguay vulnerable; diversificar destinos reduciría ese riesgo."
-   },
-   "sector": [
-    "comercio"
-   ],
-   "mundo": [
-    "brasil",
-    "argentina"
-   ]
-  },
-  {
-   "id": "empleo-circular-espana",
-   "fecha": "2026-12-17",
-   "medio": "Última Hora",
-   "url": "https://www.ultimahora.com/empleo-circular-200-seleccionados-firman-contrato-para-trabajar-en-espana",
-   "titulo": "Migración laboral circular: 300 paraguayos trabajarán en el campo español en 2027",
-   "unidad": "global",
-   "tema": "4.9",
-   "kc": "interdependencia",
-   "resumen": "El Ministerio de Trabajo (MTESS) informó que 200 trabajadores firmaron contratos del Programa de Migración Laboral Circular Paraguay-España para la temporada agrícola 2027, sobre todo en la recolección de frutos rojos. Se suman a los 100 de la primera edición, que renovaron: en total viajarán 300. Los contratos son formales, de 6 a 9 meses, con retorno garantizado y posibilidad de renovar durante cuatro años (Última Hora).",
-   "contexto": "La migración laboral temporal es una estrategia de desarrollo: los trabajadores ganan salarios más altos que en su país, envían remesas a sus familias y vuelven con nuevas habilidades (capital humano). El programa busca, según el MTESS, que esos conocimientos fortalezcan la agricultura familiar al regresar. Que sea circular y con contrato reduce los riesgos de la migración irregular y la pérdida permanente de trabajadores (fuga de cerebros). Su escala todavía es pequeña frente al tamaño del mercado laboral.",
-   "datos": [
-    [
-     "200",
-     "Nuevos trabajadores seleccionados para la temporada 2027"
-    ],
-    [
-     "300",
-     "Total de paraguayos que viajarán en 2027 (incluye 100 que renovaron)"
-    ],
-    [
-     "6-9 meses",
-     "Duración de cada contrato de temporada"
-    ],
-    [
-     "4 años",
-     "Plazo durante el que se puede renovar el contrato"
-    ]
-   ],
-   "clave": [
-    "300",
-    "paraguayos con empleo temporal formal en España en 2027"
-   ],
-   "fig": {
-    "k": "barras",
-    "u": "trabajadores",
-    "rows": [
-     [
-      "Primera edición (2026)",
-      100,
-      0
-     ],
-     [
-      "Temporada 2027",
-      300,
-      1
-     ]
-    ]
-   },
-   "cap": "El programa de migración laboral circular con España pasa de 100 a 300 trabajadores paraguayos.",
-   "pasos": [
-    "España necesita mano de obra para su cosecha",
-    "Paraguay selecciona trabajadores rurales con contrato formal",
-    "Trabajan 6-9 meses con salarios más altos",
-    "Envían remesas y ahorran",
-    "Vuelven con experiencia que pueden usar en la agricultura familiar"
-   ],
-   "conceptos": [
-    [
-     "Remesas",
-     "Dinero que los migrantes envían a sus familias en su país de origen."
-    ],
-    [
-     "Capital humano",
-     "Conocimientos y habilidades que aumentan la productividad de una persona."
-    ],
-    [
-     "Fuga de cerebros",
-     "Pérdida de trabajadores capacitados que emigran sin volver."
-    ],
-    [
-     "Migración circular",
-     "Migración temporal con retorno, que se repite por temporadas."
-    ]
-   ],
-   "diagramas": [
-    "politicas-oferta"
-   ],
-   "rel": [
-    "salario-minimo-region"
-   ],
-   "pregunta": {
-    "q": "¿Por qué la migración laboral circular puede favorecer el desarrollo de Paraguay?",
-    "opts": [
-     "Porque genera remesas y los trabajadores vuelven con más capital humano",
-     "Porque reduce las exportaciones",
-     "Porque aumenta la población del país",
-     "Porque elimina el desempleo"
-    ],
-    "ok": 0,
-    "fb": "El ingreso extra llega como remesas y, al volver, los trabajadores aplican lo aprendido; sin retorno, el país perdería esa mano de obra."
-   },
-   "evaluacion": {
-    "ganan": [
-     [
-      "Trabajadores rurales y sus familias",
-      "Obtienen empleo formal con mejores salarios y pueden enviar remesas."
-     ],
-     [
-      "Agricultores españoles",
-      "Cubren su necesidad de mano de obra en la cosecha."
-     ]
-    ],
-    "pierden": [
-     [
-      "Productores locales que pierden mano de obra temporal",
-      "Algunos trabajadores rurales no están disponibles durante la temporada."
-     ],
-     [
-      "Las familias que se separan",
-      "Pasan varios meses lejos de los trabajadores."
-     ]
-    ],
-    "corto": "Más ingresos para 300 familias rurales en 2027, con un impacto todavía pequeño a nivel nacional.",
-    "largo": "Si se amplía y los trabajadores invierten lo ganado y aprendido, puede mejorar la productividad de la agricultura familiar.",
-    "supuestos": [
-     "Que los trabajadores efectivamente vuelvan y apliquen lo aprendido",
-     "Que las condiciones laborales en España se cumplan",
-     "Que el programa siga ampliándose"
-    ],
-    "conclusion": "Es una estrategia de desarrollo con bajo riesgo y beneficios claros para quienes participan, pero su escala es muy chica para cambiar la economía rural por sí sola."
-   },
-   "mundo": [
-    "espana"
-   ],
-   "sector": [
-    "agro"
-   ]
   },
   {
    "id": "indice-inversion-paraguay",
@@ -2188,6 +2303,11 @@
      "ABC Color",
      "https://www.abc.com.py/economia/2026/12/17/ueno-bank-bcp-confirma-un-deficit-de-us-2019-millones-tras-evaluacion-de-activos/",
      "2026-12-17"
+    ],
+    [
+     "ABC Color",
+     "https://www.abc.com.py/economia/2026/12/21/ueno-bank-que-pasara-con-los-g-25-billones-en-depositos-del-sector-publico/",
+     "2026-12-21"
     ]
    ],
    "titulo": "Ueno: el BCP fija el agujero en G. 12,7 billones (≈ US$ 2.019 millones) y culpa a créditos concentrados y sin garantías",
@@ -2223,6 +2343,10 @@
     [
      "G. 2,6 bill.",
      "Caída del valor de las inversiones"
+    ],
+    [
+     "89,6 %",
+     "Depósitos del sector público (G. 2,5 billones, sin fondos previsionales) que los activos de Ueno no alcanzan a cubrir (ABC Color, 21 dic)"
     ]
    ],
    "clave": [
@@ -2329,135 +2453,6 @@
      "Que el traspaso de depósitos siga sin corridas en otros bancos"
     ],
     "conclusion": "El informe confirma que el problema fue de gestión del riesgo y de supervisión; cubrir a los ahorristas evita una crisis mayor, pero el costo de la información asimétrica termina repartido entre acreedores y el Estado."
-   }
-  },
-  {
-   "id": "ueno-crisis-90",
-   "fecha": "2026-12-17",
-   "medio": "ABC Color",
-   "url": "https://www.abc.com.py/economia/2026/12/17/crisis-de-ueno-paraguay-corre-el-riesgo-de-revivir-el-estancamiento-economico-de-los-anos-90/",
-   "titulo": "¿Volverán los años 90? Un economista estima que Ueno costaría entre 1 % y 2,8 % del PIB potencial; con una segunda ola, hasta 10 %",
-   "unidad": "macro",
-   "tema": "3.2",
-   "kc": "cambio",
-   "inst": [
-    "bcp"
-   ],
-   "resumen": "En su informe «Paraguay 2027», el economista Wildo González compara la crisis de Ueno con las crisis bancarias de 1995-2002, según ABC Color. Entre 1995 y 1998 cerraron 13 bancos, un tercio del sistema, y el costo fiscal llegó al 13 % del PIB; Ueno, en cambio, tenía cerca del 8 % del crédito. González calcula una pérdida de producción de entre 1 % y 2,8 % frente a un escenario sin crisis, que podría subir a 7 %-10 % si llegan una segunda ola financiera, una mala cosecha y un corte del financiamiento.",
-   "contexto": "La pérdida de producción mide cuánto deja de producir la economía frente a lo que habría producido sin la crisis: es una brecha respecto de la tendencia, no una caída del PIB. En los 90, el problema fue la secuencia de golpes (1995, 1997, 1998, 2002) encadenados con Brasil, Argentina y crisis fiscales: entre 1996 y 2002 el crecimiento promedio fue de solo 0,2 % al año, y en 2002 el PIB real estaba 27 % por debajo de su trayectoria previa. Hoy la morosidad del sistema sin Ueno es de 2,7 % (en los 90 llegó a 8,1 %) y el costo fiscal estimado es de 0,1 % a 1,5 % del PIB. La lección del informe: una crisis aislada se absorbe; varias seguidas pueden dejar una economía estancada años.",
-   "datos": [
-    [
-     "1 %-2,8 %",
-     "Pérdida de producción estimada por Ueno frente a un escenario sin crisis"
-    ],
-    [
-     "7 %-10 %",
-     "Pérdida si hay una segunda ola, mala cosecha y corte del financiamiento"
-    ],
-    [
-     "0,1 %-1,5 %",
-     "Costo fiscal estimado de Ueno (% del PIB)"
-    ],
-    [
-     "13 %",
-     "Costo fiscal de la crisis de los 90 (% del PIB de 1998, según el FMI)"
-    ],
-    [
-     "13",
-     "Bancos cerrados entre 1995 y 1998 (un tercio del sistema)"
-    ],
-    [
-     "0,2 %",
-     "Crecimiento promedio anual entre 1996 y 2002 (4,7 % en 1991-1995)"
-    ],
-    [
-     "2,7 %",
-     "Morosidad del sistema en octubre de 2026, sin Ueno (8,1 % en los 90)"
-    ]
-   ],
-   "clave": [
-    "1 %-2,8 %",
-    "de producción perdida por Ueno, según el informe"
-   ],
-   "fig": {
-    "k": "macro",
-    "mueve": "D",
-    "dir": -1
-   },
-   "cap": "La crisis bancaria reduce el crédito y la confianza: la DA se desplaza a la izquierda y el PIB real queda por debajo del potencial (brecha recesiva).",
-   "pasos": [
-    "Un banco grande quiebra y se pierde confianza en el sistema",
-    "Los bancos prestan con más cautela y hogares y empresas gastan menos",
-    "Baja la demanda agregada: el PIB real queda por debajo del potencial",
-    "Si llegan más golpes seguidos, la caída se prolonga y se pierde inversión",
-    "La economía puede tardar años en volver a su tendencia, como en 1996-2002"
-   ],
-   "conceptos": [
-    [
-     "PIB potencial",
-     "Lo que la economía puede producir usando plenamente sus recursos."
-    ],
-    [
-     "Brecha recesiva",
-     "Cuando el PIB real está por debajo del potencial y hay recursos ociosos."
-    ],
-    [
-     "Costo fiscal de una crisis bancaria",
-     "Lo que el Estado gasta para cubrir depósitos o rescatar el sistema."
-    ],
-    [
-     "Morosidad",
-     "Parte de los créditos que no se pagan a tiempo."
-    ]
-   ],
-   "diagramas": [
-    "da-oa-oacp",
-    "da-oa-da"
-   ],
-   "rel": [
-    "ueno-empleo-credito-2027",
-    "ueno-perdidas-reparto",
-    "ueno-deficit-bcp-12-7"
-   ],
-   "pregunta": {
-    "q": "El informe estima que en 2002 el PIB real estaba 27 % por debajo de su trayectoria previa. ¿Qué significa?",
-    "opts": [
-     "Que la economía produjo mucho menos de lo que habría producido sin las crisis",
-     "Que el PIB cayó 27 % en un año",
-     "Que la inflación fue de 27 %",
-     "Que el desempleo llegó a 27 %"
-    ],
-    "ok": 0,
-    "fb": "Es una brecha frente a la tendencia: la economía no necesariamente se achicó 27 %, sino que dejó de crecer lo que habría crecido."
-   },
-   "evaluacion": {
-    "ganan": [
-     [
-      "Ahorristas de bancos sólidos",
-      "Un sistema con baja morosidad (2,7 %) les da más seguridad que en los 90."
-     ],
-     [
-      "Estado con más herramientas",
-      "Hoy hay fondo de garantía y leyes de resolución que limitan el contagio."
-     ]
-    ],
-    "pierden": [
-     [
-      "Trabajadores y empresas dependientes del crédito",
-      "Menos crédito significa menos inversión y empleo."
-     ],
-     [
-      "Contribuyentes",
-      "El costo fiscal podría llegar a 1,5 % del PIB."
-     ]
-    ],
-    "corto": "La economía crece menos que su potencial mientras se ordena el sistema financiero tras Ueno.",
-    "largo": "Si no hay nuevos golpes, la pérdida sería acotada; si se suman una mala cosecha y otra crisis, podría repetirse un estancamiento largo como el de 1996-2002.",
-    "supuestos": [
-     "Que no haya una segunda ola de problemas financieros",
-     "Que la cosecha 2027 sea normal y el financiamiento siga disponible"
-    ],
-    "conclusion": "Paraguay está mejor preparado que en los 90, pero el informe recuerda que lo peligroso es la suma de crisis; cuidar la confianza y la política fiscal es clave para que Ueno quede como un golpe aislado."
    }
   },
   {
@@ -10525,6 +10520,17 @@
     "itaipu-tarifa-2027",
     "ueno-cartera-mal-clasificada"
    ]
+  },
+  "2026-12-21": {
+   "titulo": "Inundaciones, escasez en el Abasto y el arbitraje de Atome",
+   "texto": "La semana de Navidad empezó con la crecida de los ríos por El Niño: el cierre del puente Puerto Falcón–Clorinda y de otros pasos de frontera, sumado a las trabas para importar, dejó al Abasto sin tomate, cebolla ni naranja y con precios en alza. Atome anunció que a mediados de enero demandará a Paraguay ante el CIADI por la derogación de los decretos de su planta de Villeta, y empresarios del CEAL pidieron un regulador eléctrico independiente de la ANDE tras el apagón. En el mercado de valores, la Caja de Valores mostró que el mercado secundario cayó 52,1 % en noviembre por Ueno, mientras la maquila cerró un récord de US$ 1.430 millones exportados hasta noviembre y la DNIT informó que comercio y servicios aportan el 71 % de los impuestos internos.",
+   "claves": [
+    "frutihorticolas-inundacion-importacion",
+    "atome-ciadi-enero",
+    "maquila-nov-2026",
+    "cavapy-custodia-nov",
+    "ande-regulador-ceal"
+   ]
   }
  },
  "instituciones": {
@@ -11231,6 +11237,14 @@
     [
      "2026-12-10",
      "Por el temporal y la caída de sus sistemas, pasa al 14 de diciembre los vencimientos de impuestos del 7 al 11 de diciembre."
+    ],
+    [
+     "2026-12-21",
+     "Por el cierre del puente Puerto Falcón–Clorinda, activa un plan de contingencia: desvío a Encarnación–Posadas y prioridad a perecederos."
+    ],
+    [
+     "2026-12-21",
+     "Informa que comercio y servicios aportaron el 71 % de los impuestos internos entre enero y noviembre (Última Hora)."
     ]
    ],
    "enlaces": [
@@ -11695,6 +11709,10 @@
    [
     "2026-12-07",
     "La Caja de Valores comunica tres impagos de intereses de Grupo Vázquez en noviembre; FIX baja su calificación y la de Itti a Cpy (ABC Color)."
+   ],
+   [
+    "2026-12-21",
+    "Cavapy: la custodia cierra noviembre en US$ 6.631 M; el mercado secundario cae 52,1 % y los repos suben 5,2 %; las emisiones primarias de 2026 suman US$ 1.100 M (Última Hora)."
    ]
   ],
   "ib": [
@@ -12452,20 +12470,20 @@
    "por_que": "La maquila es la principal vía de diversificación de una economía muy dependiente del agro. Crea empleo formal y atrae inversión extranjera, sobre todo de Brasil. El desafío es que deje más valor agregado en el país y sume proveedores locales.",
    "cifras": [
     [
-     "US$ 1.300 M",
-     "Exportaciones de maquila (ene-oct, +26,4 %; BCP vía La Nación, 12 nov 2026)"
+     "US$ 1.430 M",
+     "Exportaciones de maquila (ene-nov 2026, +23 %; MIC/CNIME vía Última Hora, 21 dic 2026)"
     ],
     [
-     "US$ 543 M",
-     "Saldo comercial del sector"
+     "US$ 684 M",
+     "Superávit comercial de la maquila (ene-nov 2026)"
     ],
     [
-     "36.382",
-     "Empleos (+4 %)"
+     "35.840",
+     "Empleos en la maquila (nov 2026, +512)"
     ],
     [
-     "59 %",
-     "Ventas a Brasil"
+     "60 %",
+     "Ventas de la maquila a Brasil (ene-nov 2026)"
     ],
     [
      "49 %",
@@ -12753,7 +12771,8 @@
     "ueno-deficit-bcp-12-7",
     "ueno-crisis-90",
     "ueno-cartera-mal-clasificada",
-    "confianza-consumidor-nov"
+    "confianza-consumidor-nov",
+    "cavapy-custodia-nov"
    ],
    "hitos": [
     [
@@ -13166,6 +13185,16 @@
      "2026-12-18",
      "La confianza del consumidor cae a 28,94 puntos en noviembre, el mínimo desde 2020.",
      "confianza-consumidor-nov"
+    ],
+    [
+     "2026-12-21",
+     "Cavapy: el mercado secundario cae 52,1 % en noviembre y se prevén menos emisiones de bonos en 2027.",
+     "cavapy-custodia-nov"
+    ],
+    [
+     "2026-12-21",
+     "Según un informe del BCP, solo el 10,4 % de los depósitos del sector público en Ueno tendría cobertura con los activos transferibles.",
+     "ueno-deficit-bcp-12-7"
     ]
    ]
   },
@@ -13665,7 +13694,7 @@
    "id": "temporal-diciembre-2026",
    "titulo": "El temporal de diciembre y la economía",
    "estado": "En curso",
-   "dek": "Una tormenta dejó sin luz, agua ni pagos electrónicos a buena parte del área metropolitana justo en el mes de más ventas del año.",
+   "dek": "Una tormenta dejó sin luz, agua ni pagos electrónicos a buena parte del área metropolitana justo en el mes de más ventas del año. Después llegaron las inundaciones de El Niño, que cerraron rutas y pasos de frontera.",
    "aprender": [
     "Qué es un shock negativo de oferta y cómo mueve la OACP.",
     "Por qué la infraestructura (energía, agua, internet) es la base de toda la producción.",
@@ -13674,7 +13703,8 @@
    "noticias": [
     "temporal-comercio-seguros",
     "apagon-ande-temporal",
-    "uip-industria-2026"
+    "uip-industria-2026",
+    "frutihorticolas-inundacion-importacion"
    ],
    "hitos": [
     [
@@ -13710,6 +13740,11 @@
      "2026-12-18",
      "La UIP estima que la industria crece 4,5 % en 2026, pero el temporal le quita días de producción en diciembre.",
      "uip-industria-2026"
+    ],
+    [
+     "2026-12-21",
+     "La crecida cierra el puente Puerto Falcón–Clorinda; faltan frutas y verduras y suben sus precios en el Abasto.",
+     "frutihorticolas-inundacion-importacion"
     ]
    ]
   }
@@ -15508,20 +15543,28 @@
    "diagrama": "exportaciones",
    "cifras": [
     [
-     "US$ 717 M",
-     "Exportaciones del primer semestre de 2026 (+25 %)"
+     "US$ 1.430 M",
+     "Exportaciones de maquila (enero-noviembre 2026, +23 %)"
     ],
     [
-     "36.052",
-     "Empleos en el primer semestre de 2026; 45 % son mujeres"
+     "US$ 746 M",
+     "Importaciones del régimen (+21 %)"
     ],
     [
-     "78 %",
-     "Exportaciones que van al Mercosur; Brasil compra el 62 %"
+     "US$ 684 M",
+     "Superávit comercial del sector"
     ],
     [
-     "32 %",
-     "Parte de las autopartes en lo que exporta la maquila"
+     "35.840",
+     "Empleos (noviembre 2026), 45 % mujeres"
+    ],
+    [
+     "60 %",
+     "Ventas a Brasil (Mercosur: 75 %)"
+    ],
+    [
+     "30 %",
+     "Participación de las autopartes"
     ]
    ],
    "texto": "Una maquiladora importa insumos, los transforma en Paraguay y exporta el producto, sobre todo a Brasil: autopartes, ropa, aluminio y alimentos. Elige instalarse aquí por sus costos: según la cámara del sector, el atractivo principal fue el bajo costo de la mano de obra, junto con la energía limpia y la estabilidad económica. Su presidente, Jorge Bunchicoff, advierte que el bajo costo laboral ya no alcanza por sí solo y que el sector incorpora automatización sin eliminar empleos.",
@@ -15537,8 +15580,13 @@
     [
      "ABC Color (31 jul 2026)",
      "https://www.abc.com.py/negocios/2026/07/31/maquila-paraguaya-la-automatizacion-avanza-sin-arrasar-empleos/"
+    ],
+    [
+     "Última Hora (21 dic 2026)",
+     "https://www.ultimahora.com/exportaciones-maquiladoras-superan-los-usd-1-430-millones-entre-enero-y-noviembre"
     ]
-   ]
+   ],
+   "cifras_nota": "MIC y CNIME, vía Última Hora (21 dic 2026); periodo enero-noviembre de 2026."
   },
   {
    "id": "telefonia",
@@ -17069,8 +17117,8 @@
   }
  },
  "cambios": {
-  "fecha": "2026-12-19",
-  "hora": "11:00",
+  "fecha": "2026-12-21",
+  "hora": "17:57",
   "fuente": "Maxicambios (Asunción)",
   "url": "https://www.maxicambios.com.py/",
   "nota": "Precios de referencia de Maxicambios en Asunción, en guaraníes por cada unidad de moneda extranjera. Pueden variar entre casas de cambio, sucursales y a lo largo del día.",
@@ -17271,6 +17319,11 @@
      "2026-12-19",
      5900,
      6250
+    ],
+    [
+     "2026-12-21",
+     5900,
+     6250
     ]
    ],
    "ARS": [
@@ -17441,6 +17494,11 @@
     ],
     [
      "2026-12-19",
+     3.2,
+     3.8
+    ],
+    [
+     "2026-12-21",
      3.2,
      3.8
     ]
@@ -17615,6 +17673,11 @@
      "2026-12-19",
      1060,
      1150
+    ],
+    [
+     "2026-12-21",
+     1060,
+     1150
     ]
    ],
    "EUR": [
@@ -17787,6 +17850,11 @@
      "2026-12-19",
      5900,
      6600
+    ],
+    [
+     "2026-12-21",
+     5900,
+     6600
     ]
    ]
   }
@@ -17940,6 +18008,11 @@
     "28,94",
     "Puntos del Índice de Confianza del Consumidor en noviembre: mínimo desde 2020",
     "confianza-consumidor-nov"
+   ],
+   [
+    "10,4 %",
+    "De los G. 2,5 billones en depósitos del sector público en Ueno, solo esta parte podría cubrirse con los activos transferibles (ABC Color, 21 dic)",
+    "ueno-deficit-bcp-12-7"
    ]
   ],
   "actores": [
@@ -19659,7 +19732,7 @@
     }
    }
   ],
-  "enlaces": "2026-12-19",
+  "enlaces": "2026-12-21",
   "reservas": "https://script.google.com/macros/s/AKfycbzXOrEyQdhJYrYTNBw5-G-DvkYBoUF6obGpfHGQMsS06-GmLXMW5z4EjEbcPj_3LqSouw/exec"
  }
 }

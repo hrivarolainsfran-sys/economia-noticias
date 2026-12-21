@@ -1,5 +1,833 @@
 [
  {
+  "id": "uip-industria-2026",
+  "fecha": "2026-12-18",
+  "medio": "Última Hora",
+  "url": "https://www.ultimahora.com/uip-reporta-crecimiento-industrial-del-4-5-y-preve-un-2027-positivo-pero-con-adversidades",
+  "titulo": "La industria crece 4,5 % en 2026, pero el temporal le quita días de producción en diciembre",
+  "unidad": "macro",
+  "tema": "3.1",
+  "kc": "cambio",
+  "sector": [
+   "industria"
+  ],
+  "resumen": "El presidente de la Unión Industrial Paraguaya (UIP), Enrique Duarte, informó que el sector industrial crecerá cerca de 4,5 % en 2026, según Última Hora. Advirtió que el temporal golpeó al área metropolitana, donde se concentra entre el 50 % y el 60 % de la producción industrial, justo en diciembre, el mes de recuperación del año. Para 2027 prevé un año positivo pero con adversidades por El Niño, que seguiría hasta el otoño.",
+  "contexto": "Duarte recordó que el PIB ronda los US$ 60.000 millones y que la manufactura representa cerca del 20 %. Los días perdidos por lluvias y cortes de luz reducen la producción posible de la economía en el corto plazo: es un shock de oferta negativo, porque sube el costo de producir y baja lo que se puede producir con los mismos recursos. Duarte dijo además que las inversiones en marcha siguen su curso (una planta de inteligencia artificial, proyectos de energía por PPP y del sector porcino) y pidió una burocracia más eficiente para atraer capitales.",
+  "datos": [
+   [
+    "4,5 %",
+    "Crecimiento estimado de la industria en 2026 (UIP)"
+   ],
+   [
+    "≈ US$ 60.000 M",
+    "PIB de Paraguay, según la UIP"
+   ],
+   [
+    "≈ 20 %",
+    "Parte de la manufactura en el PIB"
+   ],
+   [
+    "50-60 %",
+    "Producción industrial concentrada en el área metropolitana"
+   ]
+  ],
+  "clave": [
+   "4,5 %",
+   "crece la industria en 2026, según la UIP"
+  ],
+  "fig": {
+   "k": "macro",
+   "mueve": "O",
+   "dir": -1
+  },
+  "cap": "El temporal es un shock de oferta negativo de corto plazo: la OACP se desplaza a la izquierda, baja la producción real y suben los costos y precios.",
+  "pasos": [
+   "Las lluvias y los cortes de luz paralizan fábricas del área metropolitana",
+   "Se pierden días de trabajo en diciembre, el mes fuerte del año",
+   "Sube el costo de producir y baja lo que se produce: la OACP se mueve a la izquierda",
+   "Caen la producción, el ingreso y el empleo de corto plazo",
+   "Si se reparan la red y las rutas, la producción vuelve a su nivel"
+  ],
+  "conceptos": [
+   [
+    "Shock de oferta",
+    "Hecho que cambia los costos o la capacidad de producir y desplaza la OACP"
+   ],
+   [
+    "Sector secundario",
+    "Industria manufacturera, electricidad, agua y construcción"
+   ],
+   [
+    "PIB real",
+    "Valor de la producción a precios constantes"
+   ],
+   [
+    "Productividad",
+    "Producción por trabajador o por hora trabajada"
+   ]
+  ],
+  "diagramas": [
+   "da-oa-oacp",
+   "politicas-oferta"
+  ],
+  "rel": [
+   "imaep-octubre",
+   "apagon-ande-temporal",
+   "temporal-comercio-seguros"
+  ],
+  "pregunta": {
+   "q": "¿Cómo se representa en el modelo DA-OA la pérdida de días de producción por el temporal?",
+   "opts": [
+    "La OACP se desplaza a la izquierda",
+    "La DA se desplaza a la derecha",
+    "La OALP se desplaza a la derecha",
+    "Un movimiento a lo largo de la DA sin desplazamientos"
+   ],
+   "ok": 0,
+   "fb": "El temporal reduce lo que las empresas pueden producir a cada nivel de precios: es un shock de oferta negativo de corto plazo, que mueve la OACP a la izquierda."
+  },
+  "evaluacion": {
+   "ganan": [
+    [
+     "Empresas de reparación, construcción y energía",
+     "Aumenta la demanda de obras y equipos para reponer daños"
+    ]
+   ],
+   "pierden": [
+    [
+     "Industrias del área metropolitana",
+     "Pierden días de producción en el mes de más ventas"
+    ],
+    [
+     "Trabajadores",
+     "Menos horas y riesgo para el empleo, según la UIP"
+    ],
+    [
+     "Consumidores",
+     "Menos oferta y costos más altos pueden subir algunos precios"
+    ]
+   ],
+   "corto": "La producción industrial de diciembre será menor de lo esperado y el crecimiento del año puede quedar algo por debajo del 4,5 % anunciado.",
+   "largo": "Si las inversiones anunciadas siguen y se refuerza la red eléctrica, la capacidad productiva (OALP) puede crecer; si los cortes se repiten, frenan la inversión.",
+   "supuestos": [
+    "Que el 4,5 % sea una estimación de la UIP y no un dato oficial del BCP",
+    "Que el daño del temporal sea transitorio y no destruya capital de forma permanente"
+   ],
+   "conclusion": "La industria tuvo un buen año, pero el temporal muestra que la infraestructura (energía y rutas) es una restricción de oferta: invertir en ella es una política de oferta clave."
+  }
+ },
+ {
+  "id": "caja-fiscal-nov",
+  "fecha": "2026-12-18",
+  "medio": "ABC Color",
+  "url": "https://www.abc.com.py/economia/2026/12/18/agujero-de-la-caja-fiscal-crece-y-llego-a-us-361-millones-en-once-meses/",
+  "titulo": "La Caja Fiscal pierde US$ 1,1 millones por día: el déficit ya suma G. 2,26 billones en once meses",
+  "unidad": "macro",
+  "tema": "3.6",
+  "kc": "equidad",
+  "inst": [
+   "mef"
+  ],
+  "resumen": "Según un informe del MEF citado por ABC Color, la caja de jubilaciones del sector público (Caja Fiscal) acumuló de enero a noviembre un déficit de G. 2,26 billones (unos US$ 361 millones): los aportes sumaron G. 3,64 billones y los pagos, G. 5,90 billones. En noviembre el saldo negativo fue de G. 197.811 millones, apenas menor que en octubre. Además, unos US$ 40 millones del fondo estaban invertidos en Ueno.",
+  "contexto": "La Caja Fiscal paga las jubilaciones de funcionarios públicos, docentes, militares y policías; como los aportes no alcanzan, la diferencia se cubre con impuestos generales del Presupuesto. Los sectores más deficitarios son militares (72 %), policías (59 %) y magisterio (45 %). La reforma aplicada este año redujo un poco la brecha (del 43 % en mayo al 38 % acumulado), pero el déficit diario sigue en US$ 1,1 millones. En dólares el agujero creció 8 % frente a 2025 porque el guaraní se apreció, aunque en guaraníes es algo menor (G. 2,33 billones un año antes). Para la política fiscal es un gasto difícil de recortar que presiona el déficit y la deuda.",
+  "datos": [
+   [
+    "G. 2,26 billones",
+    "Déficit de la Caja Fiscal de enero a noviembre (≈ US$ 361 M)"
+   ],
+   [
+    "G. 3,64 billones",
+    "Aportes acumulados"
+   ],
+   [
+    "G. 5,90 billones",
+    "Pagos acumulados"
+   ],
+   [
+    "38 %",
+    "Brecha entre aportes y pagos en el año (43 % en mayo)"
+   ],
+   [
+    "US$ 1,1 M",
+    "Déficit por día"
+   ],
+   [
+    "≈ US$ 40 M",
+    "Excedentes del fondo invertidos en Ueno"
+   ],
+   [
+    "243.820",
+    "Funcionarios activos que aportan"
+   ],
+   [
+    "87.340",
+    "Jubilados (74.881) y pensionados (12.459)"
+   ]
+  ],
+  "clave": [
+   "US$ 1,1 M",
+   "pierde por día la caja de jubilaciones públicas"
+  ],
+  "fig": {
+   "k": "barras",
+   "u": "G. mil M",
+   "rows": [
+    [
+     "Junio",
+     207.8,
+     0
+    ],
+    [
+     "Julio",
+     177.7,
+     0
+    ],
+    [
+     "Agosto",
+     174.4,
+     0
+    ],
+    [
+     "Setiembre",
+     193.2,
+     0
+    ],
+    [
+     "Octubre",
+     200.0,
+     0
+    ],
+    [
+     "Noviembre",
+     197.8,
+     1
+    ]
+   ]
+  },
+  "cap": "Déficit mensual de la Caja Fiscal en miles de millones de guaraníes, junio-noviembre de 2026 (MEF, vía ABC Color). Cada mes los pagos superan a los aportes en casi G. 200.000 millones.",
+  "pasos": [
+   "Los aportes de los funcionarios no cubren las jubilaciones que se pagan",
+   "El Tesoro cubre la diferencia con impuestos generales",
+   "Ese gasto obligatorio suma al déficit fiscal",
+   "Para financiarlo, el Estado se endeuda o recorta otros gastos",
+   "Hay menos espacio para inversión pública y gasto social"
+  ],
+  "conceptos": [
+   [
+    "Sistema de reparto",
+    "Los aportes de los trabajadores activos pagan las jubilaciones de los pasivos"
+   ],
+   [
+    "Déficit fiscal",
+    "Gasto público mayor que los ingresos del Estado en un año"
+   ],
+   [
+    "Gasto obligatorio",
+    "Gasto fijado por ley que el Gobierno no puede recortar fácilmente"
+   ],
+   [
+    "Costo de oportunidad",
+    "Lo que se deja de financiar (escuelas, salud, rutas) para cubrir el déficit"
+   ]
+  ],
+  "diagramas": [
+   "politica-fiscal"
+  ],
+  "rel": [
+   "deficit-2026-mef",
+   "gasto-social-nov",
+   "letras-tesoro-cierre-2026"
+  ],
+  "pregunta": {
+   "q": "¿Por qué el déficit de la Caja Fiscal afecta a todos los contribuyentes y no solo a los funcionarios?",
+   "opts": [
+    "Porque la diferencia entre pagos y aportes se cubre con impuestos generales del Presupuesto",
+    "Porque los jubilados pagan más IVA que el resto",
+    "Porque el BCP imprime dinero para pagar las jubilaciones",
+    "Porque el déficit lo cubren los bancos privados"
+   ],
+   "ok": 0,
+   "fb": "Cuando los aportes no alcanzan, el Tesoro pone la diferencia con recursos del Presupuesto: impuestos de todos o deuda que se pagará con impuestos futuros."
+  },
+  "evaluacion": {
+   "ganan": [
+    [
+     "Jubilados del sector público",
+     "Cobran haberes que superan lo que aportaron, garantizados por el Estado"
+    ]
+   ],
+   "pierden": [
+    [
+     "Contribuyentes en general",
+     "Financian con impuestos un déficit de US$ 1,1 millones por día"
+    ],
+    [
+     "Quienes dependen del gasto social e inversión pública",
+     "Ese dinero no puede usarse en salud, educación u obras"
+    ],
+    [
+     "Futuros jubilados",
+     "Si el fondo no se ordena, pueden enfrentar más ajustes"
+    ]
+   ],
+   "corto": "El déficit de 2026 cerrará cerca de lo acumulado, presionando un resultado fiscal ya alejado de la meta; la recuperación de los US$ 40 millones en Ueno es incierta.",
+   "largo": "Con más jubilados por cada aportante, el déficit tiende a crecer salvo nuevas reformas (edad, tasas de aporte, cálculo del haber), que son políticamente costosas.",
+   "supuestos": [
+    "Que la cantidad de jubilados siga creciendo más rápido que la de aportantes",
+    "Que el Gobierno no aumente los aportes ni cambie los beneficios"
+   ],
+   "conclusion": "La reforma de 2026 redujo un poco la brecha, pero no la cierra: es un problema de equidad entre generaciones y de sostenibilidad fiscal que exige decisiones más profundas."
+  }
+ },
+ {
+  "id": "confianza-consumidor-nov",
+  "fecha": "2026-12-18",
+  "medio": "ABC Color",
+  "url": "https://www.abc.com.py/economia/2026/12/18/caso-ueno-desplomo-el-indice-de-confianza-del-consumidor-que-registro-minimo-historico-en-noviembre/",
+  "titulo": "La confianza del consumidor cae a su mínimo histórico tras Ueno: 28,94 puntos en noviembre",
+  "unidad": "macro",
+  "tema": "3.2",
+  "kc": "cambio",
+  "inst": [
+   "bcp",
+   "ine"
+  ],
+  "resumen": "El Índice de Confianza del Consumidor (ICC) que elaboran el BCP y el INE bajó a 28,94 puntos en noviembre, el nivel más bajo desde que se publica (julio de 2020), según ABC Color. Cayó 16,36 puntos frente a octubre (45,30) y 23,61 puntos frente a noviembre de 2025 (52,55). Solo el 9,5 % de los encuestados dice estar dispuesto a ahorrar y bajó la intención de comprar bienes durables en todas las categorías.",
+  "contexto": "Por encima de 50 puntos el índice indica optimismo y por debajo, pesimismo; noviembre quedó incluso por debajo de los 42,6 puntos de la pandemia. ABC Color vincula la caída con la quiebra de Ueno, que dejó dinero atrapado y salpicó a las autoridades económicas, y también con el atraso en los pagos a proveedores y el déficit fiscal. La confianza importa porque mueve el consumo y la inversión, los dos componentes privados más grandes de la demanda agregada. Si los hogares posponen compras de bienes durables y las empresas sus proyectos, la DA puede frenarse aunque el año cierre con un crecimiento cercano al 5 %.",
+  "datos": [
+   [
+    "28,94",
+    "Puntos del ICC en noviembre: mínimo desde julio de 2020"
+   ],
+   [
+    "−16,36",
+    "Caída en puntos frente a octubre (45,30)"
+   ],
+   [
+    "52,55",
+    "Puntos de noviembre de 2025"
+   ],
+   [
+    "17,34",
+    "Índice de Situación Económica (percepción actual)"
+   ],
+   [
+    "40,54",
+    "Índice de Expectativas Económicas (futuro)"
+   ],
+   [
+    "9,5 %",
+    "Encuestados dispuestos a ahorrar (−7,5 pp en un mes)"
+   ],
+   [
+    "50",
+    "Umbral neutral: por debajo hay pesimismo"
+   ]
+  ],
+  "clave": [
+   "28,94",
+   "puntos: la confianza del consumidor más baja desde 2020"
+  ],
+  "fig": {
+   "k": "macro",
+   "mueve": "D",
+   "dir": -1
+  },
+  "cap": "Caída de la confianza: hogares y empresas gastan menos (C e I bajan), la DA se desplaza a la izquierda y bajan la producción real y la presión sobre los precios.",
+  "pasos": [
+   "La quiebra de Ueno y las dudas sobre la supervisión dañan la confianza",
+   "El ICC cae a 28,94 puntos, en zona de pesimismo",
+   "Los hogares posponen compras de bienes durables y las empresas, inversiones",
+   "Bajan el consumo (C) y la inversión (I): la DA se desplaza a la izquierda",
+   "Crecen menos la producción y el empleo en 2027"
+  ],
+  "conceptos": [
+   [
+    "Confianza del consumidor",
+    "Percepción de los hogares sobre su situación económica y la del país, actual y futura"
+   ],
+   [
+    "Demanda agregada",
+    "Gasto total en bienes y servicios finales: C + I + G + (X − M)"
+   ],
+   [
+    "Bienes durables",
+    "Bienes que se usan varios años (autos, electrodomésticos); su compra es la primera que se posterga"
+   ],
+   [
+    "Expectativas",
+    "Lo que los agentes creen que pasará; influyen en sus decisiones de gasto hoy"
+   ]
+  ],
+  "diagramas": [
+   "da-oa-da",
+   "da-oa-oacp"
+  ],
+  "rel": [
+   "consumo-cae",
+   "ueno-empleo-credito-2027",
+   "pagos-bancard"
+  ],
+  "pregunta": {
+   "q": "Si la caída de la confianza reduce el consumo y la inversión, ¿qué ocurre en el modelo DA-OA?",
+   "opts": [
+    "La DA se desplaza a la izquierda y baja el PIB real",
+    "La OACP se desplaza a la izquierda y suben los precios",
+    "La DA se desplaza a la derecha por el mayor ahorro",
+    "No pasa nada porque la confianza no es parte de la DA"
+   ],
+   "ok": 0,
+   "fb": "La confianza no es un componente de la DA, pero determina el consumo y la inversión. Si caen, la DA se mueve a la izquierda: menos producción real y menor presión inflacionaria."
+  },
+  "evaluacion": {
+   "ganan": [
+    [
+     "Hogares que sí ahorran en bancos sólidos",
+     "Los bancos compiten por depósitos y la menor demanda modera los precios"
+    ]
+   ],
+   "pierden": [
+    [
+     "Comercios de bienes durables",
+     "Los hogares posponen compras de autos, electrodomésticos y muebles"
+    ],
+    [
+     "Trabajadores del comercio y los servicios",
+     "Menos ventas pueden traducirse en menos empleo"
+    ],
+    [
+     "El Estado",
+     "Menos consumo implica menos recaudación de IVA en un año con déficit alto"
+    ]
+   ],
+   "corto": "En los próximos meses el consumo y la inversión pueden seguir débiles, sobre todo en bienes durables y crédito, aunque las fiestas de fin de año den un alivio pasajero.",
+   "largo": "Si la confianza se recupera con una solución creíble a Ueno y mejor supervisión, la DA vuelve a crecer; si no, la economía podría crecer menos de lo previsto por varios años.",
+   "supuestos": [
+    "Que la confianza medida en la encuesta se traduzca en decisiones reales de gasto",
+    "Que no haya un estímulo fiscal o monetario que compense la caída de la DA"
+   ],
+   "conclusion": "La caída del ICC es una señal de alerta para la demanda agregada, pero su efecto depende de cuánto dure: con una salida ordenada de la crisis de Ueno puede ser un golpe temporal."
+  }
+ },
+ {
+  "id": "ueno-crisis-90",
+  "fecha": "2026-12-17",
+  "medio": "ABC Color",
+  "url": "https://www.abc.com.py/economia/2026/12/17/crisis-de-ueno-paraguay-corre-el-riesgo-de-revivir-el-estancamiento-economico-de-los-anos-90/",
+  "titulo": "¿Volverán los años 90? Un economista estima que Ueno costaría entre 1 % y 2,8 % del PIB potencial; con una segunda ola, hasta 10 %",
+  "unidad": "macro",
+  "tema": "3.2",
+  "kc": "cambio",
+  "inst": [
+   "bcp"
+  ],
+  "resumen": "En su informe «Paraguay 2027», el economista Wildo González compara la crisis de Ueno con las crisis bancarias de 1995-2002, según ABC Color. Entre 1995 y 1998 cerraron 13 bancos, un tercio del sistema, y el costo fiscal llegó al 13 % del PIB; Ueno, en cambio, tenía cerca del 8 % del crédito. González calcula una pérdida de producción de entre 1 % y 2,8 % frente a un escenario sin crisis, que podría subir a 7 %-10 % si llegan una segunda ola financiera, una mala cosecha y un corte del financiamiento.",
+  "contexto": "La pérdida de producción mide cuánto deja de producir la economía frente a lo que habría producido sin la crisis: es una brecha respecto de la tendencia, no una caída del PIB. En los 90, el problema fue la secuencia de golpes (1995, 1997, 1998, 2002) encadenados con Brasil, Argentina y crisis fiscales: entre 1996 y 2002 el crecimiento promedio fue de solo 0,2 % al año, y en 2002 el PIB real estaba 27 % por debajo de su trayectoria previa. Hoy la morosidad del sistema sin Ueno es de 2,7 % (en los 90 llegó a 8,1 %) y el costo fiscal estimado es de 0,1 % a 1,5 % del PIB. La lección del informe: una crisis aislada se absorbe; varias seguidas pueden dejar una economía estancada años.",
+  "datos": [
+   [
+    "1 %-2,8 %",
+    "Pérdida de producción estimada por Ueno frente a un escenario sin crisis"
+   ],
+   [
+    "7 %-10 %",
+    "Pérdida si hay una segunda ola, mala cosecha y corte del financiamiento"
+   ],
+   [
+    "0,1 %-1,5 %",
+    "Costo fiscal estimado de Ueno (% del PIB)"
+   ],
+   [
+    "13 %",
+    "Costo fiscal de la crisis de los 90 (% del PIB de 1998, según el FMI)"
+   ],
+   [
+    "13",
+    "Bancos cerrados entre 1995 y 1998 (un tercio del sistema)"
+   ],
+   [
+    "0,2 %",
+    "Crecimiento promedio anual entre 1996 y 2002 (4,7 % en 1991-1995)"
+   ],
+   [
+    "2,7 %",
+    "Morosidad del sistema en octubre de 2026, sin Ueno (8,1 % en los 90)"
+   ]
+  ],
+  "clave": [
+   "1 %-2,8 %",
+   "de producción perdida por Ueno, según el informe"
+  ],
+  "fig": {
+   "k": "macro",
+   "mueve": "D",
+   "dir": -1
+  },
+  "cap": "La crisis bancaria reduce el crédito y la confianza: la DA se desplaza a la izquierda y el PIB real queda por debajo del potencial (brecha recesiva).",
+  "pasos": [
+   "Un banco grande quiebra y se pierde confianza en el sistema",
+   "Los bancos prestan con más cautela y hogares y empresas gastan menos",
+   "Baja la demanda agregada: el PIB real queda por debajo del potencial",
+   "Si llegan más golpes seguidos, la caída se prolonga y se pierde inversión",
+   "La economía puede tardar años en volver a su tendencia, como en 1996-2002"
+  ],
+  "conceptos": [
+   [
+    "PIB potencial",
+    "Lo que la economía puede producir usando plenamente sus recursos."
+   ],
+   [
+    "Brecha recesiva",
+    "Cuando el PIB real está por debajo del potencial y hay recursos ociosos."
+   ],
+   [
+    "Costo fiscal de una crisis bancaria",
+    "Lo que el Estado gasta para cubrir depósitos o rescatar el sistema."
+   ],
+   [
+    "Morosidad",
+    "Parte de los créditos que no se pagan a tiempo."
+   ]
+  ],
+  "diagramas": [
+   "da-oa-oacp",
+   "da-oa-da"
+  ],
+  "rel": [
+   "ueno-empleo-credito-2027",
+   "ueno-perdidas-reparto",
+   "ueno-deficit-bcp-12-7"
+  ],
+  "pregunta": {
+   "q": "El informe estima que en 2002 el PIB real estaba 27 % por debajo de su trayectoria previa. ¿Qué significa?",
+   "opts": [
+    "Que la economía produjo mucho menos de lo que habría producido sin las crisis",
+    "Que el PIB cayó 27 % en un año",
+    "Que la inflación fue de 27 %",
+    "Que el desempleo llegó a 27 %"
+   ],
+   "ok": 0,
+   "fb": "Es una brecha frente a la tendencia: la economía no necesariamente se achicó 27 %, sino que dejó de crecer lo que habría crecido."
+  },
+  "evaluacion": {
+   "ganan": [
+    [
+     "Ahorristas de bancos sólidos",
+     "Un sistema con baja morosidad (2,7 %) les da más seguridad que en los 90."
+    ],
+    [
+     "Estado con más herramientas",
+     "Hoy hay fondo de garantía y leyes de resolución que limitan el contagio."
+    ]
+   ],
+   "pierden": [
+    [
+     "Trabajadores y empresas dependientes del crédito",
+     "Menos crédito significa menos inversión y empleo."
+    ],
+    [
+     "Contribuyentes",
+     "El costo fiscal podría llegar a 1,5 % del PIB."
+    ]
+   ],
+   "corto": "La economía crece menos que su potencial mientras se ordena el sistema financiero tras Ueno.",
+   "largo": "Si no hay nuevos golpes, la pérdida sería acotada; si se suman una mala cosecha y otra crisis, podría repetirse un estancamiento largo como el de 1996-2002.",
+   "supuestos": [
+    "Que no haya una segunda ola de problemas financieros",
+    "Que la cosecha 2027 sea normal y el financiamiento siga disponible"
+   ],
+   "conclusion": "Paraguay está mejor preparado que en los 90, pero el informe recuerda que lo peligroso es la suma de crisis; cuidar la confianza y la política fiscal es clave para que Ueno quede como un golpe aislado."
+  }
+ },
+ {
+  "id": "empleo-circular-espana",
+  "fecha": "2026-12-17",
+  "medio": "Última Hora",
+  "url": "https://www.ultimahora.com/empleo-circular-200-seleccionados-firman-contrato-para-trabajar-en-espana",
+  "titulo": "Migración laboral circular: 300 paraguayos trabajarán en el campo español en 2027",
+  "unidad": "global",
+  "tema": "4.9",
+  "kc": "interdependencia",
+  "resumen": "El Ministerio de Trabajo (MTESS) informó que 200 trabajadores firmaron contratos del Programa de Migración Laboral Circular Paraguay-España para la temporada agrícola 2027, sobre todo en la recolección de frutos rojos. Se suman a los 100 de la primera edición, que renovaron: en total viajarán 300. Los contratos son formales, de 6 a 9 meses, con retorno garantizado y posibilidad de renovar durante cuatro años (Última Hora).",
+  "contexto": "La migración laboral temporal es una estrategia de desarrollo: los trabajadores ganan salarios más altos que en su país, envían remesas a sus familias y vuelven con nuevas habilidades (capital humano). El programa busca, según el MTESS, que esos conocimientos fortalezcan la agricultura familiar al regresar. Que sea circular y con contrato reduce los riesgos de la migración irregular y la pérdida permanente de trabajadores (fuga de cerebros). Su escala todavía es pequeña frente al tamaño del mercado laboral.",
+  "datos": [
+   [
+    "200",
+    "Nuevos trabajadores seleccionados para la temporada 2027"
+   ],
+   [
+    "300",
+    "Total de paraguayos que viajarán en 2027 (incluye 100 que renovaron)"
+   ],
+   [
+    "6-9 meses",
+    "Duración de cada contrato de temporada"
+   ],
+   [
+    "4 años",
+    "Plazo durante el que se puede renovar el contrato"
+   ]
+  ],
+  "clave": [
+   "300",
+   "paraguayos con empleo temporal formal en España en 2027"
+  ],
+  "fig": {
+   "k": "barras",
+   "u": "trabajadores",
+   "rows": [
+    [
+     "Primera edición (2026)",
+     100,
+     0
+    ],
+    [
+     "Temporada 2027",
+     300,
+     1
+    ]
+   ]
+  },
+  "cap": "El programa de migración laboral circular con España pasa de 100 a 300 trabajadores paraguayos.",
+  "pasos": [
+   "España necesita mano de obra para su cosecha",
+   "Paraguay selecciona trabajadores rurales con contrato formal",
+   "Trabajan 6-9 meses con salarios más altos",
+   "Envían remesas y ahorran",
+   "Vuelven con experiencia que pueden usar en la agricultura familiar"
+  ],
+  "conceptos": [
+   [
+    "Remesas",
+    "Dinero que los migrantes envían a sus familias en su país de origen."
+   ],
+   [
+    "Capital humano",
+    "Conocimientos y habilidades que aumentan la productividad de una persona."
+   ],
+   [
+    "Fuga de cerebros",
+    "Pérdida de trabajadores capacitados que emigran sin volver."
+   ],
+   [
+    "Migración circular",
+    "Migración temporal con retorno, que se repite por temporadas."
+   ]
+  ],
+  "diagramas": [
+   "politicas-oferta"
+  ],
+  "rel": [
+   "salario-minimo-region"
+  ],
+  "pregunta": {
+   "q": "¿Por qué la migración laboral circular puede favorecer el desarrollo de Paraguay?",
+   "opts": [
+    "Porque genera remesas y los trabajadores vuelven con más capital humano",
+    "Porque reduce las exportaciones",
+    "Porque aumenta la población del país",
+    "Porque elimina el desempleo"
+   ],
+   "ok": 0,
+   "fb": "El ingreso extra llega como remesas y, al volver, los trabajadores aplican lo aprendido; sin retorno, el país perdería esa mano de obra."
+  },
+  "evaluacion": {
+   "ganan": [
+    [
+     "Trabajadores rurales y sus familias",
+     "Obtienen empleo formal con mejores salarios y pueden enviar remesas."
+    ],
+    [
+     "Agricultores españoles",
+     "Cubren su necesidad de mano de obra en la cosecha."
+    ]
+   ],
+   "pierden": [
+    [
+     "Productores locales que pierden mano de obra temporal",
+     "Algunos trabajadores rurales no están disponibles durante la temporada."
+    ],
+    [
+     "Las familias que se separan",
+     "Pasan varios meses lejos de los trabajadores."
+    ]
+   ],
+   "corto": "Más ingresos para 300 familias rurales en 2027, con un impacto todavía pequeño a nivel nacional.",
+   "largo": "Si se amplía y los trabajadores invierten lo ganado y aprendido, puede mejorar la productividad de la agricultura familiar.",
+   "supuestos": [
+    "Que los trabajadores efectivamente vuelvan y apliquen lo aprendido",
+    "Que las condiciones laborales en España se cumplan",
+    "Que el programa siga ampliándose"
+   ],
+   "conclusion": "Es una estrategia de desarrollo con bajo riesgo y beneficios claros para quienes participan, pero su escala es muy chica para cambiar la economía rural por sí sola."
+  },
+  "mundo": [
+   "espana"
+  ],
+  "sector": [
+   "agro"
+  ]
+ },
+ {
+  "id": "certificado-origen-nov",
+  "fecha": "2026-12-17",
+  "medio": "Última Hora",
+  "url": "https://www.ultimahora.com/envios-bajo-certificado-de-origen-totalizaron-mas-de-usd-800-millones-en-noviembre",
+  "titulo": "Exportaciones con certificado de origen: más de US$ 800 millones en noviembre, sobre todo a la región",
+  "unidad": "global",
+  "tema": "4.3",
+  "kc": "interdependencia",
+  "resumen": "El Ministerio de Industria y Comercio (MIC) informó que las exportaciones con certificado de origen superaron US$ 800 millones en noviembre (1.267.883 toneladas), según la Ventanilla Única de Exportación. América compró US$ 600 millones, con Brasil (US$ 226 millones), Argentina (US$ 154 millones) y Chile (US$ 82 millones) a la cabeza; Asia, más de US$ 100 millones, y Europa, US$ 89 millones (Última Hora).",
+  "contexto": "El certificado de origen prueba en qué país se produjo un bien y es la llave para pagar aranceles más bajos dentro de un acuerdo comercial, como el Mercosur o los acuerdos con Chile y otros países. Por eso las reglas de origen son clave en los bloques comerciales: evitan que un país de afuera use a un socio como puerta de entrada sin pagar aranceles. Que tres cuartas partes de estas exportaciones vayan a América muestra cuánto depende Paraguay del comercio regional y de la economía de Brasil y Argentina.",
+  "datos": [
+   [
+    "US$ 800 M+",
+    "Exportaciones con certificado de origen en noviembre (MIC, VUE)"
+   ],
+   [
+    "1.267.883 t",
+    "Volumen exportado con certificado de origen en noviembre"
+   ],
+   [
+    "US$ 600 M",
+    "Exportaciones a América (≈ 75 % del total)"
+   ],
+   [
+    "US$ 226 M",
+    "Exportaciones a Brasil, el primer destino"
+   ],
+   [
+    "US$ 154 M",
+    "Exportaciones a Argentina"
+   ],
+   [
+    "US$ 89 M",
+    "Exportaciones a Europa (Países Bajos: US$ 36 millones)"
+   ]
+  ],
+  "clave": [
+   "US$ 600 M",
+   "de US$ 800 M fueron a América"
+  ],
+  "fig": {
+   "k": "barras",
+   "u": "US$ M",
+   "rows": [
+    [
+     "Brasil",
+     226,
+     1
+    ],
+    [
+     "Argentina",
+     154,
+     0
+    ],
+    [
+     "Chile",
+     82,
+     0
+    ],
+    [
+     "EE.UU.",
+     37,
+     0
+    ],
+    [
+     "Perú",
+     36,
+     0
+    ],
+    [
+     "Uruguay",
+     22,
+     0
+    ]
+   ]
+  },
+  "cap": "Principales destinos de las exportaciones con certificado de origen en noviembre de 2026 (MIC): Brasil y Argentina concentran casi la mitad.",
+  "pasos": [
+   "Un exportador pide el certificado de origen en la VUE",
+   "El certificado prueba que el bien se produjo en Paraguay",
+   "En el país de destino accede al arancel preferencial del acuerdo",
+   "Exportar a socios del bloque es más barato que a otros mercados",
+   "El comercio se concentra en la región: más interdependencia"
+  ],
+  "conceptos": [
+   [
+    "Certificado de origen",
+    "Documento que acredita dónde se produjo un bien."
+   ],
+   [
+    "Reglas de origen",
+    "Condiciones para que un bien se considere del bloque y pague menos arancel."
+   ],
+   [
+    "Bloque comercial",
+    "Acuerdo entre países para reducir barreras al comercio entre ellos."
+   ],
+   [
+    "Creación y desviación de comercio",
+    "Efectos de un bloque: más comercio eficiente entre socios o compras a socios menos eficientes."
+   ]
+  ],
+  "diagramas": [
+   "exportaciones",
+   "arancel"
+  ],
+  "rel": [
+   "mercosur-ue-desafios",
+   "carne-usda-2027"
+  ],
+  "pregunta": {
+   "q": "¿Para qué sirven las reglas de origen en un bloque comercial como el Mercosur?",
+   "opts": [
+    "Para que solo los bienes producidos en el bloque accedan a los aranceles preferenciales",
+    "Para fijar el tipo de cambio entre los socios",
+    "Para prohibir las importaciones de fuera del bloque",
+    "Para subir los aranceles entre los socios"
+   ],
+   "ok": 0,
+   "fb": "Sin reglas de origen, un bien de afuera podría entrar por el socio con el arancel externo más bajo y circular libremente por todo el bloque."
+  },
+  "evaluacion": {
+   "ganan": [
+    [
+     "Exportadores paraguayos",
+     "Pagan aranceles más bajos en los mercados con los que hay acuerdo."
+    ],
+    [
+     "Consumidores de los países socios",
+     "Acceden a productos paraguayos más baratos."
+    ]
+   ],
+   "pierden": [
+    [
+     "Productores de los países socios que compiten",
+     "Enfrentan más competencia de los bienes paraguayos."
+    ],
+    [
+     "La diversificación de mercados",
+     "Depender tanto de la región expone a Paraguay a las crisis de Brasil y Argentina."
+    ]
+   ],
+   "corto": "Las exportaciones regionales sostienen la actividad mientras el agro sufre por el clima y el dólar bajo.",
+   "largo": "Nuevos acuerdos, como el de Mercosur y la Unión Europea, podrían ampliar los destinos si Paraguay cumple sus reglas de origen y sanitarias.",
+   "supuestos": [
+    "Los datos cubren solo las exportaciones con certificado de origen, no todas",
+    "Que los acuerdos regionales sigan vigentes",
+    "Que no cambien las barreras no arancelarias"
+   ],
+   "conclusion": "El certificado de origen permite aprovechar los acuerdos comerciales, pero la alta concentración en la región hace a Paraguay vulnerable; diversificar destinos reduciría ese riesgo."
+  },
+  "sector": [
+   "comercio"
+  ],
+  "mundo": [
+   "brasil",
+   "argentina"
+  ]
+ },
+ {
   "id": "temporal-comercio-seguros",
   "fecha": "2026-12-09",
   "medio": "ABC Color",
