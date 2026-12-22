@@ -19066,5 +19066,714 @@
    ],
    "conclusion": "La infraestructura es una política de oferta valiosa, pero su efecto depende de cuánto se paga por ella: licitaciones poco transparentes y atrasos de pago reducen la eficiencia del gasto justo cuando el déficit está en el límite."
   }
+ },
+ {
+  "id": "carne-faena-appec",
+  "fecha": "2026-12-18",
+  "medio": "Última Hora",
+  "url": "https://www.ultimahora.com/sector-carnico-faena-disminuye-y-vaticinan-un-complicado-2027",
+  "titulo": "Carne: la faena más baja en diez años y los ganaderos acusan a los frigoríficos de no trasladar los precios",
+  "unidad": "micro",
+  "tema": "2.11",
+  "kc": "equidad",
+  "sector": [
+   "agro"
+  ],
+  "inst": [
+   "bcp"
+  ],
+  "resumen": "La Asociación Paraguaya de Productores y Exportadores de Carne (APPEC) informó que 2026 cerrará con la faena más baja de la última década, aunque con el mayor número de mercados abiertos y el precio de exportación más alto de la historia, según Última Hora. Los ganaderos se quejan de que esos precios no llegan completos al productor cuando los frigoríficos faenan menos y compiten poco por el ganado. Prevén un 2027 difícil por las inundaciones y piden más control de la Conacom y previsibilidad cambiaria al BCP.",
+  "contexto": "Pocos frigoríficos compran el ganado de miles de productores: es un mercado con poder de compra concentrado (oligopsonio). La APPEC dice que en setiembre y noviembre, cuando las plantas cerraron o faenaron animales propios, el precio al productor cayó, y en octubre, cuando compitieron, subió; cita un estudio de la Conacom sobre 2021-2025. Además, los costos en dólares subieron más que el precio del ganado y el gremio culpa a la baja del dólar, que reduce los ingresos en guaraníes de los exportadores. Las inundaciones pueden aumentar la mortandad y bajar la preñez, lo que reduciría la oferta de terneros en los próximos años.",
+  "datos": [
+   [
+    "10 años",
+    "La faena de 2026 es la más baja de la década (APPEC)"
+   ],
+   [
+    "Récord",
+    "Precio de exportación de la carne paraguaya en 2026"
+   ],
+   [
+    "2021-2025",
+    "Periodo del estudio de la Conacom sobre el mercado de ganado"
+   ],
+   [
+    "3 meses",
+    "De caídas del precio al productor en 2026, según la APPEC"
+   ]
+  ],
+  "clave": [
+   "10 años",
+   "sin una faena tan baja como la de 2026"
+  ],
+  "fig": {
+   "k": "mercado",
+   "mueve": "D",
+   "dir": -1
+  },
+  "cap": "Mercado de ganado gordo: cuando los frigoríficos faenan menos o usan hacienda propia, cae la demanda de ganado de los productores (D a la izquierda) y baja el precio que cobra el ganadero, aunque el precio de exportación sea alto.",
+  "pasos": [
+   "Pocos frigoríficos compran el ganado de muchos productores",
+   "En algunos meses las plantas faenan menos o usan animales propios",
+   "Cae la demanda de ganado y el precio al productor baja",
+   "El precio alto de exportación queda en manos de la industria",
+   "Los ganaderos ganan menos, invierten menos y la oferta futura se reduce"
+  ],
+  "conceptos": [
+   [
+    "Oligopsonio",
+    "Mercado con pocos compradores que pueden influir en el precio que pagan"
+   ],
+   [
+    "Poder de mercado",
+    "Capacidad de una empresa de fijar precios distintos a los de competencia perfecta"
+   ],
+   [
+    "Integración vertical",
+    "Cuando una empresa controla varias etapas de la cadena, como frigoríficos que crían su propio ganado"
+   ],
+   [
+    "Autoridad de competencia",
+    "Organismo (la Conacom) que vigila y sanciona prácticas que reducen la competencia"
+   ]
+  ],
+  "diagramas": [
+   "oferta-demanda",
+   "monopolio"
+  ],
+  "rel": [
+   "carne-usda-2027",
+   "capeco-dolar-1500m"
+  ],
+  "pregunta": {
+   "q": "Según la APPEC, ¿por qué el precio récord de exportación no llega completo al ganadero?",
+   "opts": [
+    "Porque hay pocos frigoríficos y, cuando compiten menos por el ganado, pagan menos al productor",
+    "Porque el Gobierno fija un precio máximo para el ganado",
+    "Porque la demanda mundial de carne cayó en 2026",
+    "Porque el arancel de exportación absorbe la diferencia"
+   ],
+   "ok": 0,
+   "fb": "La concentración de compradores da poder de mercado a los frigoríficos: cuando faenan menos o usan ganado propio, la demanda de hacienda cae y el precio al productor baja aunque el de exportación sea alto."
+  },
+  "evaluacion": {
+   "ganan": [
+    [
+     "Frigoríficos exportadores",
+     "Venden a precios récord y, según la APPEC, pagan menos por el ganado cuando compiten poco"
+    ]
+   ],
+   "pierden": [
+    [
+     "Ganaderos",
+     "Reciben menos que lo que justificaría el precio de exportación y enfrentan costos en dólares más altos"
+    ],
+    [
+     "Trabajadores de la industria cárnica",
+     "Menos faena significa menos jornadas en las plantas"
+    ]
+   ],
+   "corto": "Las inundaciones complican la logística y pueden reducir la faena de enero; luego, al reabrirse caminos, podría llegar mucho ganado de golpe y bajar el precio.",
+   "largo": "Menos terneros y menor inversión ganadera reducirían la oferta de carne y las exportaciones; más competencia entre plantas transmitiría mejor los precios.",
+   "supuestos": [
+    "Que la queja de la APPEC refleje poder de mercado y no solo cambios de oferta y demanda",
+    "Que la demanda mundial de carne se mantenga alta en 2027"
+   ],
+   "conclusion": "Es un ejemplo de poder de mercado en una cadena exportadora, pero se basa en la versión de los productores: la evaluación de la Conacom es clave para saber si hay abuso o solo un mercado concentrado."
+  }
+ },
+ {
+  "id": "indice-inversion-paraguay",
+  "fecha": "2026-12-18",
+  "medio": "ABC Color",
+  "url": "https://www.abc.com.py/economia/2026/12/18/paraguay-se-posiciona-como-el-destino-mas-atractivo-para-invertir/",
+  "titulo": "Un índice ubica a Paraguay como el destino más recomendado para invertir en Iberoamérica",
+  "unidad": "global",
+  "tema": "4.8",
+  "kc": "cambio",
+  "resumen": "Según el Índice Internacional de Riesgo País 2026 del Adam Smith Center for Economic Freedom, publicado por Bloomberg y citado por ABC Color, Paraguay tuvo en noviembre 77 % de recomendaciones favorables para invertir entre 18 economías de Iberoamérica, por delante de República Dominicana y Chile (68 %). El estudio consultó a 1.649 especialistas. Argentina obtuvo 47 % (60 % en junio), Brasil 18 % y México 10 %.",
+  "contexto": "La inversión extranjera directa (IED) aporta capital, tecnología y empleo, y es una fuente de crecimiento para economías chicas. Según el estudio, Paraguay atrae por su impuesto a la renta empresarial de 10 %, su crecimiento sostenido y su energía hidroeléctrica renovable; los sectores con más potencial serían la agroindustria, la manufactura, las energías renovables y el sector forestal. Pero un impuesto bajo también significa menos recaudación para infraestructura y servicios, y el atractivo depende de la seguridad jurídica, un punto sensible tras la crisis de Ueno.",
+  "datos": [
+   [
+    "77 %",
+    "Recomendaciones favorables para invertir en Paraguay (noviembre de 2026)"
+   ],
+   [
+    "68 %",
+    "República Dominicana y Chile, segundos"
+   ],
+   [
+    "47 %",
+    "Argentina (60 % en junio)"
+   ],
+   [
+    "18 %",
+    "Brasil"
+   ],
+   [
+    "10 %",
+    "Tasa general del Impuesto a la Renta Empresarial en Paraguay"
+   ],
+   [
+    "1.649",
+    "Especialistas consultados por el estudio"
+   ]
+  ],
+  "clave": [
+   "77 %",
+   "de recomendaciones favorables para invertir"
+  ],
+  "fig": {
+   "k": "barras",
+   "u": "%",
+   "rows": [
+    [
+     "Paraguay",
+     77,
+     1
+    ],
+    [
+     "Rep. Dominicana",
+     68,
+     0
+    ],
+    [
+     "Chile",
+     68,
+     0
+    ],
+    [
+     "Perú",
+     64,
+     0
+    ],
+    [
+     "Argentina",
+     47,
+     0
+    ],
+    [
+     "Brasil",
+     18,
+     0
+    ],
+    [
+     "México",
+     10,
+     0
+    ]
+   ]
+  },
+  "cap": "Porcentaje de especialistas que recomiendan invertir en cada país (Índice Internacional de Riesgo País 2026, noviembre).",
+  "pasos": [
+   "Impuestos bajos, crecimiento y energía barata hacen atractivo al país",
+   "Los inversores extranjeros recomiendan Paraguay más que a sus vecinos",
+   "Llega más inversión extranjera directa",
+   "Aumentan el capital, el empleo y las exportaciones",
+   "La OALP se desplaza a la derecha si la inversión es productiva"
+  ],
+  "conceptos": [
+   [
+    "Inversión extranjera directa (IED)",
+    "Inversión de empresas extranjeras en plantas o negocios en otro país."
+   ],
+   [
+    "Competencia fiscal",
+    "Atraer inversiones con impuestos más bajos que otros países."
+   ],
+   [
+    "Seguridad jurídica",
+    "Confianza en que las reglas y los contratos se respetan."
+   ],
+   [
+    "Diversificación productiva",
+    "Depender de más sectores y no solo de pocos productos primarios."
+   ]
+  ],
+  "diagramas": [
+   "politicas-oferta",
+   "da-oa-oacp"
+  ],
+  "rel": [
+   "ueno-crisis-90"
+  ],
+  "pregunta": {
+   "q": "¿Qué desventaja puede tener atraer inversión con un impuesto a la renta empresarial muy bajo?",
+   "opts": [
+    "El Estado recauda menos para financiar infraestructura y servicios",
+    "Sube la inflación de inmediato",
+    "Las empresas producen menos",
+    "Se aprecia el guaraní y desaparecen las exportaciones"
+   ],
+   "ok": 0,
+   "fb": "La competencia fiscal atrae capital, pero reduce los ingresos públicos que también hacen falta para que la inversión sea productiva."
+  },
+  "evaluacion": {
+   "ganan": [
+    [
+     "Trabajadores",
+     "Más inversión puede generar empleo formal en agroindustria y manufactura."
+    ],
+    [
+     "Sectores con energía y tierra",
+     "Agroindustria, energías renovables y forestal atraen capital."
+    ]
+   ],
+   "pierden": [
+    [
+     "El fisco",
+     "Un impuesto bajo deja menos recursos para infraestructura y servicios."
+    ],
+    [
+     "Productores locales sin escala",
+     "Enfrentan más competencia de empresas extranjeras."
+    ]
+   ],
+   "corto": "El índice mejora la imagen del país justo después de la crisis de Ueno, aunque una encuesta no garantiza nuevas inversiones.",
+   "largo": "Si la inversión se concreta en industria y energía, puede diversificar la economía y aumentar la producción potencial.",
+   "supuestos": [
+    "Se trata de una encuesta de opinión de especialistas, no de flujos reales de inversión",
+    "Que se mantenga la estabilidad macroeconómica",
+    "Que la crisis bancaria no dañe la confianza"
+   ],
+   "conclusion": "Paraguay tiene ventajas reales para atraer inversión, pero la encuesta mide percepciones; para que se traduzca en desarrollo hacen falta seguridad jurídica, infraestructura y capital humano."
+  },
+  "sector": [
+   "industria",
+   "energia"
+  ],
+  "mundo": [
+   "brasil",
+   "argentina"
+  ]
+ },
+ {
+  "id": "catedral-farmacenter-conacom",
+  "fecha": "2026-12-19",
+  "medio": "La Nación",
+  "url": "https://www.lanacion.com.py/negocios_edicion_impresa/2026/12/19/catedral-y-farmacenter-con-luz-verde-de-la-conacom/",
+  "titulo": "La Conacom aprueba sin condiciones la fusión de Farmacias Catedral y Farmacenter",
+  "unidad": "micro",
+  "tema": "2.11",
+  "kc": "intervencion",
+  "sector": [
+   "comercio"
+  ],
+  "resumen": "La Comisión Nacional de la Competencia (Conacom) autorizó sin condiciones la concentración entre Farmacias Catedral y Farmacenter mediante la Resolución D/AL n.º 106/2026, según La Nación. Las dos cadenas operarán como una sola empresa con más de 500 sucursales y más de 3.000 empleados en todo el país. La empresa promete más variedad de productos y la unificación de sus programas de beneficios.",
+  "contexto": "Las fusiones grandes deben pasar por el control de concentraciones de la Conacom, que analiza si la operación reduce la competencia hasta el punto de perjudicar a los consumidores. Una cadena más grande puede lograr economías de escala (comprar más barato, logística común) y trasladar parte del ahorro a los precios; pero también gana poder de mercado y podría subir precios o reducir la atención donde queda sin competidores. Los medicamentos tienen demanda inelástica, porque son necesarios, lo que hace más importante vigilar la competencia. La información publicada viene en buena parte de la propia empresa; la resolución completa está en el sitio de la Conacom.",
+  "datos": [
+   [
+    "+500",
+    "Sucursales de la empresa fusionada"
+   ],
+   [
+    "+3.000",
+    "Colaboradores"
+   ],
+   [
+    "N.º 106/2026",
+    "Resolución de la Conacom que autoriza la fusión sin condiciones"
+   ],
+   [
+    "+120 años",
+    "Historia de Farmacias Catedral"
+   ]
+  ],
+  "clave": [
+   "+500",
+   "sucursales tendrá la cadena fusionada"
+  ],
+  "fig": {
+   "k": "monopolio"
+  },
+  "cap": "Si la fusión da poder de mercado, la empresa produce donde IMg = CMg y cobra un precio mayor que en competencia; si genera economías de escala, el costo baja y el efecto sobre el precio puede compensarse.",
+  "pasos": [
+   "Dos de las cadenas de farmacias más grandes se fusionan",
+   "La Conacom analiza si la operación reduce demasiado la competencia",
+   "La aprueba sin condiciones",
+   "La nueva empresa puede ahorrar costos por escala, pero también gana poder de mercado",
+   "El efecto sobre los precios depende de la competencia que quede en cada zona"
+  ],
+  "conceptos": [
+   [
+    "Fusión (concentración)",
+    "Unión de dos empresas en una sola"
+   ],
+   [
+    "Economías de escala",
+    "Baja del costo medio al producir o vender más"
+   ],
+   [
+    "Poder de mercado",
+    "Capacidad de fijar precios por encima del costo marginal"
+   ],
+   [
+    "Control de concentraciones",
+    "Revisión de la autoridad de competencia antes de autorizar una fusión"
+   ]
+  ],
+  "diagramas": [
+   "monopolio",
+   "ped-ingreso"
+  ],
+  "rel": [
+   "carne-faena-appec"
+  ],
+  "pregunta": {
+   "q": "¿Qué argumento podría justificar que la Conacom apruebe una fusión entre dos grandes cadenas?",
+   "opts": [
+    "Que las economías de escala bajen los costos y no se reduzca la competencia de forma significativa",
+    "Que la demanda de medicamentos es muy elástica",
+    "Que toda fusión baja los precios automáticamente",
+    "Que las farmacias son un monopolio natural"
+   ],
+   "ok": 0,
+   "fb": "Una fusión puede aprobarse si los ahorros de costos (economías de escala) y la competencia que queda en el mercado hacen poco probable que los consumidores paguen más."
+  },
+  "evaluacion": {
+   "ganan": [
+    [
+     "Accionistas de las cadenas",
+     "Pueden ahorrar costos y ganar participación de mercado"
+    ],
+    [
+     "Consumidores, si se trasladan los ahorros",
+     "Más variedad y beneficios unificados, según la empresa"
+    ]
+   ],
+   "pierden": [
+    [
+     "Farmacias independientes",
+     "Compiten con una cadena más grande con mejores condiciones de compra"
+    ],
+    [
+     "Consumidores en zonas con poca competencia",
+     "Podrían enfrentar precios más altos por la demanda inelástica de medicamentos"
+    ],
+    [
+     "Algunos trabajadores",
+     "Las fusiones suelen cerrar sucursales superpuestas"
+    ]
+   ],
+   "corto": "La integración será gradual y la empresa asegura que no se interrumpirá la atención; los precios no deberían cambiar mucho al inicio.",
+   "largo": "Si la cadena gana mucho poder de mercado, podría subir márgenes; si aprovecha la escala y sigue habiendo competencia, puede bajar costos y precios.",
+   "supuestos": [
+    "Que la Conacom haya medido bien la competencia en cada zona del país",
+    "Que las promesas de la empresa (más variedad y beneficios) se cumplan"
+   ],
+   "conclusion": "La aprobación muestra cómo el Estado vigila el poder de mercado, pero el resultado para los consumidores dependerá de que la competencia siga viva; conviene leer la resolución completa de la Conacom."
+  }
+ },
+ {
+  "id": "inflacion-region-nov",
+  "fecha": "2026-12-19",
+  "medio": "ABC Color",
+  "url": "https://www.abc.com.py/economia/2026/12/19/paraguay-registra-la-tercera-inflacion-mas-reducida-de-la-region-con-22/",
+  "titulo": "Con 2,2 %, Paraguay tiene la inflación más baja del Mercosur y la tercera de América Latina",
+  "unidad": "macro",
+  "tema": "3.4",
+  "kc": "interdependencia",
+  "mundo": [
+   "brasil",
+   "argentina"
+  ],
+  "resumen": "Un análisis de MF Economía publicado por ABC Color, con datos recopilados por Bloomberg, ubica a Paraguay como la tercera economía con menor inflación entre 16 países de América Latina en noviembre (2,2 % interanual), detrás de Costa Rica (0,78 %) y Ecuador (2 %). Es la más baja del Mercosur: Brasil tuvo 4,82 %, Uruguay 5,04 %, Bolivia 7,83 % y Argentina 31,9 %. En Brasil, Chile, Colombia, México y Perú la inflación se aceleró, sobre todo por los combustibles.",
+  "contexto": "La inflación baja y estable da previsibilidad a empresas y hogares y protege el poder de compra. Pero el análisis advierte que la suba de precios en los socios comerciales es un riesgo: Paraguay importa bienes, insumos y combustibles, y esa inflación puede llegar por los precios de importación (inflación importada), según cómo se mueva el tipo de cambio. Si en la región los bancos centrales mantienen tasas altas para frenar los precios, el crédito se encarece y la demanda de los vecinos crece menos. En Argentina la inflación mensual bajó a 1,5 %, la menor del año, aunque la anual sigue en 31,9 %.",
+  "datos": [
+   [
+    "2,2 %",
+    "Inflación interanual de Paraguay en noviembre"
+   ],
+   [
+    "3.º",
+    "Lugar de Paraguay entre 16 países (de menor a mayor inflación)"
+   ],
+   [
+    "4,82 %",
+    "Brasil"
+   ],
+   [
+    "5,04 %",
+    "Uruguay"
+   ],
+   [
+    "7,83 %",
+    "Bolivia"
+   ],
+   [
+    "31,9 %",
+    "Argentina (1,5 % mensual, la menor del año)"
+   ],
+   [
+    "6,27 %",
+    "Perú, con meta de 2 %"
+   ]
+  ],
+  "clave": [
+   "2,2 %",
+   "la inflación más baja del Mercosur en noviembre"
+  ],
+  "fig": {
+   "k": "barras",
+   "u": "%",
+   "rows": [
+    [
+     "Costa Rica",
+     0.78,
+     0
+    ],
+    [
+     "Ecuador",
+     2.0,
+     0
+    ],
+    [
+     "Paraguay",
+     2.2,
+     1
+    ],
+    [
+     "México",
+     3.88,
+     0
+    ],
+    [
+     "Chile",
+     4.8,
+     0
+    ],
+    [
+     "Brasil",
+     4.82,
+     0
+    ],
+    [
+     "Uruguay",
+     5.04,
+     0
+    ],
+    [
+     "Bolivia",
+     7.83,
+     0
+    ]
+   ]
+  },
+  "cap": "Inflación interanual de noviembre de 2026 en países seleccionados (Bloomberg, vía ABC Color). Argentina (31,9 %) y Venezuela (306,8 %) no se dibujan por escala.",
+  "pasos": [
+   "En la región suben los combustibles y se acelera la inflación",
+   "Los bancos centrales vecinos mantienen tasas altas",
+   "Paraguay importa bienes, insumos y combustibles de esos países",
+   "Si el guaraní se debilita, esos precios llegan a Paraguay: inflación importada",
+   "El BCP debe cuidar que la inflación siga cerca de su meta"
+  ],
+  "conceptos": [
+   [
+    "Inflación interanual",
+    "Variación del nivel de precios frente al mismo mes del año anterior"
+   ],
+   [
+    "Inflación importada",
+    "Suba de precios internos causada por bienes importados más caros"
+   ],
+   [
+    "Meta de inflación",
+    "Nivel de inflación que el banco central se compromete a alcanzar (en Paraguay, 3,5 %)"
+   ],
+   [
+    "Inflación por costos",
+    "Suba de precios causada por mayores costos de producción, como los combustibles"
+   ]
+  ],
+  "diagramas": [
+   "da-oa-oacp",
+   "tipo-cambio"
+  ],
+  "rel": [
+   "inflacion-nov",
+   "tpm-diciembre"
+  ],
+  "pregunta": {
+   "q": "¿Por qué la aceleración de la inflación en Brasil y Chile puede afectar a Paraguay aunque su inflación sea baja?",
+   "opts": [
+    "Porque Paraguay importa bienes, insumos y combustibles cuyos precios pueden subir",
+    "Porque el BCP debe copiar las tasas de esos países",
+    "Porque la inflación de un país siempre es igual a la de sus vecinos",
+    "Porque sube la demanda de guaraníes y el guaraní se deprecia"
+   ],
+   "ok": 0,
+   "fb": "Con economías abiertas, la suba de precios de los socios entra por las importaciones (inflación importada), sobre todo si el guaraní se deprecia."
+  },
+  "evaluacion": {
+   "ganan": [
+    [
+     "Hogares paraguayos",
+     "Una inflación baja protege su poder de compra"
+    ],
+    [
+     "Importadores",
+     "Compran en un entorno de precios estables y guaraní fuerte"
+    ]
+   ],
+   "pierden": [
+    [
+     "Exportadores a la región",
+     "Si los vecinos frenan su demanda por tasas altas, venden menos"
+    ],
+    [
+     "Deudores en la región",
+     "Las tasas altas encarecen el crédito en los países vecinos"
+    ]
+   ],
+   "corto": "La inflación paraguaya debería seguir cerca del 2 %-3 % en los próximos meses, pero los combustibles y el tipo de cambio son el principal riesgo.",
+   "largo": "Mantener la inflación baja sostiene la credibilidad del BCP y la inversión; si la región sigue con inflación alta, la presión importada puede crecer.",
+   "supuestos": [
+    "Que el guaraní no se deprecie con fuerza",
+    "Que los precios internacionales de los combustibles no sigan subiendo"
+   ],
+   "conclusion": "La inflación baja es una fortaleza de Paraguay frente a la región, pero no lo aísla: como economía abierta, depende de lo que pase con los combustibles, el dólar y sus vecinos."
+  }
+ },
+ {
+  "id": "recaudacion-sectores-2026",
+  "fecha": "2026-12-21",
+  "medio": "Última Hora",
+  "url": "https://www.ultimahora.com/comercios-y-servicios-concentraron-el-71-de-la-recaudacion-de-impuestos",
+  "titulo": "Comercio y servicios aportan el 71 % de los impuestos internos; el campo, solo el 8 %",
+  "unidad": "macro",
+  "tema": "3.6",
+  "kc": "equidad",
+  "inst": [
+   "dnit"
+  ],
+  "sector": [
+   "agro",
+   "comercio"
+  ],
+  "resumen": "Según la DNIT, entre enero y noviembre de 2026 el sector terciario (comercio y servicios) aportó el 71 % de los impuestos internos, unos G. 17,7 billones (US$ 2.818 millones). La industria y la energía aportaron el 21 % (G. 5,4 billones) y el sector primario, apenas el 8 % (G. 2 billones), del cual la agricultura es el 80 %. En el terciario, los impuestos indirectos fueron el 53 % y los directos, el 47 %.",
+  "contexto": "La estructura de la recaudación muestra quién financia al Estado. El agro produce una parte importante del PIB y de las exportaciones, pero aporta solo el 8 % de los impuestos internos, en parte porque las exportaciones no pagan IVA y por sus regímenes especiales. En cambio, el comercio y los servicios concentran la recaudación, y más de la mitad de lo que se cobra en todos los sectores son impuestos indirectos como el IVA, que pesan más sobre los hogares de menos ingresos. Esto alimenta el debate sobre la equidad del sistema tributario y sobre cómo reducir el déficit fiscal.",
+  "datos": [
+   [
+    "71 %",
+    "Parte de los impuestos internos que aporta comercio y servicios (ene-nov 2026)"
+   ],
+   [
+    "G. 17,7 bill.",
+    "Aporte del sector terciario (≈ US$ 2.818 M)"
+   ],
+   [
+    "21 %",
+    "Aporte del sector secundario (G. 5,4 billones)"
+   ],
+   [
+    "8 %",
+    "Aporte del sector primario (G. 2 billones)"
+   ],
+   [
+    "36 %",
+    "Participación del comercio en el total del terciario"
+   ],
+   [
+    "62 %",
+    "Peso de los impuestos indirectos en el sector secundario"
+   ]
+  ],
+  "clave": [
+   "8 %",
+   "de los impuestos internos aporta el campo"
+  ],
+  "fig": {
+   "k": "barras",
+   "u": "%",
+   "rows": [
+    [
+     "Comercio y servicios",
+     71,
+     1
+    ],
+    [
+     "Industria, energía y construcción",
+     21
+    ],
+    [
+     "Agro y ganadería",
+     8
+    ]
+   ]
+  },
+  "cap": "Participación de cada sector en la recaudación de impuestos internos de la DNIT (enero-noviembre 2026).",
+  "pasos": [
+   "El Estado necesita ingresos para financiar su gasto",
+   "La DNIT cobra impuestos directos (renta) e indirectos (IVA, selectivos)",
+   "Comercio y servicios aportan el 71 %; el agro, el 8 %",
+   "La mayor parte de lo cobrado son impuestos indirectos",
+   "Se abre el debate sobre equidad y sobre cómo cerrar el déficit"
+  ],
+  "conceptos": [
+   [
+    "Impuesto directo",
+    "Grava el ingreso o la riqueza de quien lo paga (por ejemplo, el IRE o el IRP)."
+   ],
+   [
+    "Impuesto indirecto",
+    "Grava el gasto en bienes y servicios (por ejemplo, el IVA)."
+   ],
+   [
+    "Impuesto regresivo",
+    "Pesa proporcionalmente más sobre los ingresos bajos."
+   ],
+   [
+    "Presión tributaria",
+    "Recaudación de impuestos como porcentaje del PIB."
+   ]
+  ],
+  "diagramas": [
+   "politica-fiscal",
+   "lorenz"
+  ],
+  "rel": [
+   "recaudacion-noviembre",
+   "deficit-2026-mef"
+  ],
+  "pregunta": {
+   "q": "¿Por qué un sistema que recauda sobre todo con impuestos indirectos suele considerarse regresivo?",
+   "opts": [
+    "Porque los hogares de menores ingresos gastan una parte mayor de su ingreso en consumo gravado",
+    "Porque los ricos pagan más IVA en porcentaje de su ingreso",
+    "Porque los impuestos indirectos solo los pagan las empresas",
+    "Porque reducen la demanda agregada"
+   ],
+   "ok": 0,
+   "fb": "El IVA es igual para todos, pero los hogares pobres consumen casi todo su ingreso, así que pagan una proporción mayor que los ricos, que ahorran más."
+  },
+  "evaluacion": {
+   "ganan": [
+    [
+     "Productores agropecuarios",
+     "Aportan una parte de los impuestos menor que su peso en la economía."
+    ],
+    [
+     "Estado",
+     "Recauda de forma simple y segura a través del consumo."
+    ]
+   ],
+   "pierden": [
+    [
+     "Hogares de menores ingresos",
+     "Cargan con los impuestos indirectos, que pesan más en su presupuesto."
+    ],
+    [
+     "Comercio y servicios formales",
+     "Concentran la carga tributaria y compiten con la informalidad."
+    ]
+   ],
+   "corto": "Con un déficit de 3,5 %-3,6 % del PIB, la estructura de la recaudación será parte del debate sobre nuevos ingresos en 2027.",
+   "largo": "Una base tributaria más amplia y más peso de los impuestos directos podría mejorar la equidad y las finanzas públicas, aunque gravar más al agro podría afectar su competitividad exportadora.",
+   "supuestos": [
+    "Que los datos por actividad del RUC reflejen bien el origen real de los ingresos",
+    "Que el agro no pague otros tributos fuera de la DNIT que cambien el cuadro"
+   ],
+   "conclusion": "La recaudación se apoya en el consumo y en el comercio más que en el agro; es eficiente para cobrar, pero plantea dudas de equidad que el debate fiscal no puede ignorar."
+  }
  }
 ]

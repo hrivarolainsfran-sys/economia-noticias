@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21",
+ "actualizado": "2026-12-22",
  "indicadores": [
   {
    "n": "Tasa del BCP",
@@ -15,9 +15,8 @@
   },
   {
    "n": "Dólar",
-   "v": "G. 6.352",
-   "s": "BCP · 2 dic",
-   "alert": 1,
+   "v": "G. 6.241",
+   "s": "BCP · 18 dic",
    "k": "dolar"
   },
   {
@@ -447,6 +446,11 @@
     "18 dic",
     "Informe del BCP: el 51,8 % de los créditos de Ueno estaba mal clasificado; la confianza del consumidor toca su mínimo histórico.",
     "ueno-cartera-mal-clasificada"
+   ],
+   [
+    "22 dic",
+    "La Fiscalía imputa al extitular del IPS y a exconsejeros por las inversiones en Ueno.",
+    "jubilados-ips-reajuste"
    ]
   ],
   "lentes": [
@@ -466,8 +470,669 @@
  },
  "noticias": [
   {
-   "id": "frutihorticolas-inundacion-importacion",
+   "id": "desague-pluvial-asuncion",
+   "fecha": "2026-12-22",
+   "medio": "InfoNegocios",
+   "url": "https://infonegocios.com.py/infoconstruccion/asuncion-con-25-de-cobertura-de-desaguee-pluvial-para-llegar-al-100-estiman-us-2-000-millones-de-inversion",
+   "titulo": "Solo el 25 % de Asunción tiene desagüe pluvial: por qué el mercado no construye los drenajes",
+   "unidad": "micro",
+   "tema": "2.9",
+   "kc": "bienestar",
+   "resumen": "La cobertura de desagüe pluvial en Asunción ronda apenas el 25 %, según el ingeniero civil Álvaro García, entrevistado por InfoNegocios. Un plan del área metropolitana hecho con el BID en 2014 ya calculaba una inversión cercana a US$ 2.000 millones para corregir el problema. García pide actualizar ese estudio, porque tiene más de diez años.",
+   "contexto": "Una red de drenaje se parece mucho a un bien público: protege a todo el barrio a la vez y es muy difícil excluir al vecino que no paga. Por eso ninguna empresa gana dinero construyéndola por su cuenta y, si el Estado no la financia, falta. Mientras tanto, el costo no desaparece: según García, las empresas pierden mercadería y horas de trabajo, y el pavimento se rompe antes. Hay además una externalidad negativa: cada edificio que cubre el suelo con cemento manda más agua a los barrios de abajo, un costo que quien construye no paga. Como las cuencas no respetan los límites entre municipios, la solución exige que varios gobiernos se coordinen.",
+   "datos": [
+    [
+     "25 %",
+     "Cobertura aproximada de desagüe pluvial en Asunción, según Álvaro García"
+    ],
+    [
+     "≈ US$ 2.000 M",
+     "Inversión para corregir el drenaje del área metropolitana, estimada en 2014"
+    ],
+    [
+     "2014",
+     "Año del Plan de Acción del Área Metropolitana, elaborado con el BID"
+    ]
+   ],
+   "clave": [
+    "25 %",
+    "de Asunción tiene desagüe pluvial"
+   ],
+   "fig": {
+    "k": "barras",
+    "u": "% de cobertura en Asunción (aprox.)",
+    "rows": [
+     [
+      "Con desagüe",
+      25,
+      1
+     ],
+     [
+      "Sin desagüe",
+      75
+     ]
+    ]
+   },
+   "cap": "Alrededor de tres cuartas partes de la ciudad no tienen desagüe pluvial (100 % menos el 25 % citado). Es lo que se espera de un bien público: el mercado provee menos de lo que la sociedad necesita.",
+   "pasos": [
+    "El drenaje protege a todo un barrio y no se puede excluir a quien no paga",
+    "Cada uno espera que pague otro (polizón) y las empresas no lo ofrecen",
+    "Si el Estado posterga la inversión, la red queda chica",
+    "La ciudad crece y el cemento reduce la infiltración: baja más agua a otros barrios",
+    "Suben las pérdidas de comercios, trabajadores y del propio Estado, que repara calles"
+   ],
+   "conceptos": [
+    [
+     "Bien público",
+     "Bien no rival y no excluible: el mercado casi no lo ofrece."
+    ],
+    [
+     "Problema del polizón (free rider)",
+     "Beneficiarse de algo sin pagarlo, esperando que paguen los demás."
+    ],
+    [
+     "Externalidad negativa",
+     "Costo que una actividad impone a terceros, como el agua que un edificio desvía al barrio de abajo."
+    ],
+    [
+     "Costo de oportunidad",
+     "Lo que se deja de hacer al usar los recursos en otra cosa: invertir en drenaje deja menos para escuelas o rutas."
+    ]
+   ],
+   "diagramas": [
+    "externalidad"
+   ],
+   "rel": [
+    "bomberos-bien-publico",
+    "temporal-comercio-seguros",
+    "prestamos-externos-1648"
+   ],
+   "pregunta": {
+    "q": "¿Por qué una empresa privada difícilmente construiría por su cuenta la red de desagüe de un barrio?",
+    "opts": [
+     "Porque no puede excluir a los vecinos que no paguen",
+     "Porque el desagüe es un bien inferior",
+     "Porque la demanda de drenaje es perfectamente elástica",
+     "Porque el drenaje es un bien rival"
+    ],
+    "ok": 0,
+    "fb": "La red protege a todos los vecinos, paguen o no. Al no poder excluir, la empresa no puede cobrar a cada usuario y el mercado no provee el servicio."
+   },
+   "evaluacion": {
+    "ganan": [
+     [
+      "Vecinos y comercios de zonas inundables",
+      "Con más drenaje pierden menos mercadería, menos horas de trabajo y menos días sin circular."
+     ],
+     [
+      "El Estado, con el tiempo",
+      "Gasta menos en reparar pavimentos que el agua deteriora."
+     ]
+    ],
+    "pierden": [
+     [
+      "Contribuyentes actuales",
+      "Pagan una obra muy cara cuyos beneficios se reparten en décadas."
+     ],
+     [
+      "Desarrolladores inmobiliarios",
+      "Si se les exige retener el agua de lluvia, suben sus costos de construcción."
+     ]
+    ],
+    "corto": "Lo urgente es asistir a las familias afectadas y mejorar las alertas; una red nueva no se construye en meses.",
+    "largo": "Con inversión sostenida bajan los daños de cada lluvia fuerte y sube la capacidad productiva de la ciudad. Sin ella, el crecimiento urbano agrava el problema.",
+    "supuestos": [
+     "Que la estimación de 2014 siga siendo un orden de magnitud válido; el costo actual no se conoce",
+     "Que los municipios y el Gobierno central logren coordinarse",
+     "Que las obras reciban mantenimiento"
+    ],
+    "conclusion": "Hay un argumento fuerte para que el Estado financie el drenaje, porque es una falla de mercado. Pero con un déficit fiscal alto conviene empezar por los puntos críticos y sumar reglas para que los nuevos edificios retengan su propia agua."
+   }
+  },
+  {
+   "id": "trigo-superficie-2026",
    "fecha": "2026-12-21",
+   "medio": "Revista Plus",
+   "url": "https://revistaplus.com.py/2026/12/21/superficie-sembrada-de-trigo-cae-244-en-2026-y-profundiza-su-retroceso-historico/",
+   "titulo": "Se siembra 24,4 % menos trigo: a qué renuncia un productor cuando decide qué hacer con su tierra",
+   "unidad": "micro",
+   "tema": "1.1",
+   "kc": "eleccion",
+   "sector": [
+    "agro"
+   ],
+   "resumen": "En la campaña de invierno de 2026 se sembraron 297.087 hectáreas de trigo en la Región Oriental, 95.803 menos que en 2025 (−24,4 %), según el informe del INBIO que publica Revista Plus. En 2014 eran 631.689 hectáreas: la caída es de 53 %. En cambio, creció el suelo con cobertura agrícola, que se usa para proteger la tierra antes de la siguiente siembra.",
+   "contexto": "La tierra es un recurso escaso: la hectárea que este invierno lleva trigo no puede llevar a la vez un cultivo de cobertura. Elegir un uso significa renunciar al otro, y eso es el costo de oportunidad. El trigo da un ingreso ahora; la cobertura no se vende, pero conserva el suelo y prepara la campaña siguiente. El artículo no explica por qué cayó el trigo. Sobre la cobertura verde, el INBIO dice que influyen la duración de los cultivos de zafriña, el calendario de siembra y las condiciones comerciales de los granos de invierno. La teoría sugiere una lectura: si el beneficio esperado del trigo baja frente a las alternativas, una parte de los productores cambia de uso.",
+   "datos": [
+    [
+     "297.087 ha",
+     "Trigo sembrado en la Región Oriental en 2026"
+    ],
+    [
+     "−24,4 %",
+     "Variación frente a 2025 (392.890 ha)"
+    ],
+    [
+     "−53 %",
+     "Caída frente a 2014 (631.689 ha)"
+    ],
+    [
+     "52.533 ha",
+     "Reducción en Alto Paraná, cerca del 55 % del total"
+    ],
+    [
+     "73.026 ha",
+     "Superficie de canola, que también bajó"
+    ],
+    [
+     "1.243.050 ha",
+     "Cobertura seca (+29,5 % frente a 2025)"
+    ],
+    [
+     "1.129.369 ha",
+     "Cobertura verde"
+    ]
+   ],
+   "clave": [
+    "−24,4 %",
+    "de superficie de trigo en un año"
+   ],
+   "fig": {
+    "k": "barras",
+    "u": "hectáreas de trigo",
+    "rows": [
+     [
+      "2014",
+      631689
+     ],
+     [
+      "2025",
+      392890
+     ],
+     [
+      "2026",
+      297087,
+      1
+     ]
+    ]
+   },
+   "cap": "La superficie de trigo en la Región Oriental es menos de la mitad que en 2014. Cada hectárea que sale del trigo queda libre para otro uso: ese es el corazón de la elección económica.",
+   "pasos": [
+    "La tierra y el tiempo entre campañas son limitados (escasez)",
+    "El productor compara lo que espera ganar con el trigo y con sus alternativas",
+    "Si el trigo rinde menos que otra opción, su costo de oportunidad es alto",
+    "Una parte de la tierra pasa a otros usos, como la cobertura del suelo",
+    "Baja la superficie de trigo y, si el rendimiento no cambia, también su oferta"
+   ],
+   "conceptos": [
+    [
+     "Escasez",
+     "Los recursos son limitados frente a las necesidades, así que hay que elegir."
+    ],
+    [
+     "Costo de oportunidad",
+     "El valor de la mejor alternativa a la que se renuncia."
+    ],
+    [
+     "Factores de producción",
+     "Tierra, trabajo, capital y capacidad empresarial."
+    ],
+    [
+     "Oferta competitiva",
+     "Dos productos que compiten por los mismos recursos: producir más de uno implica producir menos del otro."
+    ]
+   ],
+   "diagramas": [
+    "oferta-demanda"
+   ],
+   "rel": [
+    "el-nino-cosecha",
+    "agro-oferta",
+    "maiz-exportaciones"
+   ],
+   "pregunta": {
+    "q": "Un productor deja de sembrar trigo y usa esa hectárea para cobertura del suelo. ¿Cuál es el costo de oportunidad de su decisión?",
+    "opts": [
+     "La ganancia que habría obtenido con el trigo",
+     "El precio de la hectárea de tierra",
+     "Todo lo que gastó en la campaña anterior",
+     "Cero, porque la cobertura no se vende"
+    ],
+    "ok": 0,
+    "fb": "El costo de oportunidad es el valor de la mejor alternativa a la que se renuncia: aquí, la ganancia esperada del trigo."
+   },
+   "evaluacion": {
+    "ganan": [
+     [
+      "Productores que cambian de uso",
+      "Si eligieron bien, usan la tierra en algo que les rinde más o que cuida el suelo."
+     ],
+     [
+      "Las campañas siguientes",
+      "La cobertura conserva el suelo y prepara el terreno."
+     ]
+    ],
+    "pierden": [
+     [
+      "Molinos y panaderías",
+      "Con menos trigo local pueden depender más del importado, si el rendimiento no compensa."
+     ],
+     [
+      "Proveedores y trabajadores de la campaña de invierno",
+      "Menos hectáreas de trigo significan menos actividad en esos meses."
+     ]
+    ],
+    "corto": "Con menos superficie, la oferta local de trigo tiende a bajar, salvo que el rendimiento por hectárea haya mejorado.",
+    "largo": "Si la tendencia sigue, el país se especializa aún más en los cultivos de verano; a cambio, un suelo mejor cuidado puede sostener la producción futura.",
+    "supuestos": [
+     "Que los productores decidan sobre todo por el beneficio esperado",
+     "Que el rendimiento por hectárea no cambie mucho",
+     "Que el trigo importado esté disponible a precios parecidos"
+    ],
+    "conclusion": "Sembrar menos trigo no es malo en sí: puede ser una decisión racional si otra opción vale más. El costo aparece si el país pierde diversificación y depende más del trigo importado."
+   }
+  },
+  {
+   "id": "argentina-imprevisibilidad-industria",
+   "fecha": "2026-12-22",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.py/negocios/2026/12/22/imprevisibilidad-y-proteccionismo-argentino-limitaron-desarrollo-industrial-afirma-ministro/",
+   "titulo": "El ministro de Industria culpa al proteccionismo argentino: sin reglas estables, las fábricas no invierten",
+   "unidad": "global",
+   "tema": "4.4",
+   "kc": "interdependencia",
+   "mundo": [
+    "argentina"
+   ],
+   "sector": [
+    "industria",
+    "comercio"
+   ],
+   "resumen": "El ministro de Industria y Comercio, Marco Riquelme, afirmó que la incertidumbre para vender a Argentina frena inversiones y limita la industria que Paraguay esperaba desarrollar dentro del Mercosur, según La Nación. Su argumento: quien se endeuda para producir más puede quedarse con la deuda, máquinas paradas y sin mercado si Argentina vuelve a políticas proteccionistas.",
+   "contexto": "En teoría, pertenecer al Mercosur le da a un país pequeño un mercado mucho más grande. Eso permite producir en gran escala, bajar el costo por unidad y especializarse. Pero para aprovecharlo hay que invertir antes de vender, y nadie invierte si cree que la frontera puede cerrarse. Riquelme habla de una asimetría: según él, los exportadores argentinos pueden planificar sus ventas a Paraguay, pero los paraguayos no tuvieron las mismas condiciones. También ve a Argentina como un paso intermedio para crecer antes de competir en Brasil. Es la mirada del Gobierno paraguayo; el artículo no recoge la respuesta argentina.",
+   "datos": [
+    [
+     "< 1 %",
+     "Argentinos que podrían nombrar tres marcas paraguayas, según cree el ministro (es una opinión, no una encuesta)"
+    ]
+   ],
+   "clave": [
+    "Riesgo",
+    "de quedar con deuda, capacidad ociosa y sin mercado"
+   ],
+   "fig": {
+    "k": "arancel"
+   },
+   "cap": "Visto desde el país que se protege: un arancel u otra barrera sube el precio interno y reduce las importaciones. Esa cantidad que deja de importar es la que el exportador paraguayo ya no puede vender.",
+   "pasos": [
+    "El Mercosur promete un mercado grande para las empresas paraguayas",
+    "Las políticas comerciales argentinas cambian con cada gobierno",
+    "Endeudarse para ampliar una fábrica se vuelve muy riesgoso",
+    "Las empresas invierten menos (I) y no alcanzan economías de escala",
+    "La industria crece menos y exporta menos"
+   ],
+   "conceptos": [
+    [
+     "Proteccionismo",
+     "Políticas que limitan las importaciones para favorecer a los productores locales."
+    ],
+    [
+     "Economías de escala",
+     "El costo medio baja cuando se produce más."
+    ],
+    [
+     "Capacidad ociosa",
+     "Máquinas y plantas que no se usan del todo."
+    ],
+    [
+     "Integración económica",
+     "Acuerdo entre países para reducir las barreras a su comercio, como el Mercosur."
+    ]
+   ],
+   "diagramas": [
+    "arancel",
+    "exportaciones"
+   ],
+   "rel": [
+    "mercosur-cumbre-montevideo",
+    "exportaciones-brasil-industria",
+    "maquila-nov-2026"
+   ],
+   "pregunta": {
+    "q": "Según el argumento del ministro, ¿por qué la incertidumbre comercial reduce la inversión aunque hoy no haya arancel?",
+    "opts": [
+     "Porque la empresa teme perder el mercado antes de recuperar lo invertido",
+     "Porque sin arancel no hay economías de escala",
+     "Porque los aranceles bajos suben los costos de producción",
+     "Porque el Mercosur prohíbe invertir en otros países"
+    ],
+    "ok": 0,
+    "fb": "Una fábrica se paga en varios años. Si las reglas pueden cambiar antes, el beneficio esperado baja y la empresa prefiere no arriesgarse."
+   },
+   "evaluacion": {
+    "ganan": [
+     [
+      "Productores argentinos protegidos",
+      "Cuando hay barreras, enfrentan menos competencia de productos paraguayos."
+     ]
+    ],
+    "pierden": [
+     [
+      "Industriales paraguayos",
+      "No pueden planificar ni crecer con la escala que daría el mercado vecino."
+     ],
+     [
+      "Consumidores argentinos",
+      "Con barreras tienen menos variedad y pagan precios más altos."
+     ],
+     [
+      "Trabajadores paraguayos",
+      "Menos inversión significa menos empleo industrial."
+     ]
+    ],
+    "corto": "Las empresas siguen vendiendo donde el acceso es más seguro y postergan ampliaciones pensadas para Argentina.",
+    "largo": "Si el bloque consigue reglas estables y mecanismos que se cumplan, la inversión puede crecer; si no, conviene diversificar mercados.",
+    "supuestos": [
+     "Que el acceso al mercado sea el freno principal, y no la logística, la energía o el crédito",
+     "Que las políticas argentinas vuelvan a cambiar con otro gobierno",
+     "Que las empresas paraguayas sean competitivas en precio y calidad"
+    ],
+    "conclusion": "El argumento es sólido: la previsibilidad vale tanto como un arancel bajo. Aun así, viene de una de las partes, y parte de la solución está dentro del país: mejor infraestructura, crédito y más mercados de destino."
+   }
+  },
+  {
+   "id": "prestamos-externos-1648",
+   "fecha": "2026-12-22",
+   "medio": "ABC Color",
+   "url": "https://www.abc.com.py/economia/2026/12/22/us-1648-millones-en-prestamos-externos-en-gestion-y-pendientes-de-aprobacion/",
+   "titulo": "US$ 1.648 millones en préstamos externos en camino: ¿deuda para crecer o para llegar a fin de año?",
+   "unidad": "macro",
+   "tema": "3.7",
+   "kc": "sostenibilidad",
+   "inst": [
+    "mef"
+   ],
+   "sector": [
+    "energia"
+   ],
+   "resumen": "Paraguay tiene US$ 1.648 millones en préstamos externos en gestión o pendientes de aprobación, según un análisis de MF Economía e Inversiones publicado por ABC Color con datos del MEF. De los US$ 1.194 millones en gestión, el 40,2 % es para rutas y logística. Con las Letras del Tesoro y un préstamo del Banco Mundial ya sancionado, el total llega a unos US$ 2.280 millones.",
+   "contexto": "No toda deuda es igual. Un préstamo para rutas, líneas eléctricas o saneamiento puede aumentar la capacidad de producir: es una política de oferta intervencionista y, si funciona, desplaza la OALP a la derecha. En cambio, la deuda de corto plazo para pagar gastos del año no crea capacidad nueva y pasa la cuenta a 2027. El análisis advierte que estos montos no aumentan la deuda de inmediato, porque cada préstamo tiene que aprobarse, firmarse y desembolsarse. El contexto fiscal es ajustado: al 20 de noviembre los impuestos crecían 1,3 %, frente al 8 % previsto, y los ingresos de las binacionales habían caído 15 % a octubre.",
+   "datos": [
+    [
+     "US$ 1.648 M",
+     "Préstamos externos en gestión y pendientes de aprobación"
+    ],
+    [
+     "US$ 1.194 M",
+     "Parte que está en gestión"
+    ],
+    [
+     "40,2 %",
+     "De lo que está en gestión, va a rutas y logística"
+    ],
+    [
+     "US$ 280 M",
+     "Banco Mundial: Logística Multimodal de Itapúa"
+    ],
+    [
+     "US$ 200 M",
+     "BID: Ruta Bioceánica"
+    ],
+    [
+     "US$ 140 M",
+     "Transmisión eléctrica de la ANDE"
+    ],
+    [
+     "US$ 200 M",
+     "Taiwán: programa de vivienda Che Róga Porã"
+    ],
+    [
+     "US$ 300 M",
+     "Línea contingente de la CAF, pendiente en el Congreso"
+    ],
+    [
+     "US$ 154 M",
+     "BID: saneamiento de la cuenca del lago Ypacaraí, pendiente en el Congreso"
+    ]
+   ],
+   "clave": [
+    "US$ 1.648 M",
+    "en préstamos externos en camino"
+   ],
+   "fig": {
+    "k": "oalp"
+   },
+   "cap": "Si los préstamos financian infraestructura productiva y se ejecutan bien, aumenta la producción potencial: la OALP se desplaza a la derecha. La deuda para gastos corrientes no produce ese efecto.",
+   "pasos": [
+    "El Estado pide préstamos para rutas, energía y saneamiento",
+    "Mientras se construye, sube el gasto público (G) y con él la DA",
+    "Terminadas las obras, bajan los costos de transporte y mejora el servicio eléctrico",
+    "Aumenta la capacidad de producir: la OALP se desplaza a la derecha",
+    "Si la economía crece más que los intereses, la deuda es más fácil de pagar"
+   ],
+   "conceptos": [
+    [
+     "Política de oferta intervencionista",
+     "Acción del Estado, como invertir en infraestructura, para aumentar la capacidad productiva."
+    ],
+    [
+     "Infraestructura",
+     "Rutas, puertos, energía y agua que usan todas las empresas."
+    ],
+    [
+     "Sostenibilidad de la deuda",
+     "Capacidad de pagar la deuda sin recortar gastos esenciales ni endeudarse cada vez más."
+    ],
+    [
+     "Línea contingente",
+     "Crédito acordado de antemano que solo se usa si hace falta."
+    ]
+   ],
+   "diagramas": [
+    "politicas-oferta",
+    "politica-fiscal"
+   ],
+   "rel": [
+    "letras-tesoro-cierre-2026",
+    "financiamiento-2027",
+    "corredor-bioceanico",
+    "deficit-2026-mef"
+   ],
+   "pregunta": {
+    "q": "¿Cuál de estos usos de un préstamo tiene más probabilidad de desplazar la OALP a la derecha?",
+    "opts": [
+     "Ampliar la red de transmisión eléctrica",
+     "Pagar aguinaldos atrasados",
+     "Pagar intereses de deuda anterior",
+     "Pagar facturas de proveedores del año"
+    ],
+    "ok": 0,
+    "fb": "La red eléctrica aumenta la capacidad productiva durante años. Los otros usos cubren compromisos ya asumidos: pueden sostener la DA, pero no crean capacidad nueva."
+   },
+   "evaluacion": {
+    "ganan": [
+     [
+      "Exportadores y transportistas",
+      "Mejores rutas y logística bajan sus costos."
+     ],
+     [
+      "Usuarios de la ANDE",
+      "Más transmisión puede reducir cortes, si la obra se ejecuta bien."
+     ],
+     [
+      "Familias que buscan vivienda",
+      "El préstamo de Taiwán financia el programa Che Róga Porã."
+     ]
+    ],
+    "pierden": [
+     [
+      "Contribuyentes futuros",
+      "Pagan el capital y los intereses."
+     ],
+     [
+      "Otros gastos públicos",
+      "Más servicio de deuda deja menos dinero para salud o educación."
+     ]
+    ],
+    "corto": "Pocos efectos inmediatos: la mayoría de los préstamos todavía no está aprobada o firmada.",
+    "largo": "El resultado depende de la calidad de los proyectos: una buena obra eleva el PIB potencial; una mal ejecutada deja solo la deuda.",
+    "supuestos": [
+     "Que el Congreso apruebe los préstamos",
+     "Que las obras se ejecuten a tiempo y sin sobrecostos",
+     "Que las tasas externas y el dólar no encarezcan demasiado los pagos"
+    ],
+    "conclusion": "Endeudarse para infraestructura con alto retorno puede justificarse; hacerlo para cubrir la caja del año solo gana tiempo. Conviene evaluar proyecto por proyecto, no el monto total."
+   }
+  },
+  {
+   "id": "jubilados-ips-reajuste",
+   "fecha": "2026-12-22",
+   "medio": "Última Hora",
+   "url": "https://www.ultimahora.com/jubilados-del-ips-anuncian-protesta-por-reajuste-del-5-5-y-devolucion-de-fondos-retenidos-en-ueno",
+   "mas": [
+    [
+     "ABC Color",
+     "https://www.abc.com.py/nacionales/2026/12/22/caso-ueno-imputan-y-ordenan-detencion-de-extitular-de-ips-jorge-britez-y-otros-mas/",
+     "2026-12-22"
+    ],
+    [
+     "ABC Color",
+     "https://www.abc.com.py/economia/2026/12/19/paraguay-registra-la-tercera-inflacion-mas-reducida-de-la-region-con-22/",
+     "2026-12-19"
+    ]
+   ],
+   "titulo": "Jubilados del IPS piden 5,5 % de aumento: ingreso nominal, ingreso real y un fondo golpeado por Ueno",
+   "unidad": "macro",
+   "tema": "3.3",
+   "kc": "equidad",
+   "inst": [
+    "ips"
+   ],
+   "resumen": "La Unión Nacional de Jubilados pide subir 5,5 % las jubilaciones del IPS y recuperar los US$ 516 millones atrapados en Ueno, según Última Hora. El IPS les respondió que estudiar el pedido llevaría varios meses, y el gremio convocó a una protesta para el 7 de enero. El 22 de diciembre la Fiscalía imputó al extitular del IPS y a exconsejeros por la colocación de esos fondos; es una acusación que la Justicia todavía debe resolver.",
+   "contexto": "Una jubilación fija pierde poder de compra cuando suben los precios. Por eso importa el ingreso real, que descuenta la inflación, y no solo el monto en guaraníes. La inflación interanual fue de 2,2 % en noviembre: un aumento de 5,5 % sería una mejora real de unos 3 puntos, no solo una compensación. Los jubilados responden que el salario mínimo subió 5 % este año, también por encima de la inflación, y que gastan más en salud porque el IPS casi no les entrega medicamentos. El problema es de dónde sale el dinero: el mismo fondo que pagaría el aumento tiene una parte grande inmovilizada en Ueno.",
+   "datos": [
+    [
+     "5,5 %",
+     "Reajuste que piden los jubilados"
+    ],
+    [
+     "5 %",
+     "Aumento del salario mínimo de este año, según el gremio"
+    ],
+    [
+     "2,2 %",
+     "Inflación interanual de noviembre (ABC Color, 19 dic)"
+    ],
+    [
+     "US$ 516 M",
+     "Fondos del IPS retenidos en Ueno"
+    ],
+    [
+     "7 ene",
+     "Protesta convocada frente a la Caja Central del IPS"
+    ]
+   ],
+   "clave": [
+    "5,5 %",
+    "de aumento piden; la inflación es de 2,2 %"
+   ],
+   "fig": {
+    "k": "barras",
+    "u": "%",
+    "rows": [
+     [
+      "Reajuste pedido",
+      5.5,
+      1
+     ],
+     [
+      "Salario mínimo",
+      5
+     ],
+     [
+      "Inflación (nov)",
+      2.2
+     ]
+    ]
+   },
+   "cap": "El reajuste pedido supera a la inflación: la diferencia, unos 3 puntos, sería un aumento del ingreso real de los jubilados.",
+   "pasos": [
+    "Los precios suben y una jubilación fija compra menos",
+    "Los jubilados piden 5,5 %, por encima de la inflación",
+    "El gasto mensual del IPS subiría de forma permanente",
+    "El fondo ya tiene US$ 516 millones inmovilizados en Ueno",
+    "Sin más aportes o sin recuperar el dinero, el fondo se agota antes"
+   ],
+   "conceptos": [
+    [
+     "Ingreso nominal",
+     "El monto de dinero que se cobra, sin descontar la inflación."
+    ],
+    [
+     "Ingreso real",
+     "Lo que ese dinero puede comprar: el ingreso nominal ajustado por la inflación."
+    ],
+    [
+     "Indexación",
+     "Ajustar pagos automáticamente según un índice, como el IPC."
+    ],
+    [
+     "Sostenibilidad del fondo",
+     "Que los aportes y las inversiones alcancen para pagar las jubilaciones futuras."
+    ]
+   ],
+   "diagramas": [],
+   "rel": [
+    "ips-ueno",
+    "ips-fondo-renta",
+    "salario-minimo",
+    "inflacion-nov"
+   ],
+   "pregunta": {
+    "q": "Si las jubilaciones suben 5,5 % y los precios 2,2 %, ¿qué pasa con el ingreso real de los jubilados?",
+    "opts": [
+     "Aumenta alrededor de 3 %",
+     "Aumenta 5,5 %",
+     "Baja 2,2 %",
+     "No cambia"
+    ],
+    "ok": 0,
+    "fb": "El ingreso real crece aproximadamente la diferencia entre el aumento nominal y la inflación: 5,5 % − 2,2 % ≈ 3,3 %."
+   },
+   "evaluacion": {
+    "ganan": [
+     [
+      "Jubilados actuales",
+      "Recuperan y mejoran su poder de compra, sobre todo para alimentos y medicamentos."
+     ],
+     [
+      "Comercios de barrio",
+      "Los jubilados suelen gastar casi todo su ingreso, así que sube el consumo."
+     ]
+    ],
+    "pierden": [
+     [
+      "Trabajadores que hoy aportan",
+      "Si el fondo se gasta antes, su propia jubilación es menos segura."
+     ],
+     [
+      "El Estado",
+      "Podría tener que cubrir el faltante si el fondo no alcanza."
+     ]
+    ],
+    "corto": "No habría aumento inmediato: el estudio técnico llevaría meses y la recuperación de los fondos no tiene fecha.",
+    "largo": "Un reajuste por encima de la inflación cada año solo se sostiene si crecen los aportes, rinden las inversiones o cambian las reglas del sistema.",
+    "supuestos": [
+     "Que la canasta de los jubilados suba igual que el IPC general, cuando ellos gastan más en salud",
+     "Que una parte importante del dinero de Ueno se recupere",
+     "Que el IPS no reciba más aportes del Estado"
+    ],
+    "conclusion": "Proteger las jubilaciones de la inflación es justo y tiene sentido económico. Ir bastante más allá, con el fondo dañado por Ueno, traslada el costo a los futuros jubilados; un ajuste ligado al IPC, con apoyo a los haberes más bajos, equilibraría mejor equidad y sostenibilidad."
+   }
+  },
+  {
+   "id": "frutihorticolas-inundacion-importacion",
+   "fecha": "2026-12-22",
    "medio": "ABC Color",
    "url": "https://www.abc.com.py/economia/2026/12/21/escasez-y-suba-de-precios-en-el-abasto-por-inundacion-denuncian-falta-de-sensibilidad-del-mag/",
    "mas": [
@@ -485,6 +1150,16 @@
      "Última Hora",
      "https://www.ultimahora.com/el-nino-complica-el-transporte-de-cargas-y-genera-sobrecostos-en-exportaciones-e-importaciones",
      "2026-12-20"
+    ],
+    [
+     "La Nación",
+     "https://www.lanacion.com.py/negocios/2026/12/21/mercado-de-abasto-reporta-encarecimiento-de-frutas-y-hortalizas-pero-sin-confirmar-desabastecimiento/",
+     "2026-12-21"
+    ],
+    [
+     "La Tribuna",
+     "https://www.latribuna.com.py/negocios/economia/2026/12/22/suben-los-precios-de-alimentos-a-dos-dias-de-nochebuena/",
+     "2026-12-22"
     ]
    ],
    "titulo": "Faltan tomate, cebolla y naranja en el Abasto: la inundación cierra fronteras y las trabas a la importación agravan la escasez",
@@ -502,8 +1177,8 @@
     "argentina",
     "brasil"
    ],
-   "resumen": "Los importadores del Mercado de Abasto denuncian falta de frutas y verduras y precios en alza justo antes de las fiestas. La crecida del Pilcomayo cerró el puente Loyola (Puerto Falcón–Clorinda) y, según ABC Color, 16 de 22 pasos fronterizos afectados están totalmente clausurados. Además, el MAG mantiene restricciones para importar tomate, cebolla, naranja, batata, limón y lechuga; según la asociación de importadores, el 95 % de la cebolla que se vende hoy es de contrabando.",
-   "contexto": "Dos frenos actúan a la vez sobre la oferta de frutihortícolas. El primero es físico: las inundaciones de El Niño cortan rutas y puentes, y los camiones deben desviarse a Encarnación–Posadas, con más tiempo y más flete. El segundo es una política: los permisos de importación funcionan como un cupo que protege a los productores nacionales, pero cuando la cosecha local se atrasa por las lluvias, el cupo deja al mercado sin oferta suficiente y el precio sube. La DNIT y el Senave dieron prioridad al despacho de perecederos, pero el MAG sostiene que hay cebolla en el campo y que el problema es el secado. Es un ejemplo claro del costo de la protección comercial para los consumidores.",
+   "resumen": "Los importadores del Mercado de Abasto denuncian falta de frutas y verduras y precios en alza justo antes de las fiestas. La crecida del Pilcomayo cerró el puente Loyola (Puerto Falcón–Clorinda) y, según ABC Color, 16 de 22 pasos fronterizos afectados están totalmente clausurados. Además, el MAG mantiene restricciones para importar tomate, cebolla, naranja, batata, limón y lechuga; según la asociación de importadores, el 95 % de la cebolla que se vende hoy es de contrabando. El director del Abasto, Ernesto Fonseca, reconoce precios elevados del tomate, la cebolla y el locote, pero descarta por ahora un desabastecimiento generalizado (La Nación y La Tribuna).",
+   "contexto": "Dos frenos actúan a la vez sobre la oferta de frutihortícolas. El primero es físico: las inundaciones de El Niño cortan rutas y puentes, y los camiones deben desviarse a Encarnación–Posadas, con más tiempo y más flete. El segundo es una política: los permisos de importación funcionan como un cupo que protege a los productores nacionales, pero cuando la cosecha local se atrasa por las lluvias, el cupo deja al mercado sin oferta suficiente y el precio sube. La DNIT y el Senave dieron prioridad al despacho de perecederos, pero el MAG sostiene que hay cebolla en el campo y que el problema es el secado. Es un ejemplo claro del costo de la protección comercial para los consumidores. También falta información: la báscula del Abasto no funciona hace tiempo y nadie mide con precisión cuánta mercadería entra, lo que dificulta anticipar faltantes.",
    "datos": [
     [
      "16 de 22",
@@ -524,6 +1199,10 @@
     [
      "7",
      "Productos que faltan en el Abasto (naranja, cebolla, tomate, locote, batata, limón y lechuga)"
+    ],
+    [
+     "≈ 3 días",
+     "Tiempo que cerca del 80 % del Abasto estuvo sin luz tras el temporal (La Nación)"
     ]
    ],
    "clave": [
@@ -1138,148 +1817,6 @@
    }
   },
   {
-   "id": "recaudacion-sectores-2026",
-   "fecha": "2026-12-21",
-   "medio": "Última Hora",
-   "url": "https://www.ultimahora.com/comercios-y-servicios-concentraron-el-71-de-la-recaudacion-de-impuestos",
-   "titulo": "Comercio y servicios aportan el 71 % de los impuestos internos; el campo, solo el 8 %",
-   "unidad": "macro",
-   "tema": "3.6",
-   "kc": "equidad",
-   "inst": [
-    "dnit"
-   ],
-   "sector": [
-    "agro",
-    "comercio"
-   ],
-   "resumen": "Según la DNIT, entre enero y noviembre de 2026 el sector terciario (comercio y servicios) aportó el 71 % de los impuestos internos, unos G. 17,7 billones (US$ 2.818 millones). La industria y la energía aportaron el 21 % (G. 5,4 billones) y el sector primario, apenas el 8 % (G. 2 billones), del cual la agricultura es el 80 %. En el terciario, los impuestos indirectos fueron el 53 % y los directos, el 47 %.",
-   "contexto": "La estructura de la recaudación muestra quién financia al Estado. El agro produce una parte importante del PIB y de las exportaciones, pero aporta solo el 8 % de los impuestos internos, en parte porque las exportaciones no pagan IVA y por sus regímenes especiales. En cambio, el comercio y los servicios concentran la recaudación, y más de la mitad de lo que se cobra en todos los sectores son impuestos indirectos como el IVA, que pesan más sobre los hogares de menos ingresos. Esto alimenta el debate sobre la equidad del sistema tributario y sobre cómo reducir el déficit fiscal.",
-   "datos": [
-    [
-     "71 %",
-     "Parte de los impuestos internos que aporta comercio y servicios (ene-nov 2026)"
-    ],
-    [
-     "G. 17,7 bill.",
-     "Aporte del sector terciario (≈ US$ 2.818 M)"
-    ],
-    [
-     "21 %",
-     "Aporte del sector secundario (G. 5,4 billones)"
-    ],
-    [
-     "8 %",
-     "Aporte del sector primario (G. 2 billones)"
-    ],
-    [
-     "36 %",
-     "Participación del comercio en el total del terciario"
-    ],
-    [
-     "62 %",
-     "Peso de los impuestos indirectos en el sector secundario"
-    ]
-   ],
-   "clave": [
-    "8 %",
-    "de los impuestos internos aporta el campo"
-   ],
-   "fig": {
-    "k": "barras",
-    "u": "%",
-    "rows": [
-     [
-      "Comercio y servicios",
-      71,
-      1
-     ],
-     [
-      "Industria, energía y construcción",
-      21
-     ],
-     [
-      "Agro y ganadería",
-      8
-     ]
-    ]
-   },
-   "cap": "Participación de cada sector en la recaudación de impuestos internos de la DNIT (enero-noviembre 2026).",
-   "pasos": [
-    "El Estado necesita ingresos para financiar su gasto",
-    "La DNIT cobra impuestos directos (renta) e indirectos (IVA, selectivos)",
-    "Comercio y servicios aportan el 71 %; el agro, el 8 %",
-    "La mayor parte de lo cobrado son impuestos indirectos",
-    "Se abre el debate sobre equidad y sobre cómo cerrar el déficit"
-   ],
-   "conceptos": [
-    [
-     "Impuesto directo",
-     "Grava el ingreso o la riqueza de quien lo paga (por ejemplo, el IRE o el IRP)."
-    ],
-    [
-     "Impuesto indirecto",
-     "Grava el gasto en bienes y servicios (por ejemplo, el IVA)."
-    ],
-    [
-     "Impuesto regresivo",
-     "Pesa proporcionalmente más sobre los ingresos bajos."
-    ],
-    [
-     "Presión tributaria",
-     "Recaudación de impuestos como porcentaje del PIB."
-    ]
-   ],
-   "diagramas": [
-    "politica-fiscal",
-    "lorenz"
-   ],
-   "rel": [
-    "recaudacion-noviembre",
-    "deficit-2026-mef"
-   ],
-   "pregunta": {
-    "q": "¿Por qué un sistema que recauda sobre todo con impuestos indirectos suele considerarse regresivo?",
-    "opts": [
-     "Porque los hogares de menores ingresos gastan una parte mayor de su ingreso en consumo gravado",
-     "Porque los ricos pagan más IVA en porcentaje de su ingreso",
-     "Porque los impuestos indirectos solo los pagan las empresas",
-     "Porque reducen la demanda agregada"
-    ],
-    "ok": 0,
-    "fb": "El IVA es igual para todos, pero los hogares pobres consumen casi todo su ingreso, así que pagan una proporción mayor que los ricos, que ahorran más."
-   },
-   "evaluacion": {
-    "ganan": [
-     [
-      "Productores agropecuarios",
-      "Aportan una parte de los impuestos menor que su peso en la economía."
-     ],
-     [
-      "Estado",
-      "Recauda de forma simple y segura a través del consumo."
-     ]
-    ],
-    "pierden": [
-     [
-      "Hogares de menores ingresos",
-      "Cargan con los impuestos indirectos, que pesan más en su presupuesto."
-     ],
-     [
-      "Comercio y servicios formales",
-      "Concentran la carga tributaria y compiten con la informalidad."
-     ]
-    ],
-    "corto": "Con un déficit de 3,5 %-3,6 % del PIB, la estructura de la recaudación será parte del debate sobre nuevos ingresos en 2027.",
-    "largo": "Una base tributaria más amplia y más peso de los impuestos directos podría mejorar la equidad y las finanzas públicas, aunque gravar más al agro podría afectar su competitividad exportadora.",
-    "supuestos": [
-     "Que los datos por actividad del RUC reflejen bien el origen real de los ingresos",
-     "Que el agro no pague otros tributos fuera de la DNIT que cambien el cuadro"
-    ],
-    "conclusion": "La recaudación se apoya en el consumo y en el comercio más que en el agro; es eficiente para cobrar, pero plantea dudas de equidad que el debate fiscal no puede ignorar."
-   }
-  },
-  {
    "id": "ueno-cartera-mal-clasificada",
    "fecha": "2026-12-18",
    "medio": "ABC Color",
@@ -1418,573 +1955,6 @@
     ],
     "conclusion": "El informe muestra por qué el mercado bancario necesita regulación: sin información confiable, los depositantes no pueden elegir bien. La pregunta abierta es por qué la supervisión no lo vio a tiempo."
    }
-  },
-  {
-   "id": "carne-faena-appec",
-   "fecha": "2026-12-18",
-   "medio": "Última Hora",
-   "url": "https://www.ultimahora.com/sector-carnico-faena-disminuye-y-vaticinan-un-complicado-2027",
-   "titulo": "Carne: la faena más baja en diez años y los ganaderos acusan a los frigoríficos de no trasladar los precios",
-   "unidad": "micro",
-   "tema": "2.11",
-   "kc": "equidad",
-   "sector": [
-    "agro"
-   ],
-   "inst": [
-    "bcp"
-   ],
-   "resumen": "La Asociación Paraguaya de Productores y Exportadores de Carne (APPEC) informó que 2026 cerrará con la faena más baja de la última década, aunque con el mayor número de mercados abiertos y el precio de exportación más alto de la historia, según Última Hora. Los ganaderos se quejan de que esos precios no llegan completos al productor cuando los frigoríficos faenan menos y compiten poco por el ganado. Prevén un 2027 difícil por las inundaciones y piden más control de la Conacom y previsibilidad cambiaria al BCP.",
-   "contexto": "Pocos frigoríficos compran el ganado de miles de productores: es un mercado con poder de compra concentrado (oligopsonio). La APPEC dice que en setiembre y noviembre, cuando las plantas cerraron o faenaron animales propios, el precio al productor cayó, y en octubre, cuando compitieron, subió; cita un estudio de la Conacom sobre 2021-2025. Además, los costos en dólares subieron más que el precio del ganado y el gremio culpa a la baja del dólar, que reduce los ingresos en guaraníes de los exportadores. Las inundaciones pueden aumentar la mortandad y bajar la preñez, lo que reduciría la oferta de terneros en los próximos años.",
-   "datos": [
-    [
-     "10 años",
-     "La faena de 2026 es la más baja de la década (APPEC)"
-    ],
-    [
-     "Récord",
-     "Precio de exportación de la carne paraguaya en 2026"
-    ],
-    [
-     "2021-2025",
-     "Periodo del estudio de la Conacom sobre el mercado de ganado"
-    ],
-    [
-     "3 meses",
-     "De caídas del precio al productor en 2026, según la APPEC"
-    ]
-   ],
-   "clave": [
-    "10 años",
-    "sin una faena tan baja como la de 2026"
-   ],
-   "fig": {
-    "k": "mercado",
-    "mueve": "D",
-    "dir": -1
-   },
-   "cap": "Mercado de ganado gordo: cuando los frigoríficos faenan menos o usan hacienda propia, cae la demanda de ganado de los productores (D a la izquierda) y baja el precio que cobra el ganadero, aunque el precio de exportación sea alto.",
-   "pasos": [
-    "Pocos frigoríficos compran el ganado de muchos productores",
-    "En algunos meses las plantas faenan menos o usan animales propios",
-    "Cae la demanda de ganado y el precio al productor baja",
-    "El precio alto de exportación queda en manos de la industria",
-    "Los ganaderos ganan menos, invierten menos y la oferta futura se reduce"
-   ],
-   "conceptos": [
-    [
-     "Oligopsonio",
-     "Mercado con pocos compradores que pueden influir en el precio que pagan"
-    ],
-    [
-     "Poder de mercado",
-     "Capacidad de una empresa de fijar precios distintos a los de competencia perfecta"
-    ],
-    [
-     "Integración vertical",
-     "Cuando una empresa controla varias etapas de la cadena, como frigoríficos que crían su propio ganado"
-    ],
-    [
-     "Autoridad de competencia",
-     "Organismo (la Conacom) que vigila y sanciona prácticas que reducen la competencia"
-    ]
-   ],
-   "diagramas": [
-    "oferta-demanda",
-    "monopolio"
-   ],
-   "rel": [
-    "carne-usda-2027",
-    "capeco-dolar-1500m"
-   ],
-   "pregunta": {
-    "q": "Según la APPEC, ¿por qué el precio récord de exportación no llega completo al ganadero?",
-    "opts": [
-     "Porque hay pocos frigoríficos y, cuando compiten menos por el ganado, pagan menos al productor",
-     "Porque el Gobierno fija un precio máximo para el ganado",
-     "Porque la demanda mundial de carne cayó en 2026",
-     "Porque el arancel de exportación absorbe la diferencia"
-    ],
-    "ok": 0,
-    "fb": "La concentración de compradores da poder de mercado a los frigoríficos: cuando faenan menos o usan ganado propio, la demanda de hacienda cae y el precio al productor baja aunque el de exportación sea alto."
-   },
-   "evaluacion": {
-    "ganan": [
-     [
-      "Frigoríficos exportadores",
-      "Venden a precios récord y, según la APPEC, pagan menos por el ganado cuando compiten poco"
-     ]
-    ],
-    "pierden": [
-     [
-      "Ganaderos",
-      "Reciben menos que lo que justificaría el precio de exportación y enfrentan costos en dólares más altos"
-     ],
-     [
-      "Trabajadores de la industria cárnica",
-      "Menos faena significa menos jornadas en las plantas"
-     ]
-    ],
-    "corto": "Las inundaciones complican la logística y pueden reducir la faena de enero; luego, al reabrirse caminos, podría llegar mucho ganado de golpe y bajar el precio.",
-    "largo": "Menos terneros y menor inversión ganadera reducirían la oferta de carne y las exportaciones; más competencia entre plantas transmitiría mejor los precios.",
-    "supuestos": [
-     "Que la queja de la APPEC refleje poder de mercado y no solo cambios de oferta y demanda",
-     "Que la demanda mundial de carne se mantenga alta en 2027"
-    ],
-    "conclusion": "Es un ejemplo de poder de mercado en una cadena exportadora, pero se basa en la versión de los productores: la evaluación de la Conacom es clave para saber si hay abuso o solo un mercado concentrado."
-   }
-  },
-  {
-   "id": "catedral-farmacenter-conacom",
-   "fecha": "2026-12-19",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.py/negocios_edicion_impresa/2026/12/19/catedral-y-farmacenter-con-luz-verde-de-la-conacom/",
-   "titulo": "La Conacom aprueba sin condiciones la fusión de Farmacias Catedral y Farmacenter",
-   "unidad": "micro",
-   "tema": "2.11",
-   "kc": "intervencion",
-   "sector": [
-    "comercio"
-   ],
-   "resumen": "La Comisión Nacional de la Competencia (Conacom) autorizó sin condiciones la concentración entre Farmacias Catedral y Farmacenter mediante la Resolución D/AL n.º 106/2026, según La Nación. Las dos cadenas operarán como una sola empresa con más de 500 sucursales y más de 3.000 empleados en todo el país. La empresa promete más variedad de productos y la unificación de sus programas de beneficios.",
-   "contexto": "Las fusiones grandes deben pasar por el control de concentraciones de la Conacom, que analiza si la operación reduce la competencia hasta el punto de perjudicar a los consumidores. Una cadena más grande puede lograr economías de escala (comprar más barato, logística común) y trasladar parte del ahorro a los precios; pero también gana poder de mercado y podría subir precios o reducir la atención donde queda sin competidores. Los medicamentos tienen demanda inelástica, porque son necesarios, lo que hace más importante vigilar la competencia. La información publicada viene en buena parte de la propia empresa; la resolución completa está en el sitio de la Conacom.",
-   "datos": [
-    [
-     "+500",
-     "Sucursales de la empresa fusionada"
-    ],
-    [
-     "+3.000",
-     "Colaboradores"
-    ],
-    [
-     "N.º 106/2026",
-     "Resolución de la Conacom que autoriza la fusión sin condiciones"
-    ],
-    [
-     "+120 años",
-     "Historia de Farmacias Catedral"
-    ]
-   ],
-   "clave": [
-    "+500",
-    "sucursales tendrá la cadena fusionada"
-   ],
-   "fig": {
-    "k": "monopolio"
-   },
-   "cap": "Si la fusión da poder de mercado, la empresa produce donde IMg = CMg y cobra un precio mayor que en competencia; si genera economías de escala, el costo baja y el efecto sobre el precio puede compensarse.",
-   "pasos": [
-    "Dos de las cadenas de farmacias más grandes se fusionan",
-    "La Conacom analiza si la operación reduce demasiado la competencia",
-    "La aprueba sin condiciones",
-    "La nueva empresa puede ahorrar costos por escala, pero también gana poder de mercado",
-    "El efecto sobre los precios depende de la competencia que quede en cada zona"
-   ],
-   "conceptos": [
-    [
-     "Fusión (concentración)",
-     "Unión de dos empresas en una sola"
-    ],
-    [
-     "Economías de escala",
-     "Baja del costo medio al producir o vender más"
-    ],
-    [
-     "Poder de mercado",
-     "Capacidad de fijar precios por encima del costo marginal"
-    ],
-    [
-     "Control de concentraciones",
-     "Revisión de la autoridad de competencia antes de autorizar una fusión"
-    ]
-   ],
-   "diagramas": [
-    "monopolio",
-    "ped-ingreso"
-   ],
-   "rel": [
-    "carne-faena-appec"
-   ],
-   "pregunta": {
-    "q": "¿Qué argumento podría justificar que la Conacom apruebe una fusión entre dos grandes cadenas?",
-    "opts": [
-     "Que las economías de escala bajen los costos y no se reduzca la competencia de forma significativa",
-     "Que la demanda de medicamentos es muy elástica",
-     "Que toda fusión baja los precios automáticamente",
-     "Que las farmacias son un monopolio natural"
-    ],
-    "ok": 0,
-    "fb": "Una fusión puede aprobarse si los ahorros de costos (economías de escala) y la competencia que queda en el mercado hacen poco probable que los consumidores paguen más."
-   },
-   "evaluacion": {
-    "ganan": [
-     [
-      "Accionistas de las cadenas",
-      "Pueden ahorrar costos y ganar participación de mercado"
-     ],
-     [
-      "Consumidores, si se trasladan los ahorros",
-      "Más variedad y beneficios unificados, según la empresa"
-     ]
-    ],
-    "pierden": [
-     [
-      "Farmacias independientes",
-      "Compiten con una cadena más grande con mejores condiciones de compra"
-     ],
-     [
-      "Consumidores en zonas con poca competencia",
-      "Podrían enfrentar precios más altos por la demanda inelástica de medicamentos"
-     ],
-     [
-      "Algunos trabajadores",
-      "Las fusiones suelen cerrar sucursales superpuestas"
-     ]
-    ],
-    "corto": "La integración será gradual y la empresa asegura que no se interrumpirá la atención; los precios no deberían cambiar mucho al inicio.",
-    "largo": "Si la cadena gana mucho poder de mercado, podría subir márgenes; si aprovecha la escala y sigue habiendo competencia, puede bajar costos y precios.",
-    "supuestos": [
-     "Que la Conacom haya medido bien la competencia en cada zona del país",
-     "Que las promesas de la empresa (más variedad y beneficios) se cumplan"
-    ],
-    "conclusion": "La aprobación muestra cómo el Estado vigila el poder de mercado, pero el resultado para los consumidores dependerá de que la competencia siga viva; conviene leer la resolución completa de la Conacom."
-   }
-  },
-  {
-   "id": "inflacion-region-nov",
-   "fecha": "2026-12-19",
-   "medio": "ABC Color",
-   "url": "https://www.abc.com.py/economia/2026/12/19/paraguay-registra-la-tercera-inflacion-mas-reducida-de-la-region-con-22/",
-   "titulo": "Con 2,2 %, Paraguay tiene la inflación más baja del Mercosur y la tercera de América Latina",
-   "unidad": "macro",
-   "tema": "3.4",
-   "kc": "interdependencia",
-   "mundo": [
-    "brasil",
-    "argentina"
-   ],
-   "resumen": "Un análisis de MF Economía publicado por ABC Color, con datos recopilados por Bloomberg, ubica a Paraguay como la tercera economía con menor inflación entre 16 países de América Latina en noviembre (2,2 % interanual), detrás de Costa Rica (0,78 %) y Ecuador (2 %). Es la más baja del Mercosur: Brasil tuvo 4,82 %, Uruguay 5,04 %, Bolivia 7,83 % y Argentina 31,9 %. En Brasil, Chile, Colombia, México y Perú la inflación se aceleró, sobre todo por los combustibles.",
-   "contexto": "La inflación baja y estable da previsibilidad a empresas y hogares y protege el poder de compra. Pero el análisis advierte que la suba de precios en los socios comerciales es un riesgo: Paraguay importa bienes, insumos y combustibles, y esa inflación puede llegar por los precios de importación (inflación importada), según cómo se mueva el tipo de cambio. Si en la región los bancos centrales mantienen tasas altas para frenar los precios, el crédito se encarece y la demanda de los vecinos crece menos. En Argentina la inflación mensual bajó a 1,5 %, la menor del año, aunque la anual sigue en 31,9 %.",
-   "datos": [
-    [
-     "2,2 %",
-     "Inflación interanual de Paraguay en noviembre"
-    ],
-    [
-     "3.º",
-     "Lugar de Paraguay entre 16 países (de menor a mayor inflación)"
-    ],
-    [
-     "4,82 %",
-     "Brasil"
-    ],
-    [
-     "5,04 %",
-     "Uruguay"
-    ],
-    [
-     "7,83 %",
-     "Bolivia"
-    ],
-    [
-     "31,9 %",
-     "Argentina (1,5 % mensual, la menor del año)"
-    ],
-    [
-     "6,27 %",
-     "Perú, con meta de 2 %"
-    ]
-   ],
-   "clave": [
-    "2,2 %",
-    "la inflación más baja del Mercosur en noviembre"
-   ],
-   "fig": {
-    "k": "barras",
-    "u": "%",
-    "rows": [
-     [
-      "Costa Rica",
-      0.78,
-      0
-     ],
-     [
-      "Ecuador",
-      2.0,
-      0
-     ],
-     [
-      "Paraguay",
-      2.2,
-      1
-     ],
-     [
-      "México",
-      3.88,
-      0
-     ],
-     [
-      "Chile",
-      4.8,
-      0
-     ],
-     [
-      "Brasil",
-      4.82,
-      0
-     ],
-     [
-      "Uruguay",
-      5.04,
-      0
-     ],
-     [
-      "Bolivia",
-      7.83,
-      0
-     ]
-    ]
-   },
-   "cap": "Inflación interanual de noviembre de 2026 en países seleccionados (Bloomberg, vía ABC Color). Argentina (31,9 %) y Venezuela (306,8 %) no se dibujan por escala.",
-   "pasos": [
-    "En la región suben los combustibles y se acelera la inflación",
-    "Los bancos centrales vecinos mantienen tasas altas",
-    "Paraguay importa bienes, insumos y combustibles de esos países",
-    "Si el guaraní se debilita, esos precios llegan a Paraguay: inflación importada",
-    "El BCP debe cuidar que la inflación siga cerca de su meta"
-   ],
-   "conceptos": [
-    [
-     "Inflación interanual",
-     "Variación del nivel de precios frente al mismo mes del año anterior"
-    ],
-    [
-     "Inflación importada",
-     "Suba de precios internos causada por bienes importados más caros"
-    ],
-    [
-     "Meta de inflación",
-     "Nivel de inflación que el banco central se compromete a alcanzar (en Paraguay, 3,5 %)"
-    ],
-    [
-     "Inflación por costos",
-     "Suba de precios causada por mayores costos de producción, como los combustibles"
-    ]
-   ],
-   "diagramas": [
-    "da-oa-oacp",
-    "tipo-cambio"
-   ],
-   "rel": [
-    "inflacion-nov",
-    "tpm-diciembre"
-   ],
-   "pregunta": {
-    "q": "¿Por qué la aceleración de la inflación en Brasil y Chile puede afectar a Paraguay aunque su inflación sea baja?",
-    "opts": [
-     "Porque Paraguay importa bienes, insumos y combustibles cuyos precios pueden subir",
-     "Porque el BCP debe copiar las tasas de esos países",
-     "Porque la inflación de un país siempre es igual a la de sus vecinos",
-     "Porque sube la demanda de guaraníes y el guaraní se deprecia"
-    ],
-    "ok": 0,
-    "fb": "Con economías abiertas, la suba de precios de los socios entra por las importaciones (inflación importada), sobre todo si el guaraní se deprecia."
-   },
-   "evaluacion": {
-    "ganan": [
-     [
-      "Hogares paraguayos",
-      "Una inflación baja protege su poder de compra"
-     ],
-     [
-      "Importadores",
-      "Compran en un entorno de precios estables y guaraní fuerte"
-     ]
-    ],
-    "pierden": [
-     [
-      "Exportadores a la región",
-      "Si los vecinos frenan su demanda por tasas altas, venden menos"
-     ],
-     [
-      "Deudores en la región",
-      "Las tasas altas encarecen el crédito en los países vecinos"
-     ]
-    ],
-    "corto": "La inflación paraguaya debería seguir cerca del 2 %-3 % en los próximos meses, pero los combustibles y el tipo de cambio son el principal riesgo.",
-    "largo": "Mantener la inflación baja sostiene la credibilidad del BCP y la inversión; si la región sigue con inflación alta, la presión importada puede crecer.",
-    "supuestos": [
-     "Que el guaraní no se deprecie con fuerza",
-     "Que los precios internacionales de los combustibles no sigan subiendo"
-    ],
-    "conclusion": "La inflación baja es una fortaleza de Paraguay frente a la región, pero no lo aísla: como economía abierta, depende de lo que pase con los combustibles, el dólar y sus vecinos."
-   }
-  },
-  {
-   "id": "indice-inversion-paraguay",
-   "fecha": "2026-12-18",
-   "medio": "ABC Color",
-   "url": "https://www.abc.com.py/economia/2026/12/18/paraguay-se-posiciona-como-el-destino-mas-atractivo-para-invertir/",
-   "titulo": "Un índice ubica a Paraguay como el destino más recomendado para invertir en Iberoamérica",
-   "unidad": "global",
-   "tema": "4.8",
-   "kc": "cambio",
-   "resumen": "Según el Índice Internacional de Riesgo País 2026 del Adam Smith Center for Economic Freedom, publicado por Bloomberg y citado por ABC Color, Paraguay tuvo en noviembre 77 % de recomendaciones favorables para invertir entre 18 economías de Iberoamérica, por delante de República Dominicana y Chile (68 %). El estudio consultó a 1.649 especialistas. Argentina obtuvo 47 % (60 % en junio), Brasil 18 % y México 10 %.",
-   "contexto": "La inversión extranjera directa (IED) aporta capital, tecnología y empleo, y es una fuente de crecimiento para economías chicas. Según el estudio, Paraguay atrae por su impuesto a la renta empresarial de 10 %, su crecimiento sostenido y su energía hidroeléctrica renovable; los sectores con más potencial serían la agroindustria, la manufactura, las energías renovables y el sector forestal. Pero un impuesto bajo también significa menos recaudación para infraestructura y servicios, y el atractivo depende de la seguridad jurídica, un punto sensible tras la crisis de Ueno.",
-   "datos": [
-    [
-     "77 %",
-     "Recomendaciones favorables para invertir en Paraguay (noviembre de 2026)"
-    ],
-    [
-     "68 %",
-     "República Dominicana y Chile, segundos"
-    ],
-    [
-     "47 %",
-     "Argentina (60 % en junio)"
-    ],
-    [
-     "18 %",
-     "Brasil"
-    ],
-    [
-     "10 %",
-     "Tasa general del Impuesto a la Renta Empresarial en Paraguay"
-    ],
-    [
-     "1.649",
-     "Especialistas consultados por el estudio"
-    ]
-   ],
-   "clave": [
-    "77 %",
-    "de recomendaciones favorables para invertir"
-   ],
-   "fig": {
-    "k": "barras",
-    "u": "%",
-    "rows": [
-     [
-      "Paraguay",
-      77,
-      1
-     ],
-     [
-      "Rep. Dominicana",
-      68,
-      0
-     ],
-     [
-      "Chile",
-      68,
-      0
-     ],
-     [
-      "Perú",
-      64,
-      0
-     ],
-     [
-      "Argentina",
-      47,
-      0
-     ],
-     [
-      "Brasil",
-      18,
-      0
-     ],
-     [
-      "México",
-      10,
-      0
-     ]
-    ]
-   },
-   "cap": "Porcentaje de especialistas que recomiendan invertir en cada país (Índice Internacional de Riesgo País 2026, noviembre).",
-   "pasos": [
-    "Impuestos bajos, crecimiento y energía barata hacen atractivo al país",
-    "Los inversores extranjeros recomiendan Paraguay más que a sus vecinos",
-    "Llega más inversión extranjera directa",
-    "Aumentan el capital, el empleo y las exportaciones",
-    "La OALP se desplaza a la derecha si la inversión es productiva"
-   ],
-   "conceptos": [
-    [
-     "Inversión extranjera directa (IED)",
-     "Inversión de empresas extranjeras en plantas o negocios en otro país."
-    ],
-    [
-     "Competencia fiscal",
-     "Atraer inversiones con impuestos más bajos que otros países."
-    ],
-    [
-     "Seguridad jurídica",
-     "Confianza en que las reglas y los contratos se respetan."
-    ],
-    [
-     "Diversificación productiva",
-     "Depender de más sectores y no solo de pocos productos primarios."
-    ]
-   ],
-   "diagramas": [
-    "politicas-oferta",
-    "da-oa-oacp"
-   ],
-   "rel": [
-    "ueno-crisis-90"
-   ],
-   "pregunta": {
-    "q": "¿Qué desventaja puede tener atraer inversión con un impuesto a la renta empresarial muy bajo?",
-    "opts": [
-     "El Estado recauda menos para financiar infraestructura y servicios",
-     "Sube la inflación de inmediato",
-     "Las empresas producen menos",
-     "Se aprecia el guaraní y desaparecen las exportaciones"
-    ],
-    "ok": 0,
-    "fb": "La competencia fiscal atrae capital, pero reduce los ingresos públicos que también hacen falta para que la inversión sea productiva."
-   },
-   "evaluacion": {
-    "ganan": [
-     [
-      "Trabajadores",
-      "Más inversión puede generar empleo formal en agroindustria y manufactura."
-     ],
-     [
-      "Sectores con energía y tierra",
-      "Agroindustria, energías renovables y forestal atraen capital."
-     ]
-    ],
-    "pierden": [
-     [
-      "El fisco",
-      "Un impuesto bajo deja menos recursos para infraestructura y servicios."
-     ],
-     [
-      "Productores locales sin escala",
-      "Enfrentan más competencia de empresas extranjeras."
-     ]
-    ],
-    "corto": "El índice mejora la imagen del país justo después de la crisis de Ueno, aunque una encuesta no garantiza nuevas inversiones.",
-    "largo": "Si la inversión se concreta en industria y energía, puede diversificar la economía y aumentar la producción potencial.",
-    "supuestos": [
-     "Se trata de una encuesta de opinión de especialistas, no de flujos reales de inversión",
-     "Que se mantenga la estabilidad macroeconómica",
-     "Que la crisis bancaria no dañe la confianza"
-    ],
-    "conclusion": "Paraguay tiene ventajas reales para atraer inversión, pero la encuesta mide percepciones; para que se traduzca en desarrollo hacen falta seguridad jurídica, infraestructura y capital humano."
-   },
-   "sector": [
-    "industria",
-    "energia"
-   ],
-   "mundo": [
-    "brasil",
-    "argentina"
-   ]
   },
   {
    "id": "tpm-diciembre",
@@ -2614,85 +2584,96 @@
   },
   {
    "id": "letras-tesoro-cierre-2026",
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-22",
    "medio": "Última Hora",
    "url": "https://www.ultimahora.com/senado-aprueba-emision-de-letras-del-tesoro-por-casi-usd-500-millones-para-bicicleteo",
-   "titulo": "El Senado aprueba Letras del Tesoro por unos US$ 490 millones para pagar sueldos y aguinaldos",
+   "titulo": "El Tesoro coloca sus primeras Letras: G. 1,145 billones al 8,75 % para cerrar 2026",
    "unidad": "macro",
    "tema": "3.6",
    "kc": "eleccion",
-   "resumen": "El Senado aprobó con 30 votos un proyecto que autoriza emitir Letras del Tesoro por hasta G. 3,1 billones (unos US$ 489,7 millones) para cerrar el ejercicio fiscal 2026; ahora pasa a Diputados. El ministro de Economía, Oscar Lovera, explicó que en diciembre el Tesoro debe pagar G. 1,9 billones de aguinaldo y G. 500.000 millones de gratificaciones a jubilados, además de sueldos y deudas con proveedores. Al 20 de noviembre, los ingresos tributarios crecían apenas 1,3 % nominal, frente al 8 % proyectado. El 14 de diciembre Diputados sancionó las letras (unos US$ 493,6 millones) y un nuevo préstamo del Banco Mundial: en total, casi US$ 650 millones de deuda nueva. Según la diputada Cristina Villalba, el dinero irá a proveedores de 28 entidades, entre ellas Salud (US$ 72 millones), Hambre Cero (US$ 50 millones) y el MDS (US$ 28 millones) (Última Hora). El MEF publicó el calendario de subastas: 21 y 28 de diciembre y 6 y 13 de enero, con un tope de G. 3,1 billones; la gerente de Economía, Nathalia Rodríguez, dijo que todo se destinará al pago de proveedores, según Última Hora (17 dic).",
-   "contexto": "Cuando el Estado recauda menos de lo previsto pero mantiene el gasto, se abre una brecha que debe cubrir con deuda. Según Última Hora, la caída se explica sobre todo por la apreciación del guaraní (que reduce el valor en guaraníes de los impuestos ligados al dólar) y por menores ingresos de las binacionales, que cayeron hasta 15 %. Las letras son deuda de corto plazo (máximo 12 meses): el ministro dice que se pagarán con la mayor recaudación de algunos meses de 2027. Varios senadores criticaron que la deuda financie gasto corriente y no inversión.",
+   "resumen": "El 21 de diciembre el MEF adjudicó G. 1.145.000 millones (unos US$ 182 millones) en su primera subasta de Letras del Tesoro, con un rendimiento de 8,75 % anual y vencimiento el 23 de diciembre de 2027. Recibió ofertas por G. 2,195 billones, casi el doble. Es parte de un plan de hasta G. 3,1 billones que autoriza la Ley 7754; las próximas subastas son el 28 de diciembre y el 6 y 13 de enero. El Gobierno las necesita porque la recaudación creció 1,3 % al 20 de noviembre, frente al 8 % previsto, y en diciembre debe pagar aguinaldos (G. 1,9 billones), sueldos y proveedores.",
+   "contexto": "Cuando el Estado recauda menos de lo previsto pero mantiene el gasto, cubre la brecha con deuda. Según Última Hora, la recaudación se frenó sobre todo por la apreciación del guaraní, que achica en guaraníes los impuestos ligados al dólar, y por menores ingresos de las binacionales. Las letras se venden con descuento: el inversor paga menos hoy y cobra el valor completo al vencimiento. La Tribuna calcula que el Tesoro recibiría unos G. 1,053 billones y devolvería G. 1,145 billones, con un costo cercano a G. 92.126 millones. El MEF destaca que la emisión crea una tasa de referencia a corto plazo en guaraníes; el economista Luis Rojas la llama «medida casi desesperada» en Última Hora.",
    "datos": [
     [
-     "≈US$ 650 M",
-     "Deuda nueva sancionada el 14 de diciembre: letras del Tesoro y préstamo del Banco Mundial"
+     "G. 1,145 billones",
+     "Letras adjudicadas el 21 de diciembre (≈ US$ 182 millones)"
+    ],
+    [
+     "8,75 %",
+     "Rendimiento anual"
+    ],
+    [
+     "G. 2,195 billones",
+     "Ofertas recibidas; se aceptó el 52,16 %"
+    ],
+    [
+     "23 dic 2027",
+     "Vencimiento de la primera serie"
+    ],
+    [
+     "≈ G. 92.126 M",
+     "Costo financiero, según el cálculo de La Tribuna"
     ],
     [
      "G. 3,1 billones",
-     "Monto máximo de Letras del Tesoro aprobado por el Senado (≈ US$ 489,7 millones)"
+     "Tope de emisión de la Ley 7754; ya se usó cerca del 37 %"
+    ],
+    [
+     "≈US$ 650 M",
+     "Deuda nueva sancionada el 14 de diciembre: letras del Tesoro y préstamo del Banco Mundial"
     ],
     [
      "G. 1,9 billones",
      "Aguinaldo de diciembre que debe cubrir el Tesoro"
     ],
     [
-     "G. 500.000 M",
-     "Gratificaciones de jubilados en diciembre"
-    ],
-    [
      "1,3 %",
      "Crecimiento nominal de los ingresos tributarios al 20 de noviembre (se esperaba 8 %)"
     ],
     [
-     "G. 38,28 billones",
-     "Ingresos tributarios de la Administración Central al 20 de noviembre"
-    ],
-    [
      "−15 %",
      "Caída de los recursos de las entidades binacionales"
-    ],
-    [
-     "12 meses",
-     "Plazo máximo de las letras"
-    ],
-    [
-     "US$ 150 M",
-     "Otro préstamo del Banco Mundial aprobado por el Senado el 2 de diciembre"
     ]
    ],
    "clave": [
-    "US$ 490 M",
-    "de deuda de corto plazo para cerrar 2026"
+    "8,75 %",
+    "de interés por la primera emisión de Letras del Tesoro"
    ],
    "fig": {
     "k": "barras",
-    "u": "%",
+    "u": "G. miles de millones",
     "rows": [
      [
-      "Ingresos tributarios proyectados",
-      8,
-      0
+      "Tope de la ley",
+      3100
      ],
      [
-      "Ingresos tributarios reales (al 20 nov)",
-      1.3,
+      "Ofertas recibidas",
+      2195
+     ],
+     [
+      "Letras vendidas",
+      1145,
       1
      ]
     ]
    },
-   "cap": "La recaudación creció 1,3 % frente al 8 % previsto: esa brecha obliga al Gobierno a emitir deuda de corto plazo para pagar gastos de diciembre.",
+   "cap": "Los inversores ofrecieron casi el doble de lo que el MEF aceptó. Las letras se venden con descuento: a 8,75 % anual, el inversor paga hoy menos que el valor que cobrará en un año.",
    "pasos": [
     "El guaraní se aprecia y caen los ingresos de las binacionales",
     "La recaudación crece 1,3 % en vez de 8 %",
     "El gasto de diciembre (sueldos, aguinaldo, proveedores) no baja",
-    "El Gobierno emite Letras del Tesoro para cubrir la brecha",
+    "El Gobierno vende Letras del Tesoro al 8,75 % para cubrir la brecha",
     "Sube la deuda de corto plazo, que se debe pagar con la recaudación de 2027"
    ],
    "conceptos": [
     [
      "Letras del Tesoro",
      "Deuda pública de corto plazo (hasta un año): el inversor presta al Estado y recupera el valor nominal al vencimiento."
+    ],
+    [
+     "Cupón cero",
+     "Título que no paga intereses periódicos: la ganancia es la diferencia entre el precio de compra y el valor que se cobra al final."
     ],
     [
      "Gasto corriente",
@@ -2715,7 +2696,8 @@
     "financiamiento-2027",
     "deficit-octubre",
     "pgn-suspendido",
-    "ueno-perdidas-reparto"
+    "ueno-perdidas-reparto",
+    "prestamos-externos-1648"
    ],
    "pregunta": {
     "q": "¿Por qué la apreciación del guaraní reduce la recaudación del Estado paraguayo?",
@@ -2737,6 +2719,10 @@
      [
       "Proveedores del Estado",
       "Pueden cobrar pagos atrasados."
+     ],
+     [
+      "Bancos e inversores locales",
+      "Obtienen 8,75 % en guaraníes a un año prestándole al Estado; ofrecieron casi el doble de lo que se vendió."
      ]
     ],
     "pierden": [
@@ -2750,9 +2736,9 @@
      ]
     ],
     "corto": "Se evita un atraso en salarios y aguinaldos en diciembre, una medida que sostiene el consumo y la demanda agregada en plena crisis.",
-    "largo": "Si la recaudación de 2027 no mejora como espera el MEF, las letras se renovarán con más deuda y crecerá el costo de los intereses.",
+    "largo": "Si la recaudación de 2027 no mejora como espera el MEF, las letras se renovarán con más deuda y crecerá el costo de los intereses. Además, si los bancos prestan más al Estado, puede quedar menos crédito para las empresas (efecto desplazamiento).",
     "supuestos": [
-     "Que Diputados apruebe el proyecto",
+     "Que las próximas subastas consigan tasas parecidas",
      "Que la recaudación mejore en 2027 como estima el ministro",
      "Que las tasas de interés para el Estado no suban por la crisis de Ueno"
     ],
@@ -2772,6 +2758,21 @@
      "Última Hora",
      "https://www.ultimahora.com/gobierno-apura-emision-de-letras-del-tesoro-entre-diciembre-y-enero",
      "2026-12-17"
+    ],
+    [
+     "Última Hora",
+     "https://www.ultimahora.com/gobierno-concreto-primera-colocacion-de-letras-del-tesoro-por-usd-183-millones",
+     "2026-12-21"
+    ],
+    [
+     "La Nación",
+     "https://www.lanacion.com.py/negocios/2026/12/21/mef-adjudico-g-114-billones-en-su-primera-subasta-de-letras-del-tesoro/",
+     "2026-12-21"
+    ],
+    [
+     "La Tribuna",
+     "https://www.latribuna.com.py/negocios/economia/2026/12/22/gobierno-coloca-letras-por-usd-182-millones-al-875-anual/",
+     "2026-12-22"
     ]
    ]
   },
@@ -9548,7 +9549,7 @@
   },
   {
    "id": "apagon-ande-temporal",
-   "fecha": "2026-12-10",
+   "fecha": "2026-12-21",
    "medio": "Última Hora",
    "url": "https://www.ultimahora.com/crisis-electrica-ande-alega-reposicion-del-70-los-usuarios-cuestionan-la-cifra",
    "mas": [
@@ -9581,6 +9582,11 @@
      "ABC Color",
      "https://www.abc.com.py/economia/2026/12/15/restaurantes-advierten-un-escenario-critico-tras-el-temporal-y-alertan-sobre-el-pago-de-aguinaldos/",
      "2026-12-15"
+    ],
+    [
+     "ABC Color",
+     "https://www.abc.com.py/economia/2026/12/20/ministro-de-industria-reporta-que-ventas-cayeron-hasta-15-por-temporal-y-crecida/",
+     "2026-12-21"
     ]
    ],
    "titulo": "El apagón tras el temporal paraliza a las mipymes en plena temporada de fin de año",
@@ -9594,7 +9600,7 @@
    "inst": [
     "dnit"
    ],
-   "resumen": "El temporal del 8 de diciembre dejó sin luz al 80 % de los usuarios de Asunción y el área metropolitana, según la ANDE (Última Hora). Dos días después la estatal decía haber repuesto el 70 %, pero 39 de los 68 barrios de la capital seguían a oscuras y unos 208 barrios no tenían agua. Fedemipymes estima que el 80 % de las mipymes fue afectado (ABC Color) y los supermercados trabajaban a alrededor del 50 %. El 15 de diciembre, la Asociación de Restaurantes (ARPY) dijo a ABC Color que las mipymes gastronómicas pasaron varios días sin ingresos, devolvieron anticipos de eventos cancelados y tienen dificultades para pagar el aguinaldo; pide medidas al Ministerio de Trabajo.",
+   "resumen": "El temporal del 8 de diciembre dejó sin luz al 80 % de los usuarios de Asunción y el área metropolitana, según la ANDE (Última Hora). Dos días después la estatal decía haber repuesto el 70 %, pero 39 de los 68 barrios de la capital seguían a oscuras y unos 208 barrios no tenían agua. Fedemipymes estima que el 80 % de las mipymes fue afectado (ABC Color) y los supermercados trabajaban a alrededor del 50 %. El 15 de diciembre, la Asociación de Restaurantes (ARPY) dijo a ABC Color que las mipymes gastronómicas pasaron varios días sin ingresos, devolvieron anticipos de eventos cancelados y tienen dificultades para pagar el aguinaldo; pide medidas al Ministerio de Trabajo. El ministro de Industria informó que en los primeros 18 días de diciembre las transacciones comerciales cayeron 9 % en Asunción, 15 % en Gran Asunción y 4 % en el resto del país frente a 2025 (ABC Color).",
    "contexto": "Sin electricidad tampoco hay agua, internet ni pagos con tarjeta: según el presidente de Fedemipymes, entre el 80 % y el 90 % de los pagos de su sector se hacen con tarjeta, así que muchos negocios no pudieron vender aunque abrieran. El golpe llega en diciembre, el mes en que los comercios esperan recuperar con el aguinaldo lo que perdieron con la crisis de Ueno. Para la macroeconomía es un shock negativo de oferta: por unos días el país produce menos con los mismos recursos. El Gobierno declaró emergencia por 30 días en Asunción y cinco departamentos, y la DNIT pasó al 14 de diciembre los vencimientos de impuestos del 7 al 11. La Unión Industrial Paraguaya pidió mejorar la infraestructura para que esto no se repita.",
    "datos": [
     [
@@ -9624,6 +9630,14 @@
     [
      "30 días",
      "Emergencia en Asunción y cinco departamentos"
+    ],
+    [
+     "−15 %",
+     "Transacciones comerciales en Gran Asunción, 1 al 18 de diciembre frente a 2025 (MIC, vía ABC Color)"
+    ],
+    [
+     "US$ 600-1.000 M",
+     "Costo estimado de soterrar los cables eléctricos (MIC, vía ABC Color)"
     ]
    ],
    "clave": [
@@ -10145,7 +10159,7 @@
   "dolar": {
    "t": "Dólar (guaraníes por US$)",
    "u": "G.",
-   "fuente": "BCP, DNIT, La Nación y ABC Color (cotizaciones puntuales)",
+   "fuente": "BCP, DNIT, La Nación, ABC Color y MarketData (cotizaciones puntuales)",
    "puntos": [
     [
      "2026-01-02",
@@ -10194,6 +10208,10 @@
     [
      "2026-12-02",
      6352.21
+    ],
+    [
+     "2026-12-18",
+     6241.03
     ]
    ],
    "lee": "El guaraní se apreció casi todo el año, se depreció con fuerza en la primera semana de noviembre por la crisis de Ueno Bank y empezó a recuperarse el 9 de noviembre.",
@@ -10221,7 +10239,7 @@
    "u": "US$ M",
    "grupo": "Sector externo",
    "col": 1,
-   "fuente": "BCP, reportes de comercio exterior; octubre según La Nación (12 nov 2026)",
+   "fuente": "BCP, reportes de comercio exterior; noviembre según Prensa Mercosur (12 dic 2026)",
    "puntos": [
     [
      "2026-01-31",
@@ -10250,6 +10268,10 @@
     [
      "2026-10-31",
      11362.9
+    ],
+    [
+     "2026-11-30",
+     12347.1
     ]
    ],
    "lee": "Lo exportado desde enero hasta cada mes. A octubre, 19,3 % más que en 2025, sobre todo por la soja."
@@ -10292,6 +10314,10 @@
     [
      "2026-10-31",
      -5.4
+    ],
+    [
+     "2026-11-30",
+     -0.5
     ]
    ],
    "lee": "Variación de lo recaudado en el mes frente al mismo mes de 2025. En octubre cayó por la baja de los impuestos de aduana, afectados por el guaraní fuerte."
@@ -10352,7 +10378,7 @@
   }
  },
  "region": {
-  "actualizado": "2026-12-19",
+  "actualizado": "2026-12-22",
   "paises": [
    "Paraguay",
    "Argentina",
@@ -10366,19 +10392,18 @@
     "k": "crecimiento",
     "t": "Crecimiento del PIB 2026 (proyección)",
     "u": "%",
-    "fuente": "CEPAL, 22 oct 2026 (vía Bloomberg Línea)",
-    "url": "https://www.bloomberglinea.com/economia/cepal-rebaja-su-prevision-de-crecimiento-para-america-latina-en-2026-asi-quedan-las-proyecciones-por-pais/",
+    "fuente": "CEPAL, Balance Preliminar, 16 dic 2026 (vía Bloomberg Línea)",
+    "url": "https://www.bloomberglinea.com/economia/los-paises-de-america-latina-que-cerraran-2026-con-mayor-y-menor-crecimiento-segun-ultimo-balance-de-la-cepal/",
     "v": {
      "Paraguay": 4.5,
-     "Argentina": 1.9,
-     "Brasil": 2.1,
-     "Uruguay": 1.0,
-     "Chile": 0.2,
+     "Argentina": 1.2,
+     "Brasil": 2.0,
+     "Chile": -0.5,
      "Bolivia": 0.2
     },
     "ref": [
      "América Latina y el Caribe",
-     2.0
+     1.9
     ]
    },
    {
@@ -10401,12 +10426,12 @@
     "k": "tasa",
     "t": "Tasa de política monetaria",
     "u": "%",
-    "fuente": "BCP (23 oct), Copom (4 nov), BCU (8 oct), Banco Central de Chile (27 oct)",
+    "fuente": "BCP (17 dic), Copom (9 dic), BCU (16 nov), Banco Central de Chile (15 dic)",
     "v": {
      "Paraguay": 5.5,
      "Brasil": 13.75,
      "Uruguay": 6.0,
-     "Chile": 4.5
+     "Chile": 4.75
     }
    },
    {
@@ -10437,8 +10462,8 @@
    }
   ],
   "lecturas": [
-   "Paraguay es el país con más crecimiento proyectado y menos inflación del grupo: según la CEPAL crecerá 4,5 % en 2026, más del doble que la región (2,0 %).",
-   "La tasa de interés real (tasa del banco central menos inflación) muestra cuán restrictiva es la política monetaria: con la inflación de noviembre, Brasil ≈ 8,9 puntos, Paraguay ≈ 3,3, Uruguay ≈ 1,0 y Chile ≈ −0,3.",
+   "Paraguay es el país con más crecimiento proyectado y menos inflación del grupo: según la CEPAL crecerá 4,5 % en 2026, más del doble que la región (1,9 %).",
+   "La tasa de interés real (tasa del banco central menos inflación) muestra cuán restrictiva es la política monetaria: con la inflación de noviembre, Brasil ≈ 8,9 puntos, Paraguay ≈ 3,3, Uruguay ≈ 1,0 y Chile ≈ 0.",
    "Argentina tiene la inflación más alta (31,9 % anual en noviembre, con 1,5 % mensual, la menor del año), aunque bajó mucho frente a años anteriores; Bolivia ya está en 7,83 %.",
    "Uruguay (84 pb) y Chile (110) tienen menos riesgo país que Paraguay (139 a noviembre) pese a crecer menos: los inversores miran la historia de pagos y la solidez de las instituciones. Paraguay sigue 80 puntos por debajo del promedio latinoamericano (219), mientras Argentina (973) y Bolivia (601) siguen siendo los más riesgosos."
   ]
@@ -10522,14 +10547,14 @@
    ]
   },
   "2026-12-21": {
-   "titulo": "Inundaciones, escasez en el Abasto y el arbitraje de Atome",
-   "texto": "La semana de Navidad empezó con la crecida de los ríos por El Niño: el cierre del puente Puerto Falcón–Clorinda y de otros pasos de frontera, sumado a las trabas para importar, dejó al Abasto sin tomate, cebolla ni naranja y con precios en alza. Atome anunció que a mediados de enero demandará a Paraguay ante el CIADI por la derogación de los decretos de su planta de Villeta, y empresarios del CEAL pidieron un regulador eléctrico independiente de la ANDE tras el apagón. En el mercado de valores, la Caja de Valores mostró que el mercado secundario cayó 52,1 % en noviembre por Ueno, mientras la maquila cerró un récord de US$ 1.430 millones exportados hasta noviembre y la DNIT informó que comercio y servicios aportan el 71 % de los impuestos internos.",
+   "titulo": "Inundaciones, precios de Navidad y deuda para cerrar el año",
+   "texto": "La crecida de los ríos por El Niño cerró el puente Puerto Falcón–Clorinda y encareció el tomate, la cebolla y el locote en el Abasto, donde las trabas a la importación agravan el problema; también reabrió el debate sobre el drenaje de Asunción, que cubre solo el 25 % de la ciudad. El MEF colocó sus primeras Letras del Tesoro, G. 1,145 billones al 8,75 %, para pagar las cuentas de fin de año. Atome anunció que en enero demandará a Paraguay ante el CIADI, mientras la maquila marcó un récord de US$ 1.430 millones exportados hasta noviembre. Y la crisis de Ueno llegó al IPS: la Fiscalía imputó a su extitular y los jubilados reclaman un reajuste de 5,5 %.",
    "claves": [
     "frutihorticolas-inundacion-importacion",
+    "letras-tesoro-cierre-2026",
+    "desague-pluvial-asuncion",
     "atome-ciadi-enero",
-    "maquila-nov-2026",
-    "cavapy-custodia-nov",
-    "ande-regulador-ceal"
+    "maquila-nov-2026"
    ]
   }
  },
@@ -10922,14 +10947,6 @@
    ],
    "agenda": [
     [
-     "2026-12-20",
-     "Plazo del Congreso para enviar el Presupuesto 2027 al Ejecutivo."
-    ],
-    [
-     "2026-12-21",
-     "Primera subasta de Letras del Tesoro (liquidación el 23)."
-    ],
-    [
      "2026-12-28",
      "Segunda subasta de Letras del Tesoro."
     ],
@@ -11106,6 +11123,10 @@
     [
      "2026-12-18",
      "Informe de la Caja Fiscal: déficit de G. 2,26 billones (≈ US$ 361 M) de enero a noviembre."
+    ],
+    [
+     "2026-12-21",
+     "Coloca sus primeras Letras del Tesoro: G. 1,145 billones (≈ US$ 182 M) al 8,75 %, con vencimiento el 23 de diciembre de 2027."
     ]
    ],
    "enlaces": [
@@ -11191,24 +11212,19 @@
    ],
    "fijas": [
     [
-     "G. 35,95 bill.",
-     "Recaudación de enero a octubre de 2026 (+1,5 %)"
+     "G. 39,77 bill.",
+     "Recaudación de enero a noviembre de 2026 (+1,3 %)"
     ],
     [
-     "+9,9 %",
+     "+9,4 %",
      "Impuestos internos en el año"
     ],
     [
-     "−10 %",
+     "−9,8 %",
      "Impuestos de aduana en el año, por el guaraní fuerte"
     ]
    ],
-   "agenda": [
-    [
-     "2026-12-14",
-     "Nuevo vencimiento de las obligaciones tributarias del 7 al 11 de diciembre."
-    ]
-   ],
+   "agenda": [],
    "eventos": [
     [
      "2023",
@@ -11420,7 +11436,12 @@
      "Entidades financieras donde invierte"
     ]
    ],
-   "agenda": [],
+   "agenda": [
+    [
+     "2027-01-07",
+     "Protesta de la Unión Nacional de Jubilados frente a la Caja Central (09:00)."
+    ]
+   ],
    "eventos": [
     [
      "2026-11-03",
@@ -11445,6 +11466,14 @@
     [
      "2026-12-02",
      "El Congreso sanciona el adelanto de hasta 5 salarios mínimos a 3.682 extrabajadores del Grupo Vázquez."
+    ],
+    [
+     "2026-12-17",
+     "Recibe a la Unión de Jubilados, que pide un reajuste de 5,5 %; responde que estudiarlo llevaría varios meses (Última Hora)."
+    ],
+    [
+     "2026-12-22",
+     "La Fiscalía imputa al extitular del IPS y a exconsejeros por colocar fondos en Ueno por encima de los límites legales; estima el perjuicio en unos US$ 516,4 millones (ABC Color)."
     ]
    ],
    "enlaces": [
@@ -11713,6 +11742,10 @@
    [
     "2026-12-21",
     "Cavapy: la custodia cierra noviembre en US$ 6.631 M; el mercado secundario cae 52,1 % y los repos suben 5,2 %; las emisiones primarias de 2026 suman US$ 1.100 M (Última Hora)."
+   ],
+   [
+    "2026-12-21",
+    "Chemtec suma dos impagos de bonos en diciembre, por US$ 132.049 entre capital e intereses, según las notas de Cavapy (Revista Plus)."
    ]
   ],
   "ib": [
@@ -12107,12 +12140,30 @@
     "fuente": "Última Hora"
    },
    {
+    "f": "2027-01-27",
+    "t": "La Reserva Federal de EE.UU. decide su tasa",
+    "d": "Reunión del 26 y 27 de enero. Hoy la tasa está entre 4 % y 4,25 %; otra suba fortalecería el dólar.",
+    "tipo": "Región",
+    "tema": "4.5",
+    "url": "https://es-us.finanzas.yahoo.com/noticias/fed-sube-tasas-cuarto-punto-191400568.html",
+    "fuente": "Yahoo Finanzas"
+   },
+   {
     "f": "2027-03-31",
     "t": "Último día para refinanciar deudas de mipymes afectadas por Ueno",
     "d": "Hasta esta fecha los bancos pueden renovar o reestructurar créditos de empresas que tenían depósitos en Ueno al 2 de noviembre.",
     "tipo": "BCP",
     "tema": "3.5",
     "url": "https://www.ultimahora.com/afd-anuncia-creditos-de-hasta-g-350-millones-para-mipymes",
+    "fuente": "Última Hora"
+   },
+   {
+    "f": "2027-12-23",
+    "t": "Vence la primera serie de Letras del Tesoro",
+    "d": "El Estado debe devolver G. 1,145 billones.",
+    "tipo": "MEF",
+    "tema": "3.6",
+    "url": "https://www.ultimahora.com/gobierno-concreto-primera-colocacion-de-letras-del-tesoro-por-usd-183-millones",
     "fuente": "Última Hora"
    }
   ],
@@ -12228,6 +12279,14 @@
     [
      "400.000 t",
      "Carne bovina que exportaría Paraguay en 2027, según el USDA (ABC Color, 11 dic)"
+    ],
+    [
+     "297.087 ha",
+     "Trigo sembrado en 2026 en la Región Oriental (−24,4 %, INBIO)"
+    ],
+    [
+     "≈ 1.000 M litros",
+     "Producción anual de leche; el sector crecería hasta 5 % en 2026 (Capainlac)"
     ]
    ],
    "graficos": [
@@ -12289,7 +12348,7 @@
      ]
     }
    ],
-   "fuente": "Capeco y La Nación (14 nov 2026); Senacsa y La Prensa (2 nov 2026). Senacsa y Última Hora (15 nov 2026). APPEC y Última Hora (21 nov 2026). Cappro, Revista Plus y La Nación (26-27 nov 2026). Senacsa y Última Hora (1 dic 2026). Senacsa, MIC y La Nación (2 dic 2026).",
+   "fuente": "Capeco y La Nación (14 nov 2026); Senacsa y La Prensa (2 nov 2026). Senacsa y Última Hora (15 nov 2026). APPEC y Última Hora (21 nov 2026). Cappro, Revista Plus y La Nación (26-27 nov 2026). Senacsa y Última Hora (1 dic 2026). Senacsa, MIC y La Nación (2 dic 2026). INBIO, Capainlac y Revista Plus (21 dic 2026).",
    "actores": [
     [
      "Capeco",
@@ -12608,20 +12667,20 @@
    "por_que": "Las exportaciones traen dólares, influyen en el tipo de cambio y suman a la demanda agregada a través de las exportaciones netas (X − M). El acuerdo Mercosur–Unión Europea, aplicado desde mayo, abre un mercado grande para los productos paraguayos.",
    "cifras": [
     [
-     "US$ 11.363 M",
-     "Exportaciones registradas a octubre (+19,3 %)"
+     "US$ 12.347 M",
+     "Exportaciones registradas a noviembre (+19 %)"
     ],
     [
-     "+25 %",
-     "Exportaciones totales a octubre"
+     "+24,2 %",
+     "Exportaciones totales a noviembre"
     ],
     [
-     "+14,5 %",
-     "Importaciones a octubre"
+     "+14,2 %",
+     "Importaciones a noviembre"
     ],
     [
-     "US$ 668,6 M",
-     "Superávit comercial a octubre"
+     "US$ 572,8 M",
+     "Superávit comercial a noviembre"
     ],
     [
      "US$ 63",
@@ -12657,7 +12716,7 @@
      ]
     }
    ],
-   "fuente": "BCP vía La Nación (12 nov 2026) y ABC Color (23 oct 2026, datos de Rediex).",
+   "fuente": "BCP vía La Nación (12 nov 2026) y ABC Color (23 oct 2026, datos de Rediex). BCP y Prensa Mercosur (12 dic 2026).",
    "actores": [
     [
      "BCP",
@@ -12772,7 +12831,8 @@
     "ueno-crisis-90",
     "ueno-cartera-mal-clasificada",
     "confianza-consumidor-nov",
-    "cavapy-custodia-nov"
+    "cavapy-custodia-nov",
+    "jubilados-ips-reajuste"
    ],
    "hitos": [
     [
@@ -13195,6 +13255,16 @@
      "2026-12-21",
      "Según un informe del BCP, solo el 10,4 % de los depósitos del sector público en Ueno tendría cobertura con los activos transferibles.",
      "ueno-deficit-bcp-12-7"
+    ],
+    [
+     "2026-12-21",
+     "Los jubilados del IPS convocan a una protesta por el reajuste y por los US$ 516 millones retenidos en Ueno.",
+     "jubilados-ips-reajuste"
+    ],
+    [
+     "2026-12-22",
+     "La Fiscalía imputa al extitular del IPS y a exconsejeros por las inversiones en Ueno.",
+     "jubilados-ips-reajuste"
     ]
    ]
   },
@@ -13227,7 +13297,8 @@
     "financiamiento-2027",
     "mopc-licitaciones",
     "letras-tesoro-cierre-2026",
-    "deficit-2026-mef"
+    "deficit-2026-mef",
+    "prestamos-externos-1648"
    ],
    "hitos": [
     [
@@ -13414,6 +13485,16 @@
      "2026-12-17",
      "El MEF eleva a 3,5 %-3,6 % del PIB el déficit esperado para 2026.",
      "deficit-2026-mef"
+    ],
+    [
+     "2026-12-21",
+     "El MEF coloca las primeras Letras del Tesoro: G. 1,145 billones al 8,75 %.",
+     "letras-tesoro-cierre-2026"
+    ],
+    [
+     "2026-12-22",
+     "Un análisis suma US$ 1.648 millones en préstamos externos en gestión o pendientes de aprobación.",
+     "prestamos-externos-1648"
     ]
    ]
   },
@@ -13570,7 +13651,8 @@
     "avicola-exporta-2026",
     "mercosur-cumbre-montevideo",
     "capeco-dolar-1500m",
-    "certificado-origen-nov"
+    "certificado-origen-nov",
+    "maquila-nov-2026"
    ],
    "hitos": [
     [
@@ -13654,6 +13736,10 @@
      "pib-2025-71"
     ],
     [
+     "2026-11-30",
+     "Las exportaciones registradas suman US$ 12.347,1 millones a noviembre (+19 %); el superávit comercial baja a US$ 572,8 millones."
+    ],
+    [
      "2026-12-01",
      "El Senacsa informa que la carne vacuna exportada cae 24,5 % en toneladas y 7,2 % en dólares a noviembre.",
      "carne-exporta-menos"
@@ -13704,7 +13790,8 @@
     "temporal-comercio-seguros",
     "apagon-ande-temporal",
     "uip-industria-2026",
-    "frutihorticolas-inundacion-importacion"
+    "frutihorticolas-inundacion-importacion",
+    "desague-pluvial-asuncion"
    ],
    "hitos": [
     [
@@ -13742,9 +13829,19 @@
      "uip-industria-2026"
     ],
     [
+     "2026-12-20",
+     "El MIC informa que las ventas cayeron hasta 15 % en Gran Asunción en los primeros 18 días de diciembre.",
+     "apagon-ande-temporal"
+    ],
+    [
      "2026-12-21",
      "La crecida cierra el puente Puerto Falcón–Clorinda; faltan frutas y verduras y suben sus precios en el Abasto.",
      "frutihorticolas-inundacion-importacion"
+    ],
+    [
+     "2026-12-22",
+     "Con el río en alza, vuelve el debate por el drenaje: solo el 25 % de Asunción tiene desagüe pluvial.",
+     "desague-pluvial-asuncion"
     ]
    ]
   }
@@ -13801,9 +13898,9 @@
       "BCP, octubre 2026"
      ],
      [
-      "1,7 %",
+      "2,2 %",
       "Inflación interanual",
-      "BCP, octubre 2026"
+      "BCP, noviembre 2026"
      ],
      [
       "4,1 %",
@@ -13853,7 +13950,7 @@
      [
       "5,50 %",
       "Tasa de política monetaria",
-      "BCP, 23 oct 2026"
+      "BCP, 17 dic 2026"
      ]
     ]
    },
@@ -14143,7 +14240,7 @@
   "nota": "No hay un dato reciente y confiable de acceso a agua potable; se agregará cuando se publique."
  },
  "mundo": {
-  "actualizado": "2026-12-19",
+  "actualizado": "2026-12-22",
   "intro": "Paraguay es una economía pequeña y abierta: lo que pasa con el petróleo, sus vecinos, China o las tasas de Estados Unidos llega rápido a los precios, al dólar y a las exportaciones. Cada tarjeta explica por qué importa y por dónde llega el efecto.",
   "actores": [
    {
@@ -14153,8 +14250,8 @@
     "por": "Paraguay importa todos sus combustibles. Su precio llega al transporte, a los alimentos y a la inflación.",
     "datos": [
      [
-      "< US$ 85",
-      "Brent el 11 de diciembre, tras caer cerca de 5 % por señales de tregua en Irán; el WTI, US$ 77 (5Días)"
+      "US$ 85,6",
+      "Brent a mediados de diciembre: −10,7 % en 30 días, pero +40,7 % en el año; el WTI, US$ 77,9 (PUENTE, vía Revista Plus, 18 dic)"
      ],
      [
       "≈US$ 92",
@@ -14179,7 +14276,7 @@
      "Se mueven los costos de transporte y producción (OACP)",
      "Cambian la inflación y la producción"
     ],
-    "mirar": "La revisión de precios de Petropar a fin de noviembre.",
+    "mirar": "Si se prorroga la rebaja del impuesto al diésel, que vence el 31 de diciembre.",
     "diagrama": "da-oa-oacp"
    },
    {
@@ -14190,15 +14287,15 @@
     "datos": [
      [
       "13,75 %",
-      "Tasa Selic (4 nov 2026)"
+      "Tasa Selic, sin cambios (9 dic 2026)"
      ],
      [
       "4,82 %",
       "Inflación interanual (noviembre; ABC Color, 19 dic)"
      ],
      [
-      "2,1 %",
-      "Crecimiento proyectado 2026 (CEPAL)"
+      "2,0 %",
+      "Crecimiento proyectado 2026 (CEPAL, dic)"
      ],
      [
       "US$ 2.608 M",
@@ -14215,7 +14312,7 @@
      "Se mueven las exportaciones netas y la inversión",
      "Cambian la DA y el empleo en Paraguay"
     ],
-    "mirar": "La decisión de tasa del 9 de diciembre.",
+    "mirar": "Si el banco central vuelve a bajar la tasa en 2027.",
     "diagrama": "da-oa-da"
    },
    {
@@ -14233,8 +14330,8 @@
       "Inflación interanual (noviembre; 1,5 % mensual, la menor del año; ABC Color, 19 dic)"
      ],
      [
-      "1,9 %",
-      "Crecimiento proyectado 2026 (CEPAL)"
+      "1,2 %",
+      "Crecimiento proyectado 2026 (CEPAL, dic)"
      ],
      [
       "US$ 128 M",
@@ -14285,8 +14382,8 @@
     "por": "La tasa de la Reserva Federal mueve el valor del dólar y el costo de la deuda en todo el mundo. Además, es el segundo comprador de carne paraguaya.",
     "datos": [
      [
-      "3,75-4 %",
-      "Tasa de la Reserva Federal (28 oct)"
+      "4-4,25 %",
+      "Tasa de la Reserva Federal, tras subir un cuarto de punto (9 dic)"
      ],
      [
       "3,7 %",
@@ -14303,7 +14400,7 @@
      "El dólar se fortalece y sube el costo de endeudarse",
      "Presión sobre el guaraní y el riesgo país"
     ],
-    "mirar": "La reunión de la Reserva Federal del 8 y 9 de diciembre.",
+    "mirar": "La reunión de la Reserva Federal del 26 y 27 de enero.",
     "diagrama": "tipo-cambio"
    },
    {
@@ -17117,8 +17214,8 @@
   }
  },
  "cambios": {
-  "fecha": "2026-12-21",
-  "hora": "17:57",
+  "fecha": "2026-12-22",
+  "hora": "09:15",
   "fuente": "Maxicambios (Asunción)",
   "url": "https://www.maxicambios.com.py/",
   "nota": "Precios de referencia de Maxicambios en Asunción, en guaraníes por cada unidad de moneda extranjera. Pueden variar entre casas de cambio, sucursales y a lo largo del día.",
@@ -17324,6 +17421,11 @@
      "2026-12-21",
      5900,
      6250
+    ],
+    [
+     "2026-12-22",
+     5900,
+     6250
     ]
    ],
    "ARS": [
@@ -17499,6 +17601,11 @@
     ],
     [
      "2026-12-21",
+     3.2,
+     3.8
+    ],
+    [
+     "2026-12-22",
      3.2,
      3.8
     ]
@@ -17678,6 +17785,11 @@
      "2026-12-21",
      1060,
      1150
+    ],
+    [
+     "2026-12-22",
+     1060,
+     1150
     ]
    ],
    "EUR": [
@@ -17853,6 +17965,11 @@
     ],
     [
      "2026-12-21",
+     5900,
+     6600
+    ],
+    [
+     "2026-12-22",
      5900,
      6600
     ]
@@ -18145,6 +18262,11 @@
     "BCP",
     "Envió al Ejecutivo, al Congreso y a la Contraloría el informe que fija el déficit de Ueno en G. 12,7 billones.",
     "ueno-deficit-bcp-12-7"
+   ],
+   [
+    "Fiscalía",
+    "Imputó al extitular del IPS y a exconsejeros por colocar fondos en Ueno por encima de los límites legales; la Justicia aún debe resolver.",
+    "jubilados-ips-reajuste"
    ]
   ],
   "preguntas": [
@@ -18155,7 +18277,7 @@
   ]
  },
  "ia": {
-  "actualizado": "2026-12-08",
+  "actualizado": "2026-12-22",
   "recomendados": [
    {
     "id": "isc-diesel",
@@ -19730,9 +19852,47 @@
       ]
      ]
     }
+   },
+   {
+    "id": "desague-pluvial-asuncion",
+    "to": "Asunción con 25% de cobertura de desagüe pluvial: para llegar al 100% estiman US$ 2.000 millones de inversión",
+    "fo": "2026-12-22",
+    "e": 3,
+    "niv": "Exigente",
+    "por": "Une dos fallas de mercado en un problema muy visible: el drenaje como bien público que nadie provee y la externalidad de construir sin retener el agua. Tiene cifras y varias políticas para comparar.",
+    "kc": [
+     [
+      "intervencion",
+      "El mercado no construye la red: ¿qué debe hacer el Estado y con qué límites?"
+     ],
+     [
+      "sostenibilidad",
+      "Una ciudad que cubre el suelo con cemento traslada el problema a otros barrios y al futuro."
+     ]
+    ],
+    "dg": "Externalidad negativa de la producción (la construcción que impermeabiliza el suelo): el costo social supera al privado. Explica con palabras la no rivalidad y la no exclusión del drenaje.",
+    "ev": "Obra pública frente a exigir retención de agua a los nuevos edificios; costo de oportunidad con déficit fiscal alto; la estimación de US$ 2.000 millones es de 2014.",
+    "g": {
+     "p": [
+      "¿Qué parte de Asunción tiene desagüe pluvial y quién da ese dato?",
+      "¿Por qué una empresa privada no construiría esta red por su cuenta?",
+      "¿Qué costo impone un edificio nuevo a los barrios que están aguas abajo?"
+     ],
+     "d": "La cobertura de desagüe pluvial ronda el 25 % y un plan de 2014 estimaba unos US$ 2.000 millones de inversión para el área metropolitana.",
+     "a": [
+      [
+       "nota-bienes-publicos",
+       "Bienes públicos"
+      ],
+      [
+       "ext-neg-prod",
+       "Externalidad negativa de la producción"
+      ]
+     ]
+    }
    }
   ],
-  "enlaces": "2026-12-21",
+  "enlaces": "2026-12-22",
   "reservas": "https://script.google.com/macros/s/AKfycbzXOrEyQdhJYrYTNBw5-G-DvkYBoUF6obGpfHGQMsS06-GmLXMW5z4EjEbcPj_3LqSouw/exec"
  }
 }
