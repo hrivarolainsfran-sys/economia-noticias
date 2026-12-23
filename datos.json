@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22",
+ "actualizado": "2026-12-23",
  "indicadores": [
   {
    "n": "Tasa del BCP",
@@ -15,8 +15,8 @@
   },
   {
    "n": "Dólar",
-   "v": "G. 6.241",
-   "s": "BCP · 18 dic",
+   "v": "G. 6.196",
+   "s": "BCP · 22 dic",
    "k": "dolar"
   },
   {
@@ -451,6 +451,16 @@
     "22 dic",
     "La Fiscalía imputa al extitular del IPS y a exconsejeros por las inversiones en Ueno.",
     "jubilados-ips-reajuste"
+   ],
+   [
+    "22 dic",
+    "El MEF prepara bonos globales por US$ 2.000 millones: primera prueba ante inversores extranjeros tras la crisis.",
+    "bonos-globales-2027"
+   ],
+   [
+    "23 dic",
+    "Cavapy: las emisiones de títulos cayeron 84,7 % en noviembre.",
+    "cavapy-custodia-nov"
    ]
   ],
   "lentes": [
@@ -469,6 +479,576 @@
   ]
  },
  "noticias": [
+  {
+   "id": "bonos-globales-2027",
+   "fecha": "2026-12-22",
+   "medio": "Última Hora",
+   "url": "https://www.ultimahora.com/mef-prepara-emision-de-bonos-globales-por-usd-2-000-millones-para-principios-de-2027",
+   "mas": [
+    [
+     "Última Hora",
+     "https://www.ultimahora.com/efecto-ueno-mercado-primario-podria-caer-40-en-2027-y-los-bonos-soberanos-serian-mas-caros",
+     "2026-12-22"
+    ]
+   ],
+   "titulo": "El MEF prepara US$ 2.000 millones en bonos globales: la primera prueba de confianza tras Ueno",
+   "unidad": "macro",
+   "tema": "3.6",
+   "kc": "eleccion",
+   "inst": [
+    "mef"
+   ],
+   "mundo": [
+    "eeuu"
+   ],
+   "resumen": "El ministro de Economía, Óscar Lovera, dijo a Bloomberg que Paraguay se prepara para vender bonos globales por unos US$ 2.000 millones entre enero y febrero de 2027, según Última Hora. Se sumarían préstamos multilaterales y unos US$ 400 millones de deuda local. Lovera confirmó que el déficit de 2026 cerraría en 3,6 % del PIB, por encima del 3,2 % previsto, y descartó subir impuestos.",
+   "contexto": "Cuando el gasto supera a los ingresos, el Estado pide prestado. El precio de ese préstamo depende de la confianza: según Última Hora, que cita a Bloomberg, el rendimiento de los bonos soberanos paraguayos pasó el 6,9 % tras la crisis. Moody’s y S&P mantienen el grado de inversión, mientras Fitch tiene al país un escalón por debajo y en observación. El Gobierno quiere volver al límite de 1,5 % de déficit en 2028 eliminando algunas exenciones y recortando hasta US$ 130 millones de Hambre Cero. Parte de la deuda se explica por atrasos: el MEF quiere pagar unos US$ 500 millones a acreedores hasta febrero.",
+   "datos": [
+    [
+     "US$ 2.000 M",
+     "Bonos globales que se emitirían entre enero y febrero de 2027"
+    ],
+    [
+     "US$ 400 M",
+     "Deuda adicional prevista en el mercado local"
+    ],
+    [
+     "3,6 %",
+     "Déficit fiscal de 2026 en relación con el PIB, según Lovera (se preveía 3,2 %)"
+    ],
+    [
+     "3,9 %",
+     "Déficit autorizado en el Presupuesto 2027"
+    ],
+    [
+     "> 6,9 %",
+     "Rendimiento de los bonos soberanos tras la crisis de Ueno"
+    ],
+    [
+     "US$ 500 M",
+     "Deudas que el MEF quiere cancelar hasta febrero de 2027"
+    ],
+    [
+     "2028",
+     "Año en que se volvería al tope de déficit de 1,5 %"
+    ]
+   ],
+   "clave": [
+    "US$ 2.000 M",
+    "en bonos globales a inicios de 2027"
+   ],
+   "fig": {
+    "k": "bono",
+    "r": 7
+   },
+   "cap": "Precio de un bono según la tasa de interés r. Si los inversores piden cerca de 7 %, pagan menos por cada bono: el Estado recibe menos dinero por la misma promesa de pago.",
+   "pasos": [
+    "El gasto supera a los ingresos: déficit de 3,6 % del PIB",
+    "El Gobierno descarta subir impuestos y busca financiamiento",
+    "La crisis de Ueno reduce la confianza y sube el rendimiento exigido",
+    "Paraguay emite bonos globales con un costo que puede ser mayor",
+    "Crecen los intereses que habrá que pagar en los próximos presupuestos"
+   ],
+   "conceptos": [
+    [
+     "Bono soberano",
+     "Título de deuda de un Estado: recibe dinero hoy y promete intereses y devolución del capital."
+    ],
+    [
+     "Rendimiento",
+     "Ganancia anual que obtiene quien compra el bono; se mueve al revés que su precio."
+    ],
+    [
+     "Grado de inversión",
+     "Calificación que indica bajo riesgo de impago y permite endeudarse más barato."
+    ],
+    [
+     "Regla fiscal",
+     "Límite legal al déficit; en Paraguay, 1,5 % del PIB."
+    ]
+   ],
+   "diagramas": [
+    "bonos",
+    "politica-fiscal"
+   ],
+   "rel": [
+    "deficit-2026-mef",
+    "letras-tesoro-cierre-2026",
+    "prestamos-externos-1648",
+    "bonos-embi",
+    "fitch-revision"
+   ],
+   "pregunta": {
+    "q": "Si los inversores exigen más rendimiento a los bonos de Paraguay, ¿qué pasa con los que ya circulan en el mercado?",
+    "opts": [
+     "Baja su precio",
+     "Sube su precio",
+     "Su precio no cambia",
+     "Se cancelan"
+    ],
+    "ok": 0,
+    "fb": "Precio y rendimiento de un bono se mueven en sentido contrario: como los intereses que paga ya están fijados, solo rinde más si se compra más barato."
+   },
+   "evaluacion": {
+    "ganan": [
+     [
+      "Proveedores del Estado",
+      "Aumenta la posibilidad de que cobren las facturas atrasadas."
+     ],
+     [
+      "Inversores que compren los bonos",
+      "Recibirían un rendimiento mayor que el que pedían antes de la crisis."
+     ]
+    ],
+    "pierden": [
+     [
+      "Contribuyentes futuros",
+      "Pagarán con impuestos los intereses y el capital."
+     ],
+     [
+      "Escuelas y programas sociales",
+      "Si los intereses crecen y no suben los impuestos, el ajuste cae en gastos como Hambre Cero."
+     ]
+    ],
+    "corto": "El Estado consigue fondos para pagar deudas y sostener el gasto sin subir impuestos en plena desaceleración.",
+    "largo": "Si el dinero financia obras que aumentan la producción, la deuda se paga más fácil; si cubre gasto corriente y atrasos, quedan más intereses y menos margen ante otra crisis.",
+    "supuestos": [
+     "Que Moody’s y S&P mantengan el grado de inversión",
+     "Que el Congreso y el Gobierno cumplan el camino hacia 1,5 % de déficit",
+     "Que las tasas internacionales no suban mucho más"
+    ],
+    "conclusion": "Emitir es razonable para no frenar la economía con un ajuste brusco, pero el costo dependerá de la credibilidad: una regla fiscal que no se cumple desde hace años convence poco a los inversores."
+   }
+  },
+  {
+   "id": "soja-inundacion-logistica",
+   "fecha": "2026-12-23",
+   "medio": "Revista Plus",
+   "url": "https://revistaplus.com.py/2026/12/23/cosecha-de-soja-bajo-presion-lluvias-y-crecida-de-los-rios-amenazan-la-logistica/",
+   "mas": [
+    [
+     "ABC Color",
+     "https://www.abc.com.py/economia/2026/12/22/cappro-advierte-que-inundaciones-podrian-comprometer-el-comercio-exterior-de-paraguay/",
+     "2026-12-22"
+    ],
+    [
+     "La Nación",
+     "https://www.lanacion.com.py/negocios/2026/12/23/inundaciones-ponen-en-alerta-a-sectores-productivos-por-impacto-en-logistica-y-abastecimiento/",
+     "2026-12-23"
+    ],
+    [
+     "ABC Color",
+     "https://www.abc.com.py/politica/2026/12/23/gobierno-declara-catastrofe-climatica-por-temporal-y-crecida-del-rio-paraguay/",
+     "2026-12-23"
+    ]
+   ],
+   "titulo": "La cosecha de soja se acerca y los puertos están bajo el agua: el costo de ser un país sin litoral",
+   "unidad": "global",
+   "tema": "4.9",
+   "kc": "interdependencia",
+   "sector": [
+    "agro",
+    "comercio"
+   ],
+   "mundo": [
+    "brasil",
+    "argentina"
+   ],
+   "resumen": "Los exportadores de granos (Capeco) advirtieron el 22 de diciembre que los daños en rutas, puentes, silos y puertos pueden trabar la salida de la nueva cosecha de soja, según Revista Plus. La cámara de industrias aceiteras (Cappro) dijo a ABC Color que hay silos aislados y puertos comprometidos, y que el peor escenario sería un bloqueo de la navegación. Los gremios piden habilitar el Puente de la Integración para camiones de carga. El 23, el Gobierno declaró la catástrofe climática por 120 días.",
+   "contexto": "Paraguay no tiene costa marítima: gran parte de su comercio exterior sale en barcazas por los ríos Paraguay y Paraná. Cuando esa única vía falla, el costo de llevar un producto al mundo sube aunque el precio internacional no cambie. Según Cappro, la soja y sus derivados generan más del 40 % de las divisas del país, así que una demora golpea también al ingreso de dólares y a la recaudación. Además, por los mismos puertos entran combustibles e insumos para la industria. El caso muestra dos barreras al crecimiento que estudia el programa: la geografía y la infraestructura insuficiente, sumadas a la dependencia de pocos productos.",
+   "datos": [
+    [
+     "> 40 %",
+     "Parte de las divisas del país que generan la soja y sus derivados, según Cappro"
+    ],
+    [
+     "8,68 m",
+     "Nivel del río Paraguay en Asunción citado por La Nación"
+    ],
+    [
+     "41.919",
+     "Familias afectadas por las inundaciones (La Nación, 23 dic)"
+    ],
+    [
+     "120 días",
+     "Duración de la declaración de catástrofe climática (ABC Color)"
+    ]
+   ],
+   "clave": [
+    "> 40 %",
+    "de las divisas del país vienen de la soja y sus derivados"
+   ],
+   "fig": {
+    "k": "macro",
+    "mueve": "O",
+    "dir": -1
+   },
+   "cap": "Rutas cortadas y puertos inundados encarecen el transporte de granos, combustibles e insumos: la OACP se desplaza a la izquierda, con más presión sobre los precios y menos producción.",
+   "pasos": [
+    "El Niño eleva los ríos y daña rutas, silos y puertos",
+    "Transportar granos e insumos cuesta más y tarda más",
+    "La oferta agregada de corto plazo se reduce",
+    "Si la soja no sale a tiempo, bajan las exportaciones y el ingreso de dólares",
+    "Productores y Estado reciben menos ingresos a comienzos de 2027"
+   ],
+   "conceptos": [
+    [
+     "País sin litoral",
+     "País sin costa marítima; paga más por transportar lo que compra y vende."
+    ],
+    [
+     "Infraestructura",
+     "Capital de uso común (rutas, puertos, puentes) que permite producir y comerciar."
+    ],
+    [
+     "Shock de oferta",
+     "Hecho inesperado que cambia los costos o la capacidad de producir."
+    ],
+    [
+     "Dependencia de productos primarios",
+     "Concentrar las exportaciones en pocas materias primas, lo que aumenta la vulnerabilidad."
+    ]
+   ],
+   "diagramas": [
+    "da-oa-oacp",
+    "exportaciones"
+   ],
+   "rel": [
+    "frutihorticolas-inundacion-importacion",
+    "soja-molienda-record",
+    "hidrovia-2026",
+    "desague-pluvial-asuncion"
+   ],
+   "pregunta": {
+    "q": "¿Por qué habilitar otro puente para camiones ayuda a reducir el daño de la crecida?",
+    "opts": [
+     "Porque da una ruta alternativa y limita la suba de los costos de transporte",
+     "Porque sube el precio mundial de la soja",
+     "Porque reduce la demanda de soja en el exterior",
+     "Porque aprecia el guaraní"
+    ],
+    "ok": 0,
+    "fb": "El problema está en la logística. Con más rutas disponibles, el costo de sacar cada tonelada sube menos y la oferta cae menos."
+   },
+   "evaluacion": {
+    "ganan": [
+     [
+      "Transportistas con rutas habilitadas",
+      "Sube la demanda de fletes por los caminos y puentes que siguen abiertos."
+     ]
+    ],
+    "pierden": [
+     [
+      "Productores de soja",
+      "Pagan más por transporte y almacenamiento, y pueden cobrar más tarde."
+     ],
+     [
+      "Industrias y consumidores",
+      "Combustibles e insumos importados llegan con demora y más caros."
+     ],
+     [
+      "Estado",
+      "Menos exportaciones significan menos actividad y menos recaudación."
+     ]
+    ],
+    "corto": "Si la crecida coincide con la cosecha, habrá demoras y fletes más caros; la capacidad de almacenamiento amortigua parte del golpe.",
+    "largo": "Invertir en puentes, caminos y puertos más resistentes bajaría el costo de comerciar, pero compite por recursos con un déficit fiscal alto.",
+    "supuestos": [
+     "Que el río siga alto cuando empiece la cosecha",
+     "Que los cultivos no sufran daños grandes; por ahora la preocupación principal es la logística",
+     "Que Brasil acepte el paso de carga por el nuevo puente"
+    ],
+    "conclusion": "La crecida es temporal, pero deja ver un problema estructural: con pocas salidas al mar y mucha dependencia de la soja, un problema de transporte puede volverse un problema de toda la economía."
+   }
+  },
+  {
+   "id": "petropar-descuento-navidad",
+   "fecha": "2026-12-23",
+   "medio": "RDN",
+   "url": "https://www.rdn.com.py/2026/12/23/alliana-anuncia-rebaja-de-g-500-en-petropar-por-navidad",
+   "mas": [
+    [
+     "ABC Color",
+     "https://www.abc.com.py/economia/2026/12/22/alliana-anuncia-rebaja-de-g-500-en-combustibles-de-petropar-por-navidad/",
+     "2026-12-22"
+    ]
+   ],
+   "titulo": "Petropar baja G. 500 por litro durante cinco días: ¿quién gana cuando la empresa estatal vende más barato?",
+   "unidad": "micro",
+   "tema": "2.7",
+   "kc": "intervencion",
+   "sector": [
+    "energia"
+   ],
+   "resumen": "Del 23 al 27 de diciembre, la petrolera estatal Petropar descuenta G. 500 por litro en todos sus combustibles, solo en las estaciones adheridas, según RDN. Es la segunda rebaja temporal del mes: la anterior, del 4 al 6 de diciembre, alcanzó únicamente a las naftas. El presidente Pedro Alliana dijo que busca aliviar el bolsillo en Navidad.",
+   "contexto": "Una empresa pública puede vender más barato porque el Gobierno lo decide, no porque hayan bajado sus costos. En la práctica funciona parecido a un subsidio: alguien cubre la diferencia, sea Petropar con menos ganancia o, al final, el Estado. Los artículos no dicen cuánto costará la medida ni cómo se compensa. El beneficio crece con los litros comprados: quien carga 40 litros ahorra G. 20.000 y quien no tiene vehículo no ahorra nada de forma directa. Los emblemas privados deben elegir entre acompañar la rebaja o perder clientes por unos días.",
+   "datos": [
+    [
+     "G. 500",
+     "Descuento por litro en todos los combustibles de Petropar"
+    ],
+    [
+     "5 días",
+     "Duración de la rebaja: del 23 al 27 de diciembre"
+    ],
+    [
+     "G. 10.000",
+     "Ahorro en una carga de 20 litros"
+    ],
+    [
+     "G. 20.000",
+     "Ahorro en una carga de 40 litros"
+    ],
+    [
+     "2.ª",
+     "Rebaja temporal de Petropar en diciembre"
+    ]
+   ],
+   "clave": [
+    "G. 500",
+    "menos por litro, del 23 al 27 de diciembre"
+   ],
+   "fig": {
+    "k": "mercado",
+    "mueve": "O",
+    "dir": 1
+   },
+   "cap": "El descuento actúa como un subsidio por litro: Petropar ofrece cada cantidad a un precio menor y la oferta se desplaza de O₁ a O₂. El precio baja y se vende más combustible.",
+   "pasos": [
+    "El Gobierno decide un descuento de G. 500 por litro",
+    "Petropar ofrece combustible a un precio menor",
+    "Los conductores compran algo más y algunos dejan otras marcas",
+    "Las estaciones privadas pierden ventas o bajan sus precios",
+    "Petropar recibe menos por cada litro vendido"
+   ],
+   "conceptos": [
+    [
+     "Subsidio",
+     "Ayuda del Estado que reduce el costo o el precio de un bien."
+    ],
+    [
+     "Empresa pública",
+     "Empresa del Estado que puede buscar objetivos sociales además de ganancias."
+    ],
+    [
+     "Elasticidad precio de la demanda",
+     "Cuánto cambia la cantidad comprada cuando cambia el precio; en combustibles suele ser baja."
+    ],
+    [
+     "Costo de oportunidad",
+     "Lo que se deja de hacer con el dinero que cuesta el descuento."
+    ]
+   ],
+   "diagramas": [
+    "oferta-demanda",
+    "externalidad"
+   ],
+   "rel": [
+    "isc-diesel",
+    "emblemas-gasoil-isc"
+   ],
+   "pregunta": {
+    "q": "¿Quién recibe el mayor beneficio directo de un descuento fijo por litro?",
+    "opts": [
+     "Quien más combustible compra",
+     "Quien viaja en colectivo",
+     "Quien no tiene vehículo",
+     "Todos los hogares por igual"
+    ],
+    "ok": 0,
+    "fb": "El ahorro es de G. 500 por cada litro: depende de cuánto cargas, no de cuánto ganas. Por eso puede ser poco equitativo."
+   },
+   "evaluacion": {
+    "ganan": [
+     [
+      "Conductores que cargan en Petropar",
+      "Ahorran G. 500 por litro durante cinco días."
+     ],
+     [
+      "Estaciones adheridas",
+      "Atraen más clientes en una semana de muchos viajes."
+     ]
+    ],
+    "pierden": [
+     [
+      "Petropar y, en última instancia, el Estado",
+      "Ingresa menos por cada litro vendido."
+     ],
+     [
+      "Estaciones privadas",
+      "Pierden ventas o tienen que resignar margen para competir."
+     ],
+     [
+      "La sociedad",
+      "Más consumo de combustible implica más contaminación, una externalidad negativa."
+     ]
+    ],
+    "corto": "Un alivio pequeño y muy breve para quienes tienen vehículo; las ventas pueden adelantarse y caer después.",
+    "largo": "Una rebaja de cinco días casi no cambia hábitos, pero repetirla puede debilitar las finanzas de la empresa pública y distorsionar la competencia.",
+    "supuestos": [
+     "Que las estaciones apliquen el descuento completo",
+     "Que la demanda de combustible sea inelástica en pocos días",
+     "Que Petropar absorba la diferencia con sus propios ingresos"
+    ],
+    "conclusion": "Es una medida visible y fácil de aplicar, pero poco dirigida: una ayuda a los hogares afectados por las inundaciones llegaría mejor a quienes más la necesitan."
+   }
+  },
+  {
+   "id": "dcr-crecimiento-2027",
+   "fecha": "2026-12-23",
+   "medio": "InfoNegocios",
+   "url": "https://infonegocios.com.py/y-ademas/dolar-rio-y-consumo-los-tres-factores-que-condicionan-el-arranque-de-2027",
+   "titulo": "¿Cuánto crecerá Paraguay en 2027? Una consultora baja su previsión a 3 %-3,3 % por el consumo débil",
+   "unidad": "macro",
+   "tema": "3.2",
+   "kc": "cambio",
+   "resumen": "La consultora DCR, del economista Daniel Correa, bajó su previsión de crecimiento para 2027 a entre 3 % y 3,3 %, según InfoNegocios. Es menos que el 3,5 % del BCP, el 4 % que espera el mercado y el 4,2 % del Presupuesto. El informe señala tres factores: el dólar, la crecida del río y, sobre todo, un consumo débil: la confianza del consumidor cayó a 28,94 puntos, el nivel más bajo desde que hay registros (2018).",
+   "contexto": "El consumo de los hogares es la parte más grande de la demanda agregada. Si las familias temen perder ingresos, ahorran más y postergan compras grandes: solo 5,5 % cree que es buen momento para comprar electrodomésticos. Por el lado de la oferta, la inundación amenaza la salida de la soja y afecta zonas con 1,8 millones de bovinos. El dólar bajó 2,5 % entre el 27 de noviembre y el 18 de diciembre, en parte porque las empresas necesitan guaraníes para pagar aguinaldos. DCR cree que el agro y la energía hidroeléctrica podrían sostener el crecimiento.",
+   "datos": [
+    [
+     "3 %-3,3 %",
+     "Crecimiento del PIB en 2027, según DCR"
+    ],
+    [
+     "28,94",
+     "Índice de Confianza del Consumidor en noviembre (−36 % en un mes)"
+    ],
+    [
+     "5,5 %",
+     "Encuestados que ven un buen momento para comprar electrodomésticos"
+    ],
+    [
+     "−2,5 %",
+     "Baja del dólar mayorista: de G. 6.401 (27 nov) a G. 6.241 (18 dic)"
+    ],
+    [
+     "US$ 11.036 M",
+     "Reservas internacionales al 11 de diciembre"
+    ],
+    [
+     "1,8 M",
+     "Bovinos en zonas inundadas"
+    ],
+    [
+     "2,4 %",
+     "Déficit fiscal acumulado hasta noviembre, en relación con el PIB"
+    ]
+   ],
+   "clave": [
+    "3 %-3,3 %",
+    "crecería la economía en 2027, según DCR"
+   ],
+   "fig": {
+    "k": "barras",
+    "u": "% de crecimiento del PIB en 2027",
+    "rows": [
+     [
+      "DCR (mínimo)",
+      3.0,
+      1
+     ],
+     [
+      "DCR (máximo)",
+      3.3,
+      1
+     ],
+     [
+      "BCP",
+      3.5
+     ],
+     [
+      "Mercado",
+      4.0
+     ],
+     [
+      "Presupuesto 2027",
+      4.2
+     ]
+    ]
+   },
+   "cap": "Cuatro pronósticos para el mismo año. Si el Presupuesto supone 4,2 % y la economía crece 3 %, la recaudación será menor a la prevista y el déficit, mayor.",
+   "pasos": [
+    "La crisis de Ueno y las inundaciones generan incertidumbre",
+    "La confianza del consumidor cae a 28,94 puntos",
+    "Las familias postergan compras y ahorran más",
+    "El consumo baja y la demanda agregada se desplaza a la izquierda",
+    "La economía crece menos de lo que supone el Presupuesto"
+   ],
+   "conceptos": [
+    [
+     "Demanda agregada",
+     "Gasto total en la economía: consumo, inversión, gasto público y exportaciones netas."
+    ],
+    [
+     "Confianza del consumidor",
+     "Encuesta sobre cómo ven los hogares su situación; anticipa el consumo."
+    ],
+    [
+     "Proyección",
+     "Estimación de un valor futuro basada en supuestos; cambia si ellos cambian."
+    ],
+    [
+     "Reservas internacionales",
+     "Activos en moneda extranjera del banco central, útiles para defender la moneda."
+    ]
+   ],
+   "diagramas": [
+    "da-oa-da",
+    "tipo-cambio"
+   ],
+   "rel": [
+    "confianza-consumidor-nov",
+    "consumo-cae",
+    "ueno-empleo-credito-2027",
+    "imaep-octubre",
+    "soja-inundacion-logistica"
+   ],
+   "pregunta": {
+    "q": "¿Qué efecto tiene una caída de la confianza del consumidor en el modelo DA-OA?",
+    "opts": [
+     "La DA se desplaza a la izquierda",
+     "La DA se desplaza a la derecha",
+     "La OACP se desplaza a la derecha",
+     "Solo hay un movimiento a lo largo de la DA"
+    ],
+    "ok": 0,
+    "fb": "La confianza afecta al consumo con cualquier nivel de precios: por eso se desplaza toda la curva de demanda agregada."
+   },
+   "evaluacion": {
+    "ganan": [
+     [
+      "Importadores",
+      "Con un dólar más bajo, pagan menos guaraníes por lo que compran afuera."
+     ],
+     [
+      "Agro y generación eléctrica",
+      "Son los sectores que, según DCR, podrían sostener el crecimiento."
+     ]
+    ],
+    "pierden": [
+     [
+      "Comercios y servicios",
+      "Son los más expuestos a un consumo débil."
+     ],
+     [
+      "Trabajadores de esos sectores",
+      "Menos ventas significan menos contrataciones."
+     ],
+     [
+      "Estado",
+      "Con menos crecimiento recauda menos de lo que supone el Presupuesto."
+     ]
+    ],
+    "corto": "El informe anticipa un primer trimestre de 2027 con consumo débil.",
+    "largo": "Si se recupera la confianza y la cosecha sale a tiempo, el crecimiento puede acercarse a lo que espera el mercado; si no, el freno del consumo puede extenderse al empleo.",
+    "supuestos": [
+     "Que la confianza no se recupere rápido",
+     "Que la inundación no destruya cultivos a gran escala",
+     "Que no aparezcan nuevos problemas en el sistema financiero"
+    ],
+    "conclusion": "Es una sola proyección y puede fallar, pero coincide con otras señales de debilidad; conviene que el Presupuesto se prepare para un crecimiento menor al 4,2 %."
+   }
+  },
   {
    "id": "desague-pluvial-asuncion",
    "fecha": "2026-12-22",
@@ -587,257 +1167,6 @@
      "Que las obras reciban mantenimiento"
     ],
     "conclusion": "Hay un argumento fuerte para que el Estado financie el drenaje, porque es una falla de mercado. Pero con un déficit fiscal alto conviene empezar por los puntos críticos y sumar reglas para que los nuevos edificios retengan su propia agua."
-   }
-  },
-  {
-   "id": "trigo-superficie-2026",
-   "fecha": "2026-12-21",
-   "medio": "Revista Plus",
-   "url": "https://revistaplus.com.py/2026/12/21/superficie-sembrada-de-trigo-cae-244-en-2026-y-profundiza-su-retroceso-historico/",
-   "titulo": "Se siembra 24,4 % menos trigo: a qué renuncia un productor cuando decide qué hacer con su tierra",
-   "unidad": "micro",
-   "tema": "1.1",
-   "kc": "eleccion",
-   "sector": [
-    "agro"
-   ],
-   "resumen": "En la campaña de invierno de 2026 se sembraron 297.087 hectáreas de trigo en la Región Oriental, 95.803 menos que en 2025 (−24,4 %), según el informe del INBIO que publica Revista Plus. En 2014 eran 631.689 hectáreas: la caída es de 53 %. En cambio, creció el suelo con cobertura agrícola, que se usa para proteger la tierra antes de la siguiente siembra.",
-   "contexto": "La tierra es un recurso escaso: la hectárea que este invierno lleva trigo no puede llevar a la vez un cultivo de cobertura. Elegir un uso significa renunciar al otro, y eso es el costo de oportunidad. El trigo da un ingreso ahora; la cobertura no se vende, pero conserva el suelo y prepara la campaña siguiente. El artículo no explica por qué cayó el trigo. Sobre la cobertura verde, el INBIO dice que influyen la duración de los cultivos de zafriña, el calendario de siembra y las condiciones comerciales de los granos de invierno. La teoría sugiere una lectura: si el beneficio esperado del trigo baja frente a las alternativas, una parte de los productores cambia de uso.",
-   "datos": [
-    [
-     "297.087 ha",
-     "Trigo sembrado en la Región Oriental en 2026"
-    ],
-    [
-     "−24,4 %",
-     "Variación frente a 2025 (392.890 ha)"
-    ],
-    [
-     "−53 %",
-     "Caída frente a 2014 (631.689 ha)"
-    ],
-    [
-     "52.533 ha",
-     "Reducción en Alto Paraná, cerca del 55 % del total"
-    ],
-    [
-     "73.026 ha",
-     "Superficie de canola, que también bajó"
-    ],
-    [
-     "1.243.050 ha",
-     "Cobertura seca (+29,5 % frente a 2025)"
-    ],
-    [
-     "1.129.369 ha",
-     "Cobertura verde"
-    ]
-   ],
-   "clave": [
-    "−24,4 %",
-    "de superficie de trigo en un año"
-   ],
-   "fig": {
-    "k": "barras",
-    "u": "hectáreas de trigo",
-    "rows": [
-     [
-      "2014",
-      631689
-     ],
-     [
-      "2025",
-      392890
-     ],
-     [
-      "2026",
-      297087,
-      1
-     ]
-    ]
-   },
-   "cap": "La superficie de trigo en la Región Oriental es menos de la mitad que en 2014. Cada hectárea que sale del trigo queda libre para otro uso: ese es el corazón de la elección económica.",
-   "pasos": [
-    "La tierra y el tiempo entre campañas son limitados (escasez)",
-    "El productor compara lo que espera ganar con el trigo y con sus alternativas",
-    "Si el trigo rinde menos que otra opción, su costo de oportunidad es alto",
-    "Una parte de la tierra pasa a otros usos, como la cobertura del suelo",
-    "Baja la superficie de trigo y, si el rendimiento no cambia, también su oferta"
-   ],
-   "conceptos": [
-    [
-     "Escasez",
-     "Los recursos son limitados frente a las necesidades, así que hay que elegir."
-    ],
-    [
-     "Costo de oportunidad",
-     "El valor de la mejor alternativa a la que se renuncia."
-    ],
-    [
-     "Factores de producción",
-     "Tierra, trabajo, capital y capacidad empresarial."
-    ],
-    [
-     "Oferta competitiva",
-     "Dos productos que compiten por los mismos recursos: producir más de uno implica producir menos del otro."
-    ]
-   ],
-   "diagramas": [
-    "oferta-demanda"
-   ],
-   "rel": [
-    "el-nino-cosecha",
-    "agro-oferta",
-    "maiz-exportaciones"
-   ],
-   "pregunta": {
-    "q": "Un productor deja de sembrar trigo y usa esa hectárea para cobertura del suelo. ¿Cuál es el costo de oportunidad de su decisión?",
-    "opts": [
-     "La ganancia que habría obtenido con el trigo",
-     "El precio de la hectárea de tierra",
-     "Todo lo que gastó en la campaña anterior",
-     "Cero, porque la cobertura no se vende"
-    ],
-    "ok": 0,
-    "fb": "El costo de oportunidad es el valor de la mejor alternativa a la que se renuncia: aquí, la ganancia esperada del trigo."
-   },
-   "evaluacion": {
-    "ganan": [
-     [
-      "Productores que cambian de uso",
-      "Si eligieron bien, usan la tierra en algo que les rinde más o que cuida el suelo."
-     ],
-     [
-      "Las campañas siguientes",
-      "La cobertura conserva el suelo y prepara el terreno."
-     ]
-    ],
-    "pierden": [
-     [
-      "Molinos y panaderías",
-      "Con menos trigo local pueden depender más del importado, si el rendimiento no compensa."
-     ],
-     [
-      "Proveedores y trabajadores de la campaña de invierno",
-      "Menos hectáreas de trigo significan menos actividad en esos meses."
-     ]
-    ],
-    "corto": "Con menos superficie, la oferta local de trigo tiende a bajar, salvo que el rendimiento por hectárea haya mejorado.",
-    "largo": "Si la tendencia sigue, el país se especializa aún más en los cultivos de verano; a cambio, un suelo mejor cuidado puede sostener la producción futura.",
-    "supuestos": [
-     "Que los productores decidan sobre todo por el beneficio esperado",
-     "Que el rendimiento por hectárea no cambie mucho",
-     "Que el trigo importado esté disponible a precios parecidos"
-    ],
-    "conclusion": "Sembrar menos trigo no es malo en sí: puede ser una decisión racional si otra opción vale más. El costo aparece si el país pierde diversificación y depende más del trigo importado."
-   }
-  },
-  {
-   "id": "argentina-imprevisibilidad-industria",
-   "fecha": "2026-12-22",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.py/negocios/2026/12/22/imprevisibilidad-y-proteccionismo-argentino-limitaron-desarrollo-industrial-afirma-ministro/",
-   "titulo": "El ministro de Industria culpa al proteccionismo argentino: sin reglas estables, las fábricas no invierten",
-   "unidad": "global",
-   "tema": "4.4",
-   "kc": "interdependencia",
-   "mundo": [
-    "argentina"
-   ],
-   "sector": [
-    "industria",
-    "comercio"
-   ],
-   "resumen": "El ministro de Industria y Comercio, Marco Riquelme, afirmó que la incertidumbre para vender a Argentina frena inversiones y limita la industria que Paraguay esperaba desarrollar dentro del Mercosur, según La Nación. Su argumento: quien se endeuda para producir más puede quedarse con la deuda, máquinas paradas y sin mercado si Argentina vuelve a políticas proteccionistas.",
-   "contexto": "En teoría, pertenecer al Mercosur le da a un país pequeño un mercado mucho más grande. Eso permite producir en gran escala, bajar el costo por unidad y especializarse. Pero para aprovecharlo hay que invertir antes de vender, y nadie invierte si cree que la frontera puede cerrarse. Riquelme habla de una asimetría: según él, los exportadores argentinos pueden planificar sus ventas a Paraguay, pero los paraguayos no tuvieron las mismas condiciones. También ve a Argentina como un paso intermedio para crecer antes de competir en Brasil. Es la mirada del Gobierno paraguayo; el artículo no recoge la respuesta argentina.",
-   "datos": [
-    [
-     "< 1 %",
-     "Argentinos que podrían nombrar tres marcas paraguayas, según cree el ministro (es una opinión, no una encuesta)"
-    ]
-   ],
-   "clave": [
-    "Riesgo",
-    "de quedar con deuda, capacidad ociosa y sin mercado"
-   ],
-   "fig": {
-    "k": "arancel"
-   },
-   "cap": "Visto desde el país que se protege: un arancel u otra barrera sube el precio interno y reduce las importaciones. Esa cantidad que deja de importar es la que el exportador paraguayo ya no puede vender.",
-   "pasos": [
-    "El Mercosur promete un mercado grande para las empresas paraguayas",
-    "Las políticas comerciales argentinas cambian con cada gobierno",
-    "Endeudarse para ampliar una fábrica se vuelve muy riesgoso",
-    "Las empresas invierten menos (I) y no alcanzan economías de escala",
-    "La industria crece menos y exporta menos"
-   ],
-   "conceptos": [
-    [
-     "Proteccionismo",
-     "Políticas que limitan las importaciones para favorecer a los productores locales."
-    ],
-    [
-     "Economías de escala",
-     "El costo medio baja cuando se produce más."
-    ],
-    [
-     "Capacidad ociosa",
-     "Máquinas y plantas que no se usan del todo."
-    ],
-    [
-     "Integración económica",
-     "Acuerdo entre países para reducir las barreras a su comercio, como el Mercosur."
-    ]
-   ],
-   "diagramas": [
-    "arancel",
-    "exportaciones"
-   ],
-   "rel": [
-    "mercosur-cumbre-montevideo",
-    "exportaciones-brasil-industria",
-    "maquila-nov-2026"
-   ],
-   "pregunta": {
-    "q": "Según el argumento del ministro, ¿por qué la incertidumbre comercial reduce la inversión aunque hoy no haya arancel?",
-    "opts": [
-     "Porque la empresa teme perder el mercado antes de recuperar lo invertido",
-     "Porque sin arancel no hay economías de escala",
-     "Porque los aranceles bajos suben los costos de producción",
-     "Porque el Mercosur prohíbe invertir en otros países"
-    ],
-    "ok": 0,
-    "fb": "Una fábrica se paga en varios años. Si las reglas pueden cambiar antes, el beneficio esperado baja y la empresa prefiere no arriesgarse."
-   },
-   "evaluacion": {
-    "ganan": [
-     [
-      "Productores argentinos protegidos",
-      "Cuando hay barreras, enfrentan menos competencia de productos paraguayos."
-     ]
-    ],
-    "pierden": [
-     [
-      "Industriales paraguayos",
-      "No pueden planificar ni crecer con la escala que daría el mercado vecino."
-     ],
-     [
-      "Consumidores argentinos",
-      "Con barreras tienen menos variedad y pagan precios más altos."
-     ],
-     [
-      "Trabajadores paraguayos",
-      "Menos inversión significa menos empleo industrial."
-     ]
-    ],
-    "corto": "Las empresas siguen vendiendo donde el acceso es más seguro y postergan ampliaciones pensadas para Argentina.",
-    "largo": "Si el bloque consigue reglas estables y mecanismos que se cumplan, la inversión puede crecer; si no, conviene diversificar mercados.",
-    "supuestos": [
-     "Que el acceso al mercado sea el freno principal, y no la logística, la energía o el crédito",
-     "Que las políticas argentinas vuelvan a cambiar con otro gobierno",
-     "Que las empresas paraguayas sean competitivas en precio y calidad"
-    ],
-    "conclusion": "El argumento es sólido: la previsibilidad vale tanto como un arancel bajo. Aun así, viene de una de las partes, y parte de la solución está dentro del país: mejor infraestructura, crédito y más mercados de destino."
    }
   },
   {
@@ -1132,7 +1461,7 @@
   },
   {
    "id": "frutihorticolas-inundacion-importacion",
-   "fecha": "2026-12-22",
+   "fecha": "2026-12-23",
    "medio": "ABC Color",
    "url": "https://www.abc.com.py/economia/2026/12/21/escasez-y-suba-de-precios-en-el-abasto-por-inundacion-denuncian-falta-de-sensibilidad-del-mag/",
    "mas": [
@@ -1160,6 +1489,11 @@
      "La Tribuna",
      "https://www.latribuna.com.py/negocios/economia/2026/12/22/suben-los-precios-de-alimentos-a-dos-dias-de-nochebuena/",
      "2026-12-22"
+    ],
+    [
+     "Revista Plus",
+     "https://revistaplus.com.py/2026/12/23/productores-horticolas-enfrentan-perdidas-por-lluvias-plagas-y-caminos-intransitables/",
+     "2026-12-23"
     ]
    ],
    "titulo": "Faltan tomate, cebolla y naranja en el Abasto: la inundación cierra fronteras y las trabas a la importación agravan la escasez",
@@ -1177,7 +1511,7 @@
     "argentina",
     "brasil"
    ],
-   "resumen": "Los importadores del Mercado de Abasto denuncian falta de frutas y verduras y precios en alza justo antes de las fiestas. La crecida del Pilcomayo cerró el puente Loyola (Puerto Falcón–Clorinda) y, según ABC Color, 16 de 22 pasos fronterizos afectados están totalmente clausurados. Además, el MAG mantiene restricciones para importar tomate, cebolla, naranja, batata, limón y lechuga; según la asociación de importadores, el 95 % de la cebolla que se vende hoy es de contrabando. El director del Abasto, Ernesto Fonseca, reconoce precios elevados del tomate, la cebolla y el locote, pero descarta por ahora un desabastecimiento generalizado (La Nación y La Tribuna).",
+   "resumen": "Los importadores del Mercado de Abasto denuncian falta de frutas y verduras y precios en alza justo antes de las fiestas. La crecida del Pilcomayo cerró el puente Loyola (Puerto Falcón–Clorinda) y, según ABC Color, 16 de 22 pasos fronterizos afectados están totalmente clausurados. Además, el MAG mantiene restricciones para importar tomate, cebolla, naranja, batata, limón y lechuga; según la asociación de importadores, el 95 % de la cebolla que se vende hoy es de contrabando. El director del Abasto, Ernesto Fonseca, reconoce precios elevados del tomate, la cebolla y el locote, pero descarta por ahora un desabastecimiento generalizado (La Nación y La Tribuna). En Alto Paraná e Itapúa, los horticultores cuentan que el locote, la lechuga y el repollo se dañan por la humedad y que los caminos están casi intransitables (Revista Plus).",
    "contexto": "Dos frenos actúan a la vez sobre la oferta de frutihortícolas. El primero es físico: las inundaciones de El Niño cortan rutas y puentes, y los camiones deben desviarse a Encarnación–Posadas, con más tiempo y más flete. El segundo es una política: los permisos de importación funcionan como un cupo que protege a los productores nacionales, pero cuando la cosecha local se atrasa por las lluvias, el cupo deja al mercado sin oferta suficiente y el precio sube. La DNIT y el Senave dieron prioridad al despacho de perecederos, pero el MAG sostiene que hay cebolla en el campo y que el problema es el secado. Es un ejemplo claro del costo de la protección comercial para los consumidores. También falta información: la báscula del Abasto no funciona hace tiempo y nadie mide con precisión cuánta mercadería entra, lo que dificulta anticipar faltantes.",
    "datos": [
     [
@@ -1450,264 +1784,28 @@
    }
   },
   {
-   "id": "atome-ciadi-enero",
-   "fecha": "2026-12-21",
-   "medio": "ABC Color",
-   "url": "https://www.abc.com.py/economia/2026/12/21/atome-demandara-al-paraguay-por-derogar-decretos-de-energia-a-mediados-de-enero-anuncia/",
-   "mas": [
-    [
-     "Última Hora",
-     "https://www.ultimahora.com/atome-lanza-un-ultimatum-al-gobierno-en-enero-presentara-arbitraje-internacional",
-     "2026-12-21"
-    ]
-   ],
-   "titulo": "Atome anuncia que demandará a Paraguay ante el CIADI a mediados de enero por la derogación de sus decretos",
-   "unidad": "global",
-   "tema": "4.10",
-   "kc": "cambio",
-   "sector": [
-    "energia",
-    "industria"
-   ],
-   "resumen": "La británica Atome PLC informó que terminó el plazo de consultas del Tratado Bilateral de Inversiones con el Reino Unido y que a mediados de enero de 2027 pedirá un arbitraje ante el CIADI, en Washington, con una indemnización «sustancial». Reclama por la derogación, en junio, de los decretos 5306 y 5307 que sostenían su planta de fertilizantes verdes en Villeta. En mayo había cerrado un financiamiento de US$ 665 millones y, según la empresa, el proyecto iba a crear unos 4.000 empleos.",
-   "contexto": "La inversión extranjera directa es una de las estrategias de desarrollo más usadas: trae capital, tecnología y empleo. Pero los inversores miran sobre todo la seguridad jurídica, es decir, que las reglas no cambien después de invertir. Los tratados bilaterales de inversión permiten a las empresas demandar a un Estado ante tribunales internacionales si creen que fueron perjudicadas. Un arbitraje costoso puede pesar sobre las finanzas públicas y sobre la imagen del país ante otros inversores, justo cuando Paraguay busca atraerlos con su energía. Del otro lado, el Gobierno había cuestionado el precio de la energía que recibía el proyecto.",
-   "datos": [
-    [
-     "US$ 665 M",
-     "Financiamiento que Atome cerró en mayo para la planta de Villeta"
-    ],
-    [
-     "4.000",
-     "Empleos que, según la empresa, iba a crear el proyecto"
-    ],
-    [
-     "6 meses",
-     "Desde la derogación de los decretos (junio) sin acuerdo"
-    ],
-    [
-     "Enero 2027",
-     "Fecha prevista para presentar el arbitraje ante el CIADI"
-    ]
-   ],
-   "clave": [
-    "US$ 665 M",
-    "financiamiento de un proyecto hoy frenado"
-   ],
-   "fig": {
-    "k": "barras",
-    "u": "US$ M",
-    "rows": [
-     [
-      "Financiamiento de Atome",
-      665,
-      1
-     ]
-    ]
-   },
-   "cap": "El financiamiento de US$ 665 millones que Atome había cerrado para su planta de Villeta, hoy frenada por la derogación de los decretos.",
-   "pasos": [
-    "Atome cierra el financiamiento de una planta de fertilizantes en Villeta",
-    "En junio el Gobierno deroga los decretos que la sostenían",
-    "Se abre un plazo de consultas de seis meses sin acuerdo",
-    "Atome anuncia un arbitraje internacional por daños",
-    "Otros inversores evalúan la seguridad jurídica del país"
-   ],
-   "conceptos": [
-    [
-     "Inversión extranjera directa (IED)",
-     "Inversión de empresas de otro país para producir en el país receptor."
-    ],
-    [
-     "Seguridad jurídica",
-     "Confianza en que las reglas y contratos se respetarán en el tiempo."
-    ],
-    [
-     "Tratado bilateral de inversiones",
-     "Acuerdo entre dos países que protege a sus inversores y prevé arbitraje."
-    ],
-    [
-     "CIADI",
-     "Tribunal del Banco Mundial que resuelve disputas entre inversores y Estados."
-    ]
-   ],
-   "diagramas": [
-    "politicas-oferta",
-    "da-oa-oacp"
-   ],
-   "rel": [
-    "atome-tarifa",
-    "indice-inversion-paraguay"
-   ],
-   "pregunta": {
-    "q": "¿Por qué un arbitraje como el de Atome puede afectar la llegada de otra inversión extranjera?",
-    "opts": [
-     "Porque aumenta la incertidumbre sobre si las reglas se mantendrán después de invertir",
-     "Porque obliga a subir la tasa de interés del BCP",
-     "Porque prohíbe a otras empresas británicas invertir",
-     "Porque reduce automáticamente las exportaciones"
-    ],
-    "ok": 0,
-    "fb": "La IED depende de la confianza: si un inversor ve que un proyecto aprobado pierde sus condiciones, exigirá más rentabilidad o elegirá otro país."
-   },
-   "evaluacion": {
-    "ganan": [
-     [
-      "Contribuyentes (si el Gobierno tenía razón)",
-      "Se evita vender energía a un precio que el Gobierno consideraba demasiado bajo."
-     ],
-     [
-      "Accionistas de Atome (si gana el arbitraje)",
-      "Podrían recuperar parte de lo invertido con una indemnización."
-     ]
-    ],
-    "pierden": [
-     [
-      "Trabajadores",
-      "Se pierden los empleos que prometía el proyecto."
-     ],
-     [
-      "Estado paraguayo",
-      "Enfrenta un juicio costoso y una posible indemnización."
-     ],
-     [
-      "Atracción de inversiones",
-      "Otros inversores pueden percibir más riesgo regulatorio."
-     ]
-    ],
-    "corto": "Se abre un proceso largo y caro; el proyecto de Villeta sigue parado y aún hay margen para negociar antes de enero.",
-    "largo": "Un fallo en contra podría costar dinero público y reputación; un acuerdo podría reactivar la inversión. El caso influirá en cómo Paraguay usa su energía para atraer industrias.",
-    "supuestos": [
-     "Que el tribunal acepte el caso bajo el tratado",
-     "Que las condiciones del proyecto fueran o no ventajosas para el país, algo que las partes discuten"
-    ],
-    "conclusion": "El caso muestra el dilema de la IED: atraer grandes proyectos exige reglas estables, pero el Estado también debe cuidar el precio de sus recursos; cambiar las reglas a mitad de camino tiene costos para ambos lados."
-   }
-  },
-  {
-   "id": "ande-regulador-ceal",
-   "fecha": "2026-12-21",
-   "medio": "ABC Color",
-   "url": "https://www.abc.com.py/economia/2026/12/21/ceal-piden-al-viceministro-de-minas-y-energia-un-ente-regulador-independiente-de-la-ande/",
-   "titulo": "Empresarios piden un regulador eléctrico independiente de la ANDE tras el apagón",
-   "unidad": "micro",
-   "tema": "2.11",
-   "kc": "intervencion",
-   "sector": [
-    "energia"
-   ],
-   "resumen": "El capítulo paraguayo del Consejo Empresarial de América Latina (CEAL), que reúne a unos 700 empresarios, pidió al viceministro de Minas y Energía, Daniel Ríos, separar los roles de operador y regulador del sistema eléctrico. Según su presidente, Rubén Jacks, el apagón de cuatro días expuso un sistema con «un solo jugador» y 12 días después todavía hay gente sin luz. Propone un ente con autoridades elegidas por el Senado e ingresos propios; Ríos dijo que no se discutió ningún proyecto concreto.",
-   "contexto": "La ANDE es un monopolio estatal: genera, transmite, distribuye y además fija buena parte de las reglas del sector. La distribución eléctrica es un monopolio natural, porque una sola red es más barata que varias, pero sin competencia el operador tiene pocos incentivos para invertir y mejorar la calidad. Por eso muchos países crean un regulador independiente que controla tarifas, calidad y permite la entrada de generadores privados, como los solares. Según el CEAL, los inversores en energía se van cuando el interlocutor es el mismo operador estatal.",
-   "datos": [
-    [
-     "700",
-     "Empresarios que reúne el CEAL en la región"
-    ],
-    [
-     "4 días",
-     "Duración del corte de luz tras el temporal, según el CEAL"
-    ],
-    [
-     "12 días",
-     "Tiempo después del temporal en que todavía había gente sin luz"
-    ]
-   ],
-   "clave": [
-    "1",
-    "solo operador controla el sistema eléctrico"
-   ],
-   "fig": {
-    "k": "monopolio",
-    "cap": 120
-   },
-   "cap": "Un monopolio fija un precio mayor y produce menos que en competencia; un regulador puede imponer un precio máximo (línea) y exigir calidad e inversión.",
-   "pasos": [
-    "La ANDE opera el sistema y a la vez lo regula",
-    "Sin competencia ni control externo hay pocos incentivos para invertir",
-    "El temporal deja días de apagón y expone la falta de inversión",
-    "Los empresarios piden un regulador independiente",
-    "Un regulador podría exigir calidad y abrir espacio a generadores privados"
-   ],
-   "conceptos": [
-    [
-     "Monopolio natural",
-     "Mercado donde una sola empresa abastece a menor costo que varias, por los altos costos fijos."
-    ],
-    [
-     "Regulación",
-     "Reglas del Estado sobre precios, calidad o entrada en un mercado con poder de mercado."
-    ],
-    [
-     "Ente regulador independiente",
-     "Organismo que controla un sector sin depender del operador ni de un solo poder político."
-    ],
-    [
-     "Barreras de entrada",
-     "Obstáculos que impiden que nuevas empresas compitan."
-    ]
-   ],
-   "diagramas": [
-    "monopolio"
-   ],
-   "rel": [
-    "apagon-ande-temporal",
-    "ande-tarifa"
-   ],
-   "pregunta": {
-    "q": "¿Por qué conviene que el regulador eléctrico sea independiente del operador (ANDE)?",
-    "opts": [
-     "Porque quien controla la calidad y las tarifas no debe ser el mismo que presta el servicio",
-     "Porque así la ANDE podrá subir las tarifas libremente",
-     "Porque elimina el monopolio natural de la red",
-     "Porque obliga a privatizar la ANDE"
-    ],
-    "ok": 0,
-    "fb": "Si el operador se controla a sí mismo hay un conflicto de interés; un regulador independiente puede exigir inversión y calidad y dar reglas claras a nuevos generadores, aunque la red siga siendo un monopolio natural."
-   },
-   "evaluacion": {
-    "ganan": [
-     [
-      "Consumidores",
-      "Podrían tener un servicio más confiable y reglas de calidad exigibles."
-     ],
-     [
-      "Inversores en generación (solar, eólica)",
-      "Tendrían un interlocutor neutral y reglas claras para entrar."
-     ]
-    ],
-    "pierden": [
-     [
-      "ANDE",
-      "Perdería poder para fijar sus propias reglas y sería controlada."
-     ],
-     [
-      "Estado (a corto plazo)",
-      "Tendría que financiar y dotar de técnicos a un nuevo organismo."
-     ]
-    ],
-    "corto": "Por ahora es un reclamo del sector privado; el Gobierno no confirmó un proyecto de ley.",
-    "largo": "Un regulador independiente podría atraer inversión en generación y mejorar la calidad; si queda capturado por la política o por la ANDE, no cambiaría nada.",
-    "supuestos": [
-     "Que el regulador tenga autonomía real y técnicos capacitados",
-     "Que haya interés privado en invertir en generación"
-    ],
-    "conclusion": "Separar operador y regulador es una respuesta clásica al poder de mercado de un monopolio natural, pero su éxito depende de que el nuevo ente sea realmente independiente."
-   }
-  },
-  {
    "id": "cavapy-custodia-nov",
-   "fecha": "2026-12-21",
-   "medio": "Última Hora",
-   "url": "https://www.ultimahora.com/pese-a-la-caida-de-noviembre-la-custodia-de-titulos-se-ubico-en-usd-6-631-millones",
-   "titulo": "Ueno frena el mercado de valores: la custodia de títulos cae y el mercado secundario se reduce 52 % en noviembre",
+   "fecha": "2026-12-23",
+   "medio": "ABC Color",
+   "url": "https://www.abc.com.py/economia/2026/12/23/caso-ueno-bank-emisiones-de-titulos-se-desplomaron-847-y-el-mercado-bursatil-perdio-dinamismo/",
+   "titulo": "Las emisiones de títulos caen 84,7 % en noviembre: tras Ueno, a las empresas les cuesta financiarse en la bolsa",
    "unidad": "macro",
    "tema": "3.5",
    "kc": "cambio",
    "inst": [
     "bolsa"
    ],
-   "resumen": "La Caja de Valores (Cavapy) cerró noviembre con US$ 6.631 millones en custodia; la custodia física cayó 28,8 % (de unos US$ 1.300 a US$ 924 millones) porque se vendieron CDA para pagar rescates de fondos mutuos. Las liquidaciones bajaron 15,8 % frente a octubre: el mercado secundario se redujo 52,1 % y los repos subieron 5,2 %. Su gerente, Marcelo Prono, prevé que las emisiones primarias (US$ 1.100 millones en 2026) estarán «muy afectadas» en 2027.",
+   "resumen": "Según ABC Color, las empresas captaron apenas US$ 16 millones con títulos nuevos en noviembre, frente a US$ 104 millones en octubre, y los emisores pasaron de 17 a 3. La Caja de Valores (Cavapy) cerró noviembre con US$ 6.631 millones en custodia; la custodia física cayó 28,8 % (de unos US$ 1.300 a US$ 924 millones) porque se vendieron CDA para pagar rescates de fondos mutuos. Las liquidaciones bajaron 15,8 % frente a octubre: el mercado secundario se redujo 52,1 % y los repos subieron 5,2 %. Su gerente, Marcelo Prono, prevé que las emisiones primarias (US$ 1.100 millones en 2026) estarán «muy afectadas» en 2027: calcula una caída de 40 % a 50 % (Última Hora).",
    "contexto": "Tras la caída de Ueno, muchos ahorristas retiraron su dinero de los fondos mutuos y estos tuvieron que vender títulos para pagarles. Cuando todos quieren liquidez a la vez, «nadie compra, nadie vende», como dijo Prono: el mercado secundario se seca y crece el uso de repos, préstamos de corto plazo con títulos como garantía. Si los inversores exigen más rendimiento por el riesgo, las empresas que quieran emitir bonos tendrán que pagar tasas más altas o postergar sus emisiones, lo que frena la inversión. Aun así, la cantidad de titulares creció 22,7 % en el año, hasta 49.316.",
    "datos": [
+    [
+     "−84,7 %",
+     "Caída de las emisiones primarias: de US$ 104 M en octubre a US$ 16 M en noviembre"
+    ],
+    [
+     "17 → 3",
+     "Emisores que salieron a buscar fondos en octubre y en noviembre"
+    ],
     [
      "US$ 6.631 M",
      "Activos en custodia de Cavapy (noviembre 2026)"
@@ -1718,15 +1816,15 @@
     ],
     [
      "−52,1 %",
-     "Caída del mercado secundario frente a octubre"
+     "Caída del mercado secundario frente a octubre (Última Hora; ABC Color publica 51,2 %)"
     ],
     [
      "+5,2 %",
      "Aumento de las operaciones de reporto (repos)"
     ],
     [
-     "US$ 1.100 M",
-     "Emisiones primarias de 2026 (US$ 1.300 M en 2025)"
+     "US$ 1.118 M",
+     "Emisiones primarias de enero a noviembre de 2026 (ABC Color)"
     ],
     [
      "49.316",
@@ -1734,8 +1832,8 @@
     ]
    ],
    "clave": [
-    "−52,1 %",
-    "cayó el mercado secundario en noviembre"
+    "−84,7 %",
+    "cayeron las emisiones de títulos en noviembre"
    ],
    "fig": {
     "k": "bono",
@@ -1807,14 +1905,31 @@
       "Rescataron con pérdidas o en un mercado sin compradores."
      ]
     ],
-    "corto": "El mercado de valores sigue con poca actividad y más demanda de liquidez mientras se resuelve Ueno.",
+    "corto": "Pocas empresas consiguen fondos en la bolsa y los ahorristas prefieren certificados de depósito (CDA), que ven más seguros.",
     "largo": "Si vuelve la confianza, el mercado puede retomar su crecimiento (cada vez hay más titulares); si no, las empresas dependerán más del crédito bancario.",
     "supuestos": [
      "Que no aparezcan nuevos impagos de emisores",
      "Que el BCP y la Superintendencia de Valores refuercen la supervisión"
     ],
     "conclusion": "El golpe de Ueno se transmite del sistema bancario al mercado de capitales; es temporal si se recupera la confianza, pero puede encarecer la inversión de 2027."
-   }
+   },
+   "mas": [
+    [
+     "Última Hora",
+     "https://www.ultimahora.com/pese-a-la-caida-de-noviembre-la-custodia-de-titulos-se-ubico-en-usd-6-631-millones",
+     "2026-12-21"
+    ],
+    [
+     "Última Hora",
+     "https://www.ultimahora.com/efecto-ueno-mercado-primario-podria-caer-40-en-2027-y-los-bonos-soberanos-serian-mas-caros",
+     "2026-12-22"
+    ],
+    [
+     "Revista Plus",
+     "https://revistaplus.com.py/2026/12/23/crisis-de-ueno-que-pasara-con-los-titulos-y-los-fondos-mutuos-de-los-inversionistas/",
+     "2026-12-23"
+    ]
+   ]
   },
   {
    "id": "ueno-cartera-mal-clasificada",
@@ -2220,7 +2335,8 @@
    "rel": [
     "deficit-octubre",
     "letras-tesoro-cierre-2026",
-    "pgn-suspendido"
+    "pgn-suspendido",
+    "bonos-globales-2027"
    ],
    "pregunta": {
     "q": "Según el MEF, ¿por qué la apreciación del guaraní redujo la recaudación?",
@@ -5320,7 +5436,7 @@
   },
   {
    "id": "indemnizacion-vazquez",
-   "fecha": "2026-12-03",
+   "fecha": "2026-12-22",
    "medio": "Última Hora",
    "url": "https://www.ultimahora.com/grupo-vazquez-ejecutivo-propone-ley-para-indemnizacion-parcial-de-g-15-millones-a-ex-trabajadores",
    "mas": [
@@ -5353,18 +5469,31 @@
      "ABC Color",
      "https://www.abc.com.py/economia/2026/12/03/alliana-promulga-ley-de-adelanto-salarial-para-exempleados-del-grupo-vazquez/",
      "2026-12-03"
+    ],
+    [
+     "Última Hora",
+     "https://www.ultimahora.com/poder-ejecutivo-anuncia-pago-de-liquidaciones-laborales-a-3-301-ex-trabajadores-del-grupo-vazquez",
+     "2026-12-22"
     ]
    ],
-   "titulo": "Promulgada: la Ley 7751 adelanta hasta 5 salarios mínimos a extrabajadores del Grupo Vázquez",
+   "titulo": "El Estado empieza a pagar los anticipos a 3.301 extrabajadores del Grupo Vázquez",
    "unidad": "macro",
    "tema": "3.3",
    "kc": "equidad",
    "inst": [
     "ips"
    ],
-   "resumen": "El presidente Pedro Alliana anunció un proyecto de ley para adelantar a cada extrabajador de las empresas del Grupo Vázquez una indemnización parcial de hasta 5 salarios mínimos (G. 15.220.000). Según Última Hora, son casi 5.000 trabajadores y la medida costaría G. 62.000 millones (unos US$ 10 millones); Alliana dijo que el Estado luego cobrará a las empresas, pero no precisó de dónde saldrán los fondos. También se mantiene la cobertura del IPS hasta fin de año. El 30 de noviembre, la Comisión de Legislación del Senado estudió el proyecto; los extrabajadores pidieron duplicar el anticipo a G. 30 millones para unos 6.000 afectados, incluidos tercerizados y prestadores de servicios, y el Senado prevé tratarlo en sesión extraordinaria el martes 1 de diciembre, según Última Hora. El 1 de diciembre, el Senado aprobó la ley con cambios: el MEF podrá usar hasta G. 62.000 millones del Tesoro, en una cuenta especial, para pagar hasta cinco salarios mínimos (unos G. 15 millones) a 3.682 trabajadores de 29 empresas del grupo, una cifra depurada tras cruzar datos del BCP, el IPS, el Ministerio de Trabajo y la Fiscalía. El plazo para adherirse bajó a cinco días hábiles y el Estado intentará recuperar el dinero con los bienes del grupo; el proyecto vuelve a Diputados, según Última Hora. El 2 de diciembre, Diputados aceptó el texto del Senado y sancionó la ley, que pasa al Ejecutivo para su promulgación o veto, según La Nación y Prensa Mercosur. El adelanto es voluntario, cubre salarios impagos, indemnización, aguinaldo, vacaciones y preaviso, no es una indemnización definitiva y el Estado lo recuperará con la liquidación de las empresas; la Procuraduría podrá demandar a los empleadores. El 3 de diciembre, Alliana promulgó la Ley 7751. Según ABC Color, alcanza a unos 4.000 extrabajadores de empresas vinculadas que cerraron, el fondo de G. 62.000 millones sale íntegramente de recursos del Estado y los pagos se acreditan a través del Tesoro y del BNF.",
+   "resumen": "El 22 de diciembre el Gobierno empezó a depositar por el BNF más de G. 45.485 millones a 3.301 extrabajadores, con un tope de G. 15.220.000 por persona, según Última Hora; quien tenga derecho a más debe reclamar la diferencia por la vía legal. El presidente Pedro Alliana anunció un proyecto de ley para adelantar a cada extrabajador de las empresas del Grupo Vázquez una indemnización parcial de hasta 5 salarios mínimos (G. 15.220.000). Según Última Hora, son casi 5.000 trabajadores y la medida costaría G. 62.000 millones (unos US$ 10 millones); Alliana dijo que el Estado luego cobrará a las empresas, pero no precisó de dónde saldrán los fondos. También se mantiene la cobertura del IPS hasta fin de año. El 30 de noviembre, la Comisión de Legislación del Senado estudió el proyecto; los extrabajadores pidieron duplicar el anticipo a G. 30 millones para unos 6.000 afectados, incluidos tercerizados y prestadores de servicios, y el Senado prevé tratarlo en sesión extraordinaria el martes 1 de diciembre, según Última Hora. El 1 de diciembre, el Senado aprobó la ley con cambios: el MEF podrá usar hasta G. 62.000 millones del Tesoro, en una cuenta especial, para pagar hasta cinco salarios mínimos (unos G. 15 millones) a 3.682 trabajadores de 29 empresas del grupo, una cifra depurada tras cruzar datos del BCP, el IPS, el Ministerio de Trabajo y la Fiscalía. El plazo para adherirse bajó a cinco días hábiles y el Estado intentará recuperar el dinero con los bienes del grupo; el proyecto vuelve a Diputados, según Última Hora. El 2 de diciembre, Diputados aceptó el texto del Senado y sancionó la ley, que pasa al Ejecutivo para su promulgación o veto, según La Nación y Prensa Mercosur. El adelanto es voluntario, cubre salarios impagos, indemnización, aguinaldo, vacaciones y preaviso, no es una indemnización definitiva y el Estado lo recuperará con la liquidación de las empresas; la Procuraduría podrá demandar a los empleadores. El 3 de diciembre, Alliana promulgó la Ley 7751. Según ABC Color, alcanza a unos 4.000 extrabajadores de empresas vinculadas que cerraron, el fondo de G. 62.000 millones sale íntegramente de recursos del Estado y los pagos se acreditan a través del Tesoro y del BNF.",
    "contexto": "A tres semanas del cierre de las empresas ligadas a Ueno, los trabajadores no cobran sueldos ni liquidaciones y protestan a diario. Perder el ingreso de golpe reduce el consumo de esas familias, un efecto que se suma a la caída de ventas del comercio. El adelanto funciona como una transferencia temporal: sostiene el consumo y la equidad mientras se liquidan los bienes de las empresas. El riesgo es fiscal: si el Estado no logra recuperar el dinero, el costo termina en los contribuyentes. Un abogado laboralista citado por ABC Color calificó el proyecto de «parche».",
    "datos": [
+    [
+     "3.301",
+     "Extrabajadores que cobran el anticipo desde el 22 de diciembre"
+    ],
+    [
+     "G. 45.485 M",
+     "Monto total del pago"
+    ],
     [
      "G. 15.220.000",
      "Adelanto por trabajador: 5 salarios mínimos"
@@ -7221,11 +7350,11 @@
   },
   {
    "id": "bcp-mipymes",
-   "fecha": "2026-11-17",
-   "medio": "ABC Color",
-   "url": "https://www.abc.com.py/economia/2026/11/17/crisis-ueno-bcp-aprueba-medidas-excepcionales-para-auxiliar-a-mipymes/",
+   "fecha": "2026-12-22",
+   "medio": "Última Hora",
+   "url": "https://www.ultimahora.com/afectados-por-temporales-y-por-ueno-podran-renegociar-creditos-sin-que-les-compute-la-mora",
    "opinion": false,
-   "titulo": "El BCP deja refinanciar sus deudas a las mipymes afectadas por Ueno",
+   "titulo": "El BCP permite renegociar créditos hasta el 31 de mayo sin sumar mora: alcanza a afectados por Ueno y por los temporales",
    "unidad": "macro",
    "tema": "3.5",
    "kc": "intervencion",
@@ -7235,41 +7364,45 @@
    "sector": [
     "comercio"
    ],
-   "resumen": "El BCP aprobó medidas temporales para que las mipymes con depósitos en Ueno al 2 de noviembre renueven, refinancien o reestructuren sus préstamos en otros bancos y financieras, si no tenían atrasos de más de 60 días. Rigen hasta el 31 de marzo de 2027. Además, los bancos que prestaron a Ueno y las aseguradoras con inversiones en Ueno tienen 90 días más para constituir previsiones.",
-   "contexto": "Muchas pequeñas empresas no pueden pagar sus créditos porque su dinero quedó congelado en Ueno: es un problema de liquidez, no necesariamente de solvencia. Si los bancos las clasificaran como morosas, les cortarían el crédito y algunas cerrarían, lo que agravaría la caída del consumo y del empleo. Al permitir refinanciar sin castigo en la calificación, el BCP busca que el crédito siga fluyendo. El riesgo es el riesgo moral y que los bancos oculten pérdidas que más tarde aparezcan.",
+   "resumen": "Con una resolución del 18 de diciembre, el BCP deja renovar, refinanciar o reestructurar créditos hasta el 31 de mayo de 2027 sin que siga corriendo la mora, según Última Hora. Vale para afectados por los temporales o por Ueno que no tenían más de 60 días de atraso al 30 de noviembre e incluye créditos de vivienda. Amplía la medida de noviembre, que era solo para mipymes con depósitos en Ueno y regía hasta el 31 de marzo.",
+   "contexto": "Muchas familias y empresas no pueden pagar porque su dinero quedó congelado en Ueno o porque la inundación les cortó los ingresos: es un problema de liquidez, no necesariamente de solvencia. Si los bancos las clasificaran como morosas, perderían acceso al crédito y algunas empresas cerrarían, lo que agravaría la caída del consumo y del empleo. No es un perdón: la deuda se sigue debiendo y los bancos deben comprobar que la dificultad es transitoria, fijar cuotas pagables y mantener previsiones. El riesgo es que se oculten pérdidas que aparecerán más tarde.",
    "datos": [
     [
-     "2 nov 2026",
-     "Fecha en que la mipyme debía tener depósitos en Ueno"
+     "31 may 2027",
+     "Vigencia de la nueva medida"
     ],
     [
      "60 días",
-     "Atraso máximo permitido en sus créditos a esa fecha"
+     "Atraso máximo permitido al 30 de noviembre de 2026"
+    ],
+    [
+     "20 %",
+     "Parte del capital que hay que pagar para que baje un escalón la previsión del banco"
     ],
     [
      "31 mar 2027",
-     "Vigencia de las medidas"
+     "Vigencia de la medida anterior, para mipymes con depósitos en Ueno"
     ],
     [
      "90 días",
-     "Plazo extra para que bancos y aseguradoras hagan previsiones por Ueno"
+     "Plazo extra dado en noviembre a bancos y aseguradoras para hacer previsiones por Ueno"
     ]
    ],
    "clave": [
-    "31 mar 2027",
-    "plazo para refinanciar créditos de mipymes"
+    "31 may 2027",
+    "plazo para renegociar créditos sin sumar mora"
    ],
    "fig": {
     "k": "macro",
     "mueve": "D",
     "dir": 1
    },
-   "cap": "Si las mipymes pueden refinanciar y seguir operando, el consumo y la inversión caen menos: el BCP evita que la DA se desplace todavía más a la izquierda.",
+   "cap": "Si hogares y empresas pueden refinanciar y seguir operando, el consumo y la inversión caen menos: el BCP evita que la DA se desplace todavía más a la izquierda.",
    "pasos": [
-    "El dinero de las mipymes queda congelado en Ueno",
-    "No pueden pagar sus créditos en otros bancos",
-    "El BCP permite refinanciar sin empeorar su calificación",
-    "Las empresas conservan acceso al crédito y siguen operando",
+    "Ueno y las inundaciones dejan a deudores sin dinero disponible",
+    "No pueden pagar sus cuotas a tiempo",
+    "El BCP permite renegociar sin que siga corriendo la mora",
+    "Hogares y empresas conservan acceso al crédito",
     "Se evita una caída mayor del empleo y de la demanda agregada"
    ],
    "conceptos": [
@@ -7302,19 +7435,19 @@
    "pregunta": {
     "q": "¿Qué problema busca resolver el BCP con esta medida?",
     "opts": [
-     "Un problema de liquidez de las mipymes por depósitos congelados",
+     "Un problema transitorio de liquidez de los deudores",
      "Una inflación demasiado alta",
      "Un exceso de exportaciones",
      "Un déficit fiscal"
     ],
     "ok": 0,
-    "fb": "Las mipymes tienen fondos, pero congelados en Ueno: no pueden usarlos para pagar. Refinanciar les da tiempo."
+    "fb": "Los afectados no tienen dinero disponible por un tiempo, por depósitos congelados o ingresos perdidos. Renegociar les da plazo."
    },
    "evaluacion": {
     "ganan": [
      [
-      "Mipymes afectadas",
-      "Pueden refinanciar sin quedar como morosas."
+      "Hogares y empresas afectados",
+      "Pueden refinanciar sin que siga corriendo la mora."
      ],
      [
       "Trabajadores de esas empresas",
@@ -7332,14 +7465,26 @@
      ]
     ],
     "corto": "Menos empresas en mora y menos cortes de crédito antes de fin de año.",
-    "largo": "Si las mipymes recuperan sus fondos de Ueno, la medida habrá evitado quiebras; si no, las pérdidas solo se postergan.",
+    "largo": "Si los deudores recuperan sus ingresos, la medida habrá evitado quiebras; si no, las pérdidas solo se postergan.",
     "supuestos": [
-     "Que los fondos de Ueno se devuelvan en un plazo razonable",
-     "Que los bancos verifiquen bien quién está realmente afectado",
-     "Que la demanda de las mipymes se recupere"
+     "Que las dificultades sean realmente transitorias",
+     "Que los bancos verifiquen bien quién está afectado",
+     "Que la demanda y la producción se recuperen en 2027"
     ],
     "conclusion": "Es una respuesta lógica a un problema de liquidez y ayuda a sostener la demanda agregada, pero debe ser temporal y bien controlada para no esconder problemas de solvencia."
-   }
+   },
+   "mas": [
+    [
+     "ABC Color",
+     "https://www.abc.com.py/economia/2026/11/17/crisis-ueno-bcp-aprueba-medidas-excepcionales-para-auxiliar-a-mipymes/",
+     "2026-11-17"
+    ],
+    [
+     "ABC Color",
+     "https://www.abc.com.py/economia/2026/12/22/bcp-habilita-refinanciacion-de-creditos-para-afectados-por-temporales-y-caso-ueno-bank/",
+     "2026-12-22"
+    ]
+   ]
   },
   {
    "id": "isc-diesel",
@@ -7454,7 +7599,8 @@
     "externalidad"
    ],
    "rel": [
-    "petroleo-baja"
+    "petroleo-baja",
+    "petropar-descuento-navidad"
    ],
    "pregunta": {
     "q": "Si la demanda de diésel es muy inelástica, ¿quién se beneficia más con la rebaja del impuesto?",
@@ -10212,6 +10358,10 @@
     [
      "2026-12-18",
      6241.03
+    ],
+    [
+     "2026-12-22",
+     6196.04
     ]
    ],
    "lee": "El guaraní se apreció casi todo el año, se depreció con fuerza en la primera semana de noviembre por la crisis de Ueno Bank y empezó a recuperarse el 9 de noviembre.",
@@ -10547,13 +10697,13 @@
    ]
   },
   "2026-12-21": {
-   "titulo": "Inundaciones, precios de Navidad y deuda para cerrar el año",
-   "texto": "La crecida de los ríos por El Niño cerró el puente Puerto Falcón–Clorinda y encareció el tomate, la cebolla y el locote en el Abasto, donde las trabas a la importación agravan el problema; también reabrió el debate sobre el drenaje de Asunción, que cubre solo el 25 % de la ciudad. El MEF colocó sus primeras Letras del Tesoro, G. 1,145 billones al 8,75 %, para pagar las cuentas de fin de año. Atome anunció que en enero demandará a Paraguay ante el CIADI, mientras la maquila marcó un récord de US$ 1.430 millones exportados hasta noviembre. Y la crisis de Ueno llegó al IPS: la Fiscalía imputó a su extitular y los jubilados reclaman un reajuste de 5,5 %.",
+   "titulo": "Inundaciones, deuda y un consumo que no despega cierran el año",
+   "texto": "La crecida de los ríos cerró el puente Puerto Falcón–Clorinda, encareció frutas y verduras y puso en alerta a los exportadores de soja; el miércoles 23 el Gobierno declaró la catástrofe climática por 120 días. El MEF colocó sus primeras Letras del Tesoro (G. 1,145 billones al 8,75 %) y prepara bonos globales por unos US$ 2.000 millones para inicios de 2027. La crisis de Ueno sigue pesando: las emisiones de títulos cayeron 84,7 % en noviembre, el BCP permite renegociar créditos hasta mayo y la consultora DCR baja a 3 %-3,3 % el crecimiento esperado para 2027. La buena noticia es la maquila, con un récord de US$ 1.430 millones exportados hasta noviembre.",
    "claves": [
+    "bonos-globales-2027",
+    "soja-inundacion-logistica",
     "frutihorticolas-inundacion-importacion",
     "letras-tesoro-cierre-2026",
-    "desague-pluvial-asuncion",
-    "atome-ciadi-enero",
     "maquila-nov-2026"
    ]
   }
@@ -10673,6 +10823,10 @@
     [
      "2027-01-22",
      "Próxima reunión del Comité de Política Monetaria (comunicado desde las 15:00)."
+    ],
+    [
+     "2027-05-31",
+     "Termina el plazo para renegociar créditos de afectados por los temporales y por Ueno."
     ]
    ],
    "eventos": [
@@ -10851,6 +11005,10 @@
     [
      "2026-12-18",
      "El Índice de Confianza del Consumidor (BCP-INE) cae a 28,94 puntos en noviembre, mínimo desde 2020."
+    ],
+    [
+     "2026-12-22",
+     "Difunde la resolución del 18 de diciembre que permite renegociar créditos hasta el 31 de mayo de 2027 a afectados por los temporales y por Ueno."
     ]
    ],
    "enlaces": [
@@ -11127,6 +11285,10 @@
     [
      "2026-12-21",
      "Coloca sus primeras Letras del Tesoro: G. 1,145 billones (≈ US$ 182 M) al 8,75 %, con vencimiento el 23 de diciembre de 2027."
+    ],
+    [
+     "2026-12-22",
+     "El ministro Lovera confirma que prepara bonos globales por unos US$ 2.000 millones para enero o febrero de 2027 y un déficit de 3,6 % del PIB en 2026."
     ]
    ],
    "enlaces": [
@@ -11488,7 +11650,7 @@
   "nombre": "Bolsa de Valores de Asunción",
   "sigla": "BVA",
   "web": "https://www.bolsadevalores.com.py/",
-  "actualizado": "2026-11-02",
+  "actualizado": "2026-12-23",
   "que": "Es el mercado organizado donde empresas, bancos, cooperativas y el Estado consiguen financiamiento vendiendo bonos o acciones, y donde los inversores compran y venden esos títulos. Fue fundada en 1977 por la Cámara Nacional de Comercio y Servicios del Paraguay con el nombre de Bolsa de Valores y Productos de Asunción (BVPASA).",
   "por_que": "La bolsa conecta el ahorro con la inversión: el dinero de los ahorristas llega a empresas que construyen, producen o se expanden. En el flujo circular del ingreso, el ahorro es una fuga y la inversión una inyección; un mercado de valores que funciona bien ayuda a que ese ahorro vuelva a la economía como inversión.",
   "cifras": [
@@ -11515,6 +11677,10 @@
    [
     "23",
     "Fondos de inversión activos al cierre de 2025"
+   ],
+   [
+    "US$ 16 M",
+    "Emisiones primarias de noviembre de 2026 (−84,7 % frente a octubre, Cavapy)"
    ]
   ],
   "graficos": [
@@ -11593,9 +11759,25 @@
      ]
     ],
     "cap": "La mayoría de las operaciones son reventas entre inversores. El mercado primario es donde las empresas consiguen dinero nuevo."
+   },
+   {
+    "t": "Emisiones de títulos nuevos",
+    "u": "US$ millones",
+    "rows": [
+     [
+      "Octubre 2026",
+      104
+     ],
+     [
+      "Noviembre 2026",
+      16,
+      1
+     ]
+    ],
+    "cap": "Tras la caída de Ueno, los emisores pasaron de 17 a 3 en un mes. Son datos de la Caja de Valores (Cavapy)."
    }
   ],
-  "graficos_fuente": "La Nación, 2 nov 2026 (datos de la BVA); 5Días, 16 oct 2026; Economía Virtual, 2 ene 2026.",
+  "graficos_fuente": "La Nación, 2 nov 2026 (datos de la BVA); 5Días, 16 oct 2026; Economía Virtual, 2 ene 2026; ABC Color, 23 dic 2026 (emisiones, datos de Cavapy).",
   "instrumentos": [
    [
     "Bonos",
@@ -11746,6 +11928,14 @@
    [
     "2026-12-21",
     "Chemtec suma dos impagos de bonos en diciembre, por US$ 132.049 entre capital e intereses, según las notas de Cavapy (Revista Plus)."
+   ],
+   [
+    "2026-12-22",
+    "Solventa & Riskmétrica baja la calificación de la Municipalidad de Asunción de pyB a pyB−, por intereses impagos de sus bonos (Revista Plus)."
+   ],
+   [
+    "2026-12-23",
+    "Cavapy: las emisiones primarias cayeron de US$ 104 M en octubre a US$ 16 M en noviembre; prevé que en 2027 se reduzcan entre 40 % y 50 % (ABC Color y Última Hora)."
    ]
   ],
   "ib": [
@@ -12068,6 +12258,15 @@
     "fuente": "Última Hora"
    },
    {
+    "f": "2026-12-27",
+    "t": "Termina el descuento de Navidad de Petropar",
+    "d": "Hasta ese día rige la rebaja de G. 500 por litro en estaciones adheridas.",
+    "tipo": "Energía",
+    "tema": "2.7",
+    "url": "https://www.rdn.com.py/2026/12/23/alliana-anuncia-rebaja-de-g-500-en-petropar-por-navidad",
+    "fuente": "RDN"
+   },
+   {
     "f": "2026-12-28",
     "t": "Segunda subasta de Letras del Tesoro",
     "d": "Sigue el financiamiento de corto plazo del cierre fiscal 2026.",
@@ -12155,6 +12354,15 @@
     "tipo": "BCP",
     "tema": "3.5",
     "url": "https://www.ultimahora.com/afd-anuncia-creditos-de-hasta-g-350-millones-para-mipymes",
+    "fuente": "Última Hora"
+   },
+   {
+    "f": "2027-05-31",
+    "t": "Último día para renegociar créditos de afectados por temporales y Ueno",
+    "d": "Hasta esa fecha se pueden refinanciar créditos sin que siga corriendo la mora.",
+    "tipo": "BCP",
+    "tema": "3.5",
+    "url": "https://www.ultimahora.com/afectados-por-temporales-y-por-ueno-podran-renegociar-creditos-sin-que-les-compute-la-mora",
     "fuente": "Última Hora"
    },
    {
@@ -12832,7 +13040,9 @@
     "ueno-cartera-mal-clasificada",
     "confianza-consumidor-nov",
     "cavapy-custodia-nov",
-    "jubilados-ips-reajuste"
+    "jubilados-ips-reajuste",
+    "bonos-globales-2027",
+    "dcr-crecimiento-2027"
    ],
    "hitos": [
     [
@@ -13265,6 +13475,21 @@
      "2026-12-22",
      "La Fiscalía imputa al extitular del IPS y a exconsejeros por las inversiones en Ueno.",
      "jubilados-ips-reajuste"
+    ],
+    [
+     "2026-12-22",
+     "El Estado empieza a pagar el anticipo a 3.301 extrabajadores del Grupo Vázquez.",
+     "indemnizacion-vazquez"
+    ],
+    [
+     "2026-12-22",
+     "El BCP permite renegociar créditos hasta el 31 de mayo sin sumar mora.",
+     "bcp-mipymes"
+    ],
+    [
+     "2026-12-23",
+     "Cavapy informa que las emisiones de títulos cayeron 84,7 % en noviembre.",
+     "cavapy-custodia-nov"
     ]
    ]
   },
@@ -13298,7 +13523,8 @@
     "mopc-licitaciones",
     "letras-tesoro-cierre-2026",
     "deficit-2026-mef",
-    "prestamos-externos-1648"
+    "prestamos-externos-1648",
+    "bonos-globales-2027"
    ],
    "hitos": [
     [
@@ -13495,6 +13721,11 @@
      "2026-12-22",
      "Un análisis suma US$ 1.648 millones en préstamos externos en gestión o pendientes de aprobación.",
      "prestamos-externos-1648"
+    ],
+    [
+     "2026-12-22",
+     "El MEF confirma que prepara bonos globales por unos US$ 2.000 millones para inicios de 2027.",
+     "bonos-globales-2027"
     ]
    ]
   },
@@ -13522,7 +13753,8 @@
     "dolar-agro",
     "maquinaria-agricola-27",
     "dolar-6700-2027",
-    "capeco-dolar-1500m"
+    "capeco-dolar-1500m",
+    "dcr-crecimiento-2027"
    ],
    "hitos": [
     [
@@ -13616,6 +13848,11 @@
      "2026-12-14",
      "Capeco estima que la apreciación le costó al agro unos US$ 1.500 millones.",
      "capeco-dolar-1500m"
+    ],
+    [
+     "2026-12-23",
+     "DCR atribuye la baja del dólar de diciembre, entre otras causas, a la demanda de guaraníes para pagar aguinaldos.",
+     "dcr-crecimiento-2027"
     ]
    ]
   },
@@ -13652,7 +13889,8 @@
     "mercosur-cumbre-montevideo",
     "capeco-dolar-1500m",
     "certificado-origen-nov",
-    "maquila-nov-2026"
+    "maquila-nov-2026",
+    "soja-inundacion-logistica"
    ],
    "hitos": [
     [
@@ -13773,6 +14011,11 @@
      "2026-12-17",
      "Las exportaciones con certificado de origen superan US$ 800 millones en noviembre; Brasil es el primer destino.",
      "certificado-origen-nov"
+    ],
+    [
+     "2026-12-22",
+     "Capeco y Cappro advierten que las inundaciones pueden trabar la salida de la próxima cosecha de soja.",
+     "soja-inundacion-logistica"
     ]
    ]
   },
@@ -13784,14 +14027,18 @@
    "aprender": [
     "Qué es un shock negativo de oferta y cómo mueve la OACP.",
     "Por qué la infraestructura (energía, agua, internet) es la base de toda la producción.",
-    "Por qué pocos se aseguran contra riesgos grandes: racionalidad limitada."
+    "Por qué pocos se aseguran contra riesgos grandes: racionalidad limitada.",
+    "Por qué un país sin litoral es más vulnerable cuando fallan sus ríos, puentes y puertos."
    ],
    "noticias": [
     "temporal-comercio-seguros",
     "apagon-ande-temporal",
     "uip-industria-2026",
     "frutihorticolas-inundacion-importacion",
-    "desague-pluvial-asuncion"
+    "desague-pluvial-asuncion",
+    "soja-inundacion-logistica",
+    "bcp-mipymes",
+    "dcr-crecimiento-2027"
    ],
    "hitos": [
     [
@@ -13842,6 +14089,21 @@
      "2026-12-22",
      "Con el río en alza, vuelve el debate por el drenaje: solo el 25 % de Asunción tiene desagüe pluvial.",
      "desague-pluvial-asuncion"
+    ],
+    [
+     "2026-12-22",
+     "El BCP permite renegociar créditos a los afectados por los temporales.",
+     "bcp-mipymes"
+    ],
+    [
+     "2026-12-22",
+     "Los exportadores de granos alertan por puertos, silos y rutas dañados antes de la cosecha.",
+     "soja-inundacion-logistica"
+    ],
+    [
+     "2026-12-23",
+     "El Gobierno declara la catástrofe climática por 120 días en todo el país.",
+     "soja-inundacion-logistica"
     ]
    ]
   }
@@ -15878,7 +16140,7 @@
      3.0
     ],
     "oficial": true,
-    "extra": "Proyección del MEF para el cierre de 2026: entre 3,5 % y 3,6 % (en agosto era 3,2 %). Ingresos +1,4 % y gasto +9,7 %; déficit anualizado de G. 12,3 billones (≈ US$ 1.960 M). Para 2027 se proyecta 3,9 %.",
+    "extra": "El ministro Lovera confirmó 3,6 % el 22 de diciembre (Última Hora). Proyección del MEF para el cierre de 2026: entre 3,5 % y 3,6 % (en agosto era 3,2 %). Ingresos +1,4 % y gasto +9,7 %; déficit anualizado de G. 12,3 billones (≈ US$ 1.960 M). Para 2027 se proyecta 3,9 %.",
     "fuente": "MEF, vía ABC Color (17 dic 2026)",
     "tema": "3.6",
     "link": "#miradas",
@@ -16646,11 +16908,11 @@
     "n": "Hugo Zárate",
     "cargo": "Director general paraguayo · Itaipú Binacional",
     "tipo": "Gobierno",
-    "estado": "En el cargo (acuerdo del Senado el 9 dic 2026)",
+    "estado": "En el cargo (confirmado por el Decreto 7377, 22 dic 2026)",
     "que": "Ingeniero con 37 años en Itaipú; designado por Alliana el 18 de noviembre de 2026 en lugar de Justo Zacarías Irún.",
     "link": "#itaipu",
-    "fuente": "ABC Color",
-    "url": "https://www.abc.com.py/economia/2026/12/09/senado-da-luz-verde-a-hugo-zarate-como-director-de-itaipu-entre-duros-cuestionamientos/"
+    "fuente": "La Nación",
+    "url": "https://www.lanacion.com.py/politica/2026/12/23/itaipu-oficializan-a-zarate-como-director-general-paraguayo-y-confirman-a-tres-directores/"
    },
    {
     "n": "Marco Riquelme",
@@ -17214,8 +17476,8 @@
   }
  },
  "cambios": {
-  "fecha": "2026-12-22",
-  "hora": "09:15",
+  "fecha": "2026-12-23",
+  "hora": "11:20",
   "fuente": "Maxicambios (Asunción)",
   "url": "https://www.maxicambios.com.py/",
   "nota": "Precios de referencia de Maxicambios en Asunción, en guaraníes por cada unidad de moneda extranjera. Pueden variar entre casas de cambio, sucursales y a lo largo del día.",
@@ -17223,20 +17485,20 @@
    [
     "USD",
     "Dólar estadounidense",
-    5900,
-    6250
+    5850,
+    6170
    ],
    [
     "ARS",
     "Peso argentino",
-    3.2,
+    3.0,
     3.8
    ],
    [
     "BRL",
     "Real brasileño",
     1060,
-    1150
+    1130
    ],
    [
     "EUR",
@@ -17426,6 +17688,11 @@
      "2026-12-22",
      5900,
      6250
+    ],
+    [
+     "2026-12-23",
+     5850,
+     6170
     ]
    ],
    "ARS": [
@@ -17607,6 +17874,11 @@
     [
      "2026-12-22",
      3.2,
+     3.8
+    ],
+    [
+     "2026-12-23",
+     3.0,
      3.8
     ]
    ],
@@ -17790,6 +18062,11 @@
      "2026-12-22",
      1060,
      1150
+    ],
+    [
+     "2026-12-23",
+     1060,
+     1130
     ]
    ],
    "EUR": [
@@ -17972,6 +18249,11 @@
      "2026-12-22",
      5900,
      6600
+    ],
+    [
+     "2026-12-23",
+     5900,
+     6600
     ]
    ]
   }
@@ -18130,6 +18412,16 @@
     "10,4 %",
     "De los G. 2,5 billones en depósitos del sector público en Ueno, solo esta parte podría cubrirse con los activos transferibles (ABC Color, 21 dic)",
     "ueno-deficit-bcp-12-7"
+   ],
+   [
+    "−84,7 %",
+    "Caída de las emisiones de títulos en noviembre (US$ 104 M → US$ 16 M)",
+    "cavapy-custodia-nov"
+   ],
+   [
+    "3.301",
+    "Extrabajadores del Grupo Vázquez que cobran el anticipo (G. 45.485 M)",
+    "indemnizacion-vazquez"
    ]
   ],
   "actores": [
@@ -18277,7 +18569,7 @@
   ]
  },
  "ia": {
-  "actualizado": "2026-12-22",
+  "actualizado": "2026-12-23",
   "recomendados": [
    {
     "id": "isc-diesel",
@@ -19890,9 +20182,77 @@
       ]
      ]
     }
+   },
+   {
+    "id": "petropar-descuento-navidad",
+    "to": "Alliana anuncia rebaja de G. 500 en Petropar por Navidad",
+    "fo": "2026-12-23",
+    "e": 2,
+    "niv": "Media",
+    "por": "Una intervención concreta en un mercado conocido: una empresa estatal vende más barato por decisión del Gobierno. Permite tratar el descuento como un subsidio y discutir quién se beneficia.",
+    "kc": [
+     [
+      "intervencion",
+      "El Gobierno baja el precio a través de una empresa pública."
+     ],
+     [
+      "equidad",
+      "Ahorra más quien más combustible compra: ¿es una ayuda justa?"
+     ]
+    ],
+    "dg": "Subvención: la oferta se desplaza hacia abajo, baja el precio que paga el consumidor y sube la cantidad.",
+    "ev": "Costo para Petropar, efecto en los emblemas privados, equidad y externalidad de consumir más combustible; alternativas como una ayuda directa a los afectados por las inundaciones.",
+    "g": {
+     "p": [
+      "¿Cuánto dura la rebaja y en qué estaciones se aplica?",
+      "¿En qué se diferencia de la promoción de comienzos de diciembre?",
+      "¿Quién paga el descuento? ¿Lo dice el artículo?"
+     ],
+     "d": "El descuento es de G. 500 por litro del 23 al 27 de diciembre: una carga de 40 litros ahorra G. 20.000.",
+     "a": [
+      [
+       "subvencion",
+       "Subvención a la producción"
+      ]
+     ]
+    }
+   },
+   {
+    "id": "soja-inundacion-logistica",
+    "to": "Cosecha de soja bajo presión: lluvias y crecida de los ríos amenazan la logística",
+    "fo": "2026-12-23",
+    "e": 2,
+    "niv": "Exigente",
+    "por": "Conecta una barrera estructural al desarrollo, la falta de litoral y de infraestructura, con un hecho actual. Exige construir el análisis de los costos y las exportaciones.",
+    "kc": [
+     [
+      "interdependencia",
+      "Las exportaciones dependen de ríos, puentes y pasos compartidos con los vecinos."
+     ],
+     [
+      "sostenibilidad",
+      "¿Puede sostenerse un crecimiento que depende de un producto y de una vía de salida?"
+     ]
+    ],
+    "dg": "DA-OA: el aumento de los costos de transporte desplaza la OACP a la izquierda.",
+    "ev": "Habilitar el Puente de la Integración frente a invertir en rutas y puertos; corto y largo plazo; costo de oportunidad con déficit fiscal alto.",
+    "g": {
+     "p": [
+      "¿Qué partes de la cadena logística están dañadas?",
+      "¿Por qué a un país mediterráneo le afecta más la crecida del río?",
+      "¿Qué solución proponen los exportadores y qué falta para aplicarla?"
+     ],
+     "d": "La emergencia climática afecta a más de 40.000 paraguayos, según los datos presentados en la reunión del 22 de diciembre.",
+     "a": [
+      [
+       "oacp-desplaz",
+       "DA-OA de corto plazo"
+      ]
+     ]
+    }
    }
   ],
-  "enlaces": "2026-12-22",
+  "enlaces": "2026-12-23",
   "reservas": "https://script.google.com/macros/s/AKfycbzXOrEyQdhJYrYTNBw5-G-DvkYBoUF6obGpfHGQMsS06-GmLXMW5z4EjEbcPj_3LqSouw/exec"
  }
 }

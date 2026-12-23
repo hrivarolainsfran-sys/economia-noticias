@@ -1,5 +1,500 @@
 [
  {
+  "id": "trigo-superficie-2026",
+  "fecha": "2026-12-21",
+  "medio": "Revista Plus",
+  "url": "https://revistaplus.com.py/2026/12/21/superficie-sembrada-de-trigo-cae-244-en-2026-y-profundiza-su-retroceso-historico/",
+  "titulo": "Se siembra 24,4 % menos trigo: a qué renuncia un productor cuando decide qué hacer con su tierra",
+  "unidad": "micro",
+  "tema": "1.1",
+  "kc": "eleccion",
+  "sector": [
+   "agro"
+  ],
+  "resumen": "En la campaña de invierno de 2026 se sembraron 297.087 hectáreas de trigo en la Región Oriental, 95.803 menos que en 2025 (−24,4 %), según el informe del INBIO que publica Revista Plus. En 2014 eran 631.689 hectáreas: la caída es de 53 %. En cambio, creció el suelo con cobertura agrícola, que se usa para proteger la tierra antes de la siguiente siembra.",
+  "contexto": "La tierra es un recurso escaso: la hectárea que este invierno lleva trigo no puede llevar a la vez un cultivo de cobertura. Elegir un uso significa renunciar al otro, y eso es el costo de oportunidad. El trigo da un ingreso ahora; la cobertura no se vende, pero conserva el suelo y prepara la campaña siguiente. El artículo no explica por qué cayó el trigo. Sobre la cobertura verde, el INBIO dice que influyen la duración de los cultivos de zafriña, el calendario de siembra y las condiciones comerciales de los granos de invierno. La teoría sugiere una lectura: si el beneficio esperado del trigo baja frente a las alternativas, una parte de los productores cambia de uso.",
+  "datos": [
+   [
+    "297.087 ha",
+    "Trigo sembrado en la Región Oriental en 2026"
+   ],
+   [
+    "−24,4 %",
+    "Variación frente a 2025 (392.890 ha)"
+   ],
+   [
+    "−53 %",
+    "Caída frente a 2014 (631.689 ha)"
+   ],
+   [
+    "52.533 ha",
+    "Reducción en Alto Paraná, cerca del 55 % del total"
+   ],
+   [
+    "73.026 ha",
+    "Superficie de canola, que también bajó"
+   ],
+   [
+    "1.243.050 ha",
+    "Cobertura seca (+29,5 % frente a 2025)"
+   ],
+   [
+    "1.129.369 ha",
+    "Cobertura verde"
+   ]
+  ],
+  "clave": [
+   "−24,4 %",
+   "de superficie de trigo en un año"
+  ],
+  "fig": {
+   "k": "barras",
+   "u": "hectáreas de trigo",
+   "rows": [
+    [
+     "2014",
+     631689
+    ],
+    [
+     "2025",
+     392890
+    ],
+    [
+     "2026",
+     297087,
+     1
+    ]
+   ]
+  },
+  "cap": "La superficie de trigo en la Región Oriental es menos de la mitad que en 2014. Cada hectárea que sale del trigo queda libre para otro uso: ese es el corazón de la elección económica.",
+  "pasos": [
+   "La tierra y el tiempo entre campañas son limitados (escasez)",
+   "El productor compara lo que espera ganar con el trigo y con sus alternativas",
+   "Si el trigo rinde menos que otra opción, su costo de oportunidad es alto",
+   "Una parte de la tierra pasa a otros usos, como la cobertura del suelo",
+   "Baja la superficie de trigo y, si el rendimiento no cambia, también su oferta"
+  ],
+  "conceptos": [
+   [
+    "Escasez",
+    "Los recursos son limitados frente a las necesidades, así que hay que elegir."
+   ],
+   [
+    "Costo de oportunidad",
+    "El valor de la mejor alternativa a la que se renuncia."
+   ],
+   [
+    "Factores de producción",
+    "Tierra, trabajo, capital y capacidad empresarial."
+   ],
+   [
+    "Oferta competitiva",
+    "Dos productos que compiten por los mismos recursos: producir más de uno implica producir menos del otro."
+   ]
+  ],
+  "diagramas": [
+   "oferta-demanda"
+  ],
+  "rel": [
+   "el-nino-cosecha",
+   "agro-oferta",
+   "maiz-exportaciones"
+  ],
+  "pregunta": {
+   "q": "Un productor deja de sembrar trigo y usa esa hectárea para cobertura del suelo. ¿Cuál es el costo de oportunidad de su decisión?",
+   "opts": [
+    "La ganancia que habría obtenido con el trigo",
+    "El precio de la hectárea de tierra",
+    "Todo lo que gastó en la campaña anterior",
+    "Cero, porque la cobertura no se vende"
+   ],
+   "ok": 0,
+   "fb": "El costo de oportunidad es el valor de la mejor alternativa a la que se renuncia: aquí, la ganancia esperada del trigo."
+  },
+  "evaluacion": {
+   "ganan": [
+    [
+     "Productores que cambian de uso",
+     "Si eligieron bien, usan la tierra en algo que les rinde más o que cuida el suelo."
+    ],
+    [
+     "Las campañas siguientes",
+     "La cobertura conserva el suelo y prepara el terreno."
+    ]
+   ],
+   "pierden": [
+    [
+     "Molinos y panaderías",
+     "Con menos trigo local pueden depender más del importado, si el rendimiento no compensa."
+    ],
+    [
+     "Proveedores y trabajadores de la campaña de invierno",
+     "Menos hectáreas de trigo significan menos actividad en esos meses."
+    ]
+   ],
+   "corto": "Con menos superficie, la oferta local de trigo tiende a bajar, salvo que el rendimiento por hectárea haya mejorado.",
+   "largo": "Si la tendencia sigue, el país se especializa aún más en los cultivos de verano; a cambio, un suelo mejor cuidado puede sostener la producción futura.",
+   "supuestos": [
+    "Que los productores decidan sobre todo por el beneficio esperado",
+    "Que el rendimiento por hectárea no cambie mucho",
+    "Que el trigo importado esté disponible a precios parecidos"
+   ],
+   "conclusion": "Sembrar menos trigo no es malo en sí: puede ser una decisión racional si otra opción vale más. El costo aparece si el país pierde diversificación y depende más del trigo importado."
+  }
+ },
+ {
+  "id": "ande-regulador-ceal",
+  "fecha": "2026-12-21",
+  "medio": "ABC Color",
+  "url": "https://www.abc.com.py/economia/2026/12/21/ceal-piden-al-viceministro-de-minas-y-energia-un-ente-regulador-independiente-de-la-ande/",
+  "titulo": "Empresarios piden un regulador eléctrico independiente de la ANDE tras el apagón",
+  "unidad": "micro",
+  "tema": "2.11",
+  "kc": "intervencion",
+  "sector": [
+   "energia"
+  ],
+  "resumen": "El capítulo paraguayo del Consejo Empresarial de América Latina (CEAL), que reúne a unos 700 empresarios, pidió al viceministro de Minas y Energía, Daniel Ríos, separar los roles de operador y regulador del sistema eléctrico. Según su presidente, Rubén Jacks, el apagón de cuatro días expuso un sistema con «un solo jugador» y 12 días después todavía hay gente sin luz. Propone un ente con autoridades elegidas por el Senado e ingresos propios; Ríos dijo que no se discutió ningún proyecto concreto.",
+  "contexto": "La ANDE es un monopolio estatal: genera, transmite, distribuye y además fija buena parte de las reglas del sector. La distribución eléctrica es un monopolio natural, porque una sola red es más barata que varias, pero sin competencia el operador tiene pocos incentivos para invertir y mejorar la calidad. Por eso muchos países crean un regulador independiente que controla tarifas, calidad y permite la entrada de generadores privados, como los solares. Según el CEAL, los inversores en energía se van cuando el interlocutor es el mismo operador estatal.",
+  "datos": [
+   [
+    "700",
+    "Empresarios que reúne el CEAL en la región"
+   ],
+   [
+    "4 días",
+    "Duración del corte de luz tras el temporal, según el CEAL"
+   ],
+   [
+    "12 días",
+    "Tiempo después del temporal en que todavía había gente sin luz"
+   ]
+  ],
+  "clave": [
+   "1",
+   "solo operador controla el sistema eléctrico"
+  ],
+  "fig": {
+   "k": "monopolio",
+   "cap": 120
+  },
+  "cap": "Un monopolio fija un precio mayor y produce menos que en competencia; un regulador puede imponer un precio máximo (línea) y exigir calidad e inversión.",
+  "pasos": [
+   "La ANDE opera el sistema y a la vez lo regula",
+   "Sin competencia ni control externo hay pocos incentivos para invertir",
+   "El temporal deja días de apagón y expone la falta de inversión",
+   "Los empresarios piden un regulador independiente",
+   "Un regulador podría exigir calidad y abrir espacio a generadores privados"
+  ],
+  "conceptos": [
+   [
+    "Monopolio natural",
+    "Mercado donde una sola empresa abastece a menor costo que varias, por los altos costos fijos."
+   ],
+   [
+    "Regulación",
+    "Reglas del Estado sobre precios, calidad o entrada en un mercado con poder de mercado."
+   ],
+   [
+    "Ente regulador independiente",
+    "Organismo que controla un sector sin depender del operador ni de un solo poder político."
+   ],
+   [
+    "Barreras de entrada",
+    "Obstáculos que impiden que nuevas empresas compitan."
+   ]
+  ],
+  "diagramas": [
+   "monopolio"
+  ],
+  "rel": [
+   "apagon-ande-temporal",
+   "ande-tarifa"
+  ],
+  "pregunta": {
+   "q": "¿Por qué conviene que el regulador eléctrico sea independiente del operador (ANDE)?",
+   "opts": [
+    "Porque quien controla la calidad y las tarifas no debe ser el mismo que presta el servicio",
+    "Porque así la ANDE podrá subir las tarifas libremente",
+    "Porque elimina el monopolio natural de la red",
+    "Porque obliga a privatizar la ANDE"
+   ],
+   "ok": 0,
+   "fb": "Si el operador se controla a sí mismo hay un conflicto de interés; un regulador independiente puede exigir inversión y calidad y dar reglas claras a nuevos generadores, aunque la red siga siendo un monopolio natural."
+  },
+  "evaluacion": {
+   "ganan": [
+    [
+     "Consumidores",
+     "Podrían tener un servicio más confiable y reglas de calidad exigibles."
+    ],
+    [
+     "Inversores en generación (solar, eólica)",
+     "Tendrían un interlocutor neutral y reglas claras para entrar."
+    ]
+   ],
+   "pierden": [
+    [
+     "ANDE",
+     "Perdería poder para fijar sus propias reglas y sería controlada."
+    ],
+    [
+     "Estado (a corto plazo)",
+     "Tendría que financiar y dotar de técnicos a un nuevo organismo."
+    ]
+   ],
+   "corto": "Por ahora es un reclamo del sector privado; el Gobierno no confirmó un proyecto de ley.",
+   "largo": "Un regulador independiente podría atraer inversión en generación y mejorar la calidad; si queda capturado por la política o por la ANDE, no cambiaría nada.",
+   "supuestos": [
+    "Que el regulador tenga autonomía real y técnicos capacitados",
+    "Que haya interés privado en invertir en generación"
+   ],
+   "conclusion": "Separar operador y regulador es una respuesta clásica al poder de mercado de un monopolio natural, pero su éxito depende de que el nuevo ente sea realmente independiente."
+  }
+ },
+ {
+  "id": "atome-ciadi-enero",
+  "fecha": "2026-12-21",
+  "medio": "ABC Color",
+  "url": "https://www.abc.com.py/economia/2026/12/21/atome-demandara-al-paraguay-por-derogar-decretos-de-energia-a-mediados-de-enero-anuncia/",
+  "mas": [
+   [
+    "Última Hora",
+    "https://www.ultimahora.com/atome-lanza-un-ultimatum-al-gobierno-en-enero-presentara-arbitraje-internacional",
+    "2026-12-21"
+   ]
+  ],
+  "titulo": "Atome anuncia que demandará a Paraguay ante el CIADI a mediados de enero por la derogación de sus decretos",
+  "unidad": "global",
+  "tema": "4.10",
+  "kc": "cambio",
+  "sector": [
+   "energia",
+   "industria"
+  ],
+  "resumen": "La británica Atome PLC informó que terminó el plazo de consultas del Tratado Bilateral de Inversiones con el Reino Unido y que a mediados de enero de 2027 pedirá un arbitraje ante el CIADI, en Washington, con una indemnización «sustancial». Reclama por la derogación, en junio, de los decretos 5306 y 5307 que sostenían su planta de fertilizantes verdes en Villeta. En mayo había cerrado un financiamiento de US$ 665 millones y, según la empresa, el proyecto iba a crear unos 4.000 empleos.",
+  "contexto": "La inversión extranjera directa es una de las estrategias de desarrollo más usadas: trae capital, tecnología y empleo. Pero los inversores miran sobre todo la seguridad jurídica, es decir, que las reglas no cambien después de invertir. Los tratados bilaterales de inversión permiten a las empresas demandar a un Estado ante tribunales internacionales si creen que fueron perjudicadas. Un arbitraje costoso puede pesar sobre las finanzas públicas y sobre la imagen del país ante otros inversores, justo cuando Paraguay busca atraerlos con su energía. Del otro lado, el Gobierno había cuestionado el precio de la energía que recibía el proyecto.",
+  "datos": [
+   [
+    "US$ 665 M",
+    "Financiamiento que Atome cerró en mayo para la planta de Villeta"
+   ],
+   [
+    "4.000",
+    "Empleos que, según la empresa, iba a crear el proyecto"
+   ],
+   [
+    "6 meses",
+    "Desde la derogación de los decretos (junio) sin acuerdo"
+   ],
+   [
+    "Enero 2027",
+    "Fecha prevista para presentar el arbitraje ante el CIADI"
+   ]
+  ],
+  "clave": [
+   "US$ 665 M",
+   "financiamiento de un proyecto hoy frenado"
+  ],
+  "fig": {
+   "k": "barras",
+   "u": "US$ M",
+   "rows": [
+    [
+     "Financiamiento de Atome",
+     665,
+     1
+    ]
+   ]
+  },
+  "cap": "El financiamiento de US$ 665 millones que Atome había cerrado para su planta de Villeta, hoy frenada por la derogación de los decretos.",
+  "pasos": [
+   "Atome cierra el financiamiento de una planta de fertilizantes en Villeta",
+   "En junio el Gobierno deroga los decretos que la sostenían",
+   "Se abre un plazo de consultas de seis meses sin acuerdo",
+   "Atome anuncia un arbitraje internacional por daños",
+   "Otros inversores evalúan la seguridad jurídica del país"
+  ],
+  "conceptos": [
+   [
+    "Inversión extranjera directa (IED)",
+    "Inversión de empresas de otro país para producir en el país receptor."
+   ],
+   [
+    "Seguridad jurídica",
+    "Confianza en que las reglas y contratos se respetarán en el tiempo."
+   ],
+   [
+    "Tratado bilateral de inversiones",
+    "Acuerdo entre dos países que protege a sus inversores y prevé arbitraje."
+   ],
+   [
+    "CIADI",
+    "Tribunal del Banco Mundial que resuelve disputas entre inversores y Estados."
+   ]
+  ],
+  "diagramas": [
+   "politicas-oferta",
+   "da-oa-oacp"
+  ],
+  "rel": [
+   "atome-tarifa",
+   "indice-inversion-paraguay"
+  ],
+  "pregunta": {
+   "q": "¿Por qué un arbitraje como el de Atome puede afectar la llegada de otra inversión extranjera?",
+   "opts": [
+    "Porque aumenta la incertidumbre sobre si las reglas se mantendrán después de invertir",
+    "Porque obliga a subir la tasa de interés del BCP",
+    "Porque prohíbe a otras empresas británicas invertir",
+    "Porque reduce automáticamente las exportaciones"
+   ],
+   "ok": 0,
+   "fb": "La IED depende de la confianza: si un inversor ve que un proyecto aprobado pierde sus condiciones, exigirá más rentabilidad o elegirá otro país."
+  },
+  "evaluacion": {
+   "ganan": [
+    [
+     "Contribuyentes (si el Gobierno tenía razón)",
+     "Se evita vender energía a un precio que el Gobierno consideraba demasiado bajo."
+    ],
+    [
+     "Accionistas de Atome (si gana el arbitraje)",
+     "Podrían recuperar parte de lo invertido con una indemnización."
+    ]
+   ],
+   "pierden": [
+    [
+     "Trabajadores",
+     "Se pierden los empleos que prometía el proyecto."
+    ],
+    [
+     "Estado paraguayo",
+     "Enfrenta un juicio costoso y una posible indemnización."
+    ],
+    [
+     "Atracción de inversiones",
+     "Otros inversores pueden percibir más riesgo regulatorio."
+    ]
+   ],
+   "corto": "Se abre un proceso largo y caro; el proyecto de Villeta sigue parado y aún hay margen para negociar antes de enero.",
+   "largo": "Un fallo en contra podría costar dinero público y reputación; un acuerdo podría reactivar la inversión. El caso influirá en cómo Paraguay usa su energía para atraer industrias.",
+   "supuestos": [
+    "Que el tribunal acepte el caso bajo el tratado",
+    "Que las condiciones del proyecto fueran o no ventajosas para el país, algo que las partes discuten"
+   ],
+   "conclusion": "El caso muestra el dilema de la IED: atraer grandes proyectos exige reglas estables, pero el Estado también debe cuidar el precio de sus recursos; cambiar las reglas a mitad de camino tiene costos para ambos lados."
+  }
+ },
+ {
+  "id": "argentina-imprevisibilidad-industria",
+  "fecha": "2026-12-22",
+  "medio": "La Nación",
+  "url": "https://www.lanacion.com.py/negocios/2026/12/22/imprevisibilidad-y-proteccionismo-argentino-limitaron-desarrollo-industrial-afirma-ministro/",
+  "titulo": "El ministro de Industria culpa al proteccionismo argentino: sin reglas estables, las fábricas no invierten",
+  "unidad": "global",
+  "tema": "4.4",
+  "kc": "interdependencia",
+  "mundo": [
+   "argentina"
+  ],
+  "sector": [
+   "industria",
+   "comercio"
+  ],
+  "resumen": "El ministro de Industria y Comercio, Marco Riquelme, afirmó que la incertidumbre para vender a Argentina frena inversiones y limita la industria que Paraguay esperaba desarrollar dentro del Mercosur, según La Nación. Su argumento: quien se endeuda para producir más puede quedarse con la deuda, máquinas paradas y sin mercado si Argentina vuelve a políticas proteccionistas.",
+  "contexto": "En teoría, pertenecer al Mercosur le da a un país pequeño un mercado mucho más grande. Eso permite producir en gran escala, bajar el costo por unidad y especializarse. Pero para aprovecharlo hay que invertir antes de vender, y nadie invierte si cree que la frontera puede cerrarse. Riquelme habla de una asimetría: según él, los exportadores argentinos pueden planificar sus ventas a Paraguay, pero los paraguayos no tuvieron las mismas condiciones. También ve a Argentina como un paso intermedio para crecer antes de competir en Brasil. Es la mirada del Gobierno paraguayo; el artículo no recoge la respuesta argentina.",
+  "datos": [
+   [
+    "< 1 %",
+    "Argentinos que podrían nombrar tres marcas paraguayas, según cree el ministro (es una opinión, no una encuesta)"
+   ]
+  ],
+  "clave": [
+   "Riesgo",
+   "de quedar con deuda, capacidad ociosa y sin mercado"
+  ],
+  "fig": {
+   "k": "arancel"
+  },
+  "cap": "Visto desde el país que se protege: un arancel u otra barrera sube el precio interno y reduce las importaciones. Esa cantidad que deja de importar es la que el exportador paraguayo ya no puede vender.",
+  "pasos": [
+   "El Mercosur promete un mercado grande para las empresas paraguayas",
+   "Las políticas comerciales argentinas cambian con cada gobierno",
+   "Endeudarse para ampliar una fábrica se vuelve muy riesgoso",
+   "Las empresas invierten menos (I) y no alcanzan economías de escala",
+   "La industria crece menos y exporta menos"
+  ],
+  "conceptos": [
+   [
+    "Proteccionismo",
+    "Políticas que limitan las importaciones para favorecer a los productores locales."
+   ],
+   [
+    "Economías de escala",
+    "El costo medio baja cuando se produce más."
+   ],
+   [
+    "Capacidad ociosa",
+    "Máquinas y plantas que no se usan del todo."
+   ],
+   [
+    "Integración económica",
+    "Acuerdo entre países para reducir las barreras a su comercio, como el Mercosur."
+   ]
+  ],
+  "diagramas": [
+   "arancel",
+   "exportaciones"
+  ],
+  "rel": [
+   "mercosur-cumbre-montevideo",
+   "exportaciones-brasil-industria",
+   "maquila-nov-2026"
+  ],
+  "pregunta": {
+   "q": "Según el argumento del ministro, ¿por qué la incertidumbre comercial reduce la inversión aunque hoy no haya arancel?",
+   "opts": [
+    "Porque la empresa teme perder el mercado antes de recuperar lo invertido",
+    "Porque sin arancel no hay economías de escala",
+    "Porque los aranceles bajos suben los costos de producción",
+    "Porque el Mercosur prohíbe invertir en otros países"
+   ],
+   "ok": 0,
+   "fb": "Una fábrica se paga en varios años. Si las reglas pueden cambiar antes, el beneficio esperado baja y la empresa prefiere no arriesgarse."
+  },
+  "evaluacion": {
+   "ganan": [
+    [
+     "Productores argentinos protegidos",
+     "Cuando hay barreras, enfrentan menos competencia de productos paraguayos."
+    ]
+   ],
+   "pierden": [
+    [
+     "Industriales paraguayos",
+     "No pueden planificar ni crecer con la escala que daría el mercado vecino."
+    ],
+    [
+     "Consumidores argentinos",
+     "Con barreras tienen menos variedad y pagan precios más altos."
+    ],
+    [
+     "Trabajadores paraguayos",
+     "Menos inversión significa menos empleo industrial."
+    ]
+   ],
+   "corto": "Las empresas siguen vendiendo donde el acceso es más seguro y postergan ampliaciones pensadas para Argentina.",
+   "largo": "Si el bloque consigue reglas estables y mecanismos que se cumplan, la inversión puede crecer; si no, conviene diversificar mercados.",
+   "supuestos": [
+    "Que el acceso al mercado sea el freno principal, y no la logística, la energía o el crédito",
+    "Que las políticas argentinas vuelvan a cambiar con otro gobierno",
+    "Que las empresas paraguayas sean competitivas en precio y calidad"
+   ],
+   "conclusion": "El argumento es sólido: la previsibilidad vale tanto como un arancel bajo. Aun así, viene de una de las partes, y parte de la solución está dentro del país: mejor infraestructura, crédito y más mercados de destino."
+  }
+ },
+ {
   "id": "uip-industria-2026",
   "fecha": "2026-12-18",
   "medio": "Última Hora",
@@ -16205,26 +16700,51 @@
  },
  {
   "id": "municipalidad-bonos",
-  "fecha": "2026-11-25",
-  "medio": "ABC Color",
-  "url": "https://www.abc.com.py/economia/2026/11/25/municipalidad-de-asuncion-deuda-por-emision-de-bonos-genera-intereses-altisimos/",
+  "fecha": "2026-12-22",
+  "medio": "Revista Plus",
+  "url": "https://revistaplus.com.py/2026/12/22/municipalidad-de-asuncion-sufre-nueva-rebaja-crediticia-y-acumula-g-817-500-millones-en-bonos-vigentes/",
   "mas": [
+   [
+    "ABC Color",
+    "https://www.abc.com.py/economia/2026/11/25/municipalidad-de-asuncion-deuda-por-emision-de-bonos-genera-intereses-altisimos/",
+    "2026-11-25"
+   ],
    [
     "5Días",
     "https://5dias.com.py/article/municipalidad-de-asuncin-incumple-nuevamente-pago-de-intereses-por-g-15123-millones",
     "2026-11-25"
    ]
   ],
-  "titulo": "La Municipalidad de Asunción vuelve a no pagar los intereses de sus bonos",
+  "titulo": "La Municipalidad de Asunción sigue sin pagar intereses de sus bonos y le bajan la calificación a pyB−",
   "unidad": "macro",
   "tema": "3.6",
   "kc": "intervencion",
   "inst": [
    "bolsa"
   ],
-  "resumen": "La Bolsa de Valores de Asunción informó el 24 de noviembre que la Municipalidad de Asunción no pagó una cuota de G. 15.123 millones de intereses del bono G8, emitido por G. 360.000 millones, según ABC Color. Stephan Rasmussen, asesor de la intendenta Soledad Núñez, dijo que la comuna tiene unos US$ 400 millones de pasivos, que sus bonos pagan una tasa cercana a 17 % y que en 2026 generaron G. 123.000 millones de intereses.",
+  "resumen": "Solventa & Riskmétrica bajó la calificación de la comuna de pyB a pyB−, con tendencia negativa, por no pagar G. 30.247 millones de intereses que vencían el 24 de noviembre y el 7 de diciembre, según Revista Plus. Tiene G. 817.500 millones en bonos vigentes y el 68,5 % del capital vence entre 2030 y 2032. La Bolsa de Valores de Asunción informó el 24 de noviembre que la Municipalidad de Asunción no pagó una cuota de G. 15.123 millones de intereses del bono G8, emitido por G. 360.000 millones, según ABC Color. Stephan Rasmussen, asesor de la intendenta Soledad Núñez, dijo que la comuna tiene unos US$ 400 millones de pasivos, que sus bonos pagan una tasa cercana a 17 % y que en 2026 generaron G. 123.000 millones de intereses.",
   "contexto": "Un gobierno que se endeuda para pagar sueldos y no para obras no genera ingresos futuros con qué devolver la deuda. Según Rasmussen, cerca del 50 % de lo emitido se usó en gastos corrientes, algo que la Ley Orgánica Municipal prohíbe. Cuando un emisor no paga, los inversores exigen tasas más altas para volver a prestarle, y eso encarece toda su deuda: es la relación inversa entre el riesgo, el precio del bono y su rendimiento. La nueva administración busca pagar los intereses atrasados en marzo y reestructurar unos G. 200.000 millones vencidos. 5Días calculó la deuda total en más de US$ 290 millones entre capital e intereses.",
   "datos": [
+   [
+    "pyB−",
+    "Nueva calificación de riesgo, con tendencia negativa"
+   ],
+   [
+    "G. 817.500 M",
+    "Bonos municipales vigentes, con vencimientos entre 2027 y 2035"
+   ],
+   [
+    "G. 30.247 M",
+    "Intereses impagos del 24 de noviembre y el 7 de diciembre"
+   ],
+   [
+    "68,5 %",
+    "Parte del capital que vence entre 2030 y 2032"
+   ],
+   [
+    "84,75 %",
+    "Peso del personal en los gastos corrientes"
+   ],
    [
     "G. 15.123 M",
     "Cuota de intereses impaga del bono G8 (unos US$ 2,6 millones, según 5Días)"
