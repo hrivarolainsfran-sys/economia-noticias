@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23",
+ "actualizado": "2026-12-24",
  "indicadores": [
   {
    "n": "Tasa del BCP",
@@ -189,8 +189,7 @@
    ],
    [
     "10 nov",
-    "Renuncia Liana Caballero al directorio del BCP.",
-    "bcp-caballero"
+    "Renuncia Liana Caballero al directorio del BCP."
    ],
    [
     "10 nov",
@@ -461,6 +460,11 @@
     "23 dic",
     "Cavapy: las emisiones de títulos cayeron 84,7 % en noviembre.",
     "cavapy-custodia-nov"
+   ],
+   [
+    "23 dic",
+    "Quedan 1.404 depositantes de Ueno con saldo pendiente, por G. 5,43 billones.",
+    "ueno-devolucion"
    ]
   ],
   "lentes": [
@@ -480,8 +484,850 @@
  },
  "noticias": [
   {
+   "id": "pib-3t-2026",
+   "fecha": "2026-12-24",
+   "medio": "Última Hora",
+   "url": "https://www.ultimahora.com/la-economia-acumulo-una-expansion-de-5-7-a-setiembre-segun-bcp",
+   "mas": [
+    [
+     "Revista Plus",
+     "https://revistaplus.com.py/2026/12/23/economia-paraguaya-crece-57-en-el-tercer-trimestre-y-acumula-una-expansion-del-56/",
+     "2026-12-23"
+    ],
+    [
+     "ABC Color",
+     "https://www.abc.com.py/economia/2026/12/23/el-pib-trimestral-registro-un-crecimiento-del-56-al-tercer-trimestre-del-2026/",
+     "2026-12-23"
+    ],
+    [
+     "InfoNegocios",
+     "https://infonegocios.com.py/y-ademas/del-5-al-3-5-de-crecimiento-la-declaracion-de-catastrofe-climatica-pone-en-jaque-las-expectativas-economicas",
+     "2026-12-24"
+    ]
+   ],
+   "titulo": "El PIB creció 5,7 % en el tercer trimestre: la energía empuja, el campo y la construcción caen",
+   "unidad": "macro",
+   "tema": "3.1",
+   "kc": "cambio",
+   "inst": [
+    "bcp"
+   ],
+   "sector": [
+    "energia",
+    "industria"
+   ],
+   "resumen": "Según las Cuentas Nacionales Trimestrales del BCP, el PIB creció 5,7 % interanual en el tercer trimestre de 2026 y acumula 5,6 % en nueve meses (Última Hora). El sector de electricidad y agua creció 31,7 % y las manufacturas, 6,9 %, mientras la agricultura y la construcción cayeron 0,6 %. Por el lado del gasto, la inversión fija subió 8,5 % y el consumo privado, 3,7 %.",
+   "contexto": "El PIB se puede medir por lo que se produce o por lo que se gasta, y el informe muestra los dos caminos. Por producción, la energía de las binacionales y los servicios aportaron 2 puntos porcentuales cada uno (Revista Plus). Por gasto, la demanda interna sumó 6,3 puntos y las exportaciones netas restaron 0,6, porque las importaciones crecieron más que las exportaciones. El dato mira hacia atrás: mide de julio a setiembre, antes de la crisis de Ueno y de las inundaciones, y en octubre la actividad ya se había frenado a 1,5 %. El economista Amílcar Ferreira dijo a InfoNegocios que el clima podría bajar el ritmo de crecimiento de 5 % a cerca de 3,5 %.",
+   "datos": [
+    [
+     "5,7 %",
+     "Crecimiento interanual del PIB, 3.er trimestre de 2026"
+    ],
+    [
+     "5,6 %",
+     "Crecimiento acumulado de enero a setiembre"
+    ],
+    [
+     "+31,7 %",
+     "Electricidad y agua (incluye las binacionales)"
+    ],
+    [
+     "+6,9 %",
+     "Manufacturas"
+    ],
+    [
+     "+4,0 %",
+     "Servicios"
+    ],
+    [
+     "−0,6 %",
+     "Agricultura y construcción (cada una)"
+    ],
+    [
+     "+8,5 %",
+     "Inversión fija (acumula −1 % en el año, según Revista Plus)"
+    ],
+    [
+     "+3,7 %",
+     "Consumo privado"
+    ],
+    [
+     "+9,2 % / +10,6 %",
+     "Exportaciones / importaciones de bienes y servicios"
+    ],
+    [
+     "1,6 %",
+     "Crecimiento frente al trimestre anterior, sin efectos de temporada (Revista Plus)"
+    ]
+   ],
+   "clave": [
+    "5,7 %",
+    "creció el PIB en el tercer trimestre"
+   ],
+   "fig": {
+    "k": "barras",
+    "u": "%",
+    "rows": [
+     [
+      "Electricidad y agua",
+      31.7,
+      1
+     ],
+     [
+      "Manufacturas",
+      6.9
+     ],
+     [
+      "PIB total",
+      5.7
+     ],
+     [
+      "Servicios",
+      4.0
+     ],
+     [
+      "Agricultura",
+      -0.6
+     ],
+     [
+      "Construcción",
+      -0.6
+     ]
+    ]
+   },
+   "cap": "Variación interanual por sector en el tercer trimestre de 2026: el total esconde diferencias grandes entre la energía, que se dispara, y la agricultura y la construcción, que caen.",
+   "pasos": [
+    "Las hidroeléctricas binacionales generan más energía que un año antes",
+    "Fábricas y servicios también producen más",
+    "Las empresas compran máquinas y equipos: sube la inversión",
+    "Parte de ese gasto va a importaciones, que restan en el PIB",
+    "El PIB crece 5,7 %, aunque el campo y la construcción caen"
+   ],
+   "conceptos": [
+    [
+     "PIB real",
+     "Valor de lo que produce un país en un periodo, sin el efecto de los precios."
+    ],
+    [
+     "Enfoque del gasto",
+     "Suma consumo, inversión, gasto público y exportaciones netas (C + I + G + X − M)."
+    ],
+    [
+     "Enfoque de la producción",
+     "Suma el valor agregado de cada sector de la economía."
+    ],
+    [
+     "Variación interanual",
+     "Cambio frente al mismo periodo del año anterior."
+    ]
+   ],
+   "diagramas": [
+    "da-oa-da"
+   ],
+   "rel": [
+    "imaep-octubre",
+    "pib-2t-2026",
+    "dcr-crecimiento-2027",
+    "tpm-diciembre"
+   ],
+   "pregunta": {
+    "q": "Las exportaciones crecieron 9,2 % y aun así las exportaciones netas restaron al PIB. ¿Por qué?",
+    "opts": [
+     "Porque las importaciones crecieron más y se restan en el enfoque del gasto",
+     "Porque las exportaciones no se cuentan en el PIB",
+     "Porque el BCP subió la tasa de interés",
+     "Porque el consumo privado cayó"
+    ],
+    "ok": 0,
+    "fb": "En C + I + G + (X − M), lo que cuenta es la diferencia. Las importaciones subieron 10,6 %, más que las exportaciones, y el aporte neto fue de −0,6 puntos."
+   },
+   "evaluacion": {
+    "ganan": [
+     [
+      "Industria y sector eléctrico",
+      "Producen y venden más que un año antes."
+     ],
+     [
+      "Trabajadores de los servicios",
+      "El sector más grande de la economía sigue creciendo."
+     ]
+    ],
+    "pierden": [
+     [
+      "Constructoras y sus trabajadores",
+      "Hay menos obras públicas y privadas en marcha."
+     ],
+     [
+      "Agricultores de maíz, trigo y algodón",
+      "Tuvieron cosechas menores."
+     ]
+    ],
+    "corto": "El cuarto trimestre será más débil: Ueno redujo la confianza y las inundaciones frenan la producción y el transporte.",
+    "largo": "Si la inversión en maquinaria se mantiene, sube la capacidad productiva; pero un crecimiento apoyado en la energía depende del caudal de los ríos y crea pocos empleos directos.",
+    "supuestos": [
+     "Que los datos trimestrales, que son preliminares, no se revisen mucho",
+     "Que la generación eléctrica siga alta"
+    ],
+    "conclusion": "Es un buen resultado, pero mira al pasado y está concentrado: para saber si mejora la vida de la gente hay que mirar también el empleo, la distribución y lo que ocurrió desde octubre."
+   }
+  },
+  {
+   "id": "reforma-impuestos-10-10-10",
+   "fecha": "2026-12-24",
+   "medio": "Última Hora",
+   "url": "https://www.ultimahora.com/para-baruja-paraguay-es-casi-un-paraiso-fiscal-y-apunta-a-subir-impuestos",
+   "mas": [
+    [
+     "Última Hora",
+     "https://www.ultimahora.com/senador-retruca-a-baruja-y-propone-achicar-estado-y-mejorar-el-gasto-antes-que-subir-impuestos",
+     "2026-12-24"
+    ],
+    [
+     "Diario Hoy",
+     "https://www.hoy.com.py/nacionales/2026/12/24/baruja-admite-que-la-recaudacion-no-alcanza-y-propone-revisar-el-sistema-tributario-en-2028",
+     "2026-12-24"
+    ]
+   ],
+   "titulo": "¿Se agotó el 10-10-10? Un ministro propone que paguen más quienes más ganan y un senador pide achicar el Estado",
+   "unidad": "macro",
+   "tema": "3.4",
+   "kc": "equidad",
+   "inst": [
+    "mef",
+    "dnit"
+   ],
+   "resumen": "El ministro de Obras Públicas, Juan Carlos Baruja, dijo que Paraguay es casi un «paraíso fiscal» y que el esquema 10-10-10 (10 % de IVA, de impuesto a las empresas y de impuesto personal) está agotado, según Última Hora. Propone un sistema más progresivo y llevar la presión tributaria de cerca de 11 % a 15 % del PIB, pero en el próximo gobierno. El senador Gustavo Leite respondió que hay que recaudar más sin subir impuestos: reducir instituciones, comprar mejor y eliminar la corrupción.",
+   "contexto": "Un impuesto es progresivo cuando quien gana más paga un porcentaje mayor de su ingreso. Una tasa única de 10 % sobre los ingresos es proporcional, y el IVA suele ser regresivo, porque los hogares pobres gastan casi todo lo que ganan. Por eso cambiar los impuestos puede modificar la curva de Lorenz, no solo la recaudación. Los que se oponen temen que Paraguay pierda atractivo para invertir; Baruja sostiene que con 15 % seguiría siendo competitivo. Los economistas Sergio Sapena y Hugo Royg señalan que las ventajas fiscales ya no bastan, por la calidad de los servicios públicos, la infraestructura y la seguridad jurídica. El presidente Pedro Alliana descartó subir impuestos.",
+   "datos": [
+    [
+     "10-10-10",
+     "Tasas del IVA, el impuesto a las empresas (IRE) y el impuesto personal (IRP)"
+    ],
+    [
+     "≈ 11 %",
+     "Presión tributaria de Paraguay, en relación con el PIB"
+    ],
+    [
+     "15 %",
+     "Nivel que, según Baruja, mantendría al país competitivo"
+    ],
+    [
+     "30-35 %",
+     "Presión tributaria del resto del Mercosur, según Baruja"
+    ],
+    [
+     "25 años",
+     "Tiempo que lleva vigente el esquema, según el ministro"
+    ]
+   ],
+   "clave": [
+    "≈ 11 %",
+    "del PIB se recauda en impuestos en Paraguay"
+   ],
+   "fig": {
+    "k": "lorenz"
+   },
+   "cap": "Con impuestos más progresivos y gasto social bien dirigido, el ingreso disponible se reparte mejor y la curva de Lorenz se acerca a la línea de igualdad.",
+   "pasos": [
+    "Una tasa única cobra el mismo porcentaje a ingresos altos y bajos",
+    "El Estado recauda poco: cerca de 11 % del PIB",
+    "Con tasas progresivas, los ingresos altos aportan un porcentaje mayor",
+    "El Estado puede aliviar a los hogares pobres o gastar más en servicios",
+    "Baja la desigualdad, si el gasto llega a quienes debe llegar"
+   ],
+   "conceptos": [
+    [
+     "Impuesto progresivo",
+     "El porcentaje que se paga sube con el ingreso."
+    ],
+    [
+     "Impuesto regresivo",
+     "Pesa más, en proporción, sobre quienes ganan menos."
+    ],
+    [
+     "Impuesto proporcional",
+     "Todos pagan el mismo porcentaje de su ingreso."
+    ],
+    [
+     "Presión tributaria",
+     "Impuestos recaudados como porcentaje del PIB."
+    ]
+   ],
+   "diagramas": [
+    "lorenz",
+    "politica-fiscal"
+   ],
+   "rel": [
+    "fmi-fiscal",
+    "deficit-2026-mef",
+    "bonos-globales-2027",
+    "hambre-cero-recorte"
+   ],
+   "pregunta": {
+    "q": "¿Por qué se dice que el IVA suele ser regresivo si todos pagan la misma tasa?",
+    "opts": [
+     "Porque los hogares pobres gastan una parte mayor de su ingreso, así que el IVA les pesa más",
+     "Porque los hogares ricos no pagan IVA",
+     "Porque la tasa sube cuando sube el ingreso",
+     "Porque solo se cobra en productos de lujo"
+    ],
+    "ok": 0,
+    "fb": "La tasa es igual, pero medido como parte del ingreso el IVA pesa más en quienes gastan casi todo lo que ganan."
+   },
+   "evaluacion": {
+    "ganan": [
+     [
+      "Hogares de menores ingresos",
+      "Pagarían menos impuestos o recibirían mejores servicios públicos."
+     ],
+     [
+      "Estado",
+      "Tendría más recursos para obras y programas con menos deuda."
+     ]
+    ],
+    "pierden": [
+     [
+      "Personas y empresas de ingresos altos",
+      "Pagarían un porcentaje mayor de lo que ganan."
+     ],
+     [
+      "Sectores con exoneraciones",
+      "Baruja pide revisar beneficios que considera agotados."
+     ]
+    ],
+    "corto": "No habrá cambios: el presidente descartó subir impuestos y el propio ministro piensa en el próximo gobierno.",
+    "largo": "Una reforma progresiva puede reducir la desigualdad y financiar educación e infraestructura, pero si las tasas suben mucho pueden desalentar la inversión o aumentar la evasión.",
+    "supuestos": [
+     "Que el Estado gaste mejor los recursos nuevos",
+     "Que las empresas y las personas no evadan más ni se trasladen",
+     "Que la informalidad no limite a quiénes se les puede cobrar"
+    ],
+    "conclusion": "Los dos lados coinciden en que el modelo actual está agotado. Subir impuestos sin mejorar el gasto genera rechazo, y mejorar el gasto sin más ingresos puede no alcanzar: lo más sólido combina ambas cosas."
+   }
+  },
+  {
+   "id": "subsidio-transporte-obras",
+   "fecha": "2026-12-24",
+   "medio": "Última Hora",
+   "url": "https://www.ultimahora.com/pgn-2026-sacan-g-46-000-millones-de-obras-para-pagar-subsidios-a-transportistas",
+   "titulo": "Sacan G. 46.000 millones de obras para subsidiar el pasaje: el costo de oportunidad de un boleto barato",
+   "unidad": "micro",
+   "tema": "2.7",
+   "kc": "eleccion",
+   "inst": [
+    "mef"
+   ],
+   "resumen": "El Decreto 7382 pasó unos G. 45.935 millones (US$ 7,4 millones) de inversión física del Ministerio de Obras Públicas al subsidio del transporte de pasajeros, según Última Hora. El subsidio ya sumaba G. 366.034 millones hasta octubre, 11,1 % más que un año antes. Para 2027 se prevén hasta G. 493.943 millones, un 35 % más que lo aprobado para 2026, financiados con deuda.",
+   "contexto": "El Estado paga a las empresas de buses una parte del costo de cada viaje para que el pasajero pague menos. En el diagrama, el subsidio desplaza la oferta a la derecha: baja el precio para el usuario y sube la cantidad de viajes frente a un mercado sin subsidio. Pero ese dinero sale de algún lado: esta vez, de máquinas y obras de uso público, y se paga con deuda. Eso es costo de oportunidad. Además, según el diario, el pago mensual subió casi 60 % entre enero y octubre mientras cae la cantidad de usuarios. Para Mauricio Maluff, de la organización de pasajeros Opama, eso es un «fracaso» del sistema.",
+   "datos": [
+    [
+     "G. 45.935 M",
+     "Dinero que pasa de obras y equipos a subsidios (≈ US$ 7,4 M)"
+    ],
+    [
+     "G. 366.034 M",
+     "Subsidio pagado de enero a octubre de 2026 (≈ US$ 59,2 M)"
+    ],
+    [
+     "+11,1 %",
+     "Aumento frente a enero-octubre de 2025"
+    ],
+    [
+     "G. 28.930 M → G. 46.072 M",
+     "Pago mensual, de enero a octubre de 2026"
+    ],
+    [
+     "G. 493.943 M",
+     "Subsidio previsto para 2027 (+35 % frente a lo aprobado para 2026)"
+    ],
+    [
+     "100 %",
+     "Parte del subsidio de 2027 que se financiaría con deuda"
+    ]
+   ],
+   "clave": [
+    "G. 46.000 M",
+    "pasan de obras a subsidios al transporte"
+   ],
+   "fig": {
+    "k": "mercado",
+    "mueve": "O",
+    "dir": 1
+   },
+   "cap": "El subsidio baja el costo de las empresas de buses y desplaza la oferta (O) a la derecha: el pasajero paga menos y se hacen más viajes, pero el Estado cubre la diferencia.",
+   "pasos": [
+    "El Estado fija un pasaje menor que el costo del viaje",
+    "Paga la diferencia a las empresas de buses",
+    "El costo del sistema sube y el subsidio crece",
+    "El MOPC saca dinero de obras y equipos para pagarlo",
+    "Se viaja más barato hoy, con menos inversión y más deuda"
+   ],
+   "conceptos": [
+    [
+     "Subsidio",
+     "Pago del Estado a los productores que baja sus costos y el precio para el consumidor."
+    ],
+    [
+     "Costo de oportunidad",
+     "Valor de la mejor alternativa a la que se renuncia."
+    ],
+    [
+     "Gasto corriente",
+     "Gasto que se consume en el año, como subsidios y salarios."
+    ],
+    [
+     "Gasto de capital",
+     "Gasto en bienes que duran, como obras y máquinas."
+    ]
+   ],
+   "diagramas": [
+    "oferta-demanda",
+    "politica-fiscal"
+   ],
+   "rel": [
+    "pasaje-subsidio",
+    "petropar-descuento-navidad",
+    "vialeras-300m",
+    "deficit-2026-mef"
+   ],
+   "pregunta": {
+    "q": "Un subsidio por viaje a las empresas de buses, ¿qué efecto tiene en el diagrama de oferta y demanda?",
+    "opts": [
+     "Desplaza la oferta a la derecha: baja el precio para el usuario y suben los viajes",
+     "Desplaza la demanda a la izquierda: baja la cantidad de viajes",
+     "Desplaza la oferta a la izquierda: sube el precio",
+     "No mueve ninguna curva porque paga el Estado"
+    ],
+    "ok": 0,
+    "fb": "El subsidio reduce el costo de ofrecer cada viaje, así que la oferta se desplaza a la derecha. El costo lo paga el Estado."
+   },
+   "evaluacion": {
+    "ganan": [
+     [
+      "Pasajeros",
+      "Pagan un boleto menor que el costo real del viaje, algo que pesa más en los hogares de bajos ingresos."
+     ],
+     [
+      "Empresas de transporte",
+      "Reciben un ingreso estable aunque haya menos usuarios."
+     ]
+    ],
+    "pierden": [
+     [
+      "Usuarios de obras públicas",
+      "Hay menos dinero para máquinas y construcciones."
+     ],
+     [
+      "Contribuyentes futuros",
+      "Pagarán con intereses un gasto que se consume hoy."
+     ]
+    ],
+    "corto": "El pago evita una suba del pasaje o un recorte del servicio, en un momento en que los hogares gastan menos.",
+    "largo": "Si el subsidio crece y los usuarios bajan, cada viaje le cuesta más al Estado; sin mejor calidad, la gente seguirá pasando al auto o a la moto, con más tráfico y contaminación.",
+    "supuestos": [
+     "Que las empresas trasladen todo el subsidio al precio",
+     "Que el dinero de obras se habría usado de forma eficiente"
+    ],
+    "conclusion": "Subsidiar el transporte se justifica por equidad y por sus beneficios para la ciudad, pero pagarlo con deuda y con dinero de obras es difícil de sostener si no se exige un mejor servicio a cambio."
+   }
+  },
+  {
+   "id": "cemento-inundacion",
+   "fecha": "2026-12-24",
+   "medio": "La Tribuna",
+   "url": "https://www.latribuna.com.py/negocios/economia/2026/12/24/inundaciones-frenan-obras-y-provocan-escasez-de-cemento/",
+   "titulo": "Casi no se consigue cemento: la inundación golpea a la oferta y las constructoras compran por adelantado",
+   "unidad": "micro",
+   "tema": "2.2",
+   "kc": "escasez",
+   "sector": [
+    "industria"
+   ],
+   "resumen": "En el mercado prácticamente no se consigue cemento por problemas de transporte y porque el agua entró en fábricas, advirtió Gustavo Masi Díaz Benza, de la cámara de la construcción Capaco, según La Tribuna. También cae la producción de arena y ladrillos. Hay obras paradas en San Pedro, Itapúa y Concepción.",
+   "contexto": "La oferta de un bien depende de sus costos, de los insumos, de la tecnología y también del clima. Aquí fallan varios a la vez: plantas inundadas, rutas cortadas y cortes de luz que pararon las ladrilleras. Eso desplaza la curva de oferta a la izquierda. Al mismo tiempo, comerciantes y constructoras compran más arena por miedo a quedarse sin material, y esas expectativas empujan la demanda a la derecha. Los dos movimientos presionan el precio hacia arriba. El artículo habla de escasez y no da precios: si el precio no sube enseguida, el ajuste se ve en faltantes. A esto se suma un problema de caja: de US$ 300 millones prometidos por el Estado para noviembre y diciembre, se habían pagado US$ 46 millones.",
+   "datos": [
+    [
+     "3",
+     "Departamentos con obras suspendidas por el agua (San Pedro, Itapúa y Concepción)"
+    ],
+    [
+     "US$ 300 M",
+     "Pagos a contratistas prometidos por el Gobierno para noviembre y diciembre"
+    ],
+    [
+     "US$ 46 M",
+     "Lo pagado hasta el 23 de diciembre"
+    ],
+    [
+     "US$ 60 M",
+     "Otro desembolso que esperaba el sector"
+    ],
+    [
+     "US$ 194 M",
+     "Lo que quedaría pendiente incluso con ese pago"
+    ]
+   ],
+   "clave": [
+    "3",
+    "departamentos con obras paradas por el agua"
+   ],
+   "fig": {
+    "k": "mercado",
+    "mueve": "O",
+    "dir": -1
+   },
+   "cap": "Fábricas inundadas y rutas cortadas desplazan la oferta (O) de cemento a la izquierda: al precio inicial falta producto y el precio de equilibrio sube.",
+   "pasos": [
+    "El agua entra en fábricas y corta rutas",
+    "Se produce y se transporta menos cemento, arena y ladrillo",
+    "La oferta se desplaza a la izquierda",
+    "Las constructoras compran antes por temor a la escasez",
+    "Presión sobre los precios y obras paradas"
+   ],
+   "conceptos": [
+    [
+     "Determinantes de la oferta",
+     "Factores distintos del precio que mueven la curva: costos, clima, tecnología, impuestos."
+    ],
+    [
+     "Escasez en el mercado",
+     "Situación en la que, al precio actual, se demanda más de lo que se ofrece."
+    ],
+    [
+     "Expectativas",
+     "Lo que la gente cree que pasará; cambia sus compras de hoy."
+    ],
+    [
+     "Bienes complementarios",
+     "Bienes que se usan juntos, como el cemento y la arena."
+    ]
+   ],
+   "diagramas": [
+    "oferta-demanda",
+    "da-oa-oacp"
+   ],
+   "rel": [
+    "vialeras-300m",
+    "soja-inundacion-logistica",
+    "apagon-ande-temporal",
+    "desague-pluvial-asuncion"
+   ],
+   "pregunta": {
+    "q": "Si cae la oferta de cemento y a la vez las constructoras compran por adelantado, ¿qué pasa con el equilibrio?",
+    "opts": [
+     "El precio sube; la cantidad puede subir o bajar según qué curva se mueva más",
+     "El precio baja y la cantidad sube",
+     "El precio no cambia porque los efectos se anulan",
+     "La cantidad sube con seguridad y el precio baja"
+    ],
+    "ok": 0,
+    "fb": "Menos oferta y más demanda empujan el precio hacia arriba. La cantidad depende de cuál de los dos desplazamientos es más grande."
+   },
+   "evaluacion": {
+    "ganan": [
+     [
+      "Vendedores con stock",
+      "Pueden vender lo que ya tienen en un mercado con poco producto."
+     ]
+    ],
+    "pierden": [
+     [
+      "Constructoras",
+      "Tienen obras paradas, costos fijos y pagos del Estado pendientes."
+     ],
+     [
+      "Albañiles y trabajadores independientes",
+      "Sin obras no hay jornales, y muchos no tienen un ingreso alternativo."
+     ],
+     [
+      "Familias damnificadas",
+      "Reparar sus casas será más difícil sin materiales."
+     ]
+    ],
+    "corto": "La oferta es muy inelástica mientras duren el agua y los cortes: habrá faltantes, demoras y presión sobre los precios.",
+    "largo": "Cuando bajen los ríos la producción se recupera, y la reconstrucción aumentará la demanda de materiales; convendría que fábricas y depósitos estén en zonas menos expuestas.",
+    "supuestos": [
+     "Que no se pueda importar cemento rápido, porque también hay pasos de frontera cerrados",
+     "Que las plantas no tengan daños permanentes"
+    ],
+    "conclusion": "Es un choque de oferta temporal, pero cae sobre un sector que ya estaba débil por los atrasos del Estado: pagar lo adeudado ayudaría a retomar las obras cuando vuelva el cemento."
+   }
+  },
+  {
+   "id": "inversiones-record-incentivos",
+   "fecha": "2026-12-24",
+   "medio": "Revista Plus",
+   "url": "https://revistaplus.com.py/2026/12/24/inversiones-aprobadas-superan-los-us-2-167-millones-y-marcan-un-record-historico/",
+   "titulo": "Récord de inversiones con incentivos fiscales: US$ 2.167 millones aprobados, pero todavía en el papel",
+   "unidad": "macro",
+   "tema": "3.7",
+   "kc": "intervencion",
+   "sector": [
+    "industria"
+   ],
+   "resumen": "El Consejo de Inversiones autorizó 207 proyectos por US$ 2.167,2 millones en 2026, el mayor número y el mayor monto desde que existe el régimen de incentivos fiscales, según Revista Plus. Prevén 5.881 empleos y el 88,9 % del capital es nacional. En la última sesión del año se aprobaron 15 proyectos que suman el 64 % del total.",
+   "contexto": "El régimen baja impuestos a quien invierte para que las empresas amplíen su capacidad. Es una política del lado de la oferta: si las inversiones se concretan, la economía puede producir más y la OALP se desplaza a la derecha. Pero hay tres cuidados. Los montos son proyectados, no ejecutados. El récord depende mucho de una sola tanda: 15 proyectos por US$ 1.387,7 millones que prevén solo 381 empleos, es decir, inversiones que usan mucho capital y poco trabajo. Y cada incentivo es un impuesto que el Estado deja de cobrar, justo cuando el déficit es alto y se discute si revisar las exoneraciones.",
+   "datos": [
+    [
+     "US$ 2.167,2 M",
+     "Inversión proyectada aprobada en 2026 (récord)"
+    ],
+    [
+     "207",
+     "Proyectos aprobados (+27,8 % frente al récord de 2015, que fue de 162)"
+    ],
+    [
+     "5.881",
+     "Empleos previstos"
+    ],
+    [
+     "88,9 %",
+     "Parte del capital que es nacional"
+    ],
+    [
+     "US$ 1.387,7 M",
+     "Aprobados en la última sesión: 15 proyectos, 64 % del total"
+    ],
+    [
+     "381",
+     "Empleos previstos en esos 15 proyectos"
+    ]
+   ],
+   "clave": [
+    "US$ 2.167 M",
+    "en inversiones aprobadas con incentivos fiscales en 2026"
+   ],
+   "fig": {
+    "k": "oalp"
+   },
+   "cap": "Si los proyectos se ejecutan, aumenta el stock de capital y la capacidad de producir: la OALP se desplaza a la derecha y crece el producto potencial.",
+   "pasos": [
+    "El Estado ofrece pagar menos impuestos a quien invierte",
+    "Sube la rentabilidad esperada de los proyectos",
+    "Las empresas presentan más planes de inversión",
+    "Si se ejecutan, crece el stock de capital",
+    "La OALP se desplaza a la derecha y sube la producción potencial"
+   ],
+   "conceptos": [
+    [
+     "Política del lado de la oferta",
+     "Medida que busca aumentar la capacidad productiva de la economía."
+    ],
+    [
+     "Incentivo fiscal",
+     "Rebaja o exoneración de impuestos para fomentar una actividad."
+    ],
+    [
+     "Stock de capital",
+     "Máquinas, edificios y equipos que se usan para producir."
+    ],
+    [
+     "Gasto tributario",
+     "Lo que el Estado deja de recaudar por dar beneficios fiscales."
+    ]
+   ],
+   "diagramas": [
+    "politicas-oferta",
+    "politica-fiscal"
+   ],
+   "rel": [
+    "reforma-impuestos-10-10-10",
+    "ied-record",
+    "maquila-nov-2026",
+    "pib-3t-2026"
+   ],
+   "pregunta": {
+    "q": "¿Cuándo se desplaza la OALP a la derecha por este régimen de incentivos?",
+    "opts": [
+     "Cuando los proyectos se ejecutan y aumenta la capacidad de producir",
+     "Cuando el Consejo firma la aprobación",
+     "Cuando baja la recaudación",
+     "Cuando suben los precios"
+    ],
+    "ok": 0,
+    "fb": "La aprobación es un plan. La capacidad productiva solo aumenta cuando se instalan las máquinas y las plantas."
+   },
+   "evaluacion": {
+    "ganan": [
+     [
+      "Empresas que invierten",
+      "Pagan menos impuestos y recuperan antes su inversión."
+     ],
+     [
+      "Trabajadores contratados",
+      "Se prevén 5.881 puestos nuevos."
+     ]
+    ],
+    "pierden": [
+     [
+      "Estado",
+      "Deja de cobrar impuestos en un año con déficit alto."
+     ],
+     [
+      "Empresas sin beneficio",
+      "Compiten con rivales que pagan menos impuestos."
+     ]
+    ],
+    "corto": "La compra de máquinas y la construcción de plantas elevan la inversión y la demanda agregada, aunque parte del gasto se va en importaciones.",
+    "largo": "Si los proyectos se concretan, suben la capacidad y la productividad; el resultado depende de cuántas inversiones no se habrían hecho sin el incentivo.",
+    "supuestos": [
+     "Que los proyectos aprobados se ejecuten",
+     "Que los incentivos hayan cambiado la decisión de invertir",
+     "Que haya energía, rutas y trabajadores capacitados"
+    ],
+    "conclusion": "El récord muestra interés por invertir, sobre todo de empresarios locales, pero no es todavía producción ni empleo: hay que comparar lo ejecutado con los impuestos que el Estado dejó de cobrar."
+   }
+  },
+  {
+   "id": "reservas-diciembre-2026",
+   "fecha": "2026-12-23",
+   "medio": "MarketData",
+   "url": "https://marketdata.com.py/noticias/reservas-internacionales-consolidan-su-recuperacion-en-diciembre-y-superan-los-usd-11-090-millones-157961/",
+   "titulo": "Las reservas internacionales se recuperan a US$ 11.092 millones, pero siguen lejos del máximo de agosto",
+   "unidad": "global",
+   "tema": "4.6",
+   "kc": "cambio",
+   "inst": [
+    "bcp"
+   ],
+   "resumen": "Las reservas internacionales netas del BCP llegaron a US$ 11.091,7 millones el 18 de diciembre, US$ 55,8 millones más que una semana antes, según MarketData. Habían bajado de US$ 11.740,1 millones en agosto a US$ 10.981,8 millones en noviembre. Hoy están 0,71 % por encima del cierre de 2025.",
+   "contexto": "Las reservas son los activos externos que guarda el banco central: sobre todo dólares, y también oro. Sirven como un seguro: permiten atender necesidades de dólares y suavizar movimientos bruscos del tipo de cambio. En la balanza de pagos, sus cambios aparecen en la cuenta financiera. El nivel de noviembre, el mes de la crisis de Ueno, fue el más bajo de los datos que cita el artículo, y en diciembre el saldo empezó a subir. El artículo explica la última suba desde lo contable: los activos en dólares crecieron US$ 84,5 millones y el valor del oro bajó US$ 20,6 millones. No dice si el BCP compró dólares, así que no se puede afirmar.",
+   "datos": [
+    [
+     "US$ 11.091,7 M",
+     "Reservas netas al 18 de diciembre (dato preliminar)"
+    ],
+    [
+     "+US$ 55,8 M",
+     "Aumento en una semana (+0,51 %)"
+    ],
+    [
+     "US$ 11.740,1 M",
+     "Nivel de agosto, el máximo del año"
+    ],
+    [
+     "US$ 10.981,8 M",
+     "Nivel de noviembre"
+    ],
+    [
+     "−5,5 %",
+     "Distancia frente al máximo de agosto"
+    ],
+    [
+     "83,5 %",
+     "Parte de las reservas en activos en dólares"
+    ],
+    [
+     "8,7 %",
+     "Parte de las reservas en oro"
+    ]
+   ],
+   "clave": [
+    "US$ 11.092 M",
+    "en reservas internacionales al 18 de diciembre"
+   ],
+   "fig": {
+    "k": "barras",
+    "u": "US$ M",
+    "rows": [
+     [
+      "Agosto",
+      11740.1
+     ],
+     [
+      "Setiembre",
+      11528.5
+     ],
+     [
+      "Octubre",
+      11271.5
+     ],
+     [
+      "Noviembre",
+      10981.8
+     ],
+     [
+      "18 dic",
+      11091.7,
+      1
+     ]
+    ]
+   },
+   "cap": "Reservas internacionales netas del BCP en 2026: caen tres meses seguidos desde el máximo de agosto y empiezan a recuperarse en diciembre.",
+   "pasos": [
+    "Entre setiembre y noviembre las reservas bajan",
+    "En diciembre suben los activos del BCP en dólares",
+    "El valor del oro baja y compensa una parte",
+    "El saldo neto sube a US$ 11.092 millones",
+    "El BCP tiene más margen para moderar saltos del dólar"
+   ],
+   "conceptos": [
+    [
+     "Reservas internacionales",
+     "Activos en moneda extranjera y oro que administra el banco central."
+    ],
+    [
+     "Balanza de pagos",
+     "Registro de todas las transacciones de un país con el resto del mundo."
+    ],
+    [
+     "Cuenta financiera",
+     "Parte de la balanza de pagos que registra inversiones, préstamos y cambios de reservas."
+    ],
+    [
+     "Tipo de cambio flotante administrado",
+     "El mercado fija el precio del dólar, pero el banco central interviene a veces."
+    ]
+   ],
+   "diagramas": [
+    "tipo-cambio"
+   ],
+   "rel": [
+    "bcp-cambiaria",
+    "dolar-6600",
+    "guarani-cae",
+    "dcr-crecimiento-2027"
+   ],
+   "pregunta": {
+    "q": "Si el guaraní se deprecia de golpe, ¿cómo puede el BCP usar sus reservas para frenarlo?",
+    "opts": [
+     "Vende dólares y compra guaraníes, lo que aumenta la demanda de guaraníes",
+     "Compra dólares y vende guaraníes",
+     "Imprime más guaraníes para comprar oro",
+     "Baja la tasa de interés"
+    ],
+    "ok": 0,
+    "fb": "Al vender dólares recibe guaraníes: sube la demanda de guaraníes y se frena la depreciación. A cambio, las reservas bajan."
+   },
+   "evaluacion": {
+    "ganan": [
+     [
+      "Importadores y deudores en dólares",
+      "Un banco central con reservas puede evitar saltos bruscos del dólar."
+     ],
+     [
+      "Estado",
+      "Más respaldo mejora la confianza de quienes le prestan."
+     ]
+    ],
+    "pierden": [
+     [
+      "Economía en general, por el costo de oportunidad",
+      "El dinero guardado en activos seguros rinde poco y no financia otros usos."
+     ]
+    ],
+    "corto": "El nivel actual da margen para moderar la volatilidad del dólar; el saldo de fin de año todavía puede cambiar.",
+    "largo": "Mantener reservas altas depende de que sigan entrando dólares por exportaciones, inversión y deuda; usarlas para defender un precio del dólar que no se sostiene las agotaría.",
+    "supuestos": [
+     "Que los datos preliminares se confirmen",
+     "Que las inundaciones no reduzcan mucho las exportaciones de 2027"
+    ],
+    "conclusion": "La recuperación es una buena señal después de noviembre, pero es pequeña: las reservas protegen contra un golpe pasajero y no reemplazan a una economía que genere dólares."
+   }
+  },
+  {
    "id": "bonos-globales-2027",
-   "fecha": "2026-12-22",
+   "fecha": "2026-12-24",
    "medio": "Última Hora",
    "url": "https://www.ultimahora.com/mef-prepara-emision-de-bonos-globales-por-usd-2-000-millones-para-principios-de-2027",
    "mas": [
@@ -489,6 +1335,11 @@
      "Última Hora",
      "https://www.ultimahora.com/efecto-ueno-mercado-primario-podria-caer-40-en-2027-y-los-bonos-soberanos-serian-mas-caros",
      "2026-12-22"
+    ],
+    [
+     "ABC Color",
+     "https://www.abc.com.py/economia/2026/12/24/paraguay-acumula-emisiones-de-bonos-internacionales-por-us-9060-millones/",
+     "2026-12-24"
     ]
    ],
    "titulo": "El MEF prepara US$ 2.000 millones en bonos globales: la primera prueba de confianza tras Ueno",
@@ -501,9 +1352,17 @@
    "mundo": [
     "eeuu"
    ],
-   "resumen": "El ministro de Economía, Óscar Lovera, dijo a Bloomberg que Paraguay se prepara para vender bonos globales por unos US$ 2.000 millones entre enero y febrero de 2027, según Última Hora. Se sumarían préstamos multilaterales y unos US$ 400 millones de deuda local. Lovera confirmó que el déficit de 2026 cerraría en 3,6 % del PIB, por encima del 3,2 % previsto, y descartó subir impuestos.",
+   "resumen": "El ministro de Economía, Óscar Lovera, dijo a Bloomberg que Paraguay se prepara para vender bonos globales por unos US$ 2.000 millones entre enero y febrero de 2027, según Última Hora. Se sumarían préstamos multilaterales y unos US$ 400 millones de deuda local. Lovera confirmó que el déficit de 2026 cerraría en 3,6 % del PIB, por encima del 3,2 % previsto, y descartó subir impuestos. Con datos del MEF, ABC Color calcula que las emisiones de bonos internacionales ya suman US$ 9.060,2 millones; en la última, de US$ 1.300 millones, el 77,4 % fue a pagar o reordenar deuda anterior.",
    "contexto": "Cuando el gasto supera a los ingresos, el Estado pide prestado. El precio de ese préstamo depende de la confianza: según Última Hora, que cita a Bloomberg, el rendimiento de los bonos soberanos paraguayos pasó el 6,9 % tras la crisis. Moody’s y S&P mantienen el grado de inversión, mientras Fitch tiene al país un escalón por debajo y en observación. El Gobierno quiere volver al límite de 1,5 % de déficit en 2028 eliminando algunas exenciones y recortando hasta US$ 130 millones de Hambre Cero. Parte de la deuda se explica por atrasos: el MEF quiere pagar unos US$ 500 millones a acreedores hasta febrero.",
    "datos": [
+    [
+     "US$ 9.060 M",
+     "Total emitido en bonos internacionales, según el registro del MEF (ABC Color)"
+    ],
+    [
+     "77,4 %",
+     "Parte de la última emisión usada para pagar o reordenar deuda"
+    ],
     [
      "US$ 2.000 M",
      "Bonos globales que se emitirían entre enero y febrero de 2027"
@@ -622,7 +1481,7 @@
   },
   {
    "id": "soja-inundacion-logistica",
-   "fecha": "2026-12-23",
+   "fecha": "2026-12-24",
    "medio": "Revista Plus",
    "url": "https://revistaplus.com.py/2026/12/23/cosecha-de-soja-bajo-presion-lluvias-y-crecida-de-los-rios-amenazan-la-logistica/",
    "mas": [
@@ -640,6 +1499,11 @@
      "ABC Color",
      "https://www.abc.com.py/politica/2026/12/23/gobierno-declara-catastrofe-climatica-por-temporal-y-crecida-del-rio-paraguay/",
      "2026-12-23"
+    ],
+    [
+     "5Días",
+     "https://www.5dias.com.py/article/crecida-del-ro-paraguay-amenaza-con-dejar-inoperativos-al-75-de-los-puertos-antes-de-la-zafra",
+     "2026-12-23"
     ]
    ],
    "titulo": "La cosecha de soja se acerca y los puertos están bajo el agua: el costo de ser un país sin litoral",
@@ -654,9 +1518,17 @@
     "brasil",
     "argentina"
    ],
-   "resumen": "Los exportadores de granos (Capeco) advirtieron el 22 de diciembre que los daños en rutas, puentes, silos y puertos pueden trabar la salida de la nueva cosecha de soja, según Revista Plus. La cámara de industrias aceiteras (Cappro) dijo a ABC Color que hay silos aislados y puertos comprometidos, y que el peor escenario sería un bloqueo de la navegación. Los gremios piden habilitar el Puente de la Integración para camiones de carga. El 23, el Gobierno declaró la catástrofe climática por 120 días.",
+   "resumen": "Los exportadores de granos (Capeco) advirtieron el 22 de diciembre que los daños en rutas, puentes, silos y puertos pueden trabar la salida de la nueva cosecha de soja, según Revista Plus. La cámara de industrias aceiteras (Cappro) dijo a ABC Color que hay silos aislados y puertos comprometidos, y que el peor escenario sería un bloqueo de la navegación. Los gremios piden habilitar el Puente de la Integración para camiones de carga. El 23, el Gobierno declaró la catástrofe climática por 120 días. El sector naviero advierte que la crecida podría dejar fuera de operación, total o parcialmente, a cerca del 75 % de los puertos; por ahora la navegación no tiene restricciones, según 5Días.",
    "contexto": "Paraguay no tiene costa marítima: gran parte de su comercio exterior sale en barcazas por los ríos Paraguay y Paraná. Cuando esa única vía falla, el costo de llevar un producto al mundo sube aunque el precio internacional no cambie. Según Cappro, la soja y sus derivados generan más del 40 % de las divisas del país, así que una demora golpea también al ingreso de dólares y a la recaudación. Además, por los mismos puertos entran combustibles e insumos para la industria. El caso muestra dos barreras al crecimiento que estudia el programa: la geografía y la infraestructura insuficiente, sumadas a la dependencia de pocos productos.",
    "datos": [
+    [
+     "≈ 75 %",
+     "Puertos que podrían quedar inoperativos, total o parcialmente (5Días)"
+    ],
+    [
+     "9,70 m",
+     "Nivel al que podría llegar el río en Asunción, según el sector naviero"
+    ],
     [
      "> 40 %",
      "Parte de las divisas del país que generan la soja y sus derivados, según Cappro"
@@ -759,558 +1631,6 @@
      "Que Brasil acepte el paso de carga por el nuevo puente"
     ],
     "conclusion": "La crecida es temporal, pero deja ver un problema estructural: con pocas salidas al mar y mucha dependencia de la soja, un problema de transporte puede volverse un problema de toda la economía."
-   }
-  },
-  {
-   "id": "petropar-descuento-navidad",
-   "fecha": "2026-12-23",
-   "medio": "RDN",
-   "url": "https://www.rdn.com.py/2026/12/23/alliana-anuncia-rebaja-de-g-500-en-petropar-por-navidad",
-   "mas": [
-    [
-     "ABC Color",
-     "https://www.abc.com.py/economia/2026/12/22/alliana-anuncia-rebaja-de-g-500-en-combustibles-de-petropar-por-navidad/",
-     "2026-12-22"
-    ]
-   ],
-   "titulo": "Petropar baja G. 500 por litro durante cinco días: ¿quién gana cuando la empresa estatal vende más barato?",
-   "unidad": "micro",
-   "tema": "2.7",
-   "kc": "intervencion",
-   "sector": [
-    "energia"
-   ],
-   "resumen": "Del 23 al 27 de diciembre, la petrolera estatal Petropar descuenta G. 500 por litro en todos sus combustibles, solo en las estaciones adheridas, según RDN. Es la segunda rebaja temporal del mes: la anterior, del 4 al 6 de diciembre, alcanzó únicamente a las naftas. El presidente Pedro Alliana dijo que busca aliviar el bolsillo en Navidad.",
-   "contexto": "Una empresa pública puede vender más barato porque el Gobierno lo decide, no porque hayan bajado sus costos. En la práctica funciona parecido a un subsidio: alguien cubre la diferencia, sea Petropar con menos ganancia o, al final, el Estado. Los artículos no dicen cuánto costará la medida ni cómo se compensa. El beneficio crece con los litros comprados: quien carga 40 litros ahorra G. 20.000 y quien no tiene vehículo no ahorra nada de forma directa. Los emblemas privados deben elegir entre acompañar la rebaja o perder clientes por unos días.",
-   "datos": [
-    [
-     "G. 500",
-     "Descuento por litro en todos los combustibles de Petropar"
-    ],
-    [
-     "5 días",
-     "Duración de la rebaja: del 23 al 27 de diciembre"
-    ],
-    [
-     "G. 10.000",
-     "Ahorro en una carga de 20 litros"
-    ],
-    [
-     "G. 20.000",
-     "Ahorro en una carga de 40 litros"
-    ],
-    [
-     "2.ª",
-     "Rebaja temporal de Petropar en diciembre"
-    ]
-   ],
-   "clave": [
-    "G. 500",
-    "menos por litro, del 23 al 27 de diciembre"
-   ],
-   "fig": {
-    "k": "mercado",
-    "mueve": "O",
-    "dir": 1
-   },
-   "cap": "El descuento actúa como un subsidio por litro: Petropar ofrece cada cantidad a un precio menor y la oferta se desplaza de O₁ a O₂. El precio baja y se vende más combustible.",
-   "pasos": [
-    "El Gobierno decide un descuento de G. 500 por litro",
-    "Petropar ofrece combustible a un precio menor",
-    "Los conductores compran algo más y algunos dejan otras marcas",
-    "Las estaciones privadas pierden ventas o bajan sus precios",
-    "Petropar recibe menos por cada litro vendido"
-   ],
-   "conceptos": [
-    [
-     "Subsidio",
-     "Ayuda del Estado que reduce el costo o el precio de un bien."
-    ],
-    [
-     "Empresa pública",
-     "Empresa del Estado que puede buscar objetivos sociales además de ganancias."
-    ],
-    [
-     "Elasticidad precio de la demanda",
-     "Cuánto cambia la cantidad comprada cuando cambia el precio; en combustibles suele ser baja."
-    ],
-    [
-     "Costo de oportunidad",
-     "Lo que se deja de hacer con el dinero que cuesta el descuento."
-    ]
-   ],
-   "diagramas": [
-    "oferta-demanda",
-    "externalidad"
-   ],
-   "rel": [
-    "isc-diesel",
-    "emblemas-gasoil-isc"
-   ],
-   "pregunta": {
-    "q": "¿Quién recibe el mayor beneficio directo de un descuento fijo por litro?",
-    "opts": [
-     "Quien más combustible compra",
-     "Quien viaja en colectivo",
-     "Quien no tiene vehículo",
-     "Todos los hogares por igual"
-    ],
-    "ok": 0,
-    "fb": "El ahorro es de G. 500 por cada litro: depende de cuánto cargas, no de cuánto ganas. Por eso puede ser poco equitativo."
-   },
-   "evaluacion": {
-    "ganan": [
-     [
-      "Conductores que cargan en Petropar",
-      "Ahorran G. 500 por litro durante cinco días."
-     ],
-     [
-      "Estaciones adheridas",
-      "Atraen más clientes en una semana de muchos viajes."
-     ]
-    ],
-    "pierden": [
-     [
-      "Petropar y, en última instancia, el Estado",
-      "Ingresa menos por cada litro vendido."
-     ],
-     [
-      "Estaciones privadas",
-      "Pierden ventas o tienen que resignar margen para competir."
-     ],
-     [
-      "La sociedad",
-      "Más consumo de combustible implica más contaminación, una externalidad negativa."
-     ]
-    ],
-    "corto": "Un alivio pequeño y muy breve para quienes tienen vehículo; las ventas pueden adelantarse y caer después.",
-    "largo": "Una rebaja de cinco días casi no cambia hábitos, pero repetirla puede debilitar las finanzas de la empresa pública y distorsionar la competencia.",
-    "supuestos": [
-     "Que las estaciones apliquen el descuento completo",
-     "Que la demanda de combustible sea inelástica en pocos días",
-     "Que Petropar absorba la diferencia con sus propios ingresos"
-    ],
-    "conclusion": "Es una medida visible y fácil de aplicar, pero poco dirigida: una ayuda a los hogares afectados por las inundaciones llegaría mejor a quienes más la necesitan."
-   }
-  },
-  {
-   "id": "dcr-crecimiento-2027",
-   "fecha": "2026-12-23",
-   "medio": "InfoNegocios",
-   "url": "https://infonegocios.com.py/y-ademas/dolar-rio-y-consumo-los-tres-factores-que-condicionan-el-arranque-de-2027",
-   "titulo": "¿Cuánto crecerá Paraguay en 2027? Una consultora baja su previsión a 3 %-3,3 % por el consumo débil",
-   "unidad": "macro",
-   "tema": "3.2",
-   "kc": "cambio",
-   "resumen": "La consultora DCR, del economista Daniel Correa, bajó su previsión de crecimiento para 2027 a entre 3 % y 3,3 %, según InfoNegocios. Es menos que el 3,5 % del BCP, el 4 % que espera el mercado y el 4,2 % del Presupuesto. El informe señala tres factores: el dólar, la crecida del río y, sobre todo, un consumo débil: la confianza del consumidor cayó a 28,94 puntos, el nivel más bajo desde que hay registros (2018).",
-   "contexto": "El consumo de los hogares es la parte más grande de la demanda agregada. Si las familias temen perder ingresos, ahorran más y postergan compras grandes: solo 5,5 % cree que es buen momento para comprar electrodomésticos. Por el lado de la oferta, la inundación amenaza la salida de la soja y afecta zonas con 1,8 millones de bovinos. El dólar bajó 2,5 % entre el 27 de noviembre y el 18 de diciembre, en parte porque las empresas necesitan guaraníes para pagar aguinaldos. DCR cree que el agro y la energía hidroeléctrica podrían sostener el crecimiento.",
-   "datos": [
-    [
-     "3 %-3,3 %",
-     "Crecimiento del PIB en 2027, según DCR"
-    ],
-    [
-     "28,94",
-     "Índice de Confianza del Consumidor en noviembre (−36 % en un mes)"
-    ],
-    [
-     "5,5 %",
-     "Encuestados que ven un buen momento para comprar electrodomésticos"
-    ],
-    [
-     "−2,5 %",
-     "Baja del dólar mayorista: de G. 6.401 (27 nov) a G. 6.241 (18 dic)"
-    ],
-    [
-     "US$ 11.036 M",
-     "Reservas internacionales al 11 de diciembre"
-    ],
-    [
-     "1,8 M",
-     "Bovinos en zonas inundadas"
-    ],
-    [
-     "2,4 %",
-     "Déficit fiscal acumulado hasta noviembre, en relación con el PIB"
-    ]
-   ],
-   "clave": [
-    "3 %-3,3 %",
-    "crecería la economía en 2027, según DCR"
-   ],
-   "fig": {
-    "k": "barras",
-    "u": "% de crecimiento del PIB en 2027",
-    "rows": [
-     [
-      "DCR (mínimo)",
-      3.0,
-      1
-     ],
-     [
-      "DCR (máximo)",
-      3.3,
-      1
-     ],
-     [
-      "BCP",
-      3.5
-     ],
-     [
-      "Mercado",
-      4.0
-     ],
-     [
-      "Presupuesto 2027",
-      4.2
-     ]
-    ]
-   },
-   "cap": "Cuatro pronósticos para el mismo año. Si el Presupuesto supone 4,2 % y la economía crece 3 %, la recaudación será menor a la prevista y el déficit, mayor.",
-   "pasos": [
-    "La crisis de Ueno y las inundaciones generan incertidumbre",
-    "La confianza del consumidor cae a 28,94 puntos",
-    "Las familias postergan compras y ahorran más",
-    "El consumo baja y la demanda agregada se desplaza a la izquierda",
-    "La economía crece menos de lo que supone el Presupuesto"
-   ],
-   "conceptos": [
-    [
-     "Demanda agregada",
-     "Gasto total en la economía: consumo, inversión, gasto público y exportaciones netas."
-    ],
-    [
-     "Confianza del consumidor",
-     "Encuesta sobre cómo ven los hogares su situación; anticipa el consumo."
-    ],
-    [
-     "Proyección",
-     "Estimación de un valor futuro basada en supuestos; cambia si ellos cambian."
-    ],
-    [
-     "Reservas internacionales",
-     "Activos en moneda extranjera del banco central, útiles para defender la moneda."
-    ]
-   ],
-   "diagramas": [
-    "da-oa-da",
-    "tipo-cambio"
-   ],
-   "rel": [
-    "confianza-consumidor-nov",
-    "consumo-cae",
-    "ueno-empleo-credito-2027",
-    "imaep-octubre",
-    "soja-inundacion-logistica"
-   ],
-   "pregunta": {
-    "q": "¿Qué efecto tiene una caída de la confianza del consumidor en el modelo DA-OA?",
-    "opts": [
-     "La DA se desplaza a la izquierda",
-     "La DA se desplaza a la derecha",
-     "La OACP se desplaza a la derecha",
-     "Solo hay un movimiento a lo largo de la DA"
-    ],
-    "ok": 0,
-    "fb": "La confianza afecta al consumo con cualquier nivel de precios: por eso se desplaza toda la curva de demanda agregada."
-   },
-   "evaluacion": {
-    "ganan": [
-     [
-      "Importadores",
-      "Con un dólar más bajo, pagan menos guaraníes por lo que compran afuera."
-     ],
-     [
-      "Agro y generación eléctrica",
-      "Son los sectores que, según DCR, podrían sostener el crecimiento."
-     ]
-    ],
-    "pierden": [
-     [
-      "Comercios y servicios",
-      "Son los más expuestos a un consumo débil."
-     ],
-     [
-      "Trabajadores de esos sectores",
-      "Menos ventas significan menos contrataciones."
-     ],
-     [
-      "Estado",
-      "Con menos crecimiento recauda menos de lo que supone el Presupuesto."
-     ]
-    ],
-    "corto": "El informe anticipa un primer trimestre de 2027 con consumo débil.",
-    "largo": "Si se recupera la confianza y la cosecha sale a tiempo, el crecimiento puede acercarse a lo que espera el mercado; si no, el freno del consumo puede extenderse al empleo.",
-    "supuestos": [
-     "Que la confianza no se recupere rápido",
-     "Que la inundación no destruya cultivos a gran escala",
-     "Que no aparezcan nuevos problemas en el sistema financiero"
-    ],
-    "conclusion": "Es una sola proyección y puede fallar, pero coincide con otras señales de debilidad; conviene que el Presupuesto se prepare para un crecimiento menor al 4,2 %."
-   }
-  },
-  {
-   "id": "desague-pluvial-asuncion",
-   "fecha": "2026-12-22",
-   "medio": "InfoNegocios",
-   "url": "https://infonegocios.com.py/infoconstruccion/asuncion-con-25-de-cobertura-de-desaguee-pluvial-para-llegar-al-100-estiman-us-2-000-millones-de-inversion",
-   "titulo": "Solo el 25 % de Asunción tiene desagüe pluvial: por qué el mercado no construye los drenajes",
-   "unidad": "micro",
-   "tema": "2.9",
-   "kc": "bienestar",
-   "resumen": "La cobertura de desagüe pluvial en Asunción ronda apenas el 25 %, según el ingeniero civil Álvaro García, entrevistado por InfoNegocios. Un plan del área metropolitana hecho con el BID en 2014 ya calculaba una inversión cercana a US$ 2.000 millones para corregir el problema. García pide actualizar ese estudio, porque tiene más de diez años.",
-   "contexto": "Una red de drenaje se parece mucho a un bien público: protege a todo el barrio a la vez y es muy difícil excluir al vecino que no paga. Por eso ninguna empresa gana dinero construyéndola por su cuenta y, si el Estado no la financia, falta. Mientras tanto, el costo no desaparece: según García, las empresas pierden mercadería y horas de trabajo, y el pavimento se rompe antes. Hay además una externalidad negativa: cada edificio que cubre el suelo con cemento manda más agua a los barrios de abajo, un costo que quien construye no paga. Como las cuencas no respetan los límites entre municipios, la solución exige que varios gobiernos se coordinen.",
-   "datos": [
-    [
-     "25 %",
-     "Cobertura aproximada de desagüe pluvial en Asunción, según Álvaro García"
-    ],
-    [
-     "≈ US$ 2.000 M",
-     "Inversión para corregir el drenaje del área metropolitana, estimada en 2014"
-    ],
-    [
-     "2014",
-     "Año del Plan de Acción del Área Metropolitana, elaborado con el BID"
-    ]
-   ],
-   "clave": [
-    "25 %",
-    "de Asunción tiene desagüe pluvial"
-   ],
-   "fig": {
-    "k": "barras",
-    "u": "% de cobertura en Asunción (aprox.)",
-    "rows": [
-     [
-      "Con desagüe",
-      25,
-      1
-     ],
-     [
-      "Sin desagüe",
-      75
-     ]
-    ]
-   },
-   "cap": "Alrededor de tres cuartas partes de la ciudad no tienen desagüe pluvial (100 % menos el 25 % citado). Es lo que se espera de un bien público: el mercado provee menos de lo que la sociedad necesita.",
-   "pasos": [
-    "El drenaje protege a todo un barrio y no se puede excluir a quien no paga",
-    "Cada uno espera que pague otro (polizón) y las empresas no lo ofrecen",
-    "Si el Estado posterga la inversión, la red queda chica",
-    "La ciudad crece y el cemento reduce la infiltración: baja más agua a otros barrios",
-    "Suben las pérdidas de comercios, trabajadores y del propio Estado, que repara calles"
-   ],
-   "conceptos": [
-    [
-     "Bien público",
-     "Bien no rival y no excluible: el mercado casi no lo ofrece."
-    ],
-    [
-     "Problema del polizón (free rider)",
-     "Beneficiarse de algo sin pagarlo, esperando que paguen los demás."
-    ],
-    [
-     "Externalidad negativa",
-     "Costo que una actividad impone a terceros, como el agua que un edificio desvía al barrio de abajo."
-    ],
-    [
-     "Costo de oportunidad",
-     "Lo que se deja de hacer al usar los recursos en otra cosa: invertir en drenaje deja menos para escuelas o rutas."
-    ]
-   ],
-   "diagramas": [
-    "externalidad"
-   ],
-   "rel": [
-    "bomberos-bien-publico",
-    "temporal-comercio-seguros",
-    "prestamos-externos-1648"
-   ],
-   "pregunta": {
-    "q": "¿Por qué una empresa privada difícilmente construiría por su cuenta la red de desagüe de un barrio?",
-    "opts": [
-     "Porque no puede excluir a los vecinos que no paguen",
-     "Porque el desagüe es un bien inferior",
-     "Porque la demanda de drenaje es perfectamente elástica",
-     "Porque el drenaje es un bien rival"
-    ],
-    "ok": 0,
-    "fb": "La red protege a todos los vecinos, paguen o no. Al no poder excluir, la empresa no puede cobrar a cada usuario y el mercado no provee el servicio."
-   },
-   "evaluacion": {
-    "ganan": [
-     [
-      "Vecinos y comercios de zonas inundables",
-      "Con más drenaje pierden menos mercadería, menos horas de trabajo y menos días sin circular."
-     ],
-     [
-      "El Estado, con el tiempo",
-      "Gasta menos en reparar pavimentos que el agua deteriora."
-     ]
-    ],
-    "pierden": [
-     [
-      "Contribuyentes actuales",
-      "Pagan una obra muy cara cuyos beneficios se reparten en décadas."
-     ],
-     [
-      "Desarrolladores inmobiliarios",
-      "Si se les exige retener el agua de lluvia, suben sus costos de construcción."
-     ]
-    ],
-    "corto": "Lo urgente es asistir a las familias afectadas y mejorar las alertas; una red nueva no se construye en meses.",
-    "largo": "Con inversión sostenida bajan los daños de cada lluvia fuerte y sube la capacidad productiva de la ciudad. Sin ella, el crecimiento urbano agrava el problema.",
-    "supuestos": [
-     "Que la estimación de 2014 siga siendo un orden de magnitud válido; el costo actual no se conoce",
-     "Que los municipios y el Gobierno central logren coordinarse",
-     "Que las obras reciban mantenimiento"
-    ],
-    "conclusion": "Hay un argumento fuerte para que el Estado financie el drenaje, porque es una falla de mercado. Pero con un déficit fiscal alto conviene empezar por los puntos críticos y sumar reglas para que los nuevos edificios retengan su propia agua."
-   }
-  },
-  {
-   "id": "prestamos-externos-1648",
-   "fecha": "2026-12-22",
-   "medio": "ABC Color",
-   "url": "https://www.abc.com.py/economia/2026/12/22/us-1648-millones-en-prestamos-externos-en-gestion-y-pendientes-de-aprobacion/",
-   "titulo": "US$ 1.648 millones en préstamos externos en camino: ¿deuda para crecer o para llegar a fin de año?",
-   "unidad": "macro",
-   "tema": "3.7",
-   "kc": "sostenibilidad",
-   "inst": [
-    "mef"
-   ],
-   "sector": [
-    "energia"
-   ],
-   "resumen": "Paraguay tiene US$ 1.648 millones en préstamos externos en gestión o pendientes de aprobación, según un análisis de MF Economía e Inversiones publicado por ABC Color con datos del MEF. De los US$ 1.194 millones en gestión, el 40,2 % es para rutas y logística. Con las Letras del Tesoro y un préstamo del Banco Mundial ya sancionado, el total llega a unos US$ 2.280 millones.",
-   "contexto": "No toda deuda es igual. Un préstamo para rutas, líneas eléctricas o saneamiento puede aumentar la capacidad de producir: es una política de oferta intervencionista y, si funciona, desplaza la OALP a la derecha. En cambio, la deuda de corto plazo para pagar gastos del año no crea capacidad nueva y pasa la cuenta a 2027. El análisis advierte que estos montos no aumentan la deuda de inmediato, porque cada préstamo tiene que aprobarse, firmarse y desembolsarse. El contexto fiscal es ajustado: al 20 de noviembre los impuestos crecían 1,3 %, frente al 8 % previsto, y los ingresos de las binacionales habían caído 15 % a octubre.",
-   "datos": [
-    [
-     "US$ 1.648 M",
-     "Préstamos externos en gestión y pendientes de aprobación"
-    ],
-    [
-     "US$ 1.194 M",
-     "Parte que está en gestión"
-    ],
-    [
-     "40,2 %",
-     "De lo que está en gestión, va a rutas y logística"
-    ],
-    [
-     "US$ 280 M",
-     "Banco Mundial: Logística Multimodal de Itapúa"
-    ],
-    [
-     "US$ 200 M",
-     "BID: Ruta Bioceánica"
-    ],
-    [
-     "US$ 140 M",
-     "Transmisión eléctrica de la ANDE"
-    ],
-    [
-     "US$ 200 M",
-     "Taiwán: programa de vivienda Che Róga Porã"
-    ],
-    [
-     "US$ 300 M",
-     "Línea contingente de la CAF, pendiente en el Congreso"
-    ],
-    [
-     "US$ 154 M",
-     "BID: saneamiento de la cuenca del lago Ypacaraí, pendiente en el Congreso"
-    ]
-   ],
-   "clave": [
-    "US$ 1.648 M",
-    "en préstamos externos en camino"
-   ],
-   "fig": {
-    "k": "oalp"
-   },
-   "cap": "Si los préstamos financian infraestructura productiva y se ejecutan bien, aumenta la producción potencial: la OALP se desplaza a la derecha. La deuda para gastos corrientes no produce ese efecto.",
-   "pasos": [
-    "El Estado pide préstamos para rutas, energía y saneamiento",
-    "Mientras se construye, sube el gasto público (G) y con él la DA",
-    "Terminadas las obras, bajan los costos de transporte y mejora el servicio eléctrico",
-    "Aumenta la capacidad de producir: la OALP se desplaza a la derecha",
-    "Si la economía crece más que los intereses, la deuda es más fácil de pagar"
-   ],
-   "conceptos": [
-    [
-     "Política de oferta intervencionista",
-     "Acción del Estado, como invertir en infraestructura, para aumentar la capacidad productiva."
-    ],
-    [
-     "Infraestructura",
-     "Rutas, puertos, energía y agua que usan todas las empresas."
-    ],
-    [
-     "Sostenibilidad de la deuda",
-     "Capacidad de pagar la deuda sin recortar gastos esenciales ni endeudarse cada vez más."
-    ],
-    [
-     "Línea contingente",
-     "Crédito acordado de antemano que solo se usa si hace falta."
-    ]
-   ],
-   "diagramas": [
-    "politicas-oferta",
-    "politica-fiscal"
-   ],
-   "rel": [
-    "letras-tesoro-cierre-2026",
-    "financiamiento-2027",
-    "corredor-bioceanico",
-    "deficit-2026-mef"
-   ],
-   "pregunta": {
-    "q": "¿Cuál de estos usos de un préstamo tiene más probabilidad de desplazar la OALP a la derecha?",
-    "opts": [
-     "Ampliar la red de transmisión eléctrica",
-     "Pagar aguinaldos atrasados",
-     "Pagar intereses de deuda anterior",
-     "Pagar facturas de proveedores del año"
-    ],
-    "ok": 0,
-    "fb": "La red eléctrica aumenta la capacidad productiva durante años. Los otros usos cubren compromisos ya asumidos: pueden sostener la DA, pero no crean capacidad nueva."
-   },
-   "evaluacion": {
-    "ganan": [
-     [
-      "Exportadores y transportistas",
-      "Mejores rutas y logística bajan sus costos."
-     ],
-     [
-      "Usuarios de la ANDE",
-      "Más transmisión puede reducir cortes, si la obra se ejecuta bien."
-     ],
-     [
-      "Familias que buscan vivienda",
-      "El préstamo de Taiwán financia el programa Che Róga Porã."
-     ]
-    ],
-    "pierden": [
-     [
-      "Contribuyentes futuros",
-      "Pagan el capital y los intereses."
-     ],
-     [
-      "Otros gastos públicos",
-      "Más servicio de deuda deja menos dinero para salud o educación."
-     ]
-    ],
-    "corto": "Pocos efectos inmediatos: la mayoría de los préstamos todavía no está aprobada o firmada.",
-    "largo": "El resultado depende de la calidad de los proyectos: una buena obra eleva el PIB potencial; una mal ejecutada deja solo la deuda.",
-    "supuestos": [
-     "Que el Congreso apruebe los préstamos",
-     "Que las obras se ejecuten a tiempo y sin sobrecostos",
-     "Que las tasas externas y el dólar no encarezcan demasiado los pagos"
-    ],
-    "conclusion": "Endeudarse para infraestructura con alto retorno puede justificarse; hacerlo para cubrir la caja del año solo gana tiempo. Conviene evaluar proyecto por proyecto, no el monto total."
    }
   },
   {
@@ -1625,162 +1945,6 @@
      "Que el precio en Brasil sea menor que el interno, como dicen los importadores"
     ],
     "conclusion": "La inundación explica parte de la escasez, pero las trabas a la importación la agravan: proteger al productor tiene un costo visible para el consumidor cuando la oferta local falla."
-   }
-  },
-  {
-   "id": "maquila-nov-2026",
-   "fecha": "2026-12-21",
-   "medio": "Última Hora",
-   "url": "https://www.ultimahora.com/exportaciones-maquiladoras-superan-los-usd-1-430-millones-entre-enero-y-noviembre",
-   "titulo": "La maquila exporta un récord de US$ 1.430 millones hasta noviembre, un 23 % más que en 2025",
-   "unidad": "global",
-   "tema": "4.1",
-   "kc": "interdependencia",
-   "sector": [
-    "industria",
-    "comercio"
-   ],
-   "mundo": [
-    "brasil",
-    "argentina"
-   ],
-   "resumen": "Según el MIC y el CNIME, las exportaciones de la maquila sumaron US$ 1.430 millones entre enero y noviembre de 2026, un 23 % más que un año antes (US$ 267 millones más). Las importaciones del régimen fueron US$ 746 millones, con un superávit de US$ 684 millones. Brasil compra el 60 % y el sector emplea a 35.840 personas, 45 % mujeres.",
-   "contexto": "La maquila importa insumos sin aranceles, los transforma en Paraguay y vende el producto afuera, sobre todo a Brasil. Paraguay aprovecha su ventaja comparativa en costos (energía, impuestos y salarios más bajos que en Brasil) y la integración del Mercosur. Autopartes, confecciones, bebidas y aluminio explican el 68 % de las ventas. El crecimiento diversifica las exportaciones más allá de la soja y la carne, aunque la fuerte dependencia de un solo comprador expone al sector a la economía y al tipo de cambio de Brasil. El empleo creció mucho menos que las ventas (512 puestos más), señal de un sector más productivo pero también más automatizado.",
-   "datos": [
-    [
-     "US$ 1.430 M",
-     "Exportaciones de maquila (enero-noviembre 2026), récord"
-    ],
-    [
-     "+23 %",
-     "Frente al mismo periodo de 2025"
-    ],
-    [
-     "US$ 684 M",
-     "Superávit comercial del régimen"
-    ],
-    [
-     "60 %",
-     "Ventas que van a Brasil (Mercosur: 75 %)"
-    ],
-    [
-     "35.840",
-     "Empleos al cierre de noviembre (+512)"
-    ],
-    [
-     "30 %",
-     "Participación de las autopartes"
-    ]
-   ],
-   "clave": [
-    "US$ 1.430 M",
-    "exportó la maquila hasta noviembre"
-   ],
-   "fig": {
-    "k": "barras",
-    "u": "%",
-    "rows": [
-     [
-      "Brasil",
-      60,
-      1
-     ],
-     [
-      "Argentina",
-      14
-     ],
-     [
-      "Países Bajos",
-      10
-     ],
-     [
-      "EE.UU.",
-      5
-     ],
-     [
-      "Bolivia",
-      3
-     ],
-     [
-      "Chile",
-      3
-     ]
-    ]
-   },
-   "cap": "Destino de las exportaciones de maquila (enero-noviembre 2026, % del total): Brasil concentra el 60 %.",
-   "pasos": [
-    "Empresas extranjeras traen insumos sin aranceles bajo el régimen de maquila",
-    "Aprovechan costos más bajos en Paraguay que en Brasil",
-    "Producen autopartes, ropa, bebidas y aluminio",
-    "Exportan sobre todo al Mercosur",
-    "Suben las exportaciones, el superávit y el empleo formal"
-   ],
-   "conceptos": [
-    [
-     "Ventaja comparativa",
-     "Producir un bien con menor costo de oportunidad que otro país."
-    ],
-    [
-     "Maquila",
-     "Régimen que permite importar insumos sin impuestos para transformarlos y exportar."
-    ],
-    [
-     "Diversificación de exportaciones",
-     "Vender más tipos de bienes para depender menos de pocos productos."
-    ],
-    [
-     "Concentración de mercados",
-     "Depender de pocos compradores, lo que aumenta el riesgo."
-    ]
-   ],
-   "diagramas": [
-    "exportaciones",
-    "tipo-cambio"
-   ],
-   "rel": [
-    "maquila",
-    "certificado-origen-nov",
-    "uip-industria-2026"
-   ],
-   "pregunta": {
-    "q": "¿Qué riesgo tiene que el 60 % de la maquila se venda a Brasil?",
-    "opts": [
-     "Una recesión o una devaluación en Brasil reduciría mucho las ventas del sector",
-     "Brasil puede fijar el tipo de cambio paraguayo",
-     "Paraguay pierde su ventaja comparativa automáticamente",
-     "Las importaciones de insumos pagarían más aranceles"
-    ],
-    "ok": 0,
-    "fb": "Con un comprador tan dominante, la demanda de la maquila depende del ingreso y del real brasileño: si Brasil se frena o el real se deprecia, los productos paraguayos se venden menos."
-   },
-   "evaluacion": {
-    "ganan": [
-     [
-      "Trabajadores de la maquila",
-      "35.840 empleos formales, casi la mitad de mujeres."
-     ],
-     [
-      "Economía paraguaya",
-      "Más divisas y exportaciones industriales, menos dependencia de la soja."
-     ]
-    ],
-    "pierden": [
-     [
-      "Industria brasileña competidora",
-      "Parte de la producción se traslada a Paraguay."
-     ],
-     [
-      "Estado (a corto plazo)",
-      "Renuncia a aranceles e impuestos sobre los insumos importados."
-     ]
-    ],
-    "corto": "El sector cierra 2026 con récord y superávit; el empleo crece poco porque las ventas suben más rápido que las contrataciones.",
-    "largo": "Si se diversifican los destinos y se mejora la energía y la logística, la maquila puede ser un motor de industrialización; si depende solo de costos bajos y de Brasil, es vulnerable a cambios en ese país.",
-    "supuestos": [
-     "Que Brasil mantenga su demanda y el real no se deprecie fuerte",
-     "Que Paraguay conserve sus ventajas de costos y de energía"
-    ],
-    "conclusion": "La maquila muestra los beneficios del comercio basado en la ventaja comparativa, pero su concentración en Brasil y su bajo efecto en el empleo piden prudencia."
    }
   },
   {
@@ -4245,7 +4409,7 @@
   },
   {
    "id": "ueno-devolucion",
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-24",
    "medio": "ABC Color",
    "url": "https://www.abc.com.py/economia/2026/11/04/bcp-designa-nuevo-presidente-interino-y-detalla-como-devolvera-la-plata-a-ahorristas-de-ueno/",
    "mas": [
@@ -4348,15 +4512,37 @@
      "ABC Color",
      "https://www.abc.com.py/economia/2026/12/14/bcp-inicia-transferencia-de-ueno-bank-a-10-entidades-financieras/",
      "2026-12-14"
+    ],
+    [
+     "La Nación",
+     "https://www.lanacion.com.py/negocios/2026/12/24/pago-de-anticipos-de-garantia-de-ueno-bank-alcanzo-81-de-cobertura-y-avanzan-transferencias/",
+     "2026-12-24"
+    ],
+    [
+     "Diario Hoy",
+     "https://www.hoy.com.py/nacionales/2026/12/24/ueno-bank-bcp-avanza-en-transferencias-y-quedan-1404-depositantes-con-saldo-residual",
+     "2026-12-24"
     ]
    ],
    "titulo": "Ueno: el BCP confirma un agujero de US$ 1.900 millones y empieza a traspasar depósitos a otros bancos",
    "unidad": "micro",
    "tema": "2.10",
    "kc": "intervencion",
-   "resumen": "Con la Ley 7755/26, el fondo de garantía de depósitos (FGD) puede adelantar hasta G. 121.760.000 (40 salarios mínimos) por cliente de Ueno Bank. Según el BCP, citado por Última Hora, al vencer el plazo legal el 11 de noviembre el anticipo llegó al 100 % de los clientes: 1.812.348 personas, por G. 3,99 billones (unos US$ 644 millones). A 29.988 titulares de certificados de depósito (CDA) el dinero ya se transfirió, pero se libera después de validar sus datos en una plataforma del BCP; el resto, hasta 75 salarios mínimos, se pagará en las próximas semanas. Según ABC Color (16 nov), queda un remanente de poco más de G. 1 billón por cubrir y el lunes 16 vence el plazo del balance de exclusión; después se licitarán las carteras entre bancos y financieras, y lo obtenido servirá para pagar los 35 salarios mínimos que faltan hasta el tope de 75 (G. 228.300.000). El 20 de noviembre, tras reunirse con el presidente del BCP, Jorge Schreiner, el presidente Pedro Alliana aseguró que se devolverá el 100 % de los depósitos a la vista, a plazo y en CDA, según La Nación; el BCP detallaría el cronograma en los próximos días. El diario informó además que hay unos G. 9 billones (unos US$ 1.450 millones) en activos valuados para transferir a los bancos en lotes de US$ 60 a 80 millones, con 10 días para analizarlos. Según ABC Color (20 nov), la presidenta ejecutiva de Asoban, Liz Cramer, explicó que los depósitos de hasta 40 salarios mínimos ya fueron transferidos a los bancos, pero los ahorristas podrán usarlos cuando el BCP verifique a quién pertenecen y ordene el desbloqueo; los bancos ofrecen créditos para gastos diarios, que pueden incluir seis meses de gracia. El 26 de noviembre, el presidente del BCP, Jorge Schreiner, y los directores Pedro Acosta y Fernando Rivarola presentaron una nueva hoja de ruta, según La Nación y Última Hora: desde la semana siguiente, otros bancos asumirán los depósitos de unos 1.000 clientes (personas, mipymes y medianas empresas) con un tope inicial de G. 2.000 millones, ampliable a G. 5.000 millones, lo que alcanzaría a más del 99 % de los depositantes originales. Los bancos receptores reciben a cambio activos sanos de Ueno, sin un desembolso directo del FGD. Quedarían entre 100 y 160 grandes depositantes para una etapa posterior, y una ley de urgencia fijaría hasta 180 días para la liquidación, con metas cada 30 días. Según ABC Color (30 de noviembre), el balance de exclusión estaría listo el lunes 30 y, tras una licitación entre bancos, unos 1.100 clientes (incluidas mipymes) recibirían esta semana hasta G. 5.000 millones en otra entidad; los 160 mayores depositantes, sobre todo entidades públicas, quedan para después. El 30 de noviembre, el BCP extendió hasta el 18 de diciembre la exoneración de intereses moratorios y recargos para los deudores de Ueno, porque todavía no se definió el traspaso de las carteras de crédito; los canales para pagar esas deudas aún no están habilitados (ABC Color). El plazo para pagar el saldo del fondo de garantía vence el miércoles 2 de diciembre, y según Última Hora el BCP identificó G. 9,2 billones (unos US$ 1.500 millones) en activos para respaldar el traspaso de depósitos y créditos. El 2 de diciembre venció el plazo para que los bancos ofertaran por las carteras de Ueno, licitadas en lotes de US$ 60 a 80 millones. Según el director del BCP Pedro Acosta, citado por ABC Color, el directorio analiza las ofertas el jueves 3 y, si son satisfactorias, el traspaso de activos y pasivos empezaría el viernes 4; de las ofertas dependerá si el tope por depositante es de G. 1.000 o de G. 5.000 millones. Si un banco compra la cartera de tarjetas, los clientes conservarían su límite, saldo y tasa; si no hay venta, el BCP habilitaría bocas de cobranza. El 3 de diciembre, el BCP confirmó que los activos transferibles de Ueno suman G. 9,5 billones (unos US$ 1.500 millones), suficientes para cubrir G. 8,9 billones de depósitos del sector privado (G. 5,8 billones) y de las cajas previsionales (G. 3,1 billones), según ABC Color. Los bancos ofertaron US$ 279 millones en la primera licitación: desde el viernes 4 se transfieren depósitos de hasta G. 250 millones más por persona (unos G. 370 millones con el anticipo), y el miércoles 9 se llama a una segunda licitación por lotes para llegar a G. 5.000 millones. Sumando los depósitos públicos sin cubrir (G. 1,6 billones) y otros pasivos (G. 10,4 billones), el déficit total es de G. 12 billones, unos US$ 1.900 millones. El 4 de diciembre empezó la adjudicación y el traspaso de los primeros depósitos; el BCP lanzó ese día la segunda licitación, por el disponible del balance de exclusión (unos US$ 200 millones), que podría permitir transferir hasta US$ 400 millones, y su presidente Jorge Schreiner espera haber traspasado más del 98 % antes de la ley de etapa especial (Última Hora). Según La Nación (6 dic), desde el viernes 4 el FGD envía correos a depositantes con cuentas embargadas que cobraron el anticipo sin tener derecho (Ley 7745/26) para que lo devuelvan por un único canal oficial; el BCP no informó cuántas personas ni qué monto. El lunes 7 de diciembre, según ABC Color, el BCP hizo la primera adjudicación de activos y pasivos de Ueno a 10 bancos y financieras, por G. 1.343.022 millones en activos; los contratos se firman el 7 y 8 de diciembre y los receptores tendrán 3 días para contactar a los clientes. El 10 de diciembre se abren los sobres del segundo concurso para el resto de los activos, y la firma terminará el 15. Las cuotas de préstamos que vencían en noviembre y diciembre pasan al final del calendario, sin intereses moratorios. El 14 de diciembre el BCP inició la primera transferencia de activos y pasivos de Ueno a 10 bancos y financieras, por G. 1,3 billones (unos US$ 213 millones): los depósitos a la vista quedan disponibles de inmediato en la entidad receptora y los CDA se reemiten con sus vencimientos originales. Desde el 15 hay una plataforma para consultar a qué entidad pasó cada cuenta, y esta semana se prevén una segunda transferencia y un tercer llamado a ofertas (ABC Color).",
+   "resumen": "Con la Ley 7755/26, el fondo de garantía de depósitos (FGD) puede adelantar hasta G. 121.760.000 (40 salarios mínimos) por cliente de Ueno Bank. Según el BCP, citado por Última Hora, al vencer el plazo legal el 11 de noviembre el anticipo llegó al 100 % de los clientes: 1.812.348 personas, por G. 3,99 billones (unos US$ 644 millones). A 29.988 titulares de certificados de depósito (CDA) el dinero ya se transfirió, pero se libera después de validar sus datos en una plataforma del BCP; el resto, hasta 75 salarios mínimos, se pagará en las próximas semanas. Según ABC Color (16 nov), queda un remanente de poco más de G. 1 billón por cubrir y el lunes 16 vence el plazo del balance de exclusión; después se licitarán las carteras entre bancos y financieras, y lo obtenido servirá para pagar los 35 salarios mínimos que faltan hasta el tope de 75 (G. 228.300.000). El 20 de noviembre, tras reunirse con el presidente del BCP, Jorge Schreiner, el presidente Pedro Alliana aseguró que se devolverá el 100 % de los depósitos a la vista, a plazo y en CDA, según La Nación; el BCP detallaría el cronograma en los próximos días. El diario informó además que hay unos G. 9 billones (unos US$ 1.450 millones) en activos valuados para transferir a los bancos en lotes de US$ 60 a 80 millones, con 10 días para analizarlos. Según ABC Color (20 nov), la presidenta ejecutiva de Asoban, Liz Cramer, explicó que los depósitos de hasta 40 salarios mínimos ya fueron transferidos a los bancos, pero los ahorristas podrán usarlos cuando el BCP verifique a quién pertenecen y ordene el desbloqueo; los bancos ofrecen créditos para gastos diarios, que pueden incluir seis meses de gracia. El 26 de noviembre, el presidente del BCP, Jorge Schreiner, y los directores Pedro Acosta y Fernando Rivarola presentaron una nueva hoja de ruta, según La Nación y Última Hora: desde la semana siguiente, otros bancos asumirán los depósitos de unos 1.000 clientes (personas, mipymes y medianas empresas) con un tope inicial de G. 2.000 millones, ampliable a G. 5.000 millones, lo que alcanzaría a más del 99 % de los depositantes originales. Los bancos receptores reciben a cambio activos sanos de Ueno, sin un desembolso directo del FGD. Quedarían entre 100 y 160 grandes depositantes para una etapa posterior, y una ley de urgencia fijaría hasta 180 días para la liquidación, con metas cada 30 días. Según ABC Color (30 de noviembre), el balance de exclusión estaría listo el lunes 30 y, tras una licitación entre bancos, unos 1.100 clientes (incluidas mipymes) recibirían esta semana hasta G. 5.000 millones en otra entidad; los 160 mayores depositantes, sobre todo entidades públicas, quedan para después. El 30 de noviembre, el BCP extendió hasta el 18 de diciembre la exoneración de intereses moratorios y recargos para los deudores de Ueno, porque todavía no se definió el traspaso de las carteras de crédito; los canales para pagar esas deudas aún no están habilitados (ABC Color). El plazo para pagar el saldo del fondo de garantía vence el miércoles 2 de diciembre, y según Última Hora el BCP identificó G. 9,2 billones (unos US$ 1.500 millones) en activos para respaldar el traspaso de depósitos y créditos. El 2 de diciembre venció el plazo para que los bancos ofertaran por las carteras de Ueno, licitadas en lotes de US$ 60 a 80 millones. Según el director del BCP Pedro Acosta, citado por ABC Color, el directorio analiza las ofertas el jueves 3 y, si son satisfactorias, el traspaso de activos y pasivos empezaría el viernes 4; de las ofertas dependerá si el tope por depositante es de G. 1.000 o de G. 5.000 millones. Si un banco compra la cartera de tarjetas, los clientes conservarían su límite, saldo y tasa; si no hay venta, el BCP habilitaría bocas de cobranza. El 3 de diciembre, el BCP confirmó que los activos transferibles de Ueno suman G. 9,5 billones (unos US$ 1.500 millones), suficientes para cubrir G. 8,9 billones de depósitos del sector privado (G. 5,8 billones) y de las cajas previsionales (G. 3,1 billones), según ABC Color. Los bancos ofertaron US$ 279 millones en la primera licitación: desde el viernes 4 se transfieren depósitos de hasta G. 250 millones más por persona (unos G. 370 millones con el anticipo), y el miércoles 9 se llama a una segunda licitación por lotes para llegar a G. 5.000 millones. Sumando los depósitos públicos sin cubrir (G. 1,6 billones) y otros pasivos (G. 10,4 billones), el déficit total es de G. 12 billones, unos US$ 1.900 millones. El 4 de diciembre empezó la adjudicación y el traspaso de los primeros depósitos; el BCP lanzó ese día la segunda licitación, por el disponible del balance de exclusión (unos US$ 200 millones), que podría permitir transferir hasta US$ 400 millones, y su presidente Jorge Schreiner espera haber traspasado más del 98 % antes de la ley de etapa especial (Última Hora). Según La Nación (6 dic), desde el viernes 4 el FGD envía correos a depositantes con cuentas embargadas que cobraron el anticipo sin tener derecho (Ley 7745/26) para que lo devuelvan por un único canal oficial; el BCP no informó cuántas personas ni qué monto. El lunes 7 de diciembre, según ABC Color, el BCP hizo la primera adjudicación de activos y pasivos de Ueno a 10 bancos y financieras, por G. 1.343.022 millones en activos; los contratos se firman el 7 y 8 de diciembre y los receptores tendrán 3 días para contactar a los clientes. El 10 de diciembre se abren los sobres del segundo concurso para el resto de los activos, y la firma terminará el 15. Las cuotas de préstamos que vencían en noviembre y diciembre pasan al final del calendario, sin intereses moratorios. El 14 de diciembre el BCP inició la primera transferencia de activos y pasivos de Ueno a 10 bancos y financieras, por G. 1,3 billones (unos US$ 213 millones): los depósitos a la vista quedan disponibles de inmediato en la entidad receptora y los CDA se reemiten con sus vencimientos originales. Desde el 15 hay una plataforma para consultar a qué entidad pasó cada cuenta, y esta semana se prevén una segunda transferencia y un tercer llamado a ofertas (ABC Color). El 23 de diciembre, el BCP informó que quedan 1.404 depositantes privados y previsionales con un saldo pendiente de G. 5,43 billones; la segunda y la tercera licitación adjudicaron otros G. 1,50 billones de 5.413 personas y la cuarta está en proceso de adjudicación (La Nación y Diario Hoy).",
    "contexto": "La garantía de depósitos protege a los ahorristas que no pueden saber cómo maneja un banco su dinero: el banco sabe mucho más que el cliente, un caso de información asimétrica. Pero también tiene un costo: si los bancos saben que el Estado cubrirá a sus clientes, pueden asumir más riesgos (riesgo moral). Por eso la garantía tiene un tope y viene acompañada de supervisión. Unos 280.000 clientes que solo tenían cuenta en Ueno recibirán cuentas temporales por 90 días en otros bancos. El BCP informó que Ueno tenía unos G. 14,5 billones en depósitos y que el FGD cubre hasta G. 4,5 billones, el 26 %; la próxima etapa es pasar activos y pasivos a otra entidad. El FGD ya desembolsó unos US$ 644 millones, dispone de unos US$ 900 millones y pasará a figurar entre los acreedores de Ueno (La Nación). Según Última Hora, Schreiner dijo que las tasas de los CDA traspasados podrían bajar de 12 % a 7 u 8 %: el ahorrista recupera su dinero, pero con un rendimiento menor. Los 30.000 cuotapartistas de los fondos mutuos de Ueno podrán rescatar hasta G. 30 millones por semana.",
    "datos": [
+    [
+     "1.404",
+     "Depositantes privados y previsionales con saldo pendiente (BCP, 23 dic)"
+    ],
+    [
+     "G. 5,43 billones",
+     "Saldo pendiente de esos depositantes"
+    ],
+    [
+     "G. 1,50 billones",
+     "Adjudicados en la 2.ª y 3.ª licitación, de 5.413 personas"
+    ],
     [
      "US$ 213 M",
      "Activos de Ueno traspasados a 10 entidades en la primera transferencia (14 dic)"
@@ -4451,8 +4637,8 @@
     ]
    ],
    "clave": [
-    "US$ 1.900 M",
-    "déficit total de Ueno, según el BCP"
+    "1.404",
+    "depositantes de Ueno con saldo pendiente"
    ],
    "fig": {
     "k": "barras",
@@ -4555,7 +4741,7 @@
   },
   {
    "id": "vialeras-300m",
-   "fecha": "2026-11-26",
+   "fecha": "2026-12-24",
    "medio": "La Nación",
    "url": "https://www.lanacion.com.py/negocios_edicion_impresa/2026/11/26/gobierno-desembolsara-usd-300-millones-al-sector-de-la-construccion/",
    "mas": [
@@ -4563,6 +4749,11 @@
      "La Nación",
      "https://www.lanacion.com.py/negocios/2026/11/26/capaco-destaca-decision-del-gobierno-que-prioriza-pagos-a-vialeras-y-garantiza-continuidad-de-las-obras/",
      "2026-11-26"
+    ],
+    [
+     "La Tribuna",
+     "https://www.latribuna.com.py/negocios/economia/2026/12/24/inundaciones-frenan-obras-y-provocan-escasez-de-cemento/",
+     "2026-12-24"
     ]
    ],
    "titulo": "El Gobierno pagará US$ 300 millones a las vialeras antes de fin de año",
@@ -4572,9 +4763,17 @@
    "inst": [
     "mef"
    ],
-   "resumen": "El presidente Pedro Alliana confirmó el 25 de noviembre que el Gobierno pagará unos US$ 300 millones a las empresas viales antes de fin de año, el doble de lo previsto al principio, según La Nación. Habrá dos pagos de US$ 75 millones en noviembre y diciembre, y otros US$ 150 millones con un préstamo que necesita la autorización del Congreso. El ministro de Obras Públicas, Juan Carlos Baruja, dijo que con ese dinero se espera cancelar la deuda con el sector; los intereses por mora, de unos US$ 70 millones, se tratarán aparte.",
+   "resumen": "El presidente Pedro Alliana confirmó el 25 de noviembre que el Gobierno pagará unos US$ 300 millones a las empresas viales antes de fin de año, el doble de lo previsto al principio, según La Nación. Habrá dos pagos de US$ 75 millones en noviembre y diciembre, y otros US$ 150 millones con un préstamo que necesita la autorización del Congreso. El ministro de Obras Públicas, Juan Carlos Baruja, dijo que con ese dinero se espera cancelar la deuda con el sector; los intereses por mora, de unos US$ 70 millones, se tratarán aparte. Hasta el 23 de diciembre se habían pagado US$ 46 millones de los US$ 300 millones y se esperaba otro desembolso de US$ 60 millones; quedarían pendientes US$ 194 millones, según Capaco (La Tribuna).",
    "contexto": "El Estado debía meses de certificados de obra a las constructoras, que a su vez atrasaban pagos a sus proveedores. Según la Cámara Vial (Cavialpa), en el sector trabajan unas 300.000 personas, y la Capaco, que habla de más de 300 contratos, dice que el pago es una «cadena transversal» que llega a otros sectores. Para la teoría, pagar deudas atrasadas inyecta liquidez en la economía cuando el consumo está golpeado por la crisis de Ueno: aumenta el ingreso de empresas y trabajadores y, por el efecto multiplicador, la demanda agregada. Pero la mitad del dinero sale de un préstamo, en un año en que el déficit ya supera los US$ 2.000 millones. Para 2027, el Ejecutivo prevé US$ 931 millones de inversión en obras públicas.",
    "datos": [
+    [
+     "US$ 46 M",
+     "Pagado hasta el 23 de diciembre (Capaco, vía La Tribuna)"
+    ],
+    [
+     "US$ 194 M",
+     "Lo que quedaría pendiente después del próximo desembolso de US$ 60 M"
+    ],
     [
      "US$ 300 M",
      "Pagos a las vialeras antes de fin de año"
@@ -8239,151 +8438,6 @@
    }
   },
   {
-   "id": "bcp-caballero",
-   "fecha": "2026-11-11",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.py/negocios/2026/11/10/liana-caballero-renuncio-al-directorio-del-bcp/",
-   "mas": [
-    [
-     "Última Hora",
-     "https://www.ultimahora.com/liana-caballero-renuncia-al-directorio-del-bcp-tras-colapso-y-denunciada-por-caso-ueno-bank",
-     "2026-11-10"
-    ],
-    [
-     "Diario Hoy",
-     "https://www.hoy.com.py/nacionales/2026/11/10/renuncia-otra-integrante-del-directorio-del-bcp",
-     "2026-11-10"
-    ],
-    [
-     "Última Hora",
-     "https://www.ultimahora.com/miguel-mora-renuncia-al-directorio-del-bcp-y-se-completara-el-recambio-de-la-cupula-tras-el-caso-ueno-bank",
-     "2026-11-11"
-    ]
-   ],
-   "titulo": "Renuncia también Miguel Mora: el BCP cambia todo su directorio",
-   "unidad": "macro",
-   "tema": "3.5",
-   "kc": "intervencion",
-   "inst": [
-    "bcp"
-   ],
-   "resumen": "La economista Liana Caballero renunció el 10 de noviembre al directorio del Banco Central del Paraguay, y el 11 se conoció la renuncia de Miguel Mora (fechada el 9), el último director que quedaba de antes de la crisis de Ueno. Según Última Hora, ya asumieron Jorge Schreiner como presidente, Fernando Rivarola y Pedro Acosta; el presidente Pedro Alliana debe proponer a los miembros que faltan.",
-   "contexto": "El directorio del BCP tiene un presidente y cuatro directores, y necesita al menos tres miembros para sesionar, según Diario Hoy. Antes habían renunciado Carlos Carvallo, Carmen Marín y Marco Aurelio González. Con tres miembros nuevos el BCP vuelve a tener cuórum antes de la reunión de tasa del 20 de noviembre. El BCP decide la tasa de interés y supervisa a los bancos, y su fuerza depende de la credibilidad: si el público duda del banco central, es más difícil anclar la inflación y el tipo de cambio.",
-   "datos": [
-    [
-     "5",
-     "Miembros del directorio del BCP (presidente y 4 directores)"
-    ],
-    [
-     "3",
-     "Mínimo para sesionar; hoy hay 3 miembros nuevos"
-    ],
-    [
-     "5",
-     "Renuncias en el directorio desde la crisis de Ueno"
-    ],
-    [
-     "20 nov",
-     "Próxima reunión de política monetaria"
-    ]
-   ],
-   "clave": [
-    "5",
-    "renuncias en el directorio del BCP"
-   ],
-   "fig": {
-    "k": "barras",
-    "u": "miembros",
-    "rows": [
-     [
-      "Miembros por ley",
-      5,
-      0
-     ],
-     [
-      "Cuórum para sesionar",
-      3,
-      1
-     ]
-    ]
-   },
-   "cap": "El directorio del BCP tiene 5 miembros y necesita al menos 3 para tomar decisiones válidas, como fijar la tasa de interés.",
-   "pasos": [
-    "Cae Ueno Bank y se cuestiona la supervisión del BCP",
-    "Renuncian el presidente y varios directores",
-    "El directorio queda con menos miembros de los necesarios",
-    "Se demoran decisiones y cae la credibilidad",
-    "El Gobierno nombra nuevas autoridades para recuperar la confianza"
-   ],
-   "conceptos": [
-    [
-     "Banco central",
-     "Institución que fija la política monetaria y supervisa a los bancos."
-    ],
-    [
-     "Independencia del banco central",
-     "Que decida la tasa sin presión política, para mantener la inflación baja."
-    ],
-    [
-     "Credibilidad",
-     "Confianza del público en que el banco central cumplirá sus metas."
-    ],
-    [
-     "Superintendencia de Bancos",
-     "Área del BCP que controla la solvencia de los bancos."
-    ]
-   ],
-   "diagramas": [
-    "politica-monetaria"
-   ],
-   "rel": [
-    "bcp-cambiaria",
-    "ueno-intervencion",
-    "ueno-morosidad",
-    "alliana-gobierno"
-   ],
-   "pregunta": {
-    "q": "¿Por qué la credibilidad del banco central es importante para la política monetaria?",
-    "opts": [
-     "Porque si el público confía en sus metas, las expectativas de inflación se mantienen ancladas",
-     "Porque así el banco central puede imprimir dinero sin límite",
-     "Porque la credibilidad sube automáticamente el PIB potencial",
-     "Porque elimina la necesidad de supervisar a los bancos"
-    ],
-    "ok": 0,
-    "fb": "Si el público cree que el BCP mantendrá la inflación en su meta, ajusta precios y salarios en consecuencia y la política monetaria funciona con menos costo."
-   },
-   "evaluacion": {
-    "ganan": [
-     [
-      "Ahorristas y contribuyentes",
-      "Si el directorio se renueva, puede mejorar el control sobre los bancos."
-     ],
-     [
-      "Nuevas autoridades",
-      "Asumen con margen para cambiar la supervisión."
-     ]
-    ],
-    "pierden": [
-     [
-      "El BCP como institución",
-      "Pierde credibilidad y por momentos no puede sesionar."
-     ],
-     [
-      "Mercados",
-      "Más incertidumbre sobre decisiones como la tasa del 20 de noviembre."
-     ]
-    ],
-    "corto": "Con Schreiner, Rivarola y Acosta el BCP recupera el cuórum, pero faltan dos directores en plena crisis.",
-    "largo": "Un directorio renovado y una supervisión más estricta podrían devolver la confianza; si las denuncias se confirman, puede haber reformas a la ley del BCP.",
-    "supuestos": [
-     "Que Alliana proponga pronto a los dos directores que faltan.",
-     "Que la investigación aclare las fallas de supervisión."
-    ],
-    "conclusion": "Las renuncias abren la puerta a renovar la supervisión, pero dejan al BCP debilitado justo cuando más necesita credibilidad; la rapidez para completar el directorio es clave."
-   }
-  },
-  {
    "id": "bcp-cambiaria",
    "fecha": "2026-11-10",
    "medio": "Última Hora",
@@ -9695,7 +9749,7 @@
   },
   {
    "id": "apagon-ande-temporal",
-   "fecha": "2026-12-21",
+   "fecha": "2026-12-24",
    "medio": "Última Hora",
    "url": "https://www.ultimahora.com/crisis-electrica-ande-alega-reposicion-del-70-los-usuarios-cuestionan-la-cifra",
    "mas": [
@@ -9733,6 +9787,21 @@
      "ABC Color",
      "https://www.abc.com.py/economia/2026/12/20/ministro-de-industria-reporta-que-ventas-cayeron-hasta-15-por-temporal-y-crecida/",
      "2026-12-21"
+    ],
+    [
+     "Última Hora",
+     "https://www.ultimahora.com/supermercados-registran-caida-en-las-ventas-navidenas-en-comparacion-al-2025",
+     "2026-12-24"
+    ],
+    [
+     "Última Hora",
+     "https://www.ultimahora.com/productora-de-cuero-suspende-operaciones-ante-crecida-y-afecta-a-500-trabajadores",
+     "2026-12-24"
+    ],
+    [
+     "Revista Plus",
+     "https://revistaplus.com.py/2026/12/24/frigorifico-concepcion-suspende-faena-por-la-crecida-del-rio-paraguay-y-preve-reanudar-operaciones-en-enero/",
+     "2026-12-24"
     ]
    ],
    "titulo": "El apagón tras el temporal paraliza a las mipymes en plena temporada de fin de año",
@@ -9746,9 +9815,13 @@
    "inst": [
     "dnit"
    ],
-   "resumen": "El temporal del 8 de diciembre dejó sin luz al 80 % de los usuarios de Asunción y el área metropolitana, según la ANDE (Última Hora). Dos días después la estatal decía haber repuesto el 70 %, pero 39 de los 68 barrios de la capital seguían a oscuras y unos 208 barrios no tenían agua. Fedemipymes estima que el 80 % de las mipymes fue afectado (ABC Color) y los supermercados trabajaban a alrededor del 50 %. El 15 de diciembre, la Asociación de Restaurantes (ARPY) dijo a ABC Color que las mipymes gastronómicas pasaron varios días sin ingresos, devolvieron anticipos de eventos cancelados y tienen dificultades para pagar el aguinaldo; pide medidas al Ministerio de Trabajo. El ministro de Industria informó que en los primeros 18 días de diciembre las transacciones comerciales cayeron 9 % en Asunción, 15 % en Gran Asunción y 4 % en el resto del país frente a 2025 (ABC Color).",
+   "resumen": "El temporal del 8 de diciembre dejó sin luz al 80 % de los usuarios de Asunción y el área metropolitana, según la ANDE (Última Hora). Dos días después la estatal decía haber repuesto el 70 %, pero 39 de los 68 barrios de la capital seguían a oscuras y unos 208 barrios no tenían agua. Fedemipymes estima que el 80 % de las mipymes fue afectado (ABC Color) y los supermercados trabajaban a alrededor del 50 %. El 15 de diciembre, la Asociación de Restaurantes (ARPY) dijo a ABC Color que las mipymes gastronómicas pasaron varios días sin ingresos, devolvieron anticipos de eventos cancelados y tienen dificultades para pagar el aguinaldo; pide medidas al Ministerio de Trabajo. El ministro de Industria informó que en los primeros 18 días de diciembre las transacciones comerciales cayeron 9 % en Asunción, 15 % en Gran Asunción y 4 % en el resto del país frente a 2025 (ABC Color). El 24 de diciembre, los supermercados (Capasu) informaron ventas navideñas algo por debajo de las de 2025. La crecida también paró industrias: la curtiembre Lecom cerró sus dos plantas de Limpio, con unos 500 trabajadores (Última Hora), y Frigorífico Concepción suspendió la faena en su planta de esa ciudad, sin un seguro vigente contra inundaciones (Revista Plus).",
    "contexto": "Sin electricidad tampoco hay agua, internet ni pagos con tarjeta: según el presidente de Fedemipymes, entre el 80 % y el 90 % de los pagos de su sector se hacen con tarjeta, así que muchos negocios no pudieron vender aunque abrieran. El golpe llega en diciembre, el mes en que los comercios esperan recuperar con el aguinaldo lo que perdieron con la crisis de Ueno. Para la macroeconomía es un shock negativo de oferta: por unos días el país produce menos con los mismos recursos. El Gobierno declaró emergencia por 30 días en Asunción y cinco departamentos, y la DNIT pasó al 14 de diciembre los vencimientos de impuestos del 7 al 11. La Unión Industrial Paraguaya pidió mejorar la infraestructura para que esto no se repita.",
    "datos": [
+    [
+     "≈ 500",
+     "Trabajadores de la curtiembre Lecom, que cerró sus dos plantas de Limpio por la crecida (Última Hora)"
+    ],
     [
      "80 %",
      "Usuarios sin luz en Asunción y el área metropolitana tras el temporal (ANDE, vía Última Hora)"
@@ -10528,7 +10601,7 @@
   }
  },
  "region": {
-  "actualizado": "2026-12-22",
+  "actualizado": "2026-12-24",
   "paises": [
    "Paraguay",
    "Argentina",
@@ -10542,14 +10615,15 @@
     "k": "crecimiento",
     "t": "Crecimiento del PIB 2026 (proyección)",
     "u": "%",
-    "fuente": "CEPAL, Balance Preliminar, 16 dic 2026 (vía Bloomberg Línea)",
+    "fuente": "CEPAL, Balance Preliminar, 16 dic 2026 (vía Bloomberg Línea y Última Hora, 24 dic)",
     "url": "https://www.bloomberglinea.com/economia/los-paises-de-america-latina-que-cerraran-2026-con-mayor-y-menor-crecimiento-segun-ultimo-balance-de-la-cepal/",
     "v": {
      "Paraguay": 4.5,
      "Argentina": 1.2,
      "Brasil": 2.0,
      "Chile": -0.5,
-     "Bolivia": 0.2
+     "Bolivia": 0.2,
+     "Uruguay": 1.0
     },
     "ref": [
      "América Latina y el Caribe",
@@ -10697,14 +10771,14 @@
    ]
   },
   "2026-12-21": {
-   "titulo": "Inundaciones, deuda y un consumo que no despega cierran el año",
-   "texto": "La crecida de los ríos cerró el puente Puerto Falcón–Clorinda, encareció frutas y verduras y puso en alerta a los exportadores de soja; el miércoles 23 el Gobierno declaró la catástrofe climática por 120 días. El MEF colocó sus primeras Letras del Tesoro (G. 1,145 billones al 8,75 %) y prepara bonos globales por unos US$ 2.000 millones para inicios de 2027. La crisis de Ueno sigue pesando: las emisiones de títulos cayeron 84,7 % en noviembre, el BCP permite renegociar créditos hasta mayo y la consultora DCR baja a 3 %-3,3 % el crecimiento esperado para 2027. La buena noticia es la maquila, con un récord de US$ 1.430 millones exportados hasta noviembre.",
+   "titulo": "Inundaciones, deuda y un PIB que mira al pasado cierran el año",
+   "texto": "La crecida de los ríos cerró el puente Puerto Falcón–Clorinda, encareció frutas y verduras, dejó al mercado casi sin cemento y paró industrias; el miércoles 23 el Gobierno declaró la catástrofe climática por 120 días. El BCP informó que el PIB creció 5,7 % en el tercer trimestre, antes de Ueno y del temporal, mientras DCR baja a 3 %-3,3 % su previsión para 2027. El MEF colocó sus primeras Letras del Tesoro (G. 1,145 billones al 8,75 %) y prepara bonos globales por unos US$ 2.000 millones, y un ministro reabrió el debate sobre subir impuestos. Hay dos récords: la maquila, con US$ 1.430 millones exportados hasta noviembre, y los proyectos con incentivos fiscales, con US$ 2.167 millones aprobados.",
    "claves": [
+    "pib-3t-2026",
     "bonos-globales-2027",
     "soja-inundacion-logistica",
-    "frutihorticolas-inundacion-importacion",
-    "letras-tesoro-cierre-2026",
-    "maquila-nov-2026"
+    "reforma-impuestos-10-10-10",
+    "frutihorticolas-inundacion-importacion"
    ]
   }
  },
@@ -10817,6 +10891,10 @@
     [
      "3,5 %",
      "Meta de inflación (rango de ± 2 puntos)"
+    ],
+    [
+     "US$ 11.092 M",
+     "Reservas internacionales netas (18 dic 2026, MarketData)"
     ]
    ],
    "agenda": [
@@ -11009,6 +11087,14 @@
     [
      "2026-12-22",
      "Difunde la resolución del 18 de diciembre que permite renegociar créditos hasta el 31 de mayo de 2027 a afectados por los temporales y por Ueno."
+    ],
+    [
+     "2026-12-23",
+     "Publica las Cuentas Nacionales del tercer trimestre: el PIB creció 5,7 % interanual y 5,6 % en nueve meses."
+    ],
+    [
+     "2026-12-23",
+     "Informa que quedan 1.404 depositantes de Ueno con saldo pendiente (G. 5,43 billones) y una cuarta licitación en curso."
     ]
    ],
    "enlaces": [
@@ -11289,6 +11375,10 @@
     [
      "2026-12-22",
      "El ministro Lovera confirma que prepara bonos globales por unos US$ 2.000 millones para enero o febrero de 2027 y un déficit de 3,6 % del PIB en 2026."
+    ],
+    [
+     "2026-12-22",
+     "Se autoriza por el Decreto 7382 pasar unos G. 46.000 millones de obras del MOPC a subsidios del transporte."
     ]
    ],
    "enlaces": [
@@ -11650,7 +11740,7 @@
   "nombre": "Bolsa de Valores de Asunción",
   "sigla": "BVA",
   "web": "https://www.bolsadevalores.com.py/",
-  "actualizado": "2026-12-23",
+  "actualizado": "2026-12-24",
   "que": "Es el mercado organizado donde empresas, bancos, cooperativas y el Estado consiguen financiamiento vendiendo bonos o acciones, y donde los inversores compran y venden esos títulos. Fue fundada en 1977 por la Cámara Nacional de Comercio y Servicios del Paraguay con el nombre de Bolsa de Valores y Productos de Asunción (BVPASA).",
   "por_que": "La bolsa conecta el ahorro con la inversión: el dinero de los ahorristas llega a empresas que construyen, producen o se expanden. En el flujo circular del ingreso, el ahorro es una fuga y la inversión una inyección; un mercado de valores que funciona bien ayuda a que ese ahorro vuelva a la economía como inversión.",
   "cifras": [
@@ -11936,6 +12026,10 @@
    [
     "2026-12-23",
     "Cavapy: las emisiones primarias cayeron de US$ 104 M en octubre a US$ 16 M en noviembre; prevé que en 2027 se reduzcan entre 40 % y 50 % (ABC Color y Última Hora)."
+   ],
+   [
+    "2026-12-23",
+    "Frigorífico Concepción comunica a la Superintendencia de Valores que suspende la faena en Concepción por la crecida y que no tenía seguro vigente contra inundación (Revista Plus)."
    ]
   ],
   "ib": [
@@ -12366,6 +12460,15 @@
     "fuente": "Última Hora"
    },
    {
+    "f": "2027-07-10",
+    "t": "Vence la tregua arancelaria entre EE.UU. y China",
+    "d": "Los dos países la extendieron seis meses. Si no se renueva, volverían aranceles que mueven los precios de la soja y otras materias primas.",
+    "tipo": "Región",
+    "tema": "4.2",
+    "url": "https://www.5dias.com.py/article/la-tregua-arancelaria-entre-washington-y-pekn-seguir-hasta-julio",
+    "fuente": "5Días"
+   },
+   {
     "f": "2027-12-23",
     "t": "Vence la primera serie de Letras del Tesoro",
     "d": "El Estado debe devolver G. 1,145 billones.",
@@ -12617,6 +12720,10 @@
    "por_que": "La energía es un costo de casi toda la producción. Electricidad barata atrae industrias, pero la demanda crece rápido y la parte que Paraguay no usa se cede a los socios. A la vez, depender de combustibles importados expone al país a los precios del petróleo y al tipo de cambio.",
    "cifras": [
     [
+     "+31,7 %",
+     "Crecimiento de electricidad y agua, 3.er trimestre de 2026 (BCP, vía Última Hora, 23 dic)"
+    ],
+    [
      "+16 %",
      "Demanda eléctrica ene-oct 2026 (27.407,1 GWh), según la ANDE (Última Hora, 16 nov)"
     ],
@@ -12736,6 +12843,10 @@
    "que": "La industria paraguaya crece sobre todo a través de la maquila: empresas que importan insumos, los transforman en el país y exportan el producto, con autopartes, textiles, bebidas y aluminio. Hasta septiembre de 2026 exportó US$ 1.148 millones, 25 % más que un año antes.",
    "por_que": "La maquila es la principal vía de diversificación de una economía muy dependiente del agro. Crea empleo formal y atrae inversión extranjera, sobre todo de Brasil. El desafío es que deje más valor agregado en el país y sume proveedores locales.",
    "cifras": [
+    [
+     "+6,9 %",
+     "Crecimiento de las manufacturas, 3.er trimestre de 2026 (BCP, vía Última Hora, 23 dic)"
+    ],
     [
      "US$ 1.430 M",
      "Exportaciones de maquila (ene-nov 2026, +23 %; MIC/CNIME vía Última Hora, 21 dic 2026)"
@@ -13042,7 +13153,8 @@
     "cavapy-custodia-nov",
     "jubilados-ips-reajuste",
     "bonos-globales-2027",
-    "dcr-crecimiento-2027"
+    "dcr-crecimiento-2027",
+    "reservas-diciembre-2026"
    ],
    "hitos": [
     [
@@ -13490,6 +13602,11 @@
      "2026-12-23",
      "Cavapy informa que las emisiones de títulos cayeron 84,7 % en noviembre.",
      "cavapy-custodia-nov"
+    ],
+    [
+     "2026-12-23",
+     "El BCP informa que quedan 1.404 depositantes con saldo pendiente (G. 5,43 billones); la cuarta licitación está en curso.",
+     "ueno-devolucion"
     ]
    ]
   },
@@ -13524,7 +13641,9 @@
     "letras-tesoro-cierre-2026",
     "deficit-2026-mef",
     "prestamos-externos-1648",
-    "bonos-globales-2027"
+    "bonos-globales-2027",
+    "subsidio-transporte-obras",
+    "reforma-impuestos-10-10-10"
    ],
    "hitos": [
     [
@@ -13726,6 +13845,16 @@
      "2026-12-22",
      "El MEF confirma que prepara bonos globales por unos US$ 2.000 millones para inicios de 2027.",
      "bonos-globales-2027"
+    ],
+    [
+     "2026-12-22",
+     "El Decreto 7382 pasa unos G. 46.000 millones de obras a subsidios del transporte.",
+     "subsidio-transporte-obras"
+    ],
+    [
+     "2026-12-23",
+     "El ministro Baruja propone revisar el esquema 10-10-10 en el próximo gobierno.",
+     "reforma-impuestos-10-10-10"
     ]
    ]
   },
@@ -13754,7 +13883,8 @@
     "maquinaria-agricola-27",
     "dolar-6700-2027",
     "capeco-dolar-1500m",
-    "dcr-crecimiento-2027"
+    "dcr-crecimiento-2027",
+    "reservas-diciembre-2026"
    ],
    "hitos": [
     [
@@ -13848,6 +13978,11 @@
      "2026-12-14",
      "Capeco estima que la apreciación le costó al agro unos US$ 1.500 millones.",
      "capeco-dolar-1500m"
+    ],
+    [
+     "2026-12-18",
+     "Las reservas internacionales suben a US$ 11.091,7 millones, tras el mínimo de noviembre.",
+     "reservas-diciembre-2026"
     ],
     [
      "2026-12-23",
@@ -14038,7 +14173,9 @@
     "desague-pluvial-asuncion",
     "soja-inundacion-logistica",
     "bcp-mipymes",
-    "dcr-crecimiento-2027"
+    "dcr-crecimiento-2027",
+    "cemento-inundacion",
+    "pib-3t-2026"
    ],
    "hitos": [
     [
@@ -14104,6 +14241,16 @@
      "2026-12-23",
      "El Gobierno declara la catástrofe climática por 120 días en todo el país.",
      "soja-inundacion-logistica"
+    ],
+    [
+     "2026-12-23",
+     "Capaco advierte que casi no se consigue cemento y que hay obras paradas en tres departamentos.",
+     "cemento-inundacion"
+    ],
+    [
+     "2026-12-23",
+     "La curtiembre Lecom y Frigorífico Concepción suspenden operaciones por la crecida.",
+     "apagon-ande-temporal"
     ]
    ]
   }
@@ -14157,7 +14304,7 @@
      [
       "5,0 %",
       "Crecimiento proyectado para 2026",
-      "BCP, octubre 2026"
+      "BCP, diciembre 2026"
      ],
      [
       "2,2 %",
@@ -14502,7 +14649,7 @@
   "nota": "No hay un dato reciente y confiable de acceso a agua potable; se agregará cuando se publique."
  },
  "mundo": {
-  "actualizado": "2026-12-22",
+  "actualizado": "2026-12-24",
   "intro": "Paraguay es una economía pequeña y abierta: lo que pasa con el petróleo, sus vecinos, China o las tasas de Estados Unidos llega rápido a los precios, al dólar y a las exportaciones. Cada tarjeta explica por qué importa y por dónde llega el efecto.",
   "actores": [
    {
@@ -14615,6 +14762,10 @@
     "sub": "El gran comprador mundial",
     "por": "China es el mayor comprador de soja del mundo: sus compras mueven el precio internacional que reciben los productores paraguayos, aunque Paraguay no le venda directamente (mantiene relaciones diplomáticas con Taiwán).",
     "datos": [
+     [
+      "10 jul 2027",
+      "Hasta cuándo rige la tregua arancelaria con EE.UU., extendida seis meses (5Días, 24 dic)"
+     ],
      [
       "US$ 489,52",
       "Precio máximo de la soja en Chicago en casi tres años (10 sep)"
@@ -15156,6 +15307,19 @@
      "#n-alliana-gobierno",
      "Leer la noticia"
     ]
+   },
+   {
+    "f": "2026-12-23",
+    "t": "Catástrofe climática por El Niño",
+    "d": "El Gobierno declara la catástrofe climática por 120 días en todo el país por los temporales y la crecida del río Paraguay.",
+    "tema": "3.2",
+    "ib": "Un shock negativo de oferta: desplaza la OACP a la izquierda.",
+    "fuente": "ABC Color (23 dic 2026)",
+    "url": "https://www.abc.com.py/politica/2026/12/23/gobierno-declara-catastrofe-climatica-por-temporal-y-crecida-del-rio-paraguay/",
+    "link": [
+     "#historia-temporal-diciembre-2026",
+     "Seguir la historia"
+    ]
    }
   ],
   "nota": "Cada hito indica su fuente. Solo se incluyen hechos con fecha confirmada; las fechas que solo indican el año o el mes son las que da la fuente."
@@ -15689,6 +15853,55 @@
     "¿Elimina el riesgo depositar todo en un solo banco estatal, o lo concentra?",
     "Corto y largo plazo: seguridad de los fondos públicos frente a eficiencia del sistema financiero."
    ]
+  },
+  {
+   "id": "impuestos",
+   "t": "¿Subir los impuestos?",
+   "pregunta": "¿Debe Paraguay cambiar el esquema 10-10-10 para que paguen más quienes más ganan?",
+   "tema": "3.4",
+   "diagrama": "lorenz",
+   "noticia": "reforma-impuestos-10-10-10",
+   "contexto": "Paraguay cobra 10 % de IVA, 10 % a las empresas y 10 % a los ingresos personales, y recauda cerca de 11 % del PIB. La crisis de Ueno y las inundaciones reabrieron el debate sobre cómo financiar al Estado.",
+   "lados": [
+    {
+     "t": "Sí: hace falta un sistema más progresivo",
+     "args": [
+      [
+       "Juan Carlos Baruja, ministro de Obras Públicas",
+       "El esquema se agotó: propone que aporten más quienes tienen más, aliviar a los de menores ingresos y mejorar el gasto. Con 15 % del PIB, dice, el país seguiría siendo competitivo.",
+       "Última Hora",
+       "https://www.ultimahora.com/para-baruja-paraguay-es-casi-un-paraiso-fiscal-y-apunta-a-subir-impuestos",
+       "2026-12-24"
+      ],
+      [
+       "Luis Rojas, economista",
+       "Los impuestos bajos apuntan a ganancias de corto plazo y no a un desarrollo real; van junto con baja productividad y mano de obra poco calificada.",
+       "Última Hora",
+       "https://www.ultimahora.com/senador-retruca-a-baruja-y-propone-achicar-estado-y-mejorar-el-gasto-antes-que-subir-impuestos",
+       "2026-12-24"
+      ]
+     ]
+    },
+    {
+     "t": "No: primero hay que gastar mejor",
+     "args": [
+      [
+       "Gustavo Leite, senador",
+       "Rechaza todo impuesto nuevo: pide recaudar más sin subir tasas, reducir instituciones, abrir retiros voluntarios y eliminar la corrupción. Subirlos, dice, recae en los de siempre.",
+       "Última Hora",
+       "https://www.ultimahora.com/senador-retruca-a-baruja-y-propone-achicar-estado-y-mejorar-el-gasto-antes-que-subir-impuestos",
+       "2026-12-24"
+      ]
+     ]
+    }
+   ],
+   "decision": "El presidente Pedro Alliana descartó subir impuestos; Baruja plantea discutirlo en los primeros meses del próximo gobierno (Última Hora, 24 dic 2026).",
+   "evaluar": [
+    "¿Qué es más equitativo: una tasa única o tasas que suben con el ingreso?",
+    "Usa la curva de Lorenz: ¿qué cambia si los impuestos son más progresivos y el gasto llega a los hogares pobres?",
+    "¿Puede una suba de impuestos desalentar la inversión? ¿De qué depende?",
+    "¿Alcanza con mejorar el gasto si la recaudación es de 11 % del PIB?"
+   ]
   }
  ],
  "trabajo": {
@@ -16152,17 +16365,18 @@
     "v": 5.0,
     "u": " %",
     "dec": 1,
-    "fecha": "2026-10-31",
+    "fecha": "2026-12-23",
     "meta": "Sin meta oficial. Referencia del sitio: 3 % o más es un crecimiento sólido",
     "min": [
      3.0,
      1.0
     ],
     "oficial": false,
-    "fuente": "Proyección del BCP (octubre 2026)",
+    "fuente": "Proyección del BCP (diciembre 2026)",
     "tema": "3.3",
     "link": "#indicadores",
-    "por": "El crecimiento genera empleo e ingresos; si es muy rápido puede presionar los precios."
+    "por": "El crecimiento genera empleo e ingresos; si es muy rápido puede presionar los precios.",
+    "extra": "Acumulado de enero a setiembre: 5,6 %; tercer trimestre: 5,7 % (BCP, vía Última Hora, 23 dic)."
    },
    {
     "id": "desempleo",
@@ -16973,6 +17187,35 @@
     "link": "#miradas",
     "fuente": "Última Hora",
     "url": "https://www.ultimahora.com/se-reabre-el-debate-sobre-migracion-de-fondos-publicos-al-bnf"
+   },
+   {
+    "n": "Juan Carlos Baruja",
+    "cargo": "Ministro de Obras Públicas y Comunicaciones",
+    "tipo": "Gobierno",
+    "que": "Propone revisar el esquema 10-10-10 y un sistema tributario más progresivo (diciembre de 2026).",
+    "estado": "En el cargo",
+    "link": "#mirada-impuestos",
+    "fuente": "Última Hora",
+    "url": "https://www.ultimahora.com/para-baruja-paraguay-es-casi-un-paraiso-fiscal-y-apunta-a-subir-impuestos"
+   },
+   {
+    "n": "Gustavo Leite",
+    "cargo": "Senador",
+    "tipo": "Gobierno",
+    "que": "Rechaza subir impuestos; pide reducir el Estado y mejorar el gasto (diciembre de 2026).",
+    "estado": "En el cargo",
+    "link": "#mirada-impuestos",
+    "fuente": "Última Hora",
+    "url": "https://www.ultimahora.com/senador-retruca-a-baruja-y-propone-achicar-estado-y-mejorar-el-gasto-antes-que-subir-impuestos"
+   },
+   {
+    "n": "Luis Rojas",
+    "cargo": "Economista",
+    "tipo": "Economista",
+    "que": "Sostiene que los impuestos bajos no bastan para un desarrollo real (diciembre de 2026).",
+    "link": "#mirada-impuestos",
+    "fuente": "Última Hora",
+    "url": "https://www.ultimahora.com/senador-retruca-a-baruja-y-propone-achicar-estado-y-mejorar-el-gasto-antes-que-subir-impuestos"
    }
   ],
   "instituciones": [
@@ -17183,6 +17426,11 @@
     "3,9 % del PIB",
     "Déficit previsto para 2027 (el límite legal es 1,5 %)",
     "InfoNegocios (2 sep 2026)"
+   ],
+   [
+    "G. 493.943 M",
+    "Subsidio al transporte de pasajeros previsto para 2027 (+35 %), pagado con deuda",
+    "Última Hora (23 dic 2026)"
    ]
   ],
   "graficos": [
@@ -17476,8 +17724,8 @@
   }
  },
  "cambios": {
-  "fecha": "2026-12-23",
-  "hora": "11:20",
+  "fecha": "2026-12-24",
+  "hora": "10:38",
   "fuente": "Maxicambios (Asunción)",
   "url": "https://www.maxicambios.com.py/",
   "nota": "Precios de referencia de Maxicambios en Asunción, en guaraníes por cada unidad de moneda extranjera. Pueden variar entre casas de cambio, sucursales y a lo largo del día.",
@@ -17492,7 +17740,7 @@
     "ARS",
     "Peso argentino",
     3.0,
-    3.8
+    3.7
    ],
    [
     "BRL",
@@ -17693,6 +17941,11 @@
      "2026-12-23",
      5850,
      6170
+    ],
+    [
+     "2026-12-24",
+     5850,
+     6170
     ]
    ],
    "ARS": [
@@ -17880,6 +18133,11 @@
      "2026-12-23",
      3.0,
      3.8
+    ],
+    [
+     "2026-12-24",
+     3.0,
+     3.7
     ]
    ],
    "BRL": [
@@ -18065,6 +18323,11 @@
     ],
     [
      "2026-12-23",
+     1060,
+     1130
+    ],
+    [
+     "2026-12-24",
      1060,
      1130
     ]
@@ -18254,6 +18517,11 @@
      "2026-12-23",
      5900,
      6600
+    ],
+    [
+     "2026-12-24",
+     5900,
+     6600
     ]
    ]
   }
@@ -18267,6 +18535,11 @@
     "G. 12,7 bill.",
     "Déficit de Ueno según el informe técnico del BCP (≈ US$ 2.019 M)",
     "ueno-deficit-bcp-12-7"
+   ],
+   [
+    "1.404",
+    "Depositantes privados y previsionales con saldo pendiente, por G. 5,43 billones (BCP, 23 dic)",
+    "ueno-devolucion"
    ],
    [
     "1 %-2,8 %",
@@ -18569,7 +18842,7 @@
   ]
  },
  "ia": {
-  "actualizado": "2026-12-23",
+  "actualizado": "2026-12-24",
   "recomendados": [
    {
     "id": "isc-diesel",
@@ -20250,9 +20523,119 @@
       ]
      ]
     }
+   },
+   {
+    "id": "cemento-inundacion",
+    "to": "Inundaciones frenan obras y provocan escasez de cemento",
+    "fo": "2026-12-24",
+    "e": 3,
+    "niv": "Media",
+    "por": "Un mercado concreto con un choque de oferta y, a la vez, compras por adelantado. Permite construir un diagrama con dos desplazamientos y discutir la elasticidad.",
+    "kc": [
+     [
+      "escasez",
+      "Falta un insumo clave y hay que decidir qué obras siguen y cuáles esperan."
+     ],
+     [
+      "intervencion",
+      "El Estado debe pagos al sector: ¿qué puede hacer para aliviarlo?"
+     ]
+    ],
+    "dg": "Oferta y demanda: la oferta de cemento se desplaza a la izquierda y las expectativas empujan la demanda a la derecha.",
+    "ev": "Importar cemento, pagar la deuda a las constructoras o esperar a que baje el agua; elasticidad de la oferta en el corto y en el largo plazo.",
+    "g": {
+     "p": [
+      "¿Qué causas de la falta de cemento menciona el artículo?",
+      "¿Por qué comerciantes y constructoras compran más ahora?",
+      "¿Qué otro problema, además del agua, tienen las constructoras?"
+     ],
+     "d": "De US$ 300 millones prometidos para noviembre y diciembre, se habían pagado US$ 46 millones.",
+     "a": [
+      [
+       "equilibrio-cambio",
+       "Cambio del equilibrio"
+      ]
+     ]
+    }
+   },
+   {
+    "id": "inversiones-record-incentivos",
+    "to": "Inversiones aprobadas superan los US$ 2.167 millones y marcan un récord histórico",
+    "fo": "2026-12-24",
+    "e": 3,
+    "niv": "Exigente",
+    "por": "Una política de oferta con cifras y con límites claros: los montos son proyectados y se concentran en pocos proyectos. Exige evaluar si el incentivo vale lo que cuesta.",
+    "kc": [
+     [
+      "intervencion",
+      "El Estado renuncia a impuestos para cambiar la decisión de invertir."
+     ],
+     [
+      "cambio",
+      "¿Cuánto cambia la capacidad productiva entre el plan y la ejecución?"
+     ]
+    ],
+    "dg": "Aumento de la OALP: si los proyectos se ejecutan, crece la capacidad de producir.",
+    "ev": "Incentivos fiscales frente a inversión pública en infraestructura y educación; costo para la recaudación; empleo creado por dólar invertido.",
+    "g": {
+     "p": [
+      "¿Qué diferencia hace el artículo entre inversión aprobada y ejecutada?",
+      "¿Cuánto pesa la última sesión en el total del año?",
+      "¿Cuántos empleos prevén los proyectos y de dónde viene el capital?"
+     ],
+     "d": "15 proyectos de la última sesión suman US$ 1.387,7 millones y prevén 381 empleos.",
+     "a": [
+      [
+       "oalp-aumento",
+       "Aumento de la OALP"
+      ],
+      [
+       "politicas-oferta",
+       "Políticas de oferta"
+      ]
+     ]
+    }
+   },
+   {
+    "id": "reservas-diciembre-2026",
+    "to": "Reservas internacionales consolidan su recuperación en diciembre y superan los USD 11.090 millones",
+    "fo": "2026-12-23",
+    "e": 2,
+    "niv": "Exigente",
+    "por": "Une reservas, balanza de pagos y tipo de cambio con una serie de datos completa. Hay que interpretar las cifras y no confundir el dato contable con una intervención.",
+    "kc": [
+     [
+      "cambio",
+      "Las reservas caen tres meses y luego se recuperan: ¿qué refleja ese cambio?"
+     ],
+     [
+      "intervencion",
+      "¿Hasta dónde debe usar el BCP sus reservas para mover el dólar?"
+     ]
+    ],
+    "dg": "Mercado del guaraní: si el BCP vende reservas, aumenta la demanda de guaraníes y frena la depreciación.",
+    "ev": "Usar reservas frente a dejar flotar el tipo de cambio; costo de oportunidad de mantenerlas; efectos sobre exportadores e importadores.",
+    "g": {
+     "p": [
+      "¿Cómo evolucionaron las reservas entre agosto y diciembre?",
+      "¿Qué componentes subieron y cuáles bajaron en la última semana?",
+      "¿Para qué sirven las reservas, según el artículo?"
+     ],
+     "d": "Las reservas están US$ 648,3 millones por debajo del máximo de agosto.",
+     "a": [
+      [
+       "tc-flotante",
+       "Tipo de cambio flotante"
+      ],
+      [
+       "tc-controlado",
+       "Tipo de cambio controlado"
+      ]
+     ]
+    }
    }
   ],
-  "enlaces": "2026-12-23",
+  "enlaces": "2026-12-24",
   "reservas": "https://script.google.com/macros/s/AKfycbzXOrEyQdhJYrYTNBw5-G-DvkYBoUF6obGpfHGQMsS06-GmLXMW5z4EjEbcPj_3LqSouw/exec"
  }
 }

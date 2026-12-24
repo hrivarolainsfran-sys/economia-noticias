@@ -1,5 +1,858 @@
 [
  {
+  "id": "bcp-caballero",
+  "fecha": "2026-11-11",
+  "medio": "La Nación",
+  "url": "https://www.lanacion.com.py/negocios/2026/11/10/liana-caballero-renuncio-al-directorio-del-bcp/",
+  "mas": [
+   [
+    "Última Hora",
+    "https://www.ultimahora.com/liana-caballero-renuncia-al-directorio-del-bcp-tras-colapso-y-denunciada-por-caso-ueno-bank",
+    "2026-11-10"
+   ],
+   [
+    "Diario Hoy",
+    "https://www.hoy.com.py/nacionales/2026/11/10/renuncia-otra-integrante-del-directorio-del-bcp",
+    "2026-11-10"
+   ],
+   [
+    "Última Hora",
+    "https://www.ultimahora.com/miguel-mora-renuncia-al-directorio-del-bcp-y-se-completara-el-recambio-de-la-cupula-tras-el-caso-ueno-bank",
+    "2026-11-11"
+   ]
+  ],
+  "titulo": "Renuncia también Miguel Mora: el BCP cambia todo su directorio",
+  "unidad": "macro",
+  "tema": "3.5",
+  "kc": "intervencion",
+  "inst": [
+   "bcp"
+  ],
+  "resumen": "La economista Liana Caballero renunció el 10 de noviembre al directorio del Banco Central del Paraguay, y el 11 se conoció la renuncia de Miguel Mora (fechada el 9), el último director que quedaba de antes de la crisis de Ueno. Según Última Hora, ya asumieron Jorge Schreiner como presidente, Fernando Rivarola y Pedro Acosta; el presidente Pedro Alliana debe proponer a los miembros que faltan.",
+  "contexto": "El directorio del BCP tiene un presidente y cuatro directores, y necesita al menos tres miembros para sesionar, según Diario Hoy. Antes habían renunciado Carlos Carvallo, Carmen Marín y Marco Aurelio González. Con tres miembros nuevos el BCP vuelve a tener cuórum antes de la reunión de tasa del 20 de noviembre. El BCP decide la tasa de interés y supervisa a los bancos, y su fuerza depende de la credibilidad: si el público duda del banco central, es más difícil anclar la inflación y el tipo de cambio.",
+  "datos": [
+   [
+    "5",
+    "Miembros del directorio del BCP (presidente y 4 directores)"
+   ],
+   [
+    "3",
+    "Mínimo para sesionar; hoy hay 3 miembros nuevos"
+   ],
+   [
+    "5",
+    "Renuncias en el directorio desde la crisis de Ueno"
+   ],
+   [
+    "20 nov",
+    "Próxima reunión de política monetaria"
+   ]
+  ],
+  "clave": [
+   "5",
+   "renuncias en el directorio del BCP"
+  ],
+  "fig": {
+   "k": "barras",
+   "u": "miembros",
+   "rows": [
+    [
+     "Miembros por ley",
+     5,
+     0
+    ],
+    [
+     "Cuórum para sesionar",
+     3,
+     1
+    ]
+   ]
+  },
+  "cap": "El directorio del BCP tiene 5 miembros y necesita al menos 3 para tomar decisiones válidas, como fijar la tasa de interés.",
+  "pasos": [
+   "Cae Ueno Bank y se cuestiona la supervisión del BCP",
+   "Renuncian el presidente y varios directores",
+   "El directorio queda con menos miembros de los necesarios",
+   "Se demoran decisiones y cae la credibilidad",
+   "El Gobierno nombra nuevas autoridades para recuperar la confianza"
+  ],
+  "conceptos": [
+   [
+    "Banco central",
+    "Institución que fija la política monetaria y supervisa a los bancos."
+   ],
+   [
+    "Independencia del banco central",
+    "Que decida la tasa sin presión política, para mantener la inflación baja."
+   ],
+   [
+    "Credibilidad",
+    "Confianza del público en que el banco central cumplirá sus metas."
+   ],
+   [
+    "Superintendencia de Bancos",
+    "Área del BCP que controla la solvencia de los bancos."
+   ]
+  ],
+  "diagramas": [
+   "politica-monetaria"
+  ],
+  "rel": [
+   "bcp-cambiaria",
+   "ueno-intervencion",
+   "ueno-morosidad",
+   "alliana-gobierno"
+  ],
+  "pregunta": {
+   "q": "¿Por qué la credibilidad del banco central es importante para la política monetaria?",
+   "opts": [
+    "Porque si el público confía en sus metas, las expectativas de inflación se mantienen ancladas",
+    "Porque así el banco central puede imprimir dinero sin límite",
+    "Porque la credibilidad sube automáticamente el PIB potencial",
+    "Porque elimina la necesidad de supervisar a los bancos"
+   ],
+   "ok": 0,
+   "fb": "Si el público cree que el BCP mantendrá la inflación en su meta, ajusta precios y salarios en consecuencia y la política monetaria funciona con menos costo."
+  },
+  "evaluacion": {
+   "ganan": [
+    [
+     "Ahorristas y contribuyentes",
+     "Si el directorio se renueva, puede mejorar el control sobre los bancos."
+    ],
+    [
+     "Nuevas autoridades",
+     "Asumen con margen para cambiar la supervisión."
+    ]
+   ],
+   "pierden": [
+    [
+     "El BCP como institución",
+     "Pierde credibilidad y por momentos no puede sesionar."
+    ],
+    [
+     "Mercados",
+     "Más incertidumbre sobre decisiones como la tasa del 20 de noviembre."
+    ]
+   ],
+   "corto": "Con Schreiner, Rivarola y Acosta el BCP recupera el cuórum, pero faltan dos directores en plena crisis.",
+   "largo": "Un directorio renovado y una supervisión más estricta podrían devolver la confianza; si las denuncias se confirman, puede haber reformas a la ley del BCP.",
+   "supuestos": [
+    "Que Alliana proponga pronto a los dos directores que faltan.",
+    "Que la investigación aclare las fallas de supervisión."
+   ],
+   "conclusion": "Las renuncias abren la puerta a renovar la supervisión, pero dejan al BCP debilitado justo cuando más necesita credibilidad; la rapidez para completar el directorio es clave."
+  }
+ },
+ {
+  "id": "dcr-crecimiento-2027",
+  "fecha": "2026-12-23",
+  "medio": "InfoNegocios",
+  "url": "https://infonegocios.com.py/y-ademas/dolar-rio-y-consumo-los-tres-factores-que-condicionan-el-arranque-de-2027",
+  "titulo": "¿Cuánto crecerá Paraguay en 2027? Una consultora baja su previsión a 3 %-3,3 % por el consumo débil",
+  "unidad": "macro",
+  "tema": "3.2",
+  "kc": "cambio",
+  "resumen": "La consultora DCR, del economista Daniel Correa, bajó su previsión de crecimiento para 2027 a entre 3 % y 3,3 %, según InfoNegocios. Es menos que el 3,5 % del BCP, el 4 % que espera el mercado y el 4,2 % del Presupuesto. El informe señala tres factores: el dólar, la crecida del río y, sobre todo, un consumo débil: la confianza del consumidor cayó a 28,94 puntos, el nivel más bajo desde que hay registros (2018).",
+  "contexto": "El consumo de los hogares es la parte más grande de la demanda agregada. Si las familias temen perder ingresos, ahorran más y postergan compras grandes: solo 5,5 % cree que es buen momento para comprar electrodomésticos. Por el lado de la oferta, la inundación amenaza la salida de la soja y afecta zonas con 1,8 millones de bovinos. El dólar bajó 2,5 % entre el 27 de noviembre y el 18 de diciembre, en parte porque las empresas necesitan guaraníes para pagar aguinaldos. DCR cree que el agro y la energía hidroeléctrica podrían sostener el crecimiento.",
+  "datos": [
+   [
+    "3 %-3,3 %",
+    "Crecimiento del PIB en 2027, según DCR"
+   ],
+   [
+    "28,94",
+    "Índice de Confianza del Consumidor en noviembre (−36 % en un mes)"
+   ],
+   [
+    "5,5 %",
+    "Encuestados que ven un buen momento para comprar electrodomésticos"
+   ],
+   [
+    "−2,5 %",
+    "Baja del dólar mayorista: de G. 6.401 (27 nov) a G. 6.241 (18 dic)"
+   ],
+   [
+    "US$ 11.036 M",
+    "Reservas internacionales al 11 de diciembre"
+   ],
+   [
+    "1,8 M",
+    "Bovinos en zonas inundadas"
+   ],
+   [
+    "2,4 %",
+    "Déficit fiscal acumulado hasta noviembre, en relación con el PIB"
+   ]
+  ],
+  "clave": [
+   "3 %-3,3 %",
+   "crecería la economía en 2027, según DCR"
+  ],
+  "fig": {
+   "k": "barras",
+   "u": "% de crecimiento del PIB en 2027",
+   "rows": [
+    [
+     "DCR (mínimo)",
+     3.0,
+     1
+    ],
+    [
+     "DCR (máximo)",
+     3.3,
+     1
+    ],
+    [
+     "BCP",
+     3.5
+    ],
+    [
+     "Mercado",
+     4.0
+    ],
+    [
+     "Presupuesto 2027",
+     4.2
+    ]
+   ]
+  },
+  "cap": "Cuatro pronósticos para el mismo año. Si el Presupuesto supone 4,2 % y la economía crece 3 %, la recaudación será menor a la prevista y el déficit, mayor.",
+  "pasos": [
+   "La crisis de Ueno y las inundaciones generan incertidumbre",
+   "La confianza del consumidor cae a 28,94 puntos",
+   "Las familias postergan compras y ahorran más",
+   "El consumo baja y la demanda agregada se desplaza a la izquierda",
+   "La economía crece menos de lo que supone el Presupuesto"
+  ],
+  "conceptos": [
+   [
+    "Demanda agregada",
+    "Gasto total en la economía: consumo, inversión, gasto público y exportaciones netas."
+   ],
+   [
+    "Confianza del consumidor",
+    "Encuesta sobre cómo ven los hogares su situación; anticipa el consumo."
+   ],
+   [
+    "Proyección",
+    "Estimación de un valor futuro basada en supuestos; cambia si ellos cambian."
+   ],
+   [
+    "Reservas internacionales",
+    "Activos en moneda extranjera del banco central, útiles para defender la moneda."
+   ]
+  ],
+  "diagramas": [
+   "da-oa-da",
+   "tipo-cambio"
+  ],
+  "rel": [
+   "confianza-consumidor-nov",
+   "consumo-cae",
+   "ueno-empleo-credito-2027",
+   "imaep-octubre",
+   "soja-inundacion-logistica"
+  ],
+  "pregunta": {
+   "q": "¿Qué efecto tiene una caída de la confianza del consumidor en el modelo DA-OA?",
+   "opts": [
+    "La DA se desplaza a la izquierda",
+    "La DA se desplaza a la derecha",
+    "La OACP se desplaza a la derecha",
+    "Solo hay un movimiento a lo largo de la DA"
+   ],
+   "ok": 0,
+   "fb": "La confianza afecta al consumo con cualquier nivel de precios: por eso se desplaza toda la curva de demanda agregada."
+  },
+  "evaluacion": {
+   "ganan": [
+    [
+     "Importadores",
+     "Con un dólar más bajo, pagan menos guaraníes por lo que compran afuera."
+    ],
+    [
+     "Agro y generación eléctrica",
+     "Son los sectores que, según DCR, podrían sostener el crecimiento."
+    ]
+   ],
+   "pierden": [
+    [
+     "Comercios y servicios",
+     "Son los más expuestos a un consumo débil."
+    ],
+    [
+     "Trabajadores de esos sectores",
+     "Menos ventas significan menos contrataciones."
+    ],
+    [
+     "Estado",
+     "Con menos crecimiento recauda menos de lo que supone el Presupuesto."
+    ]
+   ],
+   "corto": "El informe anticipa un primer trimestre de 2027 con consumo débil.",
+   "largo": "Si se recupera la confianza y la cosecha sale a tiempo, el crecimiento puede acercarse a lo que espera el mercado; si no, el freno del consumo puede extenderse al empleo.",
+   "supuestos": [
+    "Que la confianza no se recupere rápido",
+    "Que la inundación no destruya cultivos a gran escala",
+    "Que no aparezcan nuevos problemas en el sistema financiero"
+   ],
+   "conclusion": "Es una sola proyección y puede fallar, pero coincide con otras señales de debilidad; conviene que el Presupuesto se prepare para un crecimiento menor al 4,2 %."
+  }
+ },
+ {
+  "id": "petropar-descuento-navidad",
+  "fecha": "2026-12-23",
+  "medio": "RDN",
+  "url": "https://www.rdn.com.py/2026/12/23/alliana-anuncia-rebaja-de-g-500-en-petropar-por-navidad",
+  "mas": [
+   [
+    "ABC Color",
+    "https://www.abc.com.py/economia/2026/12/22/alliana-anuncia-rebaja-de-g-500-en-combustibles-de-petropar-por-navidad/",
+    "2026-12-22"
+   ]
+  ],
+  "titulo": "Petropar baja G. 500 por litro durante cinco días: ¿quién gana cuando la empresa estatal vende más barato?",
+  "unidad": "micro",
+  "tema": "2.7",
+  "kc": "intervencion",
+  "sector": [
+   "energia"
+  ],
+  "resumen": "Del 23 al 27 de diciembre, la petrolera estatal Petropar descuenta G. 500 por litro en todos sus combustibles, solo en las estaciones adheridas, según RDN. Es la segunda rebaja temporal del mes: la anterior, del 4 al 6 de diciembre, alcanzó únicamente a las naftas. El presidente Pedro Alliana dijo que busca aliviar el bolsillo en Navidad.",
+  "contexto": "Una empresa pública puede vender más barato porque el Gobierno lo decide, no porque hayan bajado sus costos. En la práctica funciona parecido a un subsidio: alguien cubre la diferencia, sea Petropar con menos ganancia o, al final, el Estado. Los artículos no dicen cuánto costará la medida ni cómo se compensa. El beneficio crece con los litros comprados: quien carga 40 litros ahorra G. 20.000 y quien no tiene vehículo no ahorra nada de forma directa. Los emblemas privados deben elegir entre acompañar la rebaja o perder clientes por unos días.",
+  "datos": [
+   [
+    "G. 500",
+    "Descuento por litro en todos los combustibles de Petropar"
+   ],
+   [
+    "5 días",
+    "Duración de la rebaja: del 23 al 27 de diciembre"
+   ],
+   [
+    "G. 10.000",
+    "Ahorro en una carga de 20 litros"
+   ],
+   [
+    "G. 20.000",
+    "Ahorro en una carga de 40 litros"
+   ],
+   [
+    "2.ª",
+    "Rebaja temporal de Petropar en diciembre"
+   ]
+  ],
+  "clave": [
+   "G. 500",
+   "menos por litro, del 23 al 27 de diciembre"
+  ],
+  "fig": {
+   "k": "mercado",
+   "mueve": "O",
+   "dir": 1
+  },
+  "cap": "El descuento actúa como un subsidio por litro: Petropar ofrece cada cantidad a un precio menor y la oferta se desplaza de O₁ a O₂. El precio baja y se vende más combustible.",
+  "pasos": [
+   "El Gobierno decide un descuento de G. 500 por litro",
+   "Petropar ofrece combustible a un precio menor",
+   "Los conductores compran algo más y algunos dejan otras marcas",
+   "Las estaciones privadas pierden ventas o bajan sus precios",
+   "Petropar recibe menos por cada litro vendido"
+  ],
+  "conceptos": [
+   [
+    "Subsidio",
+    "Ayuda del Estado que reduce el costo o el precio de un bien."
+   ],
+   [
+    "Empresa pública",
+    "Empresa del Estado que puede buscar objetivos sociales además de ganancias."
+   ],
+   [
+    "Elasticidad precio de la demanda",
+    "Cuánto cambia la cantidad comprada cuando cambia el precio; en combustibles suele ser baja."
+   ],
+   [
+    "Costo de oportunidad",
+    "Lo que se deja de hacer con el dinero que cuesta el descuento."
+   ]
+  ],
+  "diagramas": [
+   "oferta-demanda",
+   "externalidad"
+  ],
+  "rel": [
+   "isc-diesel",
+   "emblemas-gasoil-isc"
+  ],
+  "pregunta": {
+   "q": "¿Quién recibe el mayor beneficio directo de un descuento fijo por litro?",
+   "opts": [
+    "Quien más combustible compra",
+    "Quien viaja en colectivo",
+    "Quien no tiene vehículo",
+    "Todos los hogares por igual"
+   ],
+   "ok": 0,
+   "fb": "El ahorro es de G. 500 por cada litro: depende de cuánto cargas, no de cuánto ganas. Por eso puede ser poco equitativo."
+  },
+  "evaluacion": {
+   "ganan": [
+    [
+     "Conductores que cargan en Petropar",
+     "Ahorran G. 500 por litro durante cinco días."
+    ],
+    [
+     "Estaciones adheridas",
+     "Atraen más clientes en una semana de muchos viajes."
+    ]
+   ],
+   "pierden": [
+    [
+     "Petropar y, en última instancia, el Estado",
+     "Ingresa menos por cada litro vendido."
+    ],
+    [
+     "Estaciones privadas",
+     "Pierden ventas o tienen que resignar margen para competir."
+    ],
+    [
+     "La sociedad",
+     "Más consumo de combustible implica más contaminación, una externalidad negativa."
+    ]
+   ],
+   "corto": "Un alivio pequeño y muy breve para quienes tienen vehículo; las ventas pueden adelantarse y caer después.",
+   "largo": "Una rebaja de cinco días casi no cambia hábitos, pero repetirla puede debilitar las finanzas de la empresa pública y distorsionar la competencia.",
+   "supuestos": [
+    "Que las estaciones apliquen el descuento completo",
+    "Que la demanda de combustible sea inelástica en pocos días",
+    "Que Petropar absorba la diferencia con sus propios ingresos"
+   ],
+   "conclusion": "Es una medida visible y fácil de aplicar, pero poco dirigida: una ayuda a los hogares afectados por las inundaciones llegaría mejor a quienes más la necesitan."
+  }
+ },
+ {
+  "id": "prestamos-externos-1648",
+  "fecha": "2026-12-22",
+  "medio": "ABC Color",
+  "url": "https://www.abc.com.py/economia/2026/12/22/us-1648-millones-en-prestamos-externos-en-gestion-y-pendientes-de-aprobacion/",
+  "titulo": "US$ 1.648 millones en préstamos externos en camino: ¿deuda para crecer o para llegar a fin de año?",
+  "unidad": "macro",
+  "tema": "3.7",
+  "kc": "sostenibilidad",
+  "inst": [
+   "mef"
+  ],
+  "sector": [
+   "energia"
+  ],
+  "resumen": "Paraguay tiene US$ 1.648 millones en préstamos externos en gestión o pendientes de aprobación, según un análisis de MF Economía e Inversiones publicado por ABC Color con datos del MEF. De los US$ 1.194 millones en gestión, el 40,2 % es para rutas y logística. Con las Letras del Tesoro y un préstamo del Banco Mundial ya sancionado, el total llega a unos US$ 2.280 millones.",
+  "contexto": "No toda deuda es igual. Un préstamo para rutas, líneas eléctricas o saneamiento puede aumentar la capacidad de producir: es una política de oferta intervencionista y, si funciona, desplaza la OALP a la derecha. En cambio, la deuda de corto plazo para pagar gastos del año no crea capacidad nueva y pasa la cuenta a 2027. El análisis advierte que estos montos no aumentan la deuda de inmediato, porque cada préstamo tiene que aprobarse, firmarse y desembolsarse. El contexto fiscal es ajustado: al 20 de noviembre los impuestos crecían 1,3 %, frente al 8 % previsto, y los ingresos de las binacionales habían caído 15 % a octubre.",
+  "datos": [
+   [
+    "US$ 1.648 M",
+    "Préstamos externos en gestión y pendientes de aprobación"
+   ],
+   [
+    "US$ 1.194 M",
+    "Parte que está en gestión"
+   ],
+   [
+    "40,2 %",
+    "De lo que está en gestión, va a rutas y logística"
+   ],
+   [
+    "US$ 280 M",
+    "Banco Mundial: Logística Multimodal de Itapúa"
+   ],
+   [
+    "US$ 200 M",
+    "BID: Ruta Bioceánica"
+   ],
+   [
+    "US$ 140 M",
+    "Transmisión eléctrica de la ANDE"
+   ],
+   [
+    "US$ 200 M",
+    "Taiwán: programa de vivienda Che Róga Porã"
+   ],
+   [
+    "US$ 300 M",
+    "Línea contingente de la CAF, pendiente en el Congreso"
+   ],
+   [
+    "US$ 154 M",
+    "BID: saneamiento de la cuenca del lago Ypacaraí, pendiente en el Congreso"
+   ]
+  ],
+  "clave": [
+   "US$ 1.648 M",
+   "en préstamos externos en camino"
+  ],
+  "fig": {
+   "k": "oalp"
+  },
+  "cap": "Si los préstamos financian infraestructura productiva y se ejecutan bien, aumenta la producción potencial: la OALP se desplaza a la derecha. La deuda para gastos corrientes no produce ese efecto.",
+  "pasos": [
+   "El Estado pide préstamos para rutas, energía y saneamiento",
+   "Mientras se construye, sube el gasto público (G) y con él la DA",
+   "Terminadas las obras, bajan los costos de transporte y mejora el servicio eléctrico",
+   "Aumenta la capacidad de producir: la OALP se desplaza a la derecha",
+   "Si la economía crece más que los intereses, la deuda es más fácil de pagar"
+  ],
+  "conceptos": [
+   [
+    "Política de oferta intervencionista",
+    "Acción del Estado, como invertir en infraestructura, para aumentar la capacidad productiva."
+   ],
+   [
+    "Infraestructura",
+    "Rutas, puertos, energía y agua que usan todas las empresas."
+   ],
+   [
+    "Sostenibilidad de la deuda",
+    "Capacidad de pagar la deuda sin recortar gastos esenciales ni endeudarse cada vez más."
+   ],
+   [
+    "Línea contingente",
+    "Crédito acordado de antemano que solo se usa si hace falta."
+   ]
+  ],
+  "diagramas": [
+   "politicas-oferta",
+   "politica-fiscal"
+  ],
+  "rel": [
+   "letras-tesoro-cierre-2026",
+   "financiamiento-2027",
+   "corredor-bioceanico",
+   "deficit-2026-mef"
+  ],
+  "pregunta": {
+   "q": "¿Cuál de estos usos de un préstamo tiene más probabilidad de desplazar la OALP a la derecha?",
+   "opts": [
+    "Ampliar la red de transmisión eléctrica",
+    "Pagar aguinaldos atrasados",
+    "Pagar intereses de deuda anterior",
+    "Pagar facturas de proveedores del año"
+   ],
+   "ok": 0,
+   "fb": "La red eléctrica aumenta la capacidad productiva durante años. Los otros usos cubren compromisos ya asumidos: pueden sostener la DA, pero no crean capacidad nueva."
+  },
+  "evaluacion": {
+   "ganan": [
+    [
+     "Exportadores y transportistas",
+     "Mejores rutas y logística bajan sus costos."
+    ],
+    [
+     "Usuarios de la ANDE",
+     "Más transmisión puede reducir cortes, si la obra se ejecuta bien."
+    ],
+    [
+     "Familias que buscan vivienda",
+     "El préstamo de Taiwán financia el programa Che Róga Porã."
+    ]
+   ],
+   "pierden": [
+    [
+     "Contribuyentes futuros",
+     "Pagan el capital y los intereses."
+    ],
+    [
+     "Otros gastos públicos",
+     "Más servicio de deuda deja menos dinero para salud o educación."
+    ]
+   ],
+   "corto": "Pocos efectos inmediatos: la mayoría de los préstamos todavía no está aprobada o firmada.",
+   "largo": "El resultado depende de la calidad de los proyectos: una buena obra eleva el PIB potencial; una mal ejecutada deja solo la deuda.",
+   "supuestos": [
+    "Que el Congreso apruebe los préstamos",
+    "Que las obras se ejecuten a tiempo y sin sobrecostos",
+    "Que las tasas externas y el dólar no encarezcan demasiado los pagos"
+   ],
+   "conclusion": "Endeudarse para infraestructura con alto retorno puede justificarse; hacerlo para cubrir la caja del año solo gana tiempo. Conviene evaluar proyecto por proyecto, no el monto total."
+  }
+ },
+ {
+  "id": "desague-pluvial-asuncion",
+  "fecha": "2026-12-22",
+  "medio": "InfoNegocios",
+  "url": "https://infonegocios.com.py/infoconstruccion/asuncion-con-25-de-cobertura-de-desaguee-pluvial-para-llegar-al-100-estiman-us-2-000-millones-de-inversion",
+  "titulo": "Solo el 25 % de Asunción tiene desagüe pluvial: por qué el mercado no construye los drenajes",
+  "unidad": "micro",
+  "tema": "2.9",
+  "kc": "bienestar",
+  "resumen": "La cobertura de desagüe pluvial en Asunción ronda apenas el 25 %, según el ingeniero civil Álvaro García, entrevistado por InfoNegocios. Un plan del área metropolitana hecho con el BID en 2014 ya calculaba una inversión cercana a US$ 2.000 millones para corregir el problema. García pide actualizar ese estudio, porque tiene más de diez años.",
+  "contexto": "Una red de drenaje se parece mucho a un bien público: protege a todo el barrio a la vez y es muy difícil excluir al vecino que no paga. Por eso ninguna empresa gana dinero construyéndola por su cuenta y, si el Estado no la financia, falta. Mientras tanto, el costo no desaparece: según García, las empresas pierden mercadería y horas de trabajo, y el pavimento se rompe antes. Hay además una externalidad negativa: cada edificio que cubre el suelo con cemento manda más agua a los barrios de abajo, un costo que quien construye no paga. Como las cuencas no respetan los límites entre municipios, la solución exige que varios gobiernos se coordinen.",
+  "datos": [
+   [
+    "25 %",
+    "Cobertura aproximada de desagüe pluvial en Asunción, según Álvaro García"
+   ],
+   [
+    "≈ US$ 2.000 M",
+    "Inversión para corregir el drenaje del área metropolitana, estimada en 2014"
+   ],
+   [
+    "2014",
+    "Año del Plan de Acción del Área Metropolitana, elaborado con el BID"
+   ]
+  ],
+  "clave": [
+   "25 %",
+   "de Asunción tiene desagüe pluvial"
+  ],
+  "fig": {
+   "k": "barras",
+   "u": "% de cobertura en Asunción (aprox.)",
+   "rows": [
+    [
+     "Con desagüe",
+     25,
+     1
+    ],
+    [
+     "Sin desagüe",
+     75
+    ]
+   ]
+  },
+  "cap": "Alrededor de tres cuartas partes de la ciudad no tienen desagüe pluvial (100 % menos el 25 % citado). Es lo que se espera de un bien público: el mercado provee menos de lo que la sociedad necesita.",
+  "pasos": [
+   "El drenaje protege a todo un barrio y no se puede excluir a quien no paga",
+   "Cada uno espera que pague otro (polizón) y las empresas no lo ofrecen",
+   "Si el Estado posterga la inversión, la red queda chica",
+   "La ciudad crece y el cemento reduce la infiltración: baja más agua a otros barrios",
+   "Suben las pérdidas de comercios, trabajadores y del propio Estado, que repara calles"
+  ],
+  "conceptos": [
+   [
+    "Bien público",
+    "Bien no rival y no excluible: el mercado casi no lo ofrece."
+   ],
+   [
+    "Problema del polizón (free rider)",
+    "Beneficiarse de algo sin pagarlo, esperando que paguen los demás."
+   ],
+   [
+    "Externalidad negativa",
+    "Costo que una actividad impone a terceros, como el agua que un edificio desvía al barrio de abajo."
+   ],
+   [
+    "Costo de oportunidad",
+    "Lo que se deja de hacer al usar los recursos en otra cosa: invertir en drenaje deja menos para escuelas o rutas."
+   ]
+  ],
+  "diagramas": [
+   "externalidad"
+  ],
+  "rel": [
+   "bomberos-bien-publico",
+   "temporal-comercio-seguros",
+   "prestamos-externos-1648"
+  ],
+  "pregunta": {
+   "q": "¿Por qué una empresa privada difícilmente construiría por su cuenta la red de desagüe de un barrio?",
+   "opts": [
+    "Porque no puede excluir a los vecinos que no paguen",
+    "Porque el desagüe es un bien inferior",
+    "Porque la demanda de drenaje es perfectamente elástica",
+    "Porque el drenaje es un bien rival"
+   ],
+   "ok": 0,
+   "fb": "La red protege a todos los vecinos, paguen o no. Al no poder excluir, la empresa no puede cobrar a cada usuario y el mercado no provee el servicio."
+  },
+  "evaluacion": {
+   "ganan": [
+    [
+     "Vecinos y comercios de zonas inundables",
+     "Con más drenaje pierden menos mercadería, menos horas de trabajo y menos días sin circular."
+    ],
+    [
+     "El Estado, con el tiempo",
+     "Gasta menos en reparar pavimentos que el agua deteriora."
+    ]
+   ],
+   "pierden": [
+    [
+     "Contribuyentes actuales",
+     "Pagan una obra muy cara cuyos beneficios se reparten en décadas."
+    ],
+    [
+     "Desarrolladores inmobiliarios",
+     "Si se les exige retener el agua de lluvia, suben sus costos de construcción."
+    ]
+   ],
+   "corto": "Lo urgente es asistir a las familias afectadas y mejorar las alertas; una red nueva no se construye en meses.",
+   "largo": "Con inversión sostenida bajan los daños de cada lluvia fuerte y sube la capacidad productiva de la ciudad. Sin ella, el crecimiento urbano agrava el problema.",
+   "supuestos": [
+    "Que la estimación de 2014 siga siendo un orden de magnitud válido; el costo actual no se conoce",
+    "Que los municipios y el Gobierno central logren coordinarse",
+    "Que las obras reciban mantenimiento"
+   ],
+   "conclusion": "Hay un argumento fuerte para que el Estado financie el drenaje, porque es una falla de mercado. Pero con un déficit fiscal alto conviene empezar por los puntos críticos y sumar reglas para que los nuevos edificios retengan su propia agua."
+  }
+ },
+ {
+  "id": "maquila-nov-2026",
+  "fecha": "2026-12-21",
+  "medio": "Última Hora",
+  "url": "https://www.ultimahora.com/exportaciones-maquiladoras-superan-los-usd-1-430-millones-entre-enero-y-noviembre",
+  "titulo": "La maquila exporta un récord de US$ 1.430 millones hasta noviembre, un 23 % más que en 2025",
+  "unidad": "global",
+  "tema": "4.1",
+  "kc": "interdependencia",
+  "sector": [
+   "industria",
+   "comercio"
+  ],
+  "mundo": [
+   "brasil",
+   "argentina"
+  ],
+  "resumen": "Según el MIC y el CNIME, las exportaciones de la maquila sumaron US$ 1.430 millones entre enero y noviembre de 2026, un 23 % más que un año antes (US$ 267 millones más). Las importaciones del régimen fueron US$ 746 millones, con un superávit de US$ 684 millones. Brasil compra el 60 % y el sector emplea a 35.840 personas, 45 % mujeres.",
+  "contexto": "La maquila importa insumos sin aranceles, los transforma en Paraguay y vende el producto afuera, sobre todo a Brasil. Paraguay aprovecha su ventaja comparativa en costos (energía, impuestos y salarios más bajos que en Brasil) y la integración del Mercosur. Autopartes, confecciones, bebidas y aluminio explican el 68 % de las ventas. El crecimiento diversifica las exportaciones más allá de la soja y la carne, aunque la fuerte dependencia de un solo comprador expone al sector a la economía y al tipo de cambio de Brasil. El empleo creció mucho menos que las ventas (512 puestos más), señal de un sector más productivo pero también más automatizado.",
+  "datos": [
+   [
+    "US$ 1.430 M",
+    "Exportaciones de maquila (enero-noviembre 2026), récord"
+   ],
+   [
+    "+23 %",
+    "Frente al mismo periodo de 2025"
+   ],
+   [
+    "US$ 684 M",
+    "Superávit comercial del régimen"
+   ],
+   [
+    "60 %",
+    "Ventas que van a Brasil (Mercosur: 75 %)"
+   ],
+   [
+    "35.840",
+    "Empleos al cierre de noviembre (+512)"
+   ],
+   [
+    "30 %",
+    "Participación de las autopartes"
+   ]
+  ],
+  "clave": [
+   "US$ 1.430 M",
+   "exportó la maquila hasta noviembre"
+  ],
+  "fig": {
+   "k": "barras",
+   "u": "%",
+   "rows": [
+    [
+     "Brasil",
+     60,
+     1
+    ],
+    [
+     "Argentina",
+     14
+    ],
+    [
+     "Países Bajos",
+     10
+    ],
+    [
+     "EE.UU.",
+     5
+    ],
+    [
+     "Bolivia",
+     3
+    ],
+    [
+     "Chile",
+     3
+    ]
+   ]
+  },
+  "cap": "Destino de las exportaciones de maquila (enero-noviembre 2026, % del total): Brasil concentra el 60 %.",
+  "pasos": [
+   "Empresas extranjeras traen insumos sin aranceles bajo el régimen de maquila",
+   "Aprovechan costos más bajos en Paraguay que en Brasil",
+   "Producen autopartes, ropa, bebidas y aluminio",
+   "Exportan sobre todo al Mercosur",
+   "Suben las exportaciones, el superávit y el empleo formal"
+  ],
+  "conceptos": [
+   [
+    "Ventaja comparativa",
+    "Producir un bien con menor costo de oportunidad que otro país."
+   ],
+   [
+    "Maquila",
+    "Régimen que permite importar insumos sin impuestos para transformarlos y exportar."
+   ],
+   [
+    "Diversificación de exportaciones",
+    "Vender más tipos de bienes para depender menos de pocos productos."
+   ],
+   [
+    "Concentración de mercados",
+    "Depender de pocos compradores, lo que aumenta el riesgo."
+   ]
+  ],
+  "diagramas": [
+   "exportaciones",
+   "tipo-cambio"
+  ],
+  "rel": [
+   "maquila",
+   "certificado-origen-nov",
+   "uip-industria-2026"
+  ],
+  "pregunta": {
+   "q": "¿Qué riesgo tiene que el 60 % de la maquila se venda a Brasil?",
+   "opts": [
+    "Una recesión o una devaluación en Brasil reduciría mucho las ventas del sector",
+    "Brasil puede fijar el tipo de cambio paraguayo",
+    "Paraguay pierde su ventaja comparativa automáticamente",
+    "Las importaciones de insumos pagarían más aranceles"
+   ],
+   "ok": 0,
+   "fb": "Con un comprador tan dominante, la demanda de la maquila depende del ingreso y del real brasileño: si Brasil se frena o el real se deprecia, los productos paraguayos se venden menos."
+  },
+  "evaluacion": {
+   "ganan": [
+    [
+     "Trabajadores de la maquila",
+     "35.840 empleos formales, casi la mitad de mujeres."
+    ],
+    [
+     "Economía paraguaya",
+     "Más divisas y exportaciones industriales, menos dependencia de la soja."
+    ]
+   ],
+   "pierden": [
+    [
+     "Industria brasileña competidora",
+     "Parte de la producción se traslada a Paraguay."
+    ],
+    [
+     "Estado (a corto plazo)",
+     "Renuncia a aranceles e impuestos sobre los insumos importados."
+    ]
+   ],
+   "corto": "El sector cierra 2026 con récord y superávit; el empleo crece poco porque las ventas suben más rápido que las contrataciones.",
+   "largo": "Si se diversifican los destinos y se mejora la energía y la logística, la maquila puede ser un motor de industrialización; si depende solo de costos bajos y de Brasil, es vulnerable a cambios en ese país.",
+   "supuestos": [
+    "Que Brasil mantenga su demanda y el real no se deprecie fuerte",
+    "Que Paraguay conserve sus ventajas de costos y de energía"
+   ],
+   "conclusion": "La maquila muestra los beneficios del comercio basado en la ventaja comparativa, pero su concentración en Brasil y su bajo efecto en el empleo piden prudencia."
+  }
+ },
+ {
   "id": "trigo-superficie-2026",
   "fecha": "2026-12-21",
   "medio": "Revista Plus",
