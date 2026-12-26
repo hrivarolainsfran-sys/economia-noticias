@@ -1,5 +1,889 @@
 [
  {
+  "id": "subsidio-transporte-obras",
+  "fecha": "2026-12-23",
+  "medio": "Última Hora",
+  "url": "https://www.ultimahora.com/pgn-2026-sacan-g-46-000-millones-de-obras-para-pagar-subsidios-a-transportistas",
+  "titulo": "Sacan G. 46.000 millones de obras para subsidiar el pasaje: el costo de oportunidad de un boleto barato",
+  "unidad": "micro",
+  "tema": "2.7",
+  "kc": "eleccion",
+  "inst": [
+   "mef"
+  ],
+  "resumen": "El Decreto 7382 pasó unos G. 45.935 millones (US$ 7,4 millones) de inversión física del Ministerio de Obras Públicas al subsidio del transporte de pasajeros, según Última Hora. El subsidio ya sumaba G. 366.034 millones hasta octubre, 11,1 % más que un año antes. Para 2027 se prevén hasta G. 493.943 millones, un 35 % más que lo aprobado para 2026, financiados con deuda.",
+  "contexto": "El Estado paga a las empresas de buses una parte del costo de cada viaje para que el pasajero pague menos. En el diagrama, el subsidio desplaza la oferta a la derecha: baja el precio para el usuario y sube la cantidad de viajes frente a un mercado sin subsidio. Pero ese dinero sale de algún lado: esta vez, de máquinas y obras de uso público, y se paga con deuda. Eso es costo de oportunidad. Además, según el diario, el pago mensual subió casi 60 % entre enero y octubre mientras cae la cantidad de usuarios. Para Mauricio Maluff, de la organización de pasajeros Opama, eso es un «fracaso» del sistema.",
+  "datos": [
+   [
+    "G. 45.935 M",
+    "Dinero que pasa de obras y equipos a subsidios (≈ US$ 7,4 M)"
+   ],
+   [
+    "G. 366.034 M",
+    "Subsidio pagado de enero a octubre de 2026 (≈ US$ 59,2 M)"
+   ],
+   [
+    "+11,1 %",
+    "Aumento frente a enero-octubre de 2025"
+   ],
+   [
+    "G. 28.930 M → G. 46.072 M",
+    "Pago mensual, de enero a octubre de 2026"
+   ],
+   [
+    "G. 493.943 M",
+    "Subsidio previsto para 2027 (+35 % frente a lo aprobado para 2026)"
+   ],
+   [
+    "100 %",
+    "Parte del subsidio de 2027 que se financiaría con deuda"
+   ]
+  ],
+  "clave": [
+   "G. 46.000 M",
+   "pasan de obras a subsidios al transporte"
+  ],
+  "fig": {
+   "k": "mercado",
+   "mueve": "O",
+   "dir": 1
+  },
+  "cap": "El subsidio baja el costo de las empresas de buses y desplaza la oferta (O) a la derecha: el pasajero paga menos y se hacen más viajes, pero el Estado cubre la diferencia.",
+  "pasos": [
+   "El Estado fija un pasaje menor que el costo del viaje",
+   "Paga la diferencia a las empresas de buses",
+   "El costo del sistema sube y el subsidio crece",
+   "El MOPC saca dinero de obras y equipos para pagarlo",
+   "Se viaja más barato hoy, con menos inversión y más deuda"
+  ],
+  "conceptos": [
+   [
+    "Subsidio",
+    "Pago del Estado a los productores que baja sus costos y el precio para el consumidor."
+   ],
+   [
+    "Costo de oportunidad",
+    "Valor de la mejor alternativa a la que se renuncia."
+   ],
+   [
+    "Gasto corriente",
+    "Gasto que se consume en el año, como subsidios y salarios."
+   ],
+   [
+    "Gasto de capital",
+    "Gasto en bienes que duran, como obras y máquinas."
+   ]
+  ],
+  "diagramas": [
+   "oferta-demanda",
+   "politica-fiscal"
+  ],
+  "rel": [
+   "pasaje-subsidio",
+   "petropar-descuento-navidad",
+   "vialeras-300m",
+   "deficit-2026-mef"
+  ],
+  "pregunta": {
+   "q": "Un subsidio por viaje a las empresas de buses, ¿qué efecto tiene en el diagrama de oferta y demanda?",
+   "opts": [
+    "Desplaza la oferta a la derecha: baja el precio para el usuario y suben los viajes",
+    "Desplaza la demanda a la izquierda: baja la cantidad de viajes",
+    "Desplaza la oferta a la izquierda: sube el precio",
+    "No mueve ninguna curva porque paga el Estado"
+   ],
+   "ok": 0,
+   "fb": "El subsidio reduce el costo de ofrecer cada viaje, así que la oferta se desplaza a la derecha. El costo lo paga el Estado."
+  },
+  "evaluacion": {
+   "ganan": [
+    [
+     "Pasajeros",
+     "Pagan un boleto menor que el costo real del viaje, algo que pesa más en los hogares de bajos ingresos."
+    ],
+    [
+     "Empresas de transporte",
+     "Reciben un ingreso estable aunque haya menos usuarios."
+    ]
+   ],
+   "pierden": [
+    [
+     "Usuarios de obras públicas",
+     "Hay menos dinero para máquinas y construcciones."
+    ],
+    [
+     "Contribuyentes futuros",
+     "Pagarán con intereses un gasto que se consume hoy."
+    ]
+   ],
+   "corto": "El pago evita una suba del pasaje o un recorte del servicio, en un momento en que los hogares gastan menos.",
+   "largo": "Si el subsidio crece y los usuarios bajan, cada viaje le cuesta más al Estado; sin mejor calidad, la gente seguirá pasando al auto o a la moto, con más tráfico y contaminación.",
+   "supuestos": [
+    "Que las empresas trasladen todo el subsidio al precio",
+    "Que el dinero de obras se habría usado de forma eficiente"
+   ],
+   "conclusion": "Subsidiar el transporte se justifica por equidad y por sus beneficios para la ciudad, pero pagarlo con deuda y con dinero de obras es difícil de sostener si no se exige un mejor servicio a cambio."
+  }
+ },
+ {
+  "id": "cemento-inundacion",
+  "fecha": "2026-12-24",
+  "medio": "La Tribuna",
+  "url": "https://www.latribuna.com.py/negocios/economia/2026/12/24/inundaciones-frenan-obras-y-provocan-escasez-de-cemento/",
+  "titulo": "Casi no se consigue cemento: la inundación golpea a la oferta y las constructoras compran por adelantado",
+  "unidad": "micro",
+  "tema": "2.2",
+  "kc": "escasez",
+  "sector": [
+   "industria"
+  ],
+  "resumen": "En el mercado prácticamente no se consigue cemento por problemas de transporte y porque el agua entró en fábricas, advirtió Gustavo Masi Díaz Benza, de la cámara de la construcción Capaco, según La Tribuna. También cae la producción de arena y ladrillos. Hay obras paradas en San Pedro, Itapúa y Concepción.",
+  "contexto": "La oferta de un bien depende de sus costos, de los insumos, de la tecnología y también del clima. Aquí fallan varios a la vez: plantas inundadas, rutas cortadas y cortes de luz que pararon las ladrilleras. Eso desplaza la curva de oferta a la izquierda. Al mismo tiempo, comerciantes y constructoras compran más arena por miedo a quedarse sin material, y esas expectativas empujan la demanda a la derecha. Los dos movimientos presionan el precio hacia arriba. El artículo habla de escasez y no da precios: si el precio no sube enseguida, el ajuste se ve en faltantes. A esto se suma un problema de caja: de US$ 300 millones prometidos por el Estado para noviembre y diciembre, se habían pagado US$ 46 millones.",
+  "datos": [
+   [
+    "3",
+    "Departamentos con obras suspendidas por el agua (San Pedro, Itapúa y Concepción)"
+   ],
+   [
+    "US$ 300 M",
+    "Pagos a contratistas prometidos por el Gobierno para noviembre y diciembre"
+   ],
+   [
+    "US$ 46 M",
+    "Lo pagado hasta el 23 de diciembre"
+   ],
+   [
+    "US$ 60 M",
+    "Otro desembolso que esperaba el sector"
+   ],
+   [
+    "US$ 194 M",
+    "Lo que quedaría pendiente incluso con ese pago"
+   ]
+  ],
+  "clave": [
+   "3",
+   "departamentos con obras paradas por el agua"
+  ],
+  "fig": {
+   "k": "mercado",
+   "mueve": "O",
+   "dir": -1
+  },
+  "cap": "Fábricas inundadas y rutas cortadas desplazan la oferta (O) de cemento a la izquierda: al precio inicial falta producto y el precio de equilibrio sube.",
+  "pasos": [
+   "El agua entra en fábricas y corta rutas",
+   "Se produce y se transporta menos cemento, arena y ladrillo",
+   "La oferta se desplaza a la izquierda",
+   "Las constructoras compran antes por temor a la escasez",
+   "Presión sobre los precios y obras paradas"
+  ],
+  "conceptos": [
+   [
+    "Determinantes de la oferta",
+    "Factores distintos del precio que mueven la curva: costos, clima, tecnología, impuestos."
+   ],
+   [
+    "Escasez en el mercado",
+    "Situación en la que, al precio actual, se demanda más de lo que se ofrece."
+   ],
+   [
+    "Expectativas",
+    "Lo que la gente cree que pasará; cambia sus compras de hoy."
+   ],
+   [
+    "Bienes complementarios",
+    "Bienes que se usan juntos, como el cemento y la arena."
+   ]
+  ],
+  "diagramas": [
+   "oferta-demanda",
+   "da-oa-oacp"
+  ],
+  "rel": [
+   "vialeras-300m",
+   "soja-inundacion-logistica",
+   "apagon-ande-temporal",
+   "desague-pluvial-asuncion"
+  ],
+  "pregunta": {
+   "q": "Si cae la oferta de cemento y a la vez las constructoras compran por adelantado, ¿qué pasa con el equilibrio?",
+   "opts": [
+    "El precio sube; la cantidad puede subir o bajar según qué curva se mueva más",
+    "El precio baja y la cantidad sube",
+    "El precio no cambia porque los efectos se anulan",
+    "La cantidad sube con seguridad y el precio baja"
+   ],
+   "ok": 0,
+   "fb": "Menos oferta y más demanda empujan el precio hacia arriba. La cantidad depende de cuál de los dos desplazamientos es más grande."
+  },
+  "evaluacion": {
+   "ganan": [
+    [
+     "Vendedores con stock",
+     "Pueden vender lo que ya tienen en un mercado con poco producto."
+    ]
+   ],
+   "pierden": [
+    [
+     "Constructoras",
+     "Tienen obras paradas, costos fijos y pagos del Estado pendientes."
+    ],
+    [
+     "Albañiles y trabajadores independientes",
+     "Sin obras no hay jornales, y muchos no tienen un ingreso alternativo."
+    ],
+    [
+     "Familias damnificadas",
+     "Reparar sus casas será más difícil sin materiales."
+    ]
+   ],
+   "corto": "La oferta es muy inelástica mientras duren el agua y los cortes: habrá faltantes, demoras y presión sobre los precios.",
+   "largo": "Cuando bajen los ríos la producción se recupera, y la reconstrucción aumentará la demanda de materiales; convendría que fábricas y depósitos estén en zonas menos expuestas.",
+   "supuestos": [
+    "Que no se pueda importar cemento rápido, porque también hay pasos de frontera cerrados",
+    "Que las plantas no tengan daños permanentes"
+   ],
+   "conclusion": "Es un choque de oferta temporal, pero cae sobre un sector que ya estaba débil por los atrasos del Estado: pagar lo adeudado ayudaría a retomar las obras cuando vuelva el cemento."
+  }
+ },
+ {
+  "id": "inversiones-record-incentivos",
+  "fecha": "2026-12-24",
+  "medio": "Revista Plus",
+  "url": "https://revistaplus.com.py/2026/12/24/inversiones-aprobadas-superan-los-us-2-167-millones-y-marcan-un-record-historico/",
+  "titulo": "Récord de inversiones con incentivos fiscales: US$ 2.167 millones aprobados, pero todavía en el papel",
+  "unidad": "macro",
+  "tema": "3.7",
+  "kc": "intervencion",
+  "sector": [
+   "industria"
+  ],
+  "resumen": "El Consejo de Inversiones autorizó 207 proyectos por US$ 2.167,2 millones en 2026, el mayor número y el mayor monto desde que existe el régimen de incentivos fiscales, según Revista Plus. Prevén 5.881 empleos y el 88,9 % del capital es nacional. En la última sesión del año se aprobaron 15 proyectos que suman el 64 % del total.",
+  "contexto": "El régimen baja impuestos a quien invierte para que las empresas amplíen su capacidad. Es una política del lado de la oferta: si las inversiones se concretan, la economía puede producir más y la OALP se desplaza a la derecha. Pero hay tres cuidados. Los montos son proyectados, no ejecutados. El récord depende mucho de una sola tanda: 15 proyectos por US$ 1.387,7 millones que prevén solo 381 empleos, es decir, inversiones que usan mucho capital y poco trabajo. Y cada incentivo es un impuesto que el Estado deja de cobrar, justo cuando el déficit es alto y se discute si revisar las exoneraciones.",
+  "datos": [
+   [
+    "US$ 2.167,2 M",
+    "Inversión proyectada aprobada en 2026 (récord)"
+   ],
+   [
+    "207",
+    "Proyectos aprobados (+27,8 % frente al récord de 2015, que fue de 162)"
+   ],
+   [
+    "5.881",
+    "Empleos previstos"
+   ],
+   [
+    "88,9 %",
+    "Parte del capital que es nacional"
+   ],
+   [
+    "US$ 1.387,7 M",
+    "Aprobados en la última sesión: 15 proyectos, 64 % del total"
+   ],
+   [
+    "381",
+    "Empleos previstos en esos 15 proyectos"
+   ]
+  ],
+  "clave": [
+   "US$ 2.167 M",
+   "en inversiones aprobadas con incentivos fiscales en 2026"
+  ],
+  "fig": {
+   "k": "oalp"
+  },
+  "cap": "Si los proyectos se ejecutan, aumenta el stock de capital y la capacidad de producir: la OALP se desplaza a la derecha y crece el producto potencial.",
+  "pasos": [
+   "El Estado ofrece pagar menos impuestos a quien invierte",
+   "Sube la rentabilidad esperada de los proyectos",
+   "Las empresas presentan más planes de inversión",
+   "Si se ejecutan, crece el stock de capital",
+   "La OALP se desplaza a la derecha y sube la producción potencial"
+  ],
+  "conceptos": [
+   [
+    "Política del lado de la oferta",
+    "Medida que busca aumentar la capacidad productiva de la economía."
+   ],
+   [
+    "Incentivo fiscal",
+    "Rebaja o exoneración de impuestos para fomentar una actividad."
+   ],
+   [
+    "Stock de capital",
+    "Máquinas, edificios y equipos que se usan para producir."
+   ],
+   [
+    "Gasto tributario",
+    "Lo que el Estado deja de recaudar por dar beneficios fiscales."
+   ]
+  ],
+  "diagramas": [
+   "politicas-oferta",
+   "politica-fiscal"
+  ],
+  "rel": [
+   "reforma-impuestos-10-10-10",
+   "ied-record",
+   "maquila-nov-2026",
+   "pib-3t-2026"
+  ],
+  "pregunta": {
+   "q": "¿Cuándo se desplaza la OALP a la derecha por este régimen de incentivos?",
+   "opts": [
+    "Cuando los proyectos se ejecutan y aumenta la capacidad de producir",
+    "Cuando el Consejo firma la aprobación",
+    "Cuando baja la recaudación",
+    "Cuando suben los precios"
+   ],
+   "ok": 0,
+   "fb": "La aprobación es un plan. La capacidad productiva solo aumenta cuando se instalan las máquinas y las plantas."
+  },
+  "evaluacion": {
+   "ganan": [
+    [
+     "Empresas que invierten",
+     "Pagan menos impuestos y recuperan antes su inversión."
+    ],
+    [
+     "Trabajadores contratados",
+     "Se prevén 5.881 puestos nuevos."
+    ]
+   ],
+   "pierden": [
+    [
+     "Estado",
+     "Deja de cobrar impuestos en un año con déficit alto."
+    ],
+    [
+     "Empresas sin beneficio",
+     "Compiten con rivales que pagan menos impuestos."
+    ]
+   ],
+   "corto": "La compra de máquinas y la construcción de plantas elevan la inversión y la demanda agregada, aunque parte del gasto se va en importaciones.",
+   "largo": "Si los proyectos se concretan, suben la capacidad y la productividad; el resultado depende de cuántas inversiones no se habrían hecho sin el incentivo.",
+   "supuestos": [
+    "Que los proyectos aprobados se ejecuten",
+    "Que los incentivos hayan cambiado la decisión de invertir",
+    "Que haya energía, rutas y trabajadores capacitados"
+   ],
+   "conclusion": "El récord muestra interés por invertir, sobre todo de empresarios locales, pero no es todavía producción ni empleo: hay que comparar lo ejecutado con los impuestos que el Estado dejó de cobrar."
+  }
+ },
+ {
+  "id": "reservas-diciembre-2026",
+  "fecha": "2026-12-23",
+  "medio": "MarketData",
+  "url": "https://marketdata.com.py/noticias/reservas-internacionales-consolidan-su-recuperacion-en-diciembre-y-superan-los-usd-11-090-millones-157961/",
+  "titulo": "Las reservas internacionales se recuperan a US$ 11.092 millones, pero siguen lejos del máximo de agosto",
+  "unidad": "global",
+  "tema": "4.6",
+  "kc": "cambio",
+  "inst": [
+   "bcp"
+  ],
+  "resumen": "Las reservas internacionales netas del BCP llegaron a US$ 11.091,7 millones el 18 de diciembre, US$ 55,8 millones más que una semana antes, según MarketData. Habían bajado de US$ 11.740,1 millones en agosto a US$ 10.981,8 millones en noviembre. Hoy están 0,71 % por encima del cierre de 2025.",
+  "contexto": "Las reservas son los activos externos que guarda el banco central: sobre todo dólares, y también oro. Sirven como un seguro: permiten atender necesidades de dólares y suavizar movimientos bruscos del tipo de cambio. En la balanza de pagos, sus cambios aparecen en la cuenta financiera. El nivel de noviembre, el mes de la crisis de Ueno, fue el más bajo de los datos que cita el artículo, y en diciembre el saldo empezó a subir. El artículo explica la última suba desde lo contable: los activos en dólares crecieron US$ 84,5 millones y el valor del oro bajó US$ 20,6 millones. No dice si el BCP compró dólares, así que no se puede afirmar.",
+  "datos": [
+   [
+    "US$ 11.091,7 M",
+    "Reservas netas al 18 de diciembre (dato preliminar)"
+   ],
+   [
+    "+US$ 55,8 M",
+    "Aumento en una semana (+0,51 %)"
+   ],
+   [
+    "US$ 11.740,1 M",
+    "Nivel de agosto, el máximo del año"
+   ],
+   [
+    "US$ 10.981,8 M",
+    "Nivel de noviembre"
+   ],
+   [
+    "−5,5 %",
+    "Distancia frente al máximo de agosto"
+   ],
+   [
+    "83,5 %",
+    "Parte de las reservas en activos en dólares"
+   ],
+   [
+    "8,7 %",
+    "Parte de las reservas en oro"
+   ]
+  ],
+  "clave": [
+   "US$ 11.092 M",
+   "en reservas internacionales al 18 de diciembre"
+  ],
+  "fig": {
+   "k": "barras",
+   "u": "US$ M",
+   "rows": [
+    [
+     "Agosto",
+     11740.1
+    ],
+    [
+     "Setiembre",
+     11528.5
+    ],
+    [
+     "Octubre",
+     11271.5
+    ],
+    [
+     "Noviembre",
+     10981.8
+    ],
+    [
+     "18 dic",
+     11091.7,
+     1
+    ]
+   ]
+  },
+  "cap": "Reservas internacionales netas del BCP en 2026: caen tres meses seguidos desde el máximo de agosto y empiezan a recuperarse en diciembre.",
+  "pasos": [
+   "Entre setiembre y noviembre las reservas bajan",
+   "En diciembre suben los activos del BCP en dólares",
+   "El valor del oro baja y compensa una parte",
+   "El saldo neto sube a US$ 11.092 millones",
+   "El BCP tiene más margen para moderar saltos del dólar"
+  ],
+  "conceptos": [
+   [
+    "Reservas internacionales",
+    "Activos en moneda extranjera y oro que administra el banco central."
+   ],
+   [
+    "Balanza de pagos",
+    "Registro de todas las transacciones de un país con el resto del mundo."
+   ],
+   [
+    "Cuenta financiera",
+    "Parte de la balanza de pagos que registra inversiones, préstamos y cambios de reservas."
+   ],
+   [
+    "Tipo de cambio flotante administrado",
+    "El mercado fija el precio del dólar, pero el banco central interviene a veces."
+   ]
+  ],
+  "diagramas": [
+   "tipo-cambio"
+  ],
+  "rel": [
+   "bcp-cambiaria",
+   "dolar-6600",
+   "guarani-cae",
+   "dcr-crecimiento-2027"
+  ],
+  "pregunta": {
+   "q": "Si el guaraní se deprecia de golpe, ¿cómo puede el BCP usar sus reservas para frenarlo?",
+   "opts": [
+    "Vende dólares y compra guaraníes, lo que aumenta la demanda de guaraníes",
+    "Compra dólares y vende guaraníes",
+    "Imprime más guaraníes para comprar oro",
+    "Baja la tasa de interés"
+   ],
+   "ok": 0,
+   "fb": "Al vender dólares recibe guaraníes: sube la demanda de guaraníes y se frena la depreciación. A cambio, las reservas bajan."
+  },
+  "evaluacion": {
+   "ganan": [
+    [
+     "Importadores y deudores en dólares",
+     "Un banco central con reservas puede evitar saltos bruscos del dólar."
+    ],
+    [
+     "Estado",
+     "Más respaldo mejora la confianza de quienes le prestan."
+    ]
+   ],
+   "pierden": [
+    [
+     "Economía en general, por el costo de oportunidad",
+     "El dinero guardado en activos seguros rinde poco y no financia otros usos."
+    ]
+   ],
+   "corto": "El nivel actual da margen para moderar la volatilidad del dólar; el saldo de fin de año todavía puede cambiar.",
+   "largo": "Mantener reservas altas depende de que sigan entrando dólares por exportaciones, inversión y deuda; usarlas para defender un precio del dólar que no se sostiene las agotaría.",
+   "supuestos": [
+    "Que los datos preliminares se confirmen",
+    "Que las inundaciones no reduzcan mucho las exportaciones de 2027"
+   ],
+   "conclusion": "La recuperación es una buena señal después de noviembre, pero es pequeña: las reservas protegen contra un golpe pasajero y no reemplazan a una economía que genere dólares."
+  }
+ },
+ {
+  "id": "asoban-regulacion",
+  "fecha": "2026-11-14",
+  "medio": "La Nación",
+  "url": "https://www.lanacion.com.py/negocios/2026/11/14/el-bcp-flexibilizo-regulaciones-para-facilitar-crecimiento-de-ueno-bank-afirma-directivo-de-asoban/",
+  "titulo": "Asoban: el BCP dio a Ueno reglas más flexibles que al resto",
+  "unidad": "micro",
+  "tema": "2.10",
+  "kc": "intervencion",
+  "inst": [
+   "bcp"
+  ],
+  "resumen": "José Brítez, vicepresidente de la Asociación de Bancos (Asoban), afirmó que el BCP flexibilizó la regulación para Ueno Bank tras su fusión con Visión Banco: según él, no se reconocieron las pérdidas de su cartera ni se exigió más capital, así que su índice de solvencia «no estaba transparentado». También criticó a las calificadoras de riesgo, que daban buenas notas al banco.",
+  "contexto": "El caso muestra un problema de información asimétrica: el banco y el regulador sabían más sobre su solvencia que los depositantes. Si un banco publica cifras que no reflejan sus pérdidas, el público no puede distinguir entre un banco sano y uno débil, y elige mal dónde poner su dinero. Por eso existen la regulación bancaria y las calificadoras: reducir esa asimetría. Brítez comparó la situación con un semáforo: un banco veía luces rojas, amarillas y verdes, y otro veía todo en verde, lo que según él también distorsionó la competencia. Según La Nación, las autoridades que intervinieron el banco están procesadas; esas acusaciones están en manos de la justicia.",
+  "datos": [
+   [
+    "3 nov 2026",
+    "Inicio de la resolución de Ueno Bank"
+   ],
+   [
+    "Visión Banco",
+    "Banco con el que Ueno se había fusionado"
+   ]
+  ],
+  "clave": [
+   "«todo en verde»",
+   "así veía Asoban la regulación de Ueno"
+  ],
+  "fig": {
+   "k": "mercado",
+   "mueve": "D",
+   "dir": 1
+  },
+  "cap": "Si los depositantes creen que el banco es más seguro de lo que es, su demanda de depósitos D pasa a D₂: depositan más de lo que harían con información completa.",
+  "pasos": [
+   "El regulador flexibiliza reglas y no exige reconocer pérdidas",
+   "Los indicadores del banco se ven mejor de lo real",
+   "Los depositantes no pueden ver el riesgo verdadero (información asimétrica)",
+   "Depositan más de lo que harían con información completa",
+   "Cuando el problema aparece, la pérdida se reparte entre depositantes, Fondo de Garantía y contribuyentes"
+  ],
+  "conceptos": [
+   [
+    "Información asimétrica",
+    "Cuando una parte de una transacción sabe más que la otra."
+   ],
+   [
+    "Índice de solvencia",
+    "Relación entre el capital de un banco y sus activos de riesgo; muestra si puede absorber pérdidas."
+   ],
+   [
+    "Calificadora de riesgo",
+    "Empresa que evalúa la capacidad de pago de un emisor y le pone una nota."
+   ],
+   [
+    "Falla del gobierno",
+    "Cuando la intervención del Estado empeora la asignación de recursos en lugar de mejorarla."
+   ]
+  ],
+  "diagramas": [
+   "oferta-demanda"
+  ],
+  "rel": [
+   "ueno-morosidad",
+   "ueno-intervencion",
+   "bcp-caballero"
+  ],
+  "pregunta": {
+   "q": "¿Qué falla de mercado describe Asoban cuando dice que la solvencia de Ueno «no estaba transparentada»?",
+   "opts": [
+    "Información asimétrica",
+    "Externalidad positiva",
+    "Bien público",
+    "Monopolio natural"
+   ],
+   "ok": 0,
+   "fb": "Los depositantes no tenían la misma información que el banco sobre su riesgo real: es información asimétrica, que la regulación debería corregir."
+  },
+  "evaluacion": {
+   "ganan": [
+    [
+     "Bancos competidores (si se corrige)",
+     "Una regulación pareja les permite competir en igualdad."
+    ],
+    [
+     "Depositantes a futuro",
+     "Más transparencia les permite elegir mejor dónde ahorrar."
+    ]
+   ],
+   "pierden": [
+    [
+     "Depositantes y empresas de Ueno",
+     "Confiaron en indicadores que, según Asoban, no mostraban el riesgo real."
+    ],
+    [
+     "El BCP",
+     "Pierde credibilidad como supervisor."
+    ],
+    [
+     "Calificadoras de riesgo",
+     "Su reputación queda cuestionada."
+    ]
+   ],
+   "corto": "Más presión para revisar cómo supervisa el BCP y para que los bancos publiquen datos más claros.",
+   "largo": "Si se refuerza la supervisión, baja el riesgo de otra crisis; si no, la desconfianza puede encarecer el crédito para todo el sistema.",
+   "supuestos": [
+    "Es la opinión de un directivo de Asoban, no una conclusión oficial",
+    "Las responsabilidades penales las decide la justicia"
+   ],
+   "conclusion": "La crítica muestra por qué la regulación bancaria es necesaria ante la información asimétrica, pero también que una mala regulación puede ser una falla del gobierno; la respuesta es supervisar con reglas iguales para todos."
+  }
+ },
+ {
+  "id": "bcp-cambiaria",
+  "fecha": "2026-11-10",
+  "medio": "Última Hora",
+  "url": "https://www.ultimahora.com/nuevo-titular-de-bcp-dice-que-apuntan-a-recuperar-credibilidad-e-intervenir-en-tipo-de-cambio",
+  "titulo": "El nuevo presidente del BCP abre la puerta a comprar dólares",
+  "unidad": "global",
+  "tema": "4.5",
+  "kc": "intervencion",
+  "inst": [
+   "bcp"
+  ],
+  "resumen": "Jorge Schreiner, nuevo presidente del Banco Central del Paraguay, dijo en su primera conferencia que su prioridad es recuperar la credibilidad del BCP y que se revisará la política cambiaria. Según Última Hora, hasta ahora el BCP solo vendía dólares; ahora podría también comprarlos a los bancos para estabilizar la cotización cuando hay muchas exportaciones, saltos bruscos o especulación, como permite la ley orgánica del BCP.",
+  "contexto": "Paraguay tiene un tipo de cambio flotante: el precio del dólar lo fija la oferta y la demanda, pero el BCP puede intervenir para suavizar movimientos fuertes (flotación administrada). Durante 2026 el guaraní se apreció y los exportadores reclamaron pérdida de competitividad; con la crisis de Ueno el dólar saltó y luego volvió a bajar. Comprar dólares con guaraníes aumenta la oferta de guaraníes y frena su apreciación; vender dólares hace lo contrario. Schreiner aclaró que la meta principal sigue siendo controlar la inflación.",
+  "datos": [
+   [
+    "Art. 50",
+    "Artículo de la Ley 489/95 que regula la intervención cambiaria"
+   ],
+   [
+    "3",
+    "Casos en que el BCP intervendría: mucha exportación, saltos bruscos o especulación"
+   ],
+   [
+    "2028",
+    "Hasta cuando dura el mandato de Schreiner"
+   ]
+  ],
+  "clave": [
+   "Compra y venta",
+   "de dólares por el BCP"
+  ],
+  "fig": {
+   "k": "divisas",
+   "mueve": "O",
+   "dir": 1
+  },
+  "cap": "Si el BCP compra dólares pagando con guaraníes, aumenta la oferta de guaraníes (O a la derecha) y el guaraní se aprecia menos.",
+  "pasos": [
+   "Entran muchos dólares por exportaciones y el guaraní se aprecia",
+   "El BCP compra dólares a los bancos pagando con guaraníes",
+   "Aumenta la oferta de guaraníes en el mercado de divisas",
+   "El guaraní se aprecia menos y los exportadores reciben más guaraníes por dólar",
+   "El BCP acumula reservas internacionales"
+  ],
+  "conceptos": [
+   [
+    "Flotación administrada",
+    "Tipo de cambio de mercado con intervenciones del banco central para evitar saltos."
+   ],
+   [
+    "Apreciación",
+    "Cuando la moneda nacional sube de valor frente a otra."
+   ],
+   [
+    "Reservas internacionales",
+    "Divisas que guarda el banco central para intervenir y dar confianza."
+   ],
+   [
+    "Credibilidad",
+    "Confianza en que el banco central cumplirá lo que anuncia."
+   ]
+  ],
+  "diagramas": [
+   "tipo-cambio",
+   "politica-monetaria"
+  ],
+  "rel": [
+   "dolar-6600",
+   "guarani-cae",
+   "bcp-caballero"
+  ],
+  "pregunta": {
+   "q": "Si el BCP compra dólares pagando con guaraníes, ¿qué pasa en el mercado del guaraní?",
+   "opts": [
+    "Aumenta la oferta de guaraníes y el guaraní se aprecia menos (o se deprecia)",
+    "Aumenta la demanda de guaraníes y el guaraní se aprecia",
+    "Baja la oferta de guaraníes y el guaraní se aprecia",
+    "No cambia nada porque el tipo de cambio es fijo"
+   ],
+   "ok": 0,
+   "fb": "Al pagar con guaraníes, el BCP pone más guaraníes en el mercado: la curva de oferta de guaraníes se desplaza a la derecha y su precio en dólares baja."
+  },
+  "evaluacion": {
+   "ganan": [
+    [
+     "Exportadores",
+     "Un guaraní menos apreciado les da más guaraníes por cada dólar vendido."
+    ],
+    [
+     "El BCP",
+     "Suma reservas internacionales para enfrentar futuras crisis."
+    ]
+   ],
+   "pierden": [
+    [
+     "Importadores y consumidores",
+     "Los bienes importados no se abaratan tanto."
+    ],
+    [
+     "Control de la inflación",
+     "Emitir guaraníes para comprar dólares puede presionar los precios si no se esteriliza."
+    ]
+   ],
+   "corto": "Más previsibilidad en el mercado del dólar después de los saltos de noviembre.",
+   "largo": "Si el BCP compra en épocas de exportación y vende en crisis, el tipo de cambio se vuelve más estable, pero el mercado podría esperar que el BCP siempre lo proteja.",
+   "supuestos": [
+    "Que el Directorio apruebe el cambio de estrategia.",
+    "Que las intervenciones sean limitadas y no busquen fijar un precio."
+   ],
+   "conclusion": "Comprar y vender dólares solo para suavizar saltos es compatible con un tipo de cambio flotante; el riesgo es que se use para fijar un precio o que choque con la meta de inflación."
+  }
+ },
+ {
+  "id": "ueno-morosidad",
+  "fecha": "2026-11-10",
+  "medio": "ABC Color",
+  "url": "https://www.abc.com.py/economia/2026/11/10/creditos-irrecuperables-de-ueno-pasaron-de-010-a-1449-antes-de-la-crisis/",
+  "titulo": "Los créditos incobrables de Ueno llegaron a 14,49 % un año antes de la crisis",
+  "unidad": "micro",
+  "tema": "2.10",
+  "kc": "intervencion",
+  "inst": [
+   "bcp"
+  ],
+  "resumen": "Según un análisis de MF Economía e Inversiones publicado por ABC Color, la parte de la cartera de Ueno Bank en la categoría 6 (créditos irrecuperables) pasó de 0,10 % en diciembre de 2023 a 12,58 % a fines de 2024 y a 14,49 % en septiembre de 2025, cuando el BNF tenía 2,95 % y Banco Basa 1,41 % (datos de octubre de 2025). Después el indicador bajó a 2,28 % en septiembre de 2026, pero los créditos en las subcategorías 1a y 1b subieron de 5,27 % a 13,93 %.",
+  "contexto": "Los números estaban en tablas públicas del BCP, pero un ahorrista común no lee la calidad de la cartera de su banco: el banco sabe mucho más que sus clientes. Eso es información asimétrica, una falla de mercado que justifica la supervisión bancaria. ABC Color advierte que la baja posterior no prueba una recuperación: puede deberse a ventas de cartera, castigos o reclasificaciones, porque la tabla del BCP no incluye la cartera vendida. El artículo aclara que los datos muestran señales de alerta, pero no dicen si las autoridades actuaron a tiempo ni quién es responsable.",
+  "datos": [
+   [
+    "0,10 %",
+    "Créditos irrecuperables de Ueno en diciembre de 2023"
+   ],
+   [
+    "14,49 %",
+    "Créditos irrecuperables en septiembre de 2025"
+   ],
+   [
+    "2,95 % · 1,41 %",
+    "BNF y Banco Basa (octubre de 2025)"
+   ],
+   [
+    "2,28 %",
+    "Créditos irrecuperables en septiembre de 2026"
+   ],
+   [
+    "5,27 % → 13,93 %",
+    "Subcategorías 1a y 1b, de sep. 2025 a sep. 2026"
+   ]
+  ],
+  "clave": [
+   "14,49 %",
+   "de créditos irrecuperables en 2025"
+  ],
+  "fig": {
+   "k": "barras",
+   "u": "% de la cartera en categoría 6",
+   "rows": [
+    [
+     "Dic 2023",
+     0.1
+    ],
+    [
+     "Dic 2024",
+     12.58
+    ],
+    [
+     "Sep 2025",
+     14.49,
+     1
+    ],
+    [
+     "Dic 2025",
+     6.84
+    ],
+    [
+     "Sep 2026",
+     2.28
+    ]
+   ]
+  },
+  "cap": "Parte de los créditos de Ueno Bank clasificados como irrecuperables (categoría 6), según MF Economía con datos del BCP, vía ABC Color.",
+  "pasos": [
+   "El banco presta a clientes que luego no pagan",
+   "Los créditos irrecuperables pasan de 0,10 % a 14,49 % de la cartera",
+   "Los ahorristas no ven ese deterioro: información asimétrica",
+   "La cartera se vende o se reclasifica y el indicador baja",
+   "La pérdida aparece de golpe cuando el BCP interviene el banco"
+  ],
+  "conceptos": [
+   [
+    "Información asimétrica",
+    "Una parte de la transacción (el banco) sabe más que la otra (el ahorrista)."
+   ],
+   [
+    "Cartera morosa",
+    "Préstamos que los deudores no pagan a tiempo."
+   ],
+   [
+    "Previsión",
+    "Reserva que el banco debe apartar para cubrir créditos que no se cobrarán (100 % en categoría 6)."
+   ],
+   [
+    "Supervisión bancaria",
+    "Control del Estado para que los bancos no asuman riesgos excesivos con el dinero ajeno."
+   ]
+  ],
+  "diagramas": [],
+  "rel": [
+   "ueno-intervencion",
+   "ueno-devolucion"
+  ],
+  "pregunta": {
+   "q": "¿Por qué la supervisión del BCP es necesaria aunque los datos de los bancos sean públicos?",
+   "opts": [
+    "Porque los ahorristas casi nunca pueden evaluar la cartera de un banco: hay información asimétrica",
+    "Porque los bancos no tienen fines de lucro",
+    "Porque así bajan las tasas de interés",
+    "Porque los depósitos son bienes públicos"
+   ],
+   "ok": 0,
+   "fb": "Aunque la información exista, interpretarla cuesta y el banco sabe mucho más que el cliente. La supervisión corrige esa falla de mercado."
+  },
+  "evaluacion": {
+   "ganan": [
+    [
+     "Ahorristas e inversores atentos",
+     "Datos públicos como estos permiten detectar riesgos antes de que estalle una crisis."
+    ]
+   ],
+   "pierden": [
+    [
+     "Ahorristas de Ueno",
+     "No tenían cómo evaluar el deterioro y ahora dependen del fondo de garantía."
+    ],
+    [
+     "Credibilidad del BCP",
+     "Si las señales eran públicas, se cuestiona si la supervisión reaccionó a tiempo."
+    ],
+    [
+     "Contribuyentes",
+     "Si el fondo de garantía no alcanza, el costo puede pasar al Estado."
+    ]
+   ],
+   "corto": "Más presión para revisar qué hizo la Superintendencia de Bancos y para mirar la cartera de otros bancos.",
+   "largo": "Puede llevar a reglas más estrictas de información y de previsiones, y a una supervisión más independiente.",
+   "supuestos": [
+    "Que las cifras de la tabla del BCP reflejen bien la cartera",
+    "La baja posterior puede deberse a ventas de cartera, no a cobros"
+   ],
+   "conclusion": "Las cifras muestran que el riesgo era visible para quien sabía mirar; la información asimétrica no desaparece con publicar datos, por eso la supervisión activa es clave."
+  }
+ },
+ {
   "id": "bcp-caballero",
   "fecha": "2026-11-11",
   "medio": "La Nación",
