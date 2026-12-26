@@ -1,5 +1,173 @@
 [
  {
+  "id": "frutihorticolas-inundacion-importacion",
+  "fecha": "2026-12-23",
+  "medio": "ABC Color",
+  "url": "https://www.abc.com.py/economia/2026/12/21/escasez-y-suba-de-precios-en-el-abasto-por-inundacion-denuncian-falta-de-sensibilidad-del-mag/",
+  "mas": [
+   [
+    "ABC Color",
+    "https://www.abc.com.py/economia/2026/12/21/que-pasa-con-las-frutas-y-verduras-importadores-advierten-sobre-el-abastecimiento/",
+    "2026-12-21"
+   ],
+   [
+    "ABC Color",
+    "https://www.abc.com.py/economia/2026/12/21/cierre-de-puerto-falcon-estas-son-las-medidas-de-la-dnit-para-el-comercio-exterior/",
+    "2026-12-21"
+   ],
+   [
+    "Última Hora",
+    "https://www.ultimahora.com/el-nino-complica-el-transporte-de-cargas-y-genera-sobrecostos-en-exportaciones-e-importaciones",
+    "2026-12-20"
+   ],
+   [
+    "La Nación",
+    "https://www.lanacion.com.py/negocios/2026/12/21/mercado-de-abasto-reporta-encarecimiento-de-frutas-y-hortalizas-pero-sin-confirmar-desabastecimiento/",
+    "2026-12-21"
+   ],
+   [
+    "La Tribuna",
+    "https://www.latribuna.com.py/negocios/economia/2026/12/22/suben-los-precios-de-alimentos-a-dos-dias-de-nochebuena/",
+    "2026-12-22"
+   ],
+   [
+    "Revista Plus",
+    "https://revistaplus.com.py/2026/12/23/productores-horticolas-enfrentan-perdidas-por-lluvias-plagas-y-caminos-intransitables/",
+    "2026-12-23"
+   ]
+  ],
+  "titulo": "Faltan tomate, cebolla y naranja en el Abasto: la inundación cierra fronteras y las trabas a la importación agravan la escasez",
+  "unidad": "global",
+  "tema": "4.2",
+  "kc": "intervencion",
+  "inst": [
+   "dnit"
+  ],
+  "sector": [
+   "agro",
+   "comercio"
+  ],
+  "mundo": [
+   "argentina",
+   "brasil"
+  ],
+  "resumen": "Los importadores del Mercado de Abasto denuncian falta de frutas y verduras y precios en alza justo antes de las fiestas. La crecida del Pilcomayo cerró el puente Loyola (Puerto Falcón–Clorinda) y, según ABC Color, 16 de 22 pasos fronterizos afectados están totalmente clausurados. Además, el MAG mantiene restricciones para importar tomate, cebolla, naranja, batata, limón y lechuga; según la asociación de importadores, el 95 % de la cebolla que se vende hoy es de contrabando. El director del Abasto, Ernesto Fonseca, reconoce precios elevados del tomate, la cebolla y el locote, pero descarta por ahora un desabastecimiento generalizado (La Nación y La Tribuna). En Alto Paraná e Itapúa, los horticultores cuentan que el locote, la lechuga y el repollo se dañan por la humedad y que los caminos están casi intransitables (Revista Plus).",
+  "contexto": "Dos frenos actúan a la vez sobre la oferta de frutihortícolas. El primero es físico: las inundaciones de El Niño cortan rutas y puentes, y los camiones deben desviarse a Encarnación–Posadas, con más tiempo y más flete. El segundo es una política: los permisos de importación funcionan como un cupo que protege a los productores nacionales, pero cuando la cosecha local se atrasa por las lluvias, el cupo deja al mercado sin oferta suficiente y el precio sube. La DNIT y el Senave dieron prioridad al despacho de perecederos, pero el MAG sostiene que hay cebolla en el campo y que el problema es el secado. Es un ejemplo claro del costo de la protección comercial para los consumidores. También falta información: la báscula del Abasto no funciona hace tiempo y nadie mide con precisión cuánta mercadería entra, lo que dificulta anticipar faltantes.",
+  "datos": [
+   [
+    "16 de 22",
+    "Pasos fronterizos afectados que están totalmente cerrados"
+   ],
+   [
+    "14",
+    "Puentes clausurados en el interior del país"
+   ],
+   [
+    "95 %",
+    "Cebolla vendida hoy que es de contrabando, según los importadores"
+   ],
+   [
+    "80 %",
+    "Frutihortícolas con restricciones a la importación, según Asicofru"
+   ],
+   [
+    "7",
+    "Productos que faltan en el Abasto (naranja, cebolla, tomate, locote, batata, limón y lechuga)"
+   ],
+   [
+    "≈ 3 días",
+    "Tiempo que cerca del 80 % del Abasto estuvo sin luz tras el temporal (La Nación)"
+   ]
+  ],
+  "clave": [
+   "16 de 22",
+   "pasos fronterizos afectados están cerrados"
+  ],
+  "fig": {
+   "k": "mercado",
+   "mueve": "O",
+   "dir": -1
+  },
+  "cap": "La inundación y las trabas a la importación desplazan la oferta (O) de frutihortícolas a la izquierda: el precio de equilibrio sube y la cantidad baja.",
+  "pasos": [
+   "La crecida de los ríos cierra puentes y pasos de frontera",
+   "Las lluvias atrasan la cosecha nacional de tomate y cebolla",
+   "Los permisos del MAG limitan la importación (funcionan como un cupo)",
+   "La oferta en el Abasto cae y el precio sube en plenas fiestas",
+   "Parte de la demanda se cubre con contrabando"
+  ],
+  "conceptos": [
+   [
+    "Cupo de importación",
+    "Límite a la cantidad que se puede importar; protege a los productores locales pero sube el precio interno."
+   ],
+   [
+    "Barrera no arancelaria",
+    "Traba al comercio que no es un impuesto, como un permiso o un requisito sanitario."
+   ],
+   [
+    "Shock de oferta",
+    "Hecho externo que reduce la cantidad que los productores pueden vender a cada precio."
+   ],
+   [
+    "Mercado informal",
+    "Comercio que evade controles e impuestos, como el contrabando."
+   ]
+  ],
+  "diagramas": [
+   "arancel",
+   "oferta-demanda"
+  ],
+  "rel": [
+   "tomate-precio-escasez",
+   "temporal-comercio-seguros"
+  ],
+  "pregunta": {
+   "q": "Si el MAG flexibiliza los permisos para importar tomate, ¿qué se espera en el mercado interno?",
+   "opts": [
+    "Aumenta la oferta, baja el precio y suben las compras de los consumidores",
+    "Sube el precio porque llega más tomate",
+    "No cambia nada porque la demanda es inelástica",
+    "Aumenta la producción nacional"
+   ],
+   "ok": 0,
+   "fb": "Al quitar el cupo entra más oferta importada: el precio interno baja hacia el precio mundial y los consumidores compran más, aunque los productores nacionales venden menos."
+  },
+  "evaluacion": {
+   "ganan": [
+    [
+     "Productores nacionales con cosecha",
+     "Venden a precios más altos sin competencia importada."
+    ],
+    [
+     "Contrabandistas",
+     "La restricción legal les deja el mercado de la cebolla."
+    ]
+   ],
+   "pierden": [
+    [
+     "Consumidores",
+     "Pagan más y encuentran menos productos en las fiestas."
+    ],
+    [
+     "Importadores formales y supermercados",
+     "Tienen camiones varados, más fletes y góndolas vacías."
+    ],
+    [
+     "Estado",
+     "El contrabando no paga impuestos ni pasa controles sanitarios."
+    ]
+   ],
+   "corto": "Mientras sigan cerrados los pasos y vigentes los permisos, los precios de frutas y verduras seguirán altos en diciembre y enero.",
+   "largo": "Si la protección se mantiene sin flexibilidad ante shocks climáticos, los precios serán más volátiles y el contrabando seguirá creciendo; mejores rutas y cupos que se ajusten a la cosecha reducirían el problema.",
+   "supuestos": [
+    "Que la cosecha nacional realmente se atrase por el clima",
+    "Que el precio en Brasil sea menor que el interno, como dicen los importadores"
+   ],
+   "conclusion": "La inundación explica parte de la escasez, pero las trabas a la importación la agravan: proteger al productor tiene un costo visible para el consumidor cuando la oferta local falla."
+  }
+ },
+ {
   "id": "subsidio-transporte-obras",
   "fecha": "2026-12-23",
   "medio": "Última Hora",
@@ -1030,14 +1198,14 @@
  },
  {
   "id": "dcr-crecimiento-2027",
-  "fecha": "2026-12-23",
+  "fecha": "2026-12-24",
   "medio": "InfoNegocios",
   "url": "https://infonegocios.com.py/y-ademas/dolar-rio-y-consumo-los-tres-factores-que-condicionan-el-arranque-de-2027",
   "titulo": "¿Cuánto crecerá Paraguay en 2027? Una consultora baja su previsión a 3 %-3,3 % por el consumo débil",
   "unidad": "macro",
   "tema": "3.2",
   "kc": "cambio",
-  "resumen": "La consultora DCR, del economista Daniel Correa, bajó su previsión de crecimiento para 2027 a entre 3 % y 3,3 %, según InfoNegocios. Es menos que el 3,5 % del BCP, el 4 % que espera el mercado y el 4,2 % del Presupuesto. El informe señala tres factores: el dólar, la crecida del río y, sobre todo, un consumo débil: la confianza del consumidor cayó a 28,94 puntos, el nivel más bajo desde que hay registros (2018).",
+  "resumen": "La consultora DCR, del economista Daniel Correa, bajó su previsión de crecimiento para 2027 a entre 3 % y 3,3 %, según InfoNegocios. Es menos que el 3,5 % del BCP, el 4 % que espera el mercado y el 4,2 % del Presupuesto. El informe señala tres factores: el dólar, la crecida del río y, sobre todo, un consumo débil: la confianza del consumidor cayó a 28,94 puntos, el nivel más bajo desde que hay registros (2018). El economista Amílcar Ferreira también recorta su cálculo por la catástrofe climática: de 5 % a cerca de 3,5 % (InfoNegocios, 24 dic).",
   "contexto": "El consumo de los hogares es la parte más grande de la demanda agregada. Si las familias temen perder ingresos, ahorran más y postergan compras grandes: solo 5,5 % cree que es buen momento para comprar electrodomésticos. Por el lado de la oferta, la inundación amenaza la salida de la soja y afecta zonas con 1,8 millones de bovinos. El dólar bajó 2,5 % entre el 27 de noviembre y el 18 de diciembre, en parte porque las empresas necesitan guaraníes para pagar aguinaldos. DCR cree que el agro y la energía hidroeléctrica podrían sostener el crecimiento.",
   "datos": [
    [
@@ -1067,6 +1235,10 @@
    [
     "2,4 %",
     "Déficit fiscal acumulado hasta noviembre, en relación con el PIB"
+   ],
+   [
+    "5 % → 3,5 %",
+    "Crecimiento que esperaba y que espera ahora el economista Amílcar Ferreira"
    ]
   ],
   "clave": [
@@ -1092,6 +1264,10 @@
      3.5
     ],
     [
+     "A. Ferreira",
+     3.5
+    ],
+    [
      "Mercado",
      4.0
     ],
@@ -1101,7 +1277,7 @@
     ]
    ]
   },
-  "cap": "Cuatro pronósticos para el mismo año. Si el Presupuesto supone 4,2 % y la economía crece 3 %, la recaudación será menor a la prevista y el déficit, mayor.",
+  "cap": "Varios pronósticos para el mismo año. Si el Presupuesto supone 4,2 % y la economía crece 3 %, la recaudación será menor a la prevista y el déficit, mayor.",
   "pasos": [
    "La crisis de Ueno y las inundaciones generan incertidumbre",
    "La confianza del consumidor cae a 28,94 puntos",
@@ -1182,7 +1358,14 @@
     "Que no aparezcan nuevos problemas en el sistema financiero"
    ],
    "conclusion": "Es una sola proyección y puede fallar, pero coincide con otras señales de debilidad; conviene que el Presupuesto se prepare para un crecimiento menor al 4,2 %."
-  }
+  },
+  "mas": [
+   [
+    "InfoNegocios",
+    "https://infonegocios.com.py/y-ademas/del-5-al-3-5-de-crecimiento-la-declaracion-de-catastrofe-climatica-pone-en-jaque-las-expectativas-economicas",
+    "2026-12-24"
+   ]
+  ]
  },
  {
   "id": "petropar-descuento-navidad",
@@ -18755,7 +18938,7 @@
  },
  {
   "id": "soja-molienda-record",
-  "fecha": "2026-11-27",
+  "fecha": "2026-12-25",
   "medio": "Revista Plus",
   "url": "https://revistaplus.com.py/2026/11/27/exportaciones-del-complejo-soja-crecen-39-y-generan-us-4-633-millones-hasta-octubre/",
   "mas": [
@@ -18763,9 +18946,14 @@
     "La Nación",
     "https://www.lanacion.com.py/negocios/2026/11/26/procesamiento-de-soja-supera-en-10-meses-a-todo-lo-registrado-en-2025/",
     "2026-11-26"
+   ],
+   [
+    "MarketData",
+    "https://marketdata.com.py/noticias/molienda-de-soja-alcanzo-367-millones-de-toneladas-a-noviembre-y-supero-en-102-todo-lo-procesado-en-2025-158026/",
+    "2026-12-25"
    ]
   ],
-  "titulo": "Récord de soja industrializada: en 10 meses se molió más que en todo 2025",
+  "titulo": "Récord de soja industrializada: en 11 meses se molió 10,2 % más que en todo 2025",
   "unidad": "global",
   "tema": "4.10",
   "kc": "cambio",
@@ -18773,9 +18961,25 @@
    "agro",
    "industria"
   ],
-  "resumen": "Según la Cappro, las exportaciones del complejo soja sumaron US$ 4.632,64 millones hasta octubre, 39 % más que un año antes, y ya son el 41 % de todo lo exportado por Paraguay (Revista Plus, 27 nov). Los productos industrializados (harina y aceite) llegaron a US$ 1.315,77 millones (+24 %). La Nación informó que la molienda acumulada a octubre (3.356.500 toneladas) ya supera todo 2025.",
+  "resumen": "Según la Cappro, las exportaciones del complejo soja sumaron US$ 4.632,64 millones hasta octubre, 39 % más que un año antes, y ya son el 41 % de todo lo exportado por Paraguay (Revista Plus, 27 nov). Los productos industrializados (harina y aceite) llegaron a US$ 1.315,77 millones (+24 %). La Nación informó que la molienda acumulada a octubre (3.356.500 toneladas) ya supera todo 2025. Con datos a noviembre, la Cappro cuenta 3.674.681 toneladas molidas, 10,2 % más que en todo 2025, y más de US$ 4.800 millones exportados por el complejo (MarketData, 25 dic).",
   "contexto": "Moler la soja en el país en lugar de exportar el grano agrega valor: se crean empleos industriales y se venden productos más elaborados. Aun así, la parte industrializada bajó a 28 % del complejo (4 puntos menos que en 2025), porque la cosecha récord hizo crecer más la venta de grano. Brasil se consolida como segundo destino, con más de un millón de toneladas de grano y aceite, pero Revista Plus menciona congestión y demoras en los pasos fronterizos que suben los costos. Depender tanto de un solo producto (41 % de las exportaciones) expone al país a los cambios de precio y de clima: es la discusión sobre diversificación de la estructura productiva.",
   "datos": [
+   [
+    "3.674.681 t",
+    "Soja molida a noviembre: 10,2 % más que en todo 2025 (Cappro, MarketData)"
+   ],
+   [
+    "US$ 4.800 M",
+    "Exportaciones del complejo soja a noviembre, algo más de esa cifra (≈ +37 %)"
+   ],
+   [
+    "39 %",
+    "Peso aproximado del complejo en las exportaciones a noviembre"
+   ],
+   [
+    "29,6 %",
+    "Parte industrializada del complejo a noviembre (más de US$ 1.400 M)"
+   ],
    [
     "US$ 4.632,64 M",
     "Exportaciones del complejo soja a octubre (+39 %)"
@@ -18791,10 +18995,6 @@
    [
     "28 %",
     "Parte industrializada del complejo (4 puntos menos que en 2025)"
-   ],
-   [
-    "3.356.500 t",
-    "Soja molida a octubre: más que todo 2025 (La Nación)"
    ],
    [
     "+29 %",
@@ -18898,7 +19098,7 @@
    "largo": "Si se industrializa una parte mayor de la cosecha, Paraguay puede ganar más valor por tonelada; si no, sigue expuesto a los ciclos del precio de la soja.",
    "supuestos": [
     "Que los precios internacionales se mantengan",
-    "Que no haya sequía ni bajante en la próxima campaña",
+    "Que ni la sequía ni las inundaciones dañen la próxima campaña",
     "Que la Cappro y otras fuentes midan con la misma base"
    ],
    "conclusion": "El récord muestra que la industria agrega valor, pero la mayor parte sigue saliendo como grano; para reducir el riesgo, el país necesita industrializar más y diversificar fuera de la soja."
