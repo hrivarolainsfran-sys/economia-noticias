@@ -2689,7 +2689,7 @@ function temaIlus(n) {
 const WM = 'https://upload.wikimedia.org/wikipedia/commons/thumb/';
 const FOTOS = {
   fiscal: ['hacienda.jpg', 'Palacio Alegre, edificio histórico de Hacienda en Asunción (foto de archivo, 2008)', 'Paraguayo1982 · archivo 2008 · CC BY-SA 4.0'],
-  ueno: ['ueno-bank.jpg', 'Edificio corporativo de Ueno Bank con su letrero iluminado', 'Ueno Bank · vía Infobae'],
+  ueno: ['ilustracion-banco.svg', 'Ilustración de un banco de noche, con la ciudad iluminada detrás', 'Ilustración propia'],
   energia: [WM + '0/05/Itaipu_Dam_01.jpg/960px-Itaipu_Dam_01.jpg', 'Represa de Itaipú', 'Gabriel Resende Veiga, CC BY-SA 4.0'],
   agro: [WM + '6/67/Soja_en_Paraguay_02.jpg/960px-Soja_en_Paraguay_02.jpg', 'Plantación de soja en Santa Rita, Paraguay', 'Patty P, dominio público'],
   banco: [WM + '6/63/Banco_Central_del_Paraguay_4567_filtered.jpg/960px-Banco_Central_del_Paraguay_4567_filtered.jpg', 'Edificio del Banco Central del Paraguay', 'Cmasi, CC BY-SA 4.0'],
@@ -2702,7 +2702,7 @@ const fiscalIlus = `<rect width="320" height="200" fill="#e9eff8"/><rect x="77" 
 const ilus = n => {
   const kind = temaIlus(n);
   const f = /ueno/i.test(n.titulo) ? FOTOS.ueno : FOTOS[kind] || FOTOS.grafico;
-  return `<img class="foto" src="${f[0]}" alt="${esc(f[1])}" loading="lazy" decoding="async"><span class="credito">Foto: ${esc(f[2])}${f[0].startsWith(WM) ? ' · Wikimedia Commons' : ''}</span>`;
+  return `<img class="foto" src="${f[0]}" alt="${esc(f[1])}" loading="lazy" decoding="async"><span class="credito">${/^Ilustración/.test(f[2]) ? '' : 'Foto: '}${esc(f[2])}${f[0].startsWith(WM) ? ' · Wikimedia Commons' : ''}</span>`;
 };
 function bigCard(n, i) {
   return `<a class="card big${i ? '' : ' first'}" data-u="${n.unidad}" href="#n-${n.id}"><div class="plate ilu">${ilus(n)}</div><div class="body">
@@ -2787,7 +2787,7 @@ function renderEspecial() {
   const hd = HIST.dolar && HIST.dolar.puntos.slice(-1)[0], he = HIST.embi && HIST.embi.puntos.slice(-1)[0];
   const cif = [...ESP.cifras.map(([v, l, id]) => [v, l, id ? '#n-' + id : '']), ...(hd ? [['G. ' + num(hd[1], 0), 'Dólar (' + fshort(hd[0]) + ')', '#indicadores']] : []), ...(he ? [[num(he[1], 0) + ' pb', 'Riesgo país (' + fshort(he[0]) + ')', '#indicadores']] : [])];
   const hitos = (H.hitos || []).slice().sort((a, b) => a[0].localeCompare(b[0])), today = hoyISO();
-  $('#app').innerHTML = `<div class="wrap"><section class="ueno-cover"><div class="ueno-copy"><div class="eyebrow">Cobertura especial · ${esc(H.estado || '')}</div><h1>Ueno Bank</h1><h2>${esc(H.titulo)}</h2><p>${esc(H.dek)}</p><div class="ueno-meta">Actualizado el ${fdate(ACTUALIZADO)} · ${historyNews(H).length} noticias con análisis IB</div></div><figure><img src="ueno-bank.jpg" alt="Edificio corporativo de Ueno Bank iluminado de noche" fetchpriority="high"><figcaption>Foto: Ueno Bank, vía <a href="https://www.infobae.com/america/america-latina/2026/11/09/paraguay-solicito-la-colaboracion-de-argentina-luxemburgo-y-eeuu-para-recuperar-activos-de-las-investigaciones-sobre-ueno-bank/" target="_blank" rel="noopener">Infobae</a> · imagen de archivo</figcaption></figure></section><nav class="ueno-sections" aria-label="Dentro de Ueno Bank"><a href="#especial" data-ueno-jump="ueno-noticias">Noticias del caso</a><a href="#especial" data-ueno-jump="ueno-cronologia">Cronología</a><a href="#especial" data-ueno-jump="ueno-actores">Quién es quién</a><a href="#especial" data-ueno-jump="ueno-analisis">Análisis IB</a></nav></div>
+  $('#app').innerHTML = `<div class="wrap"><section class="ueno-cover"><div class="ueno-copy"><div class="eyebrow">Cobertura especial · ${esc(H.estado || '')}</div><h1>Ueno Bank</h1><h2>${esc(H.titulo)}</h2><p>${esc(H.dek)}</p><div class="ueno-meta">Actualizado el ${fdate(ACTUALIZADO)} · ${historyNews(H).length} noticias con análisis IB</div></div><figure><img src="ilustracion-banco.svg" alt="Ilustración de un banco de noche, con la ciudad iluminada detrás" fetchpriority="high"><figcaption>Ilustración propia, no representa un edificio real</figcaption></figure></section><nav class="ueno-sections" aria-label="Dentro de Ueno Bank"><a href="#especial" data-ueno-jump="ueno-noticias">Noticias del caso</a><a href="#especial" data-ueno-jump="ueno-cronologia">Cronología</a><a href="#especial" data-ueno-jump="ueno-actores">Quién es quién</a><a href="#especial" data-ueno-jump="ueno-analisis">Análisis IB</a></nav></div>
   <div class="wrap">
     <div class="stats">${cif.map(([v, l, h]) => `<a class="stat" href="${h || '#especial'}"><b>${esc(v)}</b><span>${esc(l)}</span></a>`).join('')}</div>
     <section class="block ueno-news" id="ueno-noticias"><div class="sec-head"><div><div class="eyebrow">Cobertura del caso</div><h2>Las noticias de Ueno Bank</h2></div><span class="note">De la más reciente a la más antigua</span></div><div class="ueno-news-grid">${historyNews(H).slice().reverse().map((n, i) => bigCard(n, i + 1)).join('')}</div></section>
