@@ -1119,6 +1119,21 @@ h1,h2,h3{letter-spacing:-.035em;font-weight:700;line-height:1.12}
 .ft-bot a{color:inherit}
 @media(max-width:760px){.boletin{grid-template-columns:minmax(0,1fr);padding:20px;gap:16px}}
 @media print{.boletin{display:none}}
+/* Dato del día, quién soy y compartir por WhatsApp. */
+.cw{position:relative;display:grid;min-width:0}.cw>.card{min-width:0}
+.wa{position:absolute;right:10px;bottom:9px;width:36px;height:36px;border-radius:50%;display:grid;place-items:center;background:#E3F6EA;color:#0B6B38;transition:background .16s}.wa:hover{background:#0B6B38;color:#fff}.wa svg,.wa-b svg{width:20px;height:20px;display:block;flex:none}
+.wa:focus-visible{outline:3px solid var(--gold-2);outline-offset:2px}
+.cw .diagram-cta,.cw .card.big .more{max-width:calc(100% - 42px);box-sizing:border-box}
+.btn.wa-b{display:inline-flex;align-items:center;gap:8px;background:#0B6B38;border-color:#0B6B38;color:#fff;font-weight:700}.btn.wa-b:hover{background:#095A2F;color:#fff}
+.dato{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:8px 26px;align-items:center;background:#FFCA25;color:#09264C;border-radius:18px;padding:18px 26px;margin-block:18px 4px}
+.dato-n{display:grid;gap:3px}.dato-n small{font-size:.72rem;font-weight:800;letter-spacing:.07em;text-transform:uppercase}.dato-n b{font-family:var(--f-display);font-size:clamp(2.3rem,5vw,3.3rem);font-weight:800;line-height:1;letter-spacing:-.04em;white-space:nowrap}
+.dato-t p{font-size:1.15rem;font-weight:700;line-height:1.3}.dato-t small{display:block;font-size:.78rem;margin-top:5px;color:#263F63}
+.dato-b{display:flex;flex-wrap:wrap;gap:8px}.dato-b .btn{font-size:.85rem}.dato-b .btn:not(.wa-b){background:#09264C;border-color:#09264C;color:#fff}
+.hero-copy .hero-autor{display:flex;align-items:center;gap:10px}.hero-autor img{width:42px;height:42px;border-radius:50%;border:2px solid #FFCA25;object-fit:cover;flex:none}
+.quien{display:grid;grid-template-columns:auto minmax(0,1fr);gap:26px;align-items:center;background:var(--sheet);border:1px solid var(--rule);border-radius:var(--r);box-shadow:var(--shadow-sm);padding:26px 28px;margin-block:26px 6px}
+.quien img{width:148px;height:148px;border-radius:50%;border:4px solid #FFCA25;object-fit:cover;display:block}.quien h2{font-size:1.45rem;line-height:1.2;margin-top:4px}.quien p{color:var(--ink-2);margin-top:8px;line-height:1.6;max-width:68ch}
+@media(max-width:760px){.cw.first{grid-column:1/-1}.dato{grid-template-columns:minmax(0,1fr);padding:18px 20px;gap:10px}.quien{grid-template-columns:minmax(0,1fr);justify-items:center;text-align:center;padding:22px 20px;gap:14px}.quien img{width:120px;height:120px}}
+@media print{.wa,.dato,.quien{display:none}}
 </style>
 </head>
 <body>
@@ -1157,7 +1172,7 @@ h1,h2,h3{letter-spacing:-.035em;font-weight:700;line-height:1.12}
     <div class="ft-bot">
       <span>© 2026 Prof. Econ. Hugo Rivarola · Economía en las Noticias</span>
       <span>Los resúmenes y análisis son propios. Cifras tomadas de los artículos citados; para datos oficiales consulta el BCP, el INE y el MEF.</span>
-      <span><a href="#boletin">Boletín por correo</a> · <a href="#privacidad">Privacidad</a></span>
+      <span><a href="#quien-soy">Quién soy</a> · <a href="#boletin">Boletín por correo</a> · <a href="#privacidad">Privacidad</a></span>
       <span id="ios-tip" hidden>En iPhone o iPad: toca Compartir y luego «Agregar a pantalla de inicio» para instalar la app.</span>
       <span id="offline" hidden>Sin conexión: estás viendo la última versión guardada.</span>
     </div>
@@ -1523,18 +1538,24 @@ function renderTicker() {
   $('#ed-count').textContent = NOTICIAS.length + ' noticias · ' + new Set(NOTICIAS.map(n => n.medio)).size + ' medios';
 }
 
+/* Compartir por WhatsApp: abre WhatsApp con el mensaje escrito; la persona elige a quién mandarlo. */
+const WA_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M8.6 7.9c.5-.5 1-.4 1.3.2l.6 1.3c.2.4 0 .8-.6 1.4.6 1.300 1.700 2.400 3.200 3.100.6-.7 1-.9 1.500-.7l1.300.7c.5.3.6.7.3 1.200-1 1.700-3 1.400-5.200 0-2-1.300-3.300-3.200-3.500-5-.1-.9.300-1.600 1.100-2.200Z" fill="currentColor"/></svg>';
+const waUrl = (n, txt) => 'https://wa.me/?text=' + encodeURIComponent((txt || n.titulo) + '\n\nExplicado en simple, con su fuente: ' + shareUrl(n));
+const waIcono = n => `<a class="wa" href="${waUrl(n)}" target="_blank" rel="noopener" aria-label="Compartir por WhatsApp: ${esc(n.titulo)}" title="Compartir por WhatsApp">${WA_SVG}</a>`;
+/* Primera frase de un texto, sin cortar en abreviaturas como «G. 12,7» o «US$ 5 mill. de». */
+const frase1 = s => s.replace(/\b(G|Gs|Dr|Dra|Sr|Sra|art|mill|bill|aprox)\. /g, '$1.\u0001').split(/\.\s/)[0].replace(/\u0001/g, ' ');
 function card(n) {
   const seen = PROG[n.id] && PROG[n.id].v;
-  return `<a class="card" data-u="${n.unidad}" href="#n-${n.id}">
+  return `<div class="cw"><a class="card" data-u="${n.unidad}" href="#n-${n.id}">
     <div class="plate">${fig(n.fig)}</div>
     <div class="body">
       <div class="meta">${isNew(n) ? '<span class="new">Nuevo</span>' : ''}${n.opinion ? '<span class="op">Opinión</span>' : ''}${unitTag(n.unidad)}<span>${esc(n.medio)} · ${fdate(n.fecha)}</span>${seen ? '<span class="seen">✓ Leída</span>' : ''}</div>
       ${secIcons(n)}<h3>${esc(n.titulo)}</h3>
-      <p class="sum">${esc(n.resumen.split(/\.\s/)[0].replace(/\.$/, ''))}.</p>
+      <p class="sum">${esc(frase1(n.resumen).replace(/\.$/, ''))}.</p>
       <div class="tags">${n.diagramas.map(k => `<span class="tag">${esc(LIB[k].t)}</span>`).join('')}${KC[n.kc] ? `<span class="tag kc">${KC[n.kc]}</span>` : ''}</div>
       ${n.clave ? `<div class="key"><b>${esc(n.clave[0])}</b><span>${esc(n.clave[1])}</span></div>` : ''}
       <span class="diagram-cta">Entender con un diagrama →</span>
-    </div></a>`;
+    </div></a>${waIcono(n)}</div>`;
 }
 
 function renderHome() {
@@ -1564,9 +1585,10 @@ function renderHome() {
   <div class="wrap">
     ${filtrando ? '' : `<div class="edicion"><span>Edición del</span><b>${esc(flong(ACTUALIZADO).replace(/^./, c => c.toUpperCase()))}</b><span>${NOTICIAS.length} noticias explicadas · se actualiza todos los días</span></div>`}
     ${filtrando ? '' : bienvenidaHTML()}
+    ${filtrando ? '' : datoHTML(top)}
     ${topHTML(top)}
     <div class="home-dashboard"><div class="diadat">${pulsoHTML()}${cotizHTML(true)}</div>${ESP && ESP.activo && !filtrando ? especialMini() : ''}</div>
-    ${filtrando ? '' : boletinHTML()}
+    ${filtrando ? '' : quienSoyHTML() + boletinHTML()}
     ${!ESP || !ESP.activo ? feat : ''}
     <div class="sec-head" id="todas"><div><div class="eyebrow">${filtrando ? 'Resultados' : 'Más noticias'}</div><h2>${filtrando ? 'Noticias filtradas' : 'Todas las noticias'}</h2></div><a class="more" href="#semana">Resumen de la semana →</a></div>
     <div class="filters" role="group" aria-label="Filtros">
@@ -1651,7 +1673,7 @@ function renderNews(n) {
         ${'speechSynthesis' in window ? `<button type="button" class="btn primary" id="t-listen" aria-pressed="false">▶ Escuchar</button>
         <select id="t-rate" class="btn ghost" aria-label="Velocidad de lectura"><option value="0.9">Lento</option><option value="1" selected>Normal</option><option value="1.2">Rápido</option></select>` : ''}
         <button type="button" class="btn ghost" id="t-share">Compartir</button>
-        <a class="btn ghost" href="https://wa.me/?text=${encodeURIComponent(n.titulo + ' ' + shareUrl(n))}" target="_blank" rel="noopener">WhatsApp</a>
+        <a class="btn wa-b" href="${waUrl(n)}" target="_blank" rel="noopener">${WA_SVG} Compartir por WhatsApp</a>
         <button type="button" class="btn ghost" id="t-copy">Copiar enlace</button>
         <button type="button" class="btn ghost" id="t-print">Imprimir ficha</button>
       </div>
@@ -1690,7 +1712,7 @@ function renderNews(n) {
   $('#t-print').onclick = () => window.print();
   $('#t-copy').onclick = () => copyLink(shareUrl(n));
   $('#t-share').onclick = async () => {
-    if (navigator.share) { try { await navigator.share({ title: n.titulo, text: n.resumen.split(/\.\s/)[0] + '.', url: shareUrl(n) }); } catch (e) { } }
+    if (navigator.share) { try { await navigator.share({ title: n.titulo, text: frase1(n.resumen) + '.', url: shareUrl(n) }); } catch (e) { } }
     else copyLink(shareUrl(n));
   };
   const keep = () => { const q = document.getElementById('quiz'); if (q) q.scrollIntoView({ block: 'center' }); };
@@ -2081,7 +2103,7 @@ function iaCard(x, P) {
     ${r ? `<p class="ia-por">${esc(r.por)}</p>
     <dl class="ia-dl"><div><dt>Concepto clave</dt><dd>${kcs.map(([k, t]) => `<span><b>${KC[k]}.</b> ${esc(t)}</span>`).join('')}</dd></div><div><dt>Diagrama</dt><dd>${esc(r.dg)}</dd></div><div><dt>Para evaluar</dt><dd>${esc(r.ev)}</dd></div></dl>
     ${r.g ? `<details class="ia-guia"><summary>Guía de lectura</summary><p class="ia-gi">Lee el artículo original buscando estas respuestas:</p><ol>${(r.g.p || []).map(q => `<li>${esc(q)}</li>`).join('')}</ol>${r.g.d ? `<p class="ia-dato"><b>Dato clave para citar:</b> ${esc(r.g.d)}</p>` : ''}${r.g.a && r.g.a.length ? `<p class="ia-atlas"><b>Diagrama en el Atlas:</b> ${r.g.a.map(([k, t]) => `<a href="${ATLAS}#${encodeURIComponent(k)}" target="_blank" rel="noopener">${esc(t)} ↗</a>`).join('')}</p>` : ''}</details>` : ''}`
-    : `<p class="ia-por">${esc(n.resumen.split(/\.\s/)[0].replace(/\.$/, ''))}.</p><div class="tags">${n.diagramas.map(k => `<span class="tag">${esc(LIB[k].t)}</span>`).join('')}${KC[n.kc] ? `<span class="tag kc">${KC[n.kc]}</span>` : ''}</div>`}
+    : `<p class="ia-por">${esc(frase1(n.resumen).replace(/\.$/, ''))}.</p><div class="tags">${n.diagramas.map(k => `<span class="tag">${esc(LIB[k].t)}</span>`).join('')}${KC[n.kc] ? `<span class="tag kc">${KC[n.kc]}</span>` : ''}</div>`}
     <div class="ia-ft"><span class="ia-ven${dias < 60 ? ' warn' : ''}">${dias < 60 ? 'Vence pronto: ' : 'Sirve hasta el '}${fdate(iaHasta(n))}</span>
       <div class="ia-btns"><a class="btn" href="${esc(n.url)}" target="_blank" rel="noopener">Artículo original ↗</a><a class="btn" href="#n-${n.id}">Ver el análisis</a><a class="btn" href="${iaTaller('val', [iaArt(n, kcs[0] && kcs[0][0])])}" target="_blank" rel="noopener">Validar en el Taller ↗</a><a class="btn" href="${iaTaller('esc', [iaArt(n, kcs[0] && kcs[0][0])])}" target="_blank" rel="noopener">Escribir en el Taller ↗</a>${pick}</div></div>
     <p class="ia-ref"><span>Referencia del programa</span> Unidad ${u} · ${ut} › ${esc(n.tema)} ${esc(TEMAS[n.tema] || '')}</p>
@@ -2671,7 +2693,7 @@ function bienvenidaHTML() {
       <div class="hero-copy"><div class="eyebrow">Gratis · Con la fuente de cada noticia</div>
       <h1>La economía de Paraguay, explicada en simple</h1>
       <p>Qué pasó, por qué pasó y a quién le afecta.</p>
-      <p class="hero-autor">Por el <b>Profe Hugo Rivarola</b>, profesor de Economía</p>
+      <p class="hero-autor"><img src="profe-hugo.jpg" alt="" width="42" height="42"><span>Por el <b>Profe Hugo Rivarola</b>, profesor de Economía</span></p>
       <div class="hello-btns"><a class="btn primary" href="#inicio" data-jump="top3">Ver las noticias de hoy →</a><a class="btn" href="#boletin">Recibir por correo</a></div></div>
       <span class="hero-credit">${esc(photo[2])} · Wikimedia Commons</span>
     </div>
@@ -2720,12 +2742,28 @@ const ilus = n => {
   return `<img class="foto" src="${f[0]}" alt="${esc(f[1])}" loading="lazy" decoding="async"><span class="credito">${/^Ilustración/.test(f[2]) ? '' : 'Foto: '}${esc(f[2])}${f[0].startsWith(WM) ? ' · Wikimedia Commons' : ''}</span>`;
 };
 function bigCard(n, i) {
-  return `<a class="card big${i ? '' : ' first'}" data-u="${n.unidad}" href="#n-${n.id}"><div class="plate ilu">${ilus(n)}</div><div class="body">
+  return `<div class="cw${i ? '' : ' first'}"><a class="card big${i ? '' : ' first'}" data-u="${n.unidad}" href="#n-${n.id}"><div class="plate ilu">${ilus(n)}</div><div class="body">
     <div class="meta">${isNew(n) ? '<span class="new">Nuevo</span>' : ''}${unitTag(n.unidad)}<span>${esc(n.medio)} · ${fdate(n.fecha)}</span></div>
     ${secIcons(n)}<h3>${esc(n.titulo)}</h3>
     ${n.clave ? `<div class="bigkey"><b>${esc(n.clave[0])}</b><span>${esc(n.clave[1])}</span></div>` : ''}
-    <p class="sum">${esc(n.resumen.split(/\.\s/)[0].replace(/\.$/, ''))}.</p>
-    <span class="more">Entender con un diagrama →</span></div></a>`;
+    <p class="sum">${esc(frase1(n.resumen).replace(/\.$/, ''))}.</p>
+    <span class="more">Entender con un diagrama →</span></div></a>${waIcono(n)}</div>`;
+}
+/* Dato del día: sale solo de la cifra clave de una noticia reciente que no esté entre las tres destacadas. */
+function datoHTML(top) {
+  const nueva = SORTED[0] && pd(SORTED[0].fecha), con = SORTED.filter(n => n.clave && !n.opinion && nueva - pd(n.fecha) <= 2 * 864e5);
+  const otras = con.filter(n => !top.includes(n)), n = otras.find(x => /[%$₲]|G\. /.test(x.clave[0])) || otras[0] || con[0];
+  if (!n) return '';
+  const frase = '*' + n.clave[0] + '* ' + n.clave[1];
+  return `<section class="dato" aria-label="Dato del día"><div class="dato-n"><small>Dato del día</small><b>${esc(n.clave[0])}</b></div>
+    <div class="dato-t"><p>${esc(n.clave[1])}</p><small>Fuente: ${esc(n.medio)} · ${fdate(n.fecha)}</small></div>
+    <div class="dato-b"><a class="btn" href="#n-${n.id}">Entender por qué →</a><a class="btn wa-b" href="${waUrl(n, 'Dato del día: ' + frase)}" target="_blank" rel="noopener">${WA_SVG} Compartir</a></div></section>`;
+}
+function quienSoyHTML() {
+  return `<section class="quien" id="quien-soy" aria-labelledby="qs-t"><img src="profe-hugo.jpg" alt="Profe Hugo Rivarola" width="148" height="148" loading="lazy" decoding="async">
+    <div><div class="eyebrow">Quién soy</div><h2 id="qs-t">Hola, soy el Profe Hugo Rivarola</h2>
+    <p>Soy profesor de Economía. Hice esta página para explicar en simple lo que pasa en la economía de Paraguay: qué pasó, por qué pasó y a quién le afecta.</p>
+    <p>Cada noticia lleva el enlace a su fuente, para que puedas leer el original y sacar tus propias conclusiones.</p></div></section>`;
 }
 function topHTML(top) {
   if (!top.length) return '';
@@ -3194,7 +3232,7 @@ function renderWeek(key) {
       <div class="week-nav"><label class="note" for="wsel">Otra semana</label><select id="wsel">${weeks.map(x => { const e = pd(x); e.setDate(e.getDate() + 6); return `<option value="${x}"${x === w ? ' selected' : ''}>${fshort(x)} – ${fshort(iso(e))} (${groups[x].length})</option>`; }).join('')}</select></div></div>
     ${ed ? `<section class="editorial"><div class="eyebrow">Lo que pasó</div><h2>${esc(ed.titulo)}</h2><p>${esc(ed.texto)}</p></section>` : ''}
     <h2 style="margin-bottom:12px">Lo esencial</h2>
-    <ol class="must">${must.map(n => `<li><div><a href="#n-${n.id}">${esc(n.titulo)}</a><p>${esc(n.resumen.split(/\.\s/)[0].replace(/\.$/, ''))}.</p><span class="note">${esc(n.medio)} · ${fdate(n.fecha)}</span></div></li>`).join('')}</ol>
+    <ol class="must">${must.map(n => `<li><div><a href="#n-${n.id}">${esc(n.titulo)}</a><p>${esc(frase1(n.resumen).replace(/\.$/, ''))}.</p><span class="note">${esc(n.medio)} · ${fdate(n.fecha)}</span></div></li>`).join('')}</ol>
     ${stats.length ? `<h2 style="margin-bottom:12px">Los números de la semana</h2><div class="stats">${stats.map(n => `<a class="stat" href="#n-${n.id}"><b>${esc(n.clave[0])}</b><span>${esc(n.clave[1])}</span><small>${esc(n.titulo)}</small></a>`).join('')}</div>` : ''}
     <h2 style="margin-bottom:12px">Todas las noticias de la semana (${list.length})</h2>
     <div class="grid" style="padding-bottom:40px">${list.map(card).join('')}</div>
@@ -3324,6 +3362,7 @@ function render() {
   else if (r === 'comercio') { nav = 'comercio'; renderComercio(); }
   else if (r === 'quien') { nav = 'quien'; renderQuien(); }
   else if (r.startsWith('emp-')) { nav = 'empresas'; renderEmpresas(); const t = document.getElementById(r); if (t) t.scrollIntoView(); }
+  else if (r === 'quien-soy') { $('#app').innerHTML = `<div class="wrap" style="padding-block:10px 40px">${quienSoyHTML()}${boletinHTML()}</div>`; bindBoletin(); }
   else if (r === 'boletin') { nav = 'boletin'; renderBoletin(); }
   else if (r === 'privacidad') { nav = 'privacidad'; renderPrivacidad(); }
   else if (r === 'ia') { nav = 'ia'; renderIA(); }
