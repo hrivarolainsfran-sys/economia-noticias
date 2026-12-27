@@ -3,7 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="description" content="Noticias económicas de Paraguay explicadas con diagramas de Economía IB.">
+<meta name="description" content="Las noticias económicas de Paraguay, explicadas en simple y con sus fuentes. Gratis, por el Profe Hugo Rivarola.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_PY">
+<meta property="og:title" content="Economía en las Noticias">
+<meta property="og:description" content="Las noticias económicas de Paraguay, explicadas en simple y con sus fuentes. Gratis, por el Profe Hugo Rivarola.">
+<meta property="og:url" content="https://hrivarolainsfran-sys.github.io/economia-noticias/">
+<meta property="og:image" content="https://hrivarolainsfran-sys.github.io/economia-noticias/compartir.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="author" content="Prof. Econ. Hugo Rivarola">
 <meta name="theme-color" content="#09264C">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -1035,6 +1044,11 @@ h1,h2,h3{letter-spacing:-.035em;font-weight:700;line-height:1.12}
 @media(max-width:760px){.mast nav.blocks{gap:4px}.mast nav.blocks a{padding:9px 12px;font-size:.74rem;min-height:40px}.home-hero{gap:10px}.hero-cover{min-height:215px}.hero-copy{padding:22px}.hero-copy h1{font-size:1.5rem}.hero-copy p{font-size:.76rem;max-width:30ch}.hero-summary{padding:12px}.hero-summary h2{font-size:.9rem;margin-bottom:0}.hero-summary>a{padding:8px}.hero-summary small{font-size:.56rem}.hero-summary b{font-size:.86rem}.hero-summary .summary-icon{display:none}.hero-summary{gap:6px}.card.big.first h3{font-size:1.13rem}.card.big h3{font-size:1rem}.card.big .body,.card.big.first .body{padding:14px;gap:10px}.card.big .sum{font-size:.76rem}.card.big.first .plate.ilu svg.ilus{height:100%;min-height:230px}.diagram-cta,.card.big .more{font-size:.69rem;padding:8px}.ind,.ind:first-child{flex-basis:160px}.ind small{font-size:.59rem}.edicion b{font-size:1.13rem}}
 @media(max-width:390px){.card.big.first .plate.ilu svg.ilus{min-height:0;height:150px}.hero-copy .btn{font-size:.67rem}}
 }
+
+.home-hero .hero-copy h1{font-size:clamp(1.6rem,2.7vw,2.3rem);max-width:20ch}
+.home-hero .hero-copy p{font-size:.95rem;max-width:42ch}
+.home-hero .hero-copy .hero-autor{font-size:.84rem;margin-top:6px}
+.home-hero .hero-copy .btn{font-size:.8rem;padding:10px 16px}
 </style>
 <style>
 
@@ -2654,16 +2668,17 @@ function bienvenidaHTML() {
   return `<section class="home-hero" aria-label="Presentación y resumen">
     <div class="hero-cover">
       <img class="hero-photo" src="${photo[0]}" alt="${esc(photo[1])}" decoding="async" fetchpriority="high">
-      <div class="hero-copy"><div class="eyebrow">Economía · Paraguay</div>
-      <h1>Lo que mueve al país,<br>explicado con Economía IB</h1>
-      <p>Análisis, contexto y datos para entender lo que mueve al país.</p>
-      <div class="hello-btns"><a class="btn primary" href="#inicio" data-jump="top3">Ver las noticias de hoy →</a><a class="btn" href="#programa">Estudiar por tema</a></div></div>
+      <div class="hero-copy"><div class="eyebrow">Gratis · Con la fuente de cada noticia</div>
+      <h1>La economía de Paraguay, explicada en simple</h1>
+      <p>Qué pasó, por qué pasó y a quién le afecta.</p>
+      <p class="hero-autor">Por el <b>Profe Hugo Rivarola</b>, profesor de Economía</p>
+      <div class="hello-btns"><a class="btn primary" href="#inicio" data-jump="top3">Ver las noticias de hoy →</a><a class="btn" href="#boletin">Recibir por correo</a></div></div>
       <span class="hero-credit">${esc(photo[2])} · Wikimedia Commons</span>
     </div>
-    <aside class="hero-summary"><h2>${icon('datos')} En resumen</h2>
-      <a href="#archivo"><span class="summary-icon">${icon('noticias')}</span><span><b>${NOTICIAS.length}</b><small>noticias explicadas</small></span></a>
-      <a href="#programa"><span class="summary-icon">${icon('semana')}</span><span><b>${cub} de ${ALLTEMAS.length}</b><small>subtemas con cobertura</small></span></a>
-      <a href="#diagramas"><span class="summary-icon">${icon('rayo')}</span><span><b>${Object.keys(LIB).length}</b><small>diagramas interactivos</small></span></a>
+    <aside class="hero-summary"><h2>${icon('datos')} Qué encuentras aquí</h2>
+      <a href="#archivo"><span class="summary-icon">${icon('noticias')}</span><span><b>${NOTICIAS.length}</b><small>noticias explicadas paso a paso</small></span></a>
+      <a href="#programa"><span class="summary-icon">${icon('semana')}</span><span><b>${cub} de ${ALLTEMAS.length}</b><small>temas del programa IB con noticias, para alumnos</small></span></a>
+      <a href="#diagramas"><span class="summary-icon">${icon('rayo')}</span><span><b>${Object.keys(LIB).length}</b><small>diagramas para mover y entender</small></span></a>
     </aside></section>`;
 }
 /* ---------- Ilustraciones propias para las noticias destacadas ---------- */
