@@ -1,5 +1,791 @@
 [
  {
+  "id": "costo-politica-monetaria-nov",
+  "fecha": "2026-12-25",
+  "medio": "ABC Color",
+  "url": "https://www.abc.com.py/negocios/2026/12/25/gasto-de-politica-monetaria-cuanto-costo-mantener-niveles-bajos-de-inflacion-en-once-meses/",
+  "titulo": "Mantener baja la inflación le costó al BCP G. 943.950 millones en once meses",
+  "unidad": "macro",
+  "tema": "3.5",
+  "kc": "intervencion",
+  "inst": [
+   "bcp"
+  ],
+  "resumen": "La política monetaria le costó al Banco Central G. 943.950 millones (unos US$ 152 millones) entre enero y noviembre, según ABC Color con datos del BCP. Más de la mitad, G. 544.661 millones, son intereses que paga a los bancos por sus Instrumentos de Regulación Monetaria (IRM). El gasto subió 5 % frente al mismo periodo de 2025, pero es 30 % menor que en 2024.",
+  "contexto": "Cuando a los bancos les sobra dinero, el BCP les vende IRM: les paga un interés a cambio de sacar esa liquidez de circulación. Así evita que el exceso de dinero alimente el gasto y los precios, y ayuda a que las tasas del mercado sigan a su tasa de política, hoy en 5,50 %. Esa herramienta no es gratis: cuanto más alta es la tasa o más liquidez hay que absorber, más intereses paga. Por eso el gasto es menor que en 2024, según el artículo. La inflación interanual de noviembre fue de 2,2 %, por debajo de la meta de 3,5 %, así que también cabe preguntarse si la política es más restrictiva de lo necesario.",
+  "datos": [
+   [
+    "G. 943.950 M",
+    "Gasto de política monetaria del BCP, enero-noviembre de 2026 (≈ US$ 152 M)"
+   ],
+   [
+    "G. 544.661 M",
+    "Intereses pagados por los IRM (≈ US$ 87,8 M)"
+   ],
+   [
+    "+5 %",
+    "Cambio del gasto frente a noviembre de 2025"
+   ],
+   [
+    "−30 %",
+    "Cambio frente al mismo periodo de 2024"
+   ],
+   [
+    "5,50 %",
+    "Tasa de política monetaria"
+   ],
+   [
+    "2,2 %",
+    "Inflación interanual de noviembre; la meta es 3,5 %"
+   ]
+  ],
+  "clave": [
+   "G. 943.950 M",
+   "costó la política monetaria en once meses"
+  ],
+  "fig": {
+   "k": "barras",
+   "u": "miles de millones de G.",
+   "rows": [
+    [
+     "Intereses de los IRM",
+     544.7,
+     1
+    ],
+    [
+     "Encaje legal, billetes y otros",
+     399.3
+    ]
+   ]
+  },
+  "cap": "Los intereses de los IRM son la parte más grande del gasto. El resto (total menos IRM, cálculo propio) incluye el encaje legal y la producción de billetes y monedas.",
+  "pasos": [
+   "A los bancos les sobra liquidez en guaraníes",
+   "El BCP les vende IRM y retira parte de ese dinero",
+   "Las tasas del mercado se mantienen cerca de la tasa de política",
+   "El crédito y el gasto no crecen en exceso y la DA no presiona los precios",
+   "A cambio, el BCP paga intereses a los bancos"
+  ],
+  "conceptos": [
+   [
+    "Operaciones de mercado abierto",
+    "Compra o venta de títulos por el banco central para cambiar la cantidad de dinero."
+   ],
+   [
+    "Instrumentos de Regulación Monetaria (IRM)",
+    "Títulos que el BCP vende a los bancos para absorber liquidez; pagan interés."
+   ],
+   [
+    "Encaje legal",
+    "Parte de los depósitos que los bancos deben guardar en el banco central."
+   ],
+   [
+    "Meta de inflación",
+    "Nivel de inflación que el banco central se compromete a buscar: 3,5 % en Paraguay."
+   ]
+  ],
+  "diagramas": [
+   "politica-monetaria",
+   "da-oa-da"
+  ],
+  "rel": [
+   "tpm-diciembre",
+   "inflacion-nov",
+   "encaje-ueno",
+   "reservas-diciembre-2026"
+  ],
+  "pregunta": {
+   "q": "¿Qué efecto busca el BCP cuando vende IRM a los bancos?",
+   "opts": [
+    "Reducir la liquidez para que las tasas no bajen demasiado y la inflación siga controlada",
+    "Aumentar la cantidad de dinero para abaratar el crédito",
+    "Financiar el Presupuesto del Estado",
+    "Subir los impuestos a los bancos"
+   ],
+   "ok": 0,
+   "fb": "Al vender títulos, el BCP retira dinero de los bancos. Con menos liquidez, las tasas de mercado no caen y la demanda agregada no presiona los precios."
+  },
+  "evaluacion": {
+   "ganan": [
+    [
+     "Hogares con ingresos fijos",
+     "Una inflación baja protege su poder de compra."
+    ],
+    [
+     "Bancos",
+     "Cobran un interés seguro por la liquidez que les sobra."
+    ]
+   ],
+   "pierden": [
+    [
+     "Banco Central",
+     "Asume un gasto que reduce su resultado."
+    ],
+    [
+     "Empresas y familias que piden crédito",
+     "Si los bancos prefieren títulos seguros, pueden prestar menos o más caro."
+    ]
+   ],
+   "corto": "Con la tasa estable en 5,50 %, el costo depende sobre todo de cuánta liquidez tenga que absorber el BCP.",
+   "largo": "Una inflación baja y creíble facilita ahorrar e invertir; pero un gasto alto y permanente puede debilitar las cuentas del banco central.",
+   "supuestos": [
+    "Que los IRM influyan de verdad en las tasas que cobran los bancos",
+    "Que la inflación baja se deba en parte a la política monetaria y no solo a los alimentos o al dólar"
+   ],
+   "conclusion": "El gasto se puede ver como el precio de la estabilidad. Vale la pena si evita una inflación más alta, aunque con precios por debajo de la meta conviene revisar cuánta liquidez hace falta retirar."
+  }
+ },
+ {
+  "id": "dolar-escenarios-2027",
+  "fecha": "2026-12-25",
+  "medio": "ABC Color",
+  "url": "https://www.abc.com.py/economia/2026/12/25/dolar-en-paraguay-que-tendria-que-ocurrir-para-que-la-cotizacion-alcance-g-7300-en-2027/",
+  "titulo": "¿Un dólar a G. 7.300? Depende de los puertos, la soja y Ueno, según un economista",
+  "unidad": "global",
+  "tema": "4.5",
+  "kc": "cambio",
+  "sector": [
+   "agro"
+  ],
+  "mundo": [
+   "eeuu"
+  ],
+  "resumen": "El economista Daniel Correa (DCR Consultoría) plantea tres escenarios para el dólar en junio de 2027: entre G. 6.050 y G. 6.300 si todo se estabiliza, entre G. 6.250 y G. 6.500 en el caso base y entre G. 6.700 y G. 7.300 si hay estrés económico, según ABC Color. El riesgo nuevo es la crecida: si los puertos no operan al empezar la cosecha, los dólares de la soja llegarían tarde.",
+  "contexto": "Quien exporta soja cobra en dólares y los cambia por guaraníes para pagar sus costos: eso es demanda de guaraníes. Si la exportación se atrasa, esa demanda cae y el guaraní se deprecia, es decir, el dólar sube. En diciembre pasó lo contrario: el dólar bajó de G. 6.401 a G. 6.241 entre el 27 de noviembre y el 18 de diciembre, con más demanda de guaraníes por las fiestas. También cuentan la liberación de depósitos de Ueno, que coincidió con subas el 14 y 15 de diciembre, y las tasas de Estados Unidos. Los importadores ya se cubren: compraron unos US$ 119 millones a plazo. Son proyecciones condicionadas, no un pronóstico seguro.",
+  "datos": [
+   [
+    "G. 6.700-7.300",
+    "Dólar en junio de 2027 en el escenario de estrés (DCR)"
+   ],
+   [
+    "G. 6.250-6.500",
+    "Dólar en junio de 2027 en el escenario base"
+   ],
+   [
+    "G. 6.050-6.300",
+    "Dólar en junio de 2027 si hay estabilización"
+   ],
+   [
+    "−2,5 %",
+    "Baja del dólar entre el 27 de noviembre y el 18 de diciembre"
+   ],
+   [
+    "US$ 119 M",
+    "Compras de dólares a plazo entre el 30 de noviembre y el 17 de diciembre; las ventas fueron US$ 23 M"
+   ],
+   [
+    "9 m",
+    "Nivel del río en Asunción que el informe considera crítico para los puertos"
+   ]
+  ],
+  "clave": [
+   "G. 7.300",
+   "techo del dólar en junio en el peor escenario"
+  ],
+  "fig": {
+   "k": "divisas",
+   "mueve": "D",
+   "dir": -1
+  },
+  "cap": "Escenario de estrés: si la soja no sale, los exportadores cambian menos dólares. La demanda de guaraníes (D) se desplaza a la izquierda y el guaraní se deprecia.",
+  "pasos": [
+   "La crecida impide operar en los puertos",
+   "La soja se exporta más tarde",
+   "Entran menos dólares y baja la demanda de guaraníes",
+   "El guaraní se deprecia: el dólar sube",
+   "Se encarecen las importaciones y mejora el ingreso en guaraníes de quien sí exporta"
+  ],
+  "conceptos": [
+   [
+    "Tipo de cambio flotante",
+    "El precio de la moneda surge de la oferta y la demanda, aunque el BCP pueda intervenir."
+   ],
+   [
+    "Depreciación",
+    "Pérdida de valor de una moneda frente a otra en un sistema flotante."
+   ],
+   [
+    "Compra a plazo",
+    "Acuerdo para comprar dólares en el futuro a un precio fijado hoy."
+   ],
+   [
+    "Escenario",
+    "Proyección que solo vale si se cumplen ciertas condiciones."
+   ]
+  ],
+  "diagramas": [
+   "tipo-cambio",
+   "da-oa-oacp"
+  ],
+  "rel": [
+   "soja-inundacion-logistica",
+   "dcr-crecimiento-2027",
+   "dolar-6600",
+   "reservas-diciembre-2026"
+  ],
+  "pregunta": {
+   "q": "¿Por qué un atraso en la exportación de soja puede hacer subir el dólar en Paraguay?",
+   "opts": [
+    "Porque los exportadores cambian menos dólares y baja la demanda de guaraníes",
+    "Porque aumenta la demanda de guaraníes",
+    "Porque el BCP fija un precio máximo al dólar",
+    "Porque los importadores dejan de comprar dólares"
+   ],
+   "ok": 0,
+   "fb": "Los exportadores venden dólares para conseguir guaraníes. Si exportan más tarde, la demanda de guaraníes se desplaza a la izquierda y la moneda se deprecia."
+  },
+  "evaluacion": {
+   "ganan": [
+    [
+     "Exportadores que logren vender",
+     "Reciben más guaraníes por cada dólar."
+    ],
+    [
+     "Quienes ahorran en dólares",
+     "Su ahorro vale más en guaraníes."
+    ]
+   ],
+   "pierden": [
+    [
+     "Importadores y consumidores",
+     "Los combustibles, autos y electrónicos importados cuestan más."
+    ],
+    [
+     "Quienes deben en dólares y ganan en guaraníes",
+     "Su deuda pesa más."
+    ]
+   ],
+   "corto": "El nivel del río y el comienzo de la cosecha marcarán el rumbo en el primer trimestre.",
+   "largo": "Si la soja sale con atraso pero sale, el efecto puede revertirse; si se pierde parte de la cosecha, la presión duraría más.",
+   "supuestos": [
+    "Que el BCP no venda reservas para frenar la suba",
+    "Que los puertos sigan restringidos cuando empiece la cosecha",
+    "Que no cambien otros factores, como las tasas de Estados Unidos"
+   ],
+   "conclusion": "El techo de G. 7.300 es el extremo de un caso adverso, no lo más probable según el propio autor. Sirve para ver cuánto depende el guaraní de la soja y de los puertos."
+  }
+ },
+ {
+  "id": "suspension-laboral-inundacion",
+  "fecha": "2026-12-24",
+  "medio": "ABC Color",
+  "url": "https://www.abc.com.py/economia/2026/12/24/inundaciones-golpean-a-industrias-gobierno-evalua-medidas-ante-suspensiones-laborales/",
+  "mas": [
+   [
+    "La Tribuna",
+    "https://www.latribuna.com.py/negocios/economia/2026/12/25/inundaciones-paralizan-industrias-y-golpean-el-empleo/",
+    "2026-12-25"
+   ]
+  ],
+  "titulo": "Más de 1.300 trabajadores parados por la crecida: conservan el puesto, pero no tienen asegurado el salario",
+  "unidad": "macro",
+  "tema": "3.3",
+  "kc": "bienestar",
+  "sector": [
+   "industria"
+  ],
+  "inst": [
+   "ips"
+  ],
+  "resumen": "Frigorífico Concepción informó la suspensión de 867 puestos y la curtiembre Lecom paró dos plantas con unos 500 trabajadores, por la crecida del río Paraguay, según ABC Color. El ministro de Industria, Marco Riquelme, explicó que la suspensión mantiene el puesto, la antigüedad y la cobertura del IPS, pero no obliga a pagar el salario. El Gobierno evalúa una ley y otras medidas.",
+  "contexto": "El agua destruyó o dejó sin uso parte del capital de estas fábricas: es un shock negativo de oferta, que baja la producción y el empleo al mismo tiempo. La suspensión temporal evita despidos y permite volver rápido a trabajar, pero el costo pasa a los hogares, que pierden ingreso y consumen menos. Estas personas podrían no aparecer como desempleadas en la encuesta del INE si siguen vinculadas a su empresa, así que la tasa de desempleo puede ocultar parte del problema. El titular del Senacsa advirtió que otras plantas tendrán dificultades en enero si los puertos no se recuperan.",
+  "datos": [
+   [
+    "867",
+    "Puestos suspendidos en Frigorífico Concepción"
+   ],
+   [
+    "≈ 500",
+    "Trabajadores afectados en las dos plantas de Lecom, en Limpio"
+   ],
+   [
+    "30 días",
+    "Interrupción anunciada por el frigorífico (La Tribuna)"
+   ],
+   [
+    "≈ 215",
+    "Trabajadores de tres empresas que pidieron suspender contratos, según el ministro Riquelme"
+   ],
+   [
+    "1,5 m",
+    "Lo que debe bajar el agua para evaluar los daños del frigorífico"
+   ]
+  ],
+  "clave": [
+   "> 1.300",
+   "trabajadores afectados en dos industrias"
+  ],
+  "fig": {
+   "k": "macro",
+   "mueve": "O",
+   "dir": -1
+  },
+  "cap": "Las fábricas inundadas producen menos: la OACP se desplaza a la izquierda, baja el PIB real y con él la demanda de trabajo.",
+  "pasos": [
+   "El río entra en las fábricas y daña máquinas",
+   "Las plantas dejan de producir (OACP a la izquierda)",
+   "Las empresas suspenden contratos",
+   "Los hogares pierden ingresos y gastan menos",
+   "Si el agua no baja, la caída llega a proveedores y transportistas"
+  ],
+  "conceptos": [
+   [
+    "Suspensión de contrato",
+    "El vínculo laboral sigue, pero se deja de trabajar por un tiempo."
+   ],
+   [
+    "Shock de oferta",
+    "Hecho inesperado que cambia los costos o la capacidad de producir."
+   ],
+   [
+    "Subempleo",
+    "Trabajar menos de lo que se quiere o se puede."
+   ],
+   [
+    "Red de protección social",
+    "Ayudas públicas que sostienen el ingreso cuando se pierde el trabajo."
+   ]
+  ],
+  "diagramas": [
+   "da-oa-oacp",
+   "da-oa-da"
+  ],
+  "rel": [
+   "apagon-ande-temporal",
+   "ganado-inundacion-chaco",
+   "ueno-empleo-credito-2027",
+   "indemnizacion-vazquez"
+  ],
+  "pregunta": {
+   "q": "¿Qué riesgo tiene mirar solo la tasa de desempleo para medir este golpe?",
+   "opts": [
+    "Que quien tiene el contrato suspendido puede no contarse como desempleado aunque no cobre",
+    "Que la tasa incluye a los jubilados",
+    "Que la tasa mide la inflación",
+    "Que la tasa solo cuenta a quienes trabajan en el campo"
+   ],
+   "ok": 0,
+   "fb": "Si la persona conserva su vínculo con la empresa, la encuesta puede no contarla como desempleada. Por eso conviene mirar también ingresos y horas trabajadas."
+  },
+  "evaluacion": {
+   "ganan": [
+    [
+     "Empresas afectadas",
+     "Reducen costos mientras no producen y conservan a su personal capacitado."
+    ]
+   ],
+   "pierden": [
+    [
+     "Trabajadores suspendidos",
+     "Mantienen el puesto, pero pueden quedarse sin salario."
+    ],
+    [
+     "Comercios y proveedores de la zona",
+     "Venden menos cuando cae el ingreso local."
+    ]
+   ],
+   "corto": "El empleo formal se conserva en los papeles, pero cae el ingreso de los hogares en enero.",
+   "largo": "Si las plantas se reparan, el empleo vuelve; si la maquinaria se perdió, parte de los puestos puede desaparecer.",
+   "supuestos": [
+    "Que el agua baje en las próximas semanas",
+    "Que las empresas tengan recursos para reparar sus plantas",
+    "Que las suspensiones no se conviertan en despidos"
+   ],
+   "conclusion": "Suspender es mejor que despedir, pero deja a los trabajadores cargando con el costo. Un subsidio temporal repartiría mejor el golpe, aunque el Estado tiene poco margen fiscal."
+  }
+ },
+ {
+  "id": "ganado-inundacion-chaco",
+  "fecha": "2026-12-25",
+  "medio": "Última Hora",
+  "url": "https://www.ultimahora.com/inundaciones-causan-mortandad-de-terneros-y-afectan-la-produccion-ganadera-en-el-chaco",
+  "mas": [
+   [
+    "La Nación",
+    "https://www.lanacion.com.py/negocios/2026/12/24/industria-carnica-enfrenta-un-cierre-de-ano-desafiante-por-el-fenomeno-climatico-el-nino/",
+    "2026-12-24"
+   ],
+   [
+    "La Tribuna",
+    "https://www.latribuna.com.py/negocios/economia/2026/12/26/mueren-terneros-y-las-lluvias-complican-los-cultivos-de-soja/",
+    "2026-12-26"
+   ]
+  ],
+  "titulo": "Mueren terneros en el Chaco inundado: por qué la oferta de carne no se recupera de un mes para otro",
+  "unidad": "micro",
+  "tema": "2.6",
+  "kc": "escasez",
+  "sector": [
+   "agro"
+  ],
+  "resumen": "Las inundaciones afectan a 1.173.276 animales y ponen en riesgo a casi 4,4 millones, según el informe del Senacsa citado por Última Hora. En el Chaco mueren terneros recién nacidos y el ganado casi no se puede mover. Los frigoríficos ya hablan de cierta escasez, aunque el gremio exportador Appec dijo a La Nación que por ahora el golpe está en las entregas y no en los precios.",
+  "contexto": "La elasticidad precio de la oferta (PES) mide cuánto pueden responder los productores cuando sube el precio. En la ganadería es baja: un ternero tarda años en llegar al frigorífico, así que perder crías hoy reduce la oferta futura aunque el precio suba. Además, los caminos y puentes cortados impiden vender hoy animales que sí existen. Las cifras del Senacsa cuentan animales afectados o en riesgo, no muertos: las muertes registradas eran 76 bovinos y 10 búfalos al 22 de diciembre. Los supermercados esperan alguna suba del precio de la carne en enero, según Última Hora.",
+  "datos": [
+   [
+    "1.173.276",
+    "Animales de varias especies afectados (Senacsa, 22 dic)"
+   ],
+   [
+    "4.385.985",
+    "Animales en situación de riesgo"
+   ],
+   [
+    "76",
+    "Bovinos muertos registrados en el país; 38 en Presidente Hayes"
+   ],
+   [
+    "≈ 600 mm",
+    "Lluvia en cuatro días en una zona del Chaco, según un productor"
+   ],
+   [
+    "≈ 400.000",
+    "Cabezas menos que se faenarían en 2026 frente a 2025 (Appec, vía La Nación)"
+   ]
+  ],
+  "clave": [
+   "1,17 M",
+   "de animales afectados por el agua"
+  ],
+  "fig": {
+   "k": "mercado",
+   "mueve": "O",
+   "dir": -1
+  },
+  "cap": "Menos ganado disponible y caminos cortados desplazan la oferta (O) a la izquierda. Con una oferta poco elástica, el ajuste se nota sobre todo en el precio.",
+  "pasos": [
+   "Llueve mucho y se inundan los campos en época de parición",
+   "Mueren terneros y no se puede trasladar el ganado",
+   "Llegan menos animales a los frigoríficos",
+   "La oferta se desplaza a la izquierda y el precio tiende a subir",
+   "Los productores no pueden responder rápido: criar ganado lleva años"
+  ],
+  "conceptos": [
+   [
+    "Elasticidad precio de la oferta (PES)",
+    "Cuánto cambia la cantidad ofrecida cuando cambia el precio."
+   ],
+   [
+    "Oferta inelástica",
+    "La cantidad ofrecida responde poco al precio (PES menor que 1)."
+   ],
+   [
+    "Tiempo y oferta",
+    "Con más tiempo, los productores pueden ajustarse mejor y la PES sube."
+   ],
+   [
+    "Shock climático",
+    "Hecho del clima que cambia la producción sin que cambie el precio."
+   ]
+  ],
+  "diagramas": [
+   "oferta-demanda",
+   "da-oa-oacp"
+  ],
+  "rel": [
+   "ganado-oferta",
+   "carne-exporta-menos",
+   "carne-usda-2027",
+   "suspension-laboral-inundacion"
+  ],
+  "pregunta": {
+   "q": "¿Por qué la oferta de ganado es inelástica en el corto plazo?",
+   "opts": [
+    "Porque criar un animal hasta la faena lleva años",
+    "Porque la carne no tiene sustitutos",
+    "Porque el Estado fija el precio",
+    "Porque los consumidores no miran el precio"
+   ],
+   "ok": 0,
+   "fb": "La PES depende del tiempo que se necesita para producir. Aunque el precio suba, no se pueden criar más animales en pocos meses."
+  },
+  "evaluacion": {
+   "ganan": [
+    [
+     "Productores en zonas altas",
+     "Venden su ganado con menos competencia y quizás a mejor precio."
+    ],
+    [
+     "Vendedores de pollo y cerdo",
+     "Pueden ganar clientes si la carne vacuna sube."
+    ]
+   ],
+   "pierden": [
+    [
+     "Ganaderos del Chaco inundado",
+     "Pierden terneros, pasturas y ventas."
+    ],
+    [
+     "Frigoríficos y sus trabajadores",
+     "Reciben menos animales y gastan más en transporte."
+    ],
+    [
+     "Consumidores",
+     "Podrían pagar más por la carne desde enero."
+    ]
+   ],
+   "corto": "Dependen de los caminos: si se reabren, parte del ganado retenido llegará al mercado.",
+   "largo": "Menos terneros y menos preñez en 2026-2027 significan menos carne en los años siguientes.",
+   "supuestos": [
+    "Que los animales en riesgo no terminen muriendo en gran número",
+    "Que la demanda de carne no caiga tanto como la oferta"
+   ],
+   "conclusion": "El dato de animales en riesgo asusta más que las muertes registradas, pero el daño que importa es el que tarda: las crías perdidas reducen la oferta de los próximos años."
+  }
+ },
+ {
+  "id": "recaudacion-cierre-2026",
+  "fecha": "2026-12-25",
+  "medio": "Última Hora",
+  "url": "https://www.ultimahora.com/a-dias-de-cerrar-el-ano-recaudacion-de-la-dnit-supera-en-apenas-0-02-al-2025",
+  "titulo": "El Estado recauda casi lo mismo que en 2025: el guaraní fuerte achica los impuestos a la importación",
+  "unidad": "macro",
+  "tema": "3.6",
+  "kc": "interdependencia",
+  "inst": [
+   "dnit",
+   "mef"
+  ],
+  "sector": [
+   "comercio"
+  ],
+  "resumen": "Al 24 de diciembre, la DNIT había recaudado G. 42,265 billones, apenas 0,02 % más que en todo 2025, según Última Hora. Se esperaba un aumento de 8 % para el año y luego se bajó la proyección a entre 2,6 % y 3,8 %. El director Óscar Orué lo atribuye a la apreciación del guaraní, que reduce el valor en moneda nacional de las importaciones y los impuestos que pagan en la aduana.",
+  "contexto": "Los impuestos de aduana se calculan sobre el valor en guaraníes de lo importado. Si el dólar baja, el mismo auto importado vale menos guaraníes y paga menos impuesto, aunque se importe igual o más. Así, una moneda fuerte abarata los productos importados y ayuda contra la inflación, pero le resta ingresos al Estado. Además, con una inflación interanual de 2,2 %, una recaudación casi igual en guaraníes compra menos bienes y servicios que el año anterior. Con el gasto en alza, eso agranda el déficit. Para 2027 la DNIT espera volver a crecer cerca de 8 %.",
+  "datos": [
+   [
+    "G. 42,265 bill.",
+    "Recaudación tributaria al 24 de diciembre de 2026 (≈ US$ 6.839 M)"
+   ],
+   [
+    "G. 42,254 bill.",
+    "Recaudación de todo 2025"
+   ],
+   [
+    "+0,02 %",
+    "Aumento hasta ahora: unos G. 11.000 millones"
+   ],
+   [
+    "2,6-3,8 %",
+    "Crecimiento proyectado por la DNIT y el MEF para el cierre"
+   ],
+   [
+    "8 %",
+    "Crecimiento que se esperaba al principio para 2026"
+   ],
+   [
+    "+1,4 %",
+    "Ingresos totales del Estado a noviembre (MEF)"
+   ]
+  ],
+  "clave": [
+   "+0,02 %",
+   "creció la recaudación frente a todo 2025"
+  ],
+  "fig": {
+   "k": "barras",
+   "u": "billones de G.",
+   "rows": [
+    [
+     "2025 (todo el año)",
+     42.254
+    ],
+    [
+     "2026 (al 24 dic)",
+     42.265,
+     1
+    ]
+   ]
+  },
+  "cap": "La recaudación de 2026 iguala a la de 2025 a una semana de terminar el año. En términos reales, descontando la inflación, el Estado recauda menos.",
+  "pasos": [
+   "El guaraní se aprecia frente al dólar",
+   "Las importaciones valen menos en guaraníes",
+   "Se recauda menos en la aduana",
+   "Los ingresos del Estado casi no crecen, pero el gasto sí",
+   "Aumenta el déficit y el Estado se endeuda más"
+  ],
+  "conceptos": [
+   [
+    "Apreciación",
+    "Aumento del valor de una moneda frente a otra."
+   ],
+   [
+    "Base imponible",
+    "Valor sobre el que se calcula un impuesto."
+   ],
+   [
+    "Valor real",
+    "Valor corregido por la inflación."
+   ],
+   [
+    "Déficit fiscal",
+    "El Estado gasta más de lo que ingresa."
+   ]
+  ],
+  "diagramas": [
+   "politica-fiscal",
+   "tipo-cambio"
+  ],
+  "rel": [
+   "deficit-2026-mef",
+   "reforma-impuestos-10-10-10",
+   "recaudacion-dnit",
+   "dolar-escenarios-2027"
+  ],
+  "pregunta": {
+   "q": "¿Por qué un guaraní más fuerte puede reducir la recaudación de aduanas?",
+   "opts": [
+    "Porque las importaciones valen menos guaraníes y el impuesto se calcula sobre ese valor",
+    "Porque se prohíben las importaciones",
+    "Porque sube la tasa del impuesto",
+    "Porque los exportadores dejan de vender"
+   ],
+   "ok": 0,
+   "fb": "El impuesto es un porcentaje del valor en guaraníes. Si el dólar baja, ese valor es menor aunque se importe la misma cantidad."
+  },
+  "evaluacion": {
+   "ganan": [
+    [
+     "Consumidores e importadores",
+     "Compran productos importados más baratos."
+    ]
+   ],
+   "pierden": [
+    [
+     "Estado",
+     "Recauda menos de lo que había presupuestado."
+    ],
+    [
+     "Usuarios de servicios públicos y proveedores del Estado",
+     "Puede haber menos obras o pagos atrasados."
+    ]
+   ],
+   "corto": "El año cierra con ingresos casi estancados y un déficit mayor al previsto.",
+   "largo": "Si la recaudación depende tanto del dólar, conviene apoyarse más en impuestos internos o mejorar el control de la evasión.",
+   "supuestos": [
+    "Que las importaciones no suban tanto como para compensar el dólar más bajo",
+    "Que en los últimos días del año no entren montos grandes"
+   ],
+   "conclusion": "El tipo de cambio explica buena parte del estancamiento, pero no todo: Ueno y el freno del consumo tampoco ayudaron. Contar con un 8 % de aumento en 2027 parece optimista."
+  }
+ },
+ {
+  "id": "linea-emboscada-horqueta-caf",
+  "fecha": "2026-12-25",
+  "medio": "Última Hora",
+  "url": "https://www.ultimahora.com/caf-aprueba-prestamo-de-usd-263-millones-a-la-ande-para-linea-de-transmision-emboscada-horqueta",
+  "titulo": "Un préstamo de US$ 263 millones para llevar más energía al norte: infraestructura para el desarrollo",
+  "unidad": "global",
+  "tema": "4.10",
+  "kc": "sostenibilidad",
+  "sector": [
+   "energia"
+  ],
+  "resumen": "La CAF aprobó prestarle US$ 263 millones a la ANDE para construir la línea de 500 kV entre Emboscada y Horqueta, de unos 260 kilómetros, según Última Hora. La obra completa cuesta US$ 319 millones y beneficiaría a cerca de 1,16 millones de personas en siete departamentos. No se informaron las condiciones del crédito ni si bajarán los cortes o la tarifa.",
+  "contexto": "La infraestructura eléctrica es capital que usa toda la economía: con más capacidad de transmisión se pueden instalar industrias, frigoríficos y riego donde hoy falta energía. Por eso una obra así puede aumentar la producción potencial (OALP) y acercar servicios a zonas con menos desarrollo. Un banco multilateral como la CAF permite financiarla sin esperar a que la ANDE ahorre todo el dinero. El riesgo es la deuda: conviene si la línea genera más ingresos y menos pérdidas que lo que cuesta el préstamo, y si llega a los hogares rurales, algo que el diario señala como pendiente.",
+  "datos": [
+   [
+    "US$ 263 M",
+    "Préstamo aprobado por la CAF a la ANDE"
+   ],
+   [
+    "US$ 319 M",
+    "Costo total del proyecto"
+   ],
+   [
+    "≈ 260 km",
+    "Largo de la línea de 500 kV"
+   ],
+   [
+    "1,16 M",
+    "Personas que se beneficiarían, en siete departamentos"
+   ],
+   [
+    "35 MW",
+    "Reducción estimada de las pérdidas de transmisión"
+   ]
+  ],
+  "clave": [
+   "US$ 263 M",
+   "presta la CAF para la línea al norte"
+  ],
+  "fig": {
+   "k": "oalp",
+   "s": 25
+  },
+  "cap": "Más capacidad eléctrica es más capital: la OALP se desplaza a la derecha y crece la producción potencial, si la obra se termina y se usa.",
+  "pasos": [
+   "La CAF presta dinero a la ANDE",
+   "Se construye la línea Emboscada–Horqueta",
+   "Hay más energía disponible y menos pérdidas",
+   "Las empresas del norte pueden producir más",
+   "Suben el empleo y los ingresos, y con ellos se puede pagar la deuda"
+  ],
+  "conceptos": [
+   [
+    "Infraestructura",
+    "Redes básicas que usan todos los sectores: energía, rutas, agua."
+   ],
+   [
+    "Banco multilateral de desarrollo",
+    "Entidad de varios países que presta para proyectos de desarrollo."
+   ],
+   [
+    "Producción potencial",
+    "Lo que una economía puede producir usando bien todos sus recursos."
+   ],
+   [
+    "Costo de oportunidad",
+    "Lo que se deja de hacer al usar los recursos en esta obra."
+   ]
+  ],
+  "diagramas": [
+   "politicas-oferta"
+  ],
+  "rel": [
+   "prestamos-externos-1648",
+   "ande-regulador-ceal",
+   "ande-ueno",
+   "consumo-electrico"
+  ],
+  "pregunta": {
+   "q": "¿Por qué una línea de transmisión puede desplazar la OALP a la derecha?",
+   "opts": [
+    "Porque aumenta el capital físico y la capacidad de producir del país",
+    "Porque sube el gasto de los hogares por un mes",
+    "Porque baja la cantidad de dinero",
+    "Porque reduce la población activa"
+   ],
+   "ok": 0,
+   "fb": "La OALP depende de la cantidad y la calidad de los factores de producción. La infraestructura es capital que permite producir más en el largo plazo."
+  },
+  "evaluacion": {
+   "ganan": [
+    [
+     "Hogares y empresas del norte y el Chaco",
+     "Tendrían un servicio más seguro y más capacidad para producir."
+    ],
+    [
+     "ANDE",
+     "Perdería menos energía en el transporte."
+    ]
+   ],
+   "pierden": [
+    [
+     "Usuarios y contribuyentes futuros",
+     "Tendrán que pagar la deuda si la obra no genera ingresos suficientes."
+    ]
+   ],
+   "corto": "La construcción da empleo y sube la inversión, pero el servicio no mejora hasta que la obra termine.",
+   "largo": "Puede atraer industrias y reducir la brecha entre regiones, si se completan también las redes de distribución.",
+   "supuestos": [
+    "Que la obra se termine a tiempo y sin sobrecostos",
+    "Que la energía llegue a los hogares y no solo a las subestaciones",
+    "Que las condiciones del préstamo sean favorables"
+   ],
+   "conclusion": "Endeudarse para infraestructura es más defendible que hacerlo para gasto corriente. Falta conocer la tasa y el plazo, y asegurar que la línea llegue a quienes hoy tienen peor servicio."
+  }
+ },
+ {
   "id": "frutihorticolas-inundacion-importacion",
   "fecha": "2026-12-23",
   "medio": "ABC Color",
@@ -1198,14 +1984,14 @@
  },
  {
   "id": "dcr-crecimiento-2027",
-  "fecha": "2026-12-24",
+  "fecha": "2026-12-27",
   "medio": "InfoNegocios",
   "url": "https://infonegocios.com.py/y-ademas/dolar-rio-y-consumo-los-tres-factores-que-condicionan-el-arranque-de-2027",
   "titulo": "¿Cuánto crecerá Paraguay en 2027? Una consultora baja su previsión a 3 %-3,3 % por el consumo débil",
   "unidad": "macro",
   "tema": "3.2",
   "kc": "cambio",
-  "resumen": "La consultora DCR, del economista Daniel Correa, bajó su previsión de crecimiento para 2027 a entre 3 % y 3,3 %, según InfoNegocios. Es menos que el 3,5 % del BCP, el 4 % que espera el mercado y el 4,2 % del Presupuesto. El informe señala tres factores: el dólar, la crecida del río y, sobre todo, un consumo débil: la confianza del consumidor cayó a 28,94 puntos, el nivel más bajo desde que hay registros (2018). El economista Amílcar Ferreira también recorta su cálculo por la catástrofe climática: de 5 % a cerca de 3,5 % (InfoNegocios, 24 dic).",
+  "resumen": "La consultora DCR, del economista Daniel Correa, bajó su previsión de crecimiento para 2027 a entre 3 % y 3,3 %, según InfoNegocios. Es menos que el 3,5 % del BCP, el 4 % que espera el mercado y el 4,2 % del Presupuesto. El informe señala tres factores: el dólar, la crecida del río y, sobre todo, un consumo débil: la confianza del consumidor cayó a 28,94 puntos, el nivel más bajo desde que hay registros (2018). El economista Amílcar Ferreira también recorta su cálculo por la catástrofe climática: de 5 % a cerca de 3,5 % (InfoNegocios, 24 dic). El mismo informe, citado por ABC Color el 27 de diciembre, prevé una inflación de 3,5 % y un dólar de entre G. 6.300 y G. 6.550 a fines de 2027, y advierte que el déficit podría superar el 3,9 % del PIB del Presupuesto.",
   "contexto": "El consumo de los hogares es la parte más grande de la demanda agregada. Si las familias temen perder ingresos, ahorran más y postergan compras grandes: solo 5,5 % cree que es buen momento para comprar electrodomésticos. Por el lado de la oferta, la inundación amenaza la salida de la soja y afecta zonas con 1,8 millones de bovinos. El dólar bajó 2,5 % entre el 27 de noviembre y el 18 de diciembre, en parte porque las empresas necesitan guaraníes para pagar aguinaldos. DCR cree que el agro y la energía hidroeléctrica podrían sostener el crecimiento.",
   "datos": [
    [
@@ -1239,6 +2025,18 @@
    [
     "5 % → 3,5 %",
     "Crecimiento que esperaba y que espera ahora el economista Amílcar Ferreira"
+   ],
+   [
+    "9,5 %",
+    "Consumidores que dicen poder ahorrar (23 % en noviembre de 2025)"
+   ],
+   [
+    "35 % → 38 %",
+    "Deuda sobre el PIB en 2027, según las cifras del debate del Presupuesto"
+   ],
+   [
+    "5,50 %-5,75 %",
+    "Tasa del BCP a fines de 2027, según DCR"
    ]
   ],
   "clave": [
@@ -1364,6 +2162,11 @@
     "InfoNegocios",
     "https://infonegocios.com.py/y-ademas/del-5-al-3-5-de-crecimiento-la-declaracion-de-catastrofe-climatica-pone-en-jaque-las-expectativas-economicas",
     "2026-12-24"
+   ],
+   [
+    "ABC Color",
+    "https://www.abc.com.py/economia/2026/12/27/paraguay-2027-menor-crecimiento-economico-consumo-debil-y-riesgo-de-un-mayor-deficit-fiscal/",
+    "2026-12-27"
    ]
   ]
  },
@@ -8003,10 +8806,10 @@
  },
  {
   "id": "remesas-2026",
-  "fecha": "2026-11-13",
+  "fecha": "2026-12-27",
   "medio": "ABC Color",
   "url": "https://www.abc.com.py/edicion-impresa/suplementos/economico/2026/05/24/remesas-familiares-crecieron-32-durante-el-primer-trimestre/",
-  "titulo": "Las remesas caen 9 % hasta agosto: llegan menos desde Argentina",
+  "titulo": "Las remesas caerán 8,9 % en 2026: Paraguay tendría la mayor baja de Sudamérica, según el BID",
   "unidad": "global",
   "tema": "4.6",
   "kc": "interdependencia",
@@ -8015,9 +8818,17 @@
    "argentina",
    "eeuu"
   ],
-  "resumen": "Según cifras preliminares del BCP citadas por ABC Color (13 nov), las remesas familiares sumaron US$ 805 millones entre enero y agosto de 2026, 9 % menos que los US$ 881 millones del mismo periodo de 2025. Las que llegan desde Argentina cayeron 35 % y sumaron US$ 128 millones. En el primer trimestre todavía crecían 3,2 % (US$ 318,9 millones).",
+  "resumen": "Según cifras preliminares del BCP citadas por ABC Color (13 nov), las remesas familiares sumaron US$ 805 millones entre enero y agosto de 2026, 9 % menos que los US$ 881 millones del mismo periodo de 2025. Las que llegan desde Argentina cayeron 35 % y sumaron US$ 128 millones. En el primer trimestre todavía crecían 3,2 % (US$ 318,9 millones). Hasta octubre superaron los US$ 1.000 millones, todavía 9 % menos (El Nacional). El BID proyecta para todo 2026 una caída de 8,9 %, la mayor de Sudamérica (La República, 18 dic), hasta US$ 1.230 millones (5Días, 27 dic), mientras la región sudamericana crece 3,4 %.",
   "contexto": "Las remesas se registran en la cuenta corriente de la balanza de pagos, como transferencias. Para muchas familias son un ingreso clave para el consumo y la educación. España sigue siendo el origen principal, con casi el 57 % (US$ 460 millones hasta agosto), seguida de Argentina, Estados Unidos (US$ 91 millones), Brasil y Francia. Según ABC Color, en el último año completo las remesas habían marcado un récord de más de US$ 1.350 millones; la caída de 2026 se explica sobre todo por Argentina. El diario aclara que la caída de Ueno y de su empresa vinculada Wepa no corta los envíos: Western Union sigue operando por otros corresponsales. Las remesas dependen del empleo, los salarios y el tipo de cambio en los países donde viven los emigrantes.",
   "datos": [
+   [
+    "−8,9 %",
+    "Caída proyectada por el BID para todo 2026; Sudamérica crecería 3,4 %"
+   ],
+   [
+    "US$ 1.230 M",
+    "Remesas proyectadas para 2026 (BID, vía 5Días)"
+   ],
    [
     "US$ 805 M",
     "Remesas de enero a agosto de 2026 (preliminar)"
@@ -8040,8 +8851,8 @@
    ]
   ],
   "clave": [
-   "−9 %",
-   "remesas a agosto"
+   "−8,9 %",
+   "remesas en 2026, según el BID"
   ],
   "fig": {
    "k": "barras",
@@ -8133,16 +8944,31 @@
    "corto": "Menos consumo de los hogares que reciben remesas, sumado al golpe de la crisis de Ueno.",
    "largo": "Si la economía argentina se recupera, las remesas desde allí pueden volver; la dependencia de España y Argentina sigue siendo un riesgo.",
    "supuestos": [
-    "Son cifras preliminares del BCP y pueden revisarse",
-    "El artículo no detalla las causas de la caída desde Argentina"
+    "Son cifras preliminares del BCP y una proyección del BID; pueden revisarse",
+    "El Nacional vincula la baja desde Argentina con la normalización de su tipo de cambio y con el guaraní más fuerte"
    ],
-   "conclusion": "La caída de 9 % es moderada frente al récord anterior, pero llega en mal momento para el consumo; muestra cómo la situación de un país vecino se transmite a los hogares paraguayos."
+   "conclusion": "La caída llega después de un récord en 2025 (US$ 1.350 millones), pero en mal momento para el consumo; muestra cómo la situación de otros países se transmite a los hogares paraguayos."
   },
   "mas": [
    [
     "ABC Color",
     "https://www.abc.com.py/negocios/2026/11/13/flujo-de-remesas-familiares-al-paraguay-suma-us-805-millones-a-setiembre/",
     "2026-11-13"
+   ],
+   [
+    "El Nacional",
+    "https://elnacional.com.py/economia/remesas-familiares-superan-usd-1000-millones-pero-acumulan-una-caida-9-n116661",
+    "2026-12-13"
+   ],
+   [
+    "La República (Colombia)",
+    "https://www.larepublica.co/globoeconomia/colombia-liderara-la-recepcion-de-remesas-en-suramerica-al-cierre-de-2026-4549582",
+    "2026-12-18"
+   ],
+   [
+    "5Días",
+    "https://www.5dias.com.py/article/paraguay-cerrara-el-2026-con-la-mayor-cada-de-remesas-de-sudamrica",
+    "2026-12-27"
    ]
   ]
  },
@@ -8791,7 +9617,7 @@
   "unidad": "micro",
   "tema": "2.7",
   "kc": "sostenibilidad",
-  "resumen": "La DNIT propone cobrar un IVA de 5 % a la importación y primera venta de vehículos eléctricos e híbridos, que hoy están exonerados por completo. Tras negociar con los distribuidores (CADAM), el arancel de importación seguiría en cero durante una transición de cinco años. En 2032 pagarían el régimen general: 10 % de IVA y 20 % de arancel.",
+  "resumen": "La DNIT propone cobrar un IVA de 5 % a la importación y primera venta de vehículos eléctricos e híbridos, que hoy están exonerados por completo. Tras negociar con los distribuidores (CADAM), el arancel de importación seguiría en cero durante una transición de cinco años. En 2032 pagarían el régimen general: 10 % de IVA y 20 % de arancel. Al 25 de diciembre el Congreso no había tratado la propuesta. Mientras tanto, las importaciones de eléctricos e híbridos crecieron 181 % a noviembre y pasaron del 9,8 % al 19 % del mercado, según un directivo de Garden citado por MarketData, que menciona un arancel de 10 % además del IVA de 5 %.",
   "contexto": "La exoneración era un incentivo fiscal para estimular la transición energética: al no pagar impuestos, los autos eléctricos son más baratos y se compran más. Quitarla recauda más, pero sube su precio y frena su adopción. Desde la teoría de externalidades, los autos eléctricos contaminan menos que los de combustión, así que gravarlos igual que a estos reduce un incentivo a un consumo con beneficios ambientales. La transición gradual busca no golpear a un sector que recién empieza.",
   "datos": [
    [
@@ -8809,6 +9635,14 @@
    [
     "10 % + 20 %",
     "IVA y arancel del régimen general desde 2032"
+   ],
+   [
+    "+181 %",
+    "Importación de eléctricos e híbridos a noviembre de 2026 (Garden, vía MarketData)"
+   ],
+   [
+    "9,8 % → 19 %",
+    "Parte de estos vehículos en el mercado"
    ]
   ],
   "clave": [
@@ -8904,7 +9738,14 @@
     "Que la demanda responda al precio."
    ],
    "conclusion": "El Estado gana recaudación, pero renuncia a parte de un incentivo ambiental."
-  }
+  },
+  "mas": [
+   [
+    "MarketData",
+    "https://marketdata.com.py/noticias/vehiculos-electricos-e-hibridos-crecen-181-pero-nuevos-impuestos-podrian-frenar-su-expansion-158023/",
+    "2026-12-25"
+   ]
+  ]
  },
  {
   "id": "productividad-laboral",
