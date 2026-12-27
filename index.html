@@ -1096,6 +1096,15 @@ h1,h2,h3{letter-spacing:-.035em;font-weight:700;line-height:1.12}
 @media(max-width:640px){.budget-chapter{margin-block:27px}.budget-targets{padding:17px;border-radius:16px}.budget-page .reco-list{grid-template-columns:1fr}.budget-chapter-head h2,.budget-target-intro h2{font-size:1.3rem}.budget-chapter-head p,.budget-target-intro p{font-size:.78rem}.chapter-number{width:35px;height:35px;font-size:.85rem;border-radius:10px}.budget-kpis{grid-template-columns:1fr}.budget-kpis article:first-child{grid-column:auto}.budget-page .budget-charts{grid-template-columns:1fr!important}.budget-charts .chart{padding:17px}.budget-reading-grid{grid-template-columns:1fr}.budget-reading-grid article{padding:20px}.budget-classroom{grid-template-columns:1fr}.budget-classroom-image{min-height:235px}.budget-ib{padding:18px}.budget-ib .reads{grid-template-columns:1fr}.budget-related{grid-template-columns:1fr}.budget-related a{padding:20px}.budget-page .tuiva{padding:22px}.budget-page .tuiva .out{padding:17px}.budget-page .tuiva .out>b{font-size:1.4rem}}
 .budget-page .tuiva .out>span{color:#e4edf9}
 .budget-bars{display:grid;gap:23px;padding-block:15px}.budget-bar-row>div:first-child{display:flex;justify-content:space-between;gap:20px;align-items:baseline;font-size:.83rem;line-height:1.6}.budget-bar-row b{white-space:nowrap;color:var(--navy);font-size:1.1rem}.budget-bar-track{height:16px;background:#edf1f7;border-radius:5px;overflow:hidden;margin-top:8px}.budget-bar-track span{display:block;height:100%;border-radius:5px}.budget-bars>small{font-size:.69rem;color:var(--muted);text-align:right}
+
+/* Boletín por correo (Substack) y aviso de privacidad. */
+.boletin{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:24px;align-items:center;background:var(--sheet);border:1px solid var(--rule);border-radius:var(--r);box-shadow:var(--shadow-sm);padding:26px 28px;margin-block:26px 6px}
+.boletin h2{font-size:1.45rem;line-height:1.2;margin-top:4px}.boletin p{color:var(--ink-2);margin-top:8px;line-height:1.6}
+.bol-caja{display:grid;gap:10px;justify-items:start}.bol-caja .btn{color:var(--paper);font:inherit;font-weight:700;padding:12px 20px;cursor:pointer}.bol-caja small{color:var(--muted);line-height:1.5}.bol-caja iframe{width:100%;height:320px;border:1px solid var(--rule);border-radius:12px;background:#fff}
+.priv{max-width:72ch;padding-block:28px 40px}.priv h1{font-size:2rem;line-height:1.15}.priv h2{font-size:1.2rem;margin-top:26px}.priv p,.priv li{line-height:1.7;color:var(--ink-2);margin-top:8px}.priv ul{padding-left:20px}
+.ft-bot a{color:inherit}
+@media(max-width:760px){.boletin{grid-template-columns:minmax(0,1fr);padding:20px;gap:16px}}
+@media print{.boletin{display:none}}
 </style>
 </head>
 <body>
@@ -1134,6 +1143,7 @@ h1,h2,h3{letter-spacing:-.035em;font-weight:700;line-height:1.12}
     <div class="ft-bot">
       <span>© 2026 Prof. Econ. Hugo Rivarola · Economía en las Noticias</span>
       <span>Los resúmenes y análisis son propios. Cifras tomadas de los artículos citados; para datos oficiales consulta el BCP, el INE y el MEF.</span>
+      <span><a href="#boletin">Boletín por correo</a> · <a href="#privacidad">Privacidad</a></span>
       <span id="ios-tip" hidden>En iPhone o iPad: toca Compartir y luego «Agregar a pantalla de inicio» para instalar la app.</span>
       <span id="offline" hidden>Sin conexión: estás viendo la última versión guardada.</span>
     </div>
@@ -1542,6 +1552,7 @@ function renderHome() {
     ${filtrando ? '' : bienvenidaHTML()}
     ${topHTML(top)}
     <div class="home-dashboard"><div class="diadat">${pulsoHTML()}${cotizHTML(true)}</div>${ESP && ESP.activo && !filtrando ? especialMini() : ''}</div>
+    ${filtrando ? '' : boletinHTML()}
     ${!ESP || !ESP.activo ? feat : ''}
     <div class="sec-head" id="todas"><div><div class="eyebrow">${filtrando ? 'Resultados' : 'Más noticias'}</div><h2>${filtrando ? 'Noticias filtradas' : 'Todas las noticias'}</h2></div><a class="more" href="#semana">Resumen de la semana →</a></div>
     <div class="filters" role="group" aria-label="Filtros">
@@ -1564,10 +1575,46 @@ function renderHome() {
   $('#fmed').onchange = e => { F.medio = e.target.value; save(); renderHome(); jump(); };
   $('#fq').oninput = e => { F.q = e.target.value; save(); const p = e.target.selectionStart; renderHome(); jump(); const i = $('#fq'); i.focus(); i.setSelectionRange(p, p); };
   bindHoy();
+  bindBoletin();
   bindCotiz();
   countUp($('#app'));
   const vm = $('#vermas'); if (vm) vm.onclick = () => { HOMEALL = true; const y = scrollY; renderHome(); window.scrollTo(0, y); };
   document.querySelectorAll('[data-jump]').forEach(a => a.onclick = e => { e.preventDefault(); const t = document.getElementById(a.dataset.jump); if (t) t.scrollIntoView({ behavior: 'smooth' }); });
+}
+/* Boletín: el formulario es de Substack y se carga recién cuando la persona lo pide. */
+const BOLETIN = 'https://hugorivarola.substack.com';
+function boletinHTML() {
+  return `<section class="boletin" aria-labelledby="bol-t">
+    <div><div class="eyebrow">Boletín semanal · gratis</div><h2 id="bol-t">Recibe la economía de Paraguay en tu correo</h2>
+    <p>Las noticias económicas más importantes de la semana, explicadas en simple y con el enlace a cada fuente.</p></div>
+    <div class="bol-caja" id="bol-caja"><button type="button" class="btn primary" id="bol-btn">Suscribirme gratis</button>
+    <small>Se abre el formulario de Substack, el servicio que envía el boletín. Puedes darte de baja cuando quieras. <a href="#privacidad">Privacidad</a></small></div>
+  </section>`;
+}
+function bindBoletin() {
+  const b = $('#bol-btn'); if (!b) return;
+  b.onclick = () => {
+    $('#bol-caja').innerHTML = `<iframe src="${BOLETIN}/embed" title="Formulario para suscribirte al boletín" tabindex="0"></iframe><small>¿No ves el formulario? <a href="${BOLETIN}/subscribe" target="_blank" rel="noopener">Ábrelo en Substack</a>. <a href="#privacidad">Privacidad</a></small>`;
+    $('#bol-caja iframe').focus();
+  };
+}
+function renderBoletin() { $('#app').innerHTML = `<div class="wrap" style="padding-block:10px 40px">${boletinHTML()}</div>`; bindBoletin(); }
+function renderPrivacidad() {
+  $('#app').innerHTML = `<div class="wrap"><article class="priv">
+    <div class="eyebrow">Aviso de privacidad</div><h1>Qué datos se usan y para qué</h1>
+    <p>Puedes leer todo el sitio sin crear una cuenta ni dejar tus datos. El responsable del sitio es el Prof. Econ. Hugo Rivarola.</p>
+    <h2>Boletín por correo</h2>
+    <p>Si te suscribes, tu correo se usa solo para enviarte el boletín. Lo guarda <a href="https://substack.com/privacy" target="_blank" rel="noopener">Substack</a>, el servicio que hace los envíos, según su propia política de privacidad. El formulario de Substack se carga cuando tocas «Suscribirme gratis». Cada correo trae un enlace para darte de baja.</p>
+    <h2>Reserva de artículos para alumnos</h2>
+    <p>Si reservas un artículo en «Comentarios IA», tu nombre y el artículo elegido se guardan en una hoja de Google que administra el profesor. El sitio no muestra los nombres a otros alumnos.</p>
+    <h2>Lo que queda en tu navegador</h2>
+    <p>Tus filtros, avances y artículos preseleccionados se guardan en tu propio dispositivo. Puedes borrarlos desde la configuración del navegador.</p>
+    <h2>Servicios externos</h2>
+    <p>El sitio está alojado en GitHub Pages y usa letras de Google Fonts. Esos servicios reciben datos técnicos de la visita, como la dirección IP.</p>
+    <h2>Consultas</h2>
+    <p>Para pedir que se corrijan o borren tus datos, escribe a <a href="mailto:hrivarola@faith.edu.py">hrivarola@faith.edu.py</a>. Si eres menor de edad, pide permiso a tu madre, padre o tutor antes de suscribirte.</p>
+    <p><small>Última actualización: 27 de diciembre de 2026.</small></p>
+  </article></div>`;
 }
 function jump() { const f = $('.filters'); if (f) window.scrollTo(0, f.getBoundingClientRect().top + window.scrollY - 90); }
 
@@ -3262,6 +3309,8 @@ function render() {
   else if (r === 'comercio') { nav = 'comercio'; renderComercio(); }
   else if (r === 'quien') { nav = 'quien'; renderQuien(); }
   else if (r.startsWith('emp-')) { nav = 'empresas'; renderEmpresas(); const t = document.getElementById(r); if (t) t.scrollIntoView(); }
+  else if (r === 'boletin') { nav = 'boletin'; renderBoletin(); }
+  else if (r === 'privacidad') { nav = 'privacidad'; renderPrivacidad(); }
   else if (r === 'ia') { nav = 'ia'; renderIA(); }
   else if (r === 'archivo') { nav = 'archivo'; renderArchivo(); }
   else if (r === 'metas') { nav = 'metas'; renderMetas(); }
