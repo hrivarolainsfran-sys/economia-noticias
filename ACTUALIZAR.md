@@ -55,6 +55,7 @@ El sitio tiene dos archivos:
 - `mas`, `opinion` y `rel` son opcionales. `evaluacion` es obligatoria en noticias nuevas.
 - `evaluacion` es el análisis al estilo IB: 1-3 grupos que ganan y 1-3 que pierden (consumidores, productores, trabajadores, Estado, exportadores, importadores…), efectos a corto y largo plazo, supuestos y una conclusión que pese los argumentos. Debe basarse en lo que dice el artículo y en teoría económica, sin inventar datos.
 - `tema`: subtema del programa IB (1.1 a 4.10).
+- **No escribir «IB» en ningún texto visible** (título, resumen, contexto, evaluación, pregunta, hitos…). Decir «Economía», «el programa» o «la guía». Pedido del profesor, 27/12/2026.
 - Números en formato paraguayo: coma decimal y punto de miles (`G. 6.480`, `1,7 %`).
 
 ### Láminas (`fig`)

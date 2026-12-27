@@ -11719,7 +11719,7 @@
    "web": "https://www.ine.gov.py/",
    "tema": "3.1",
    "diagrama": "lorenz",
-   "que": "Es el organismo que produce las estadísticas oficiales sobre la población: censos, empleo, pobreza y condiciones de vida. Fue creado por la Ley 6670 de 2020, que modernizó el Sistema Estadístico Nacional. Sus datos son la base para medir el desempleo y la pobreza que se estudian en IB.",
+   "que": "Es el organismo que produce las estadísticas oficiales sobre la población: censos, empleo, pobreza y condiciones de vida. Fue creado por la Ley 6670 de 2020, que modernizó el Sistema Estadístico Nacional. Sus datos son la base para medir el desempleo y la pobreza que se estudian en Economía.",
    "funciones": [
     "Realizar el censo de población y vivienda (el último, en 2022).",
     "Medir el empleo y el desempleo con la Encuesta Permanente de Hogares Continua (EPHC).",
@@ -15363,7 +15363,7 @@
   }
  },
  "cronologia": {
-  "intro": "Los hechos que formaron la economía paraguaya, desde el nacimiento del guaraní hasta hoy. Cada hito está conectado con un tema del programa de Economía IB y con su fuente, para que puedas usarlo como ejemplo real en tus respuestas.",
+  "intro": "Los hechos que formaron la economía paraguaya, desde el nacimiento del guaraní hasta hoy. Cada hito está conectado con un tema del programa de Economía y con su fuente, para que puedas usarlo como ejemplo real en tus respuestas.",
   "hitos": [
    {
     "f": "1943-10-05",
@@ -19489,7 +19489,7 @@
       "Los bomberos protegen a todos los vecinos, paguen o no."
      ]
     ],
-    "dg": "El IB no exige un diagrama propio para los bienes públicos: explica la no rivalidad y la no exclusión, y usa el de externalidad positiva para mostrar la falta de provisión.",
+    "dg": "El programa no exige un diagrama propio para los bienes públicos: explica la no rivalidad y la no exclusión, y usa el de externalidad positiva para mostrar la falta de provisión.",
     "ev": "Financiar con impuestos frente a donaciones voluntarias; el problema del polizón; por qué un pago irregular (el anterior fue en 2020) no alcanza.",
     "g": {
      "p": [

@@ -1141,7 +1141,7 @@ h1,h2,h3{letter-spacing:-.035em;font-weight:700;line-height:1.12}
   <div class="wrap bar">
     <a class="brand" href="#inicio"><span class="logo" aria-hidden="true"><img src="iconos/icono-192.png" alt="" width="44" height="44"></span><span class="brand-tx"><b>Economía en las <i>Noticias</i></b><small>Análisis · Datos · Paraguay</small></span></a>
     <a class="header-search" href="#buscar" aria-label="Buscar en el sitio"><span aria-hidden="true">⌕</span> Buscar…</a>
-    <a class="header-study" href="#programa">Economía IB</a>
+    <a class="header-study" href="#programa">Para alumnos</a>
     <button type="button" class="install" id="install" hidden>Instalar app</button>
   </div>
   <div class="wrap">
@@ -1166,7 +1166,7 @@ h1,h2,h3{letter-spacing:-.035em;font-weight:700;line-height:1.12}
 <footer>
   <div class="wrap">
     <div class="ft-top">
-      <div class="ft-brand"><b>Economía en las <i>Noticias</i></b><p>Noticias económicas de Paraguay explicadas con diagramas de Economía IB. Se actualiza todos los días.</p></div>
+      <div class="ft-brand"><b>Economía en las <i>Noticias</i></b><p>Noticias económicas de Paraguay explicadas en simple, con diagramas de Economía. Se actualiza todos los días.</p></div>
       <nav class="ft-cols" aria-label="Mapa del sitio" id="ft-cols"></nav>
     </div>
     <div class="ft-bot">
@@ -1576,7 +1576,7 @@ function renderHome() {
       </div>
       <aside class="lens">
         <div class="eyebrow">Léela con tres diagramas</div>
-        <h3>Cómo se explica en Economía IB</h3>
+        <h3>Cómo se explica en Economía</h3>
         <p>La misma crisis se ve distinta según el mercado que mires. Toca un diagrama para moverlo y ver en qué otras noticias aparece.</p>
         ${(D.lentes || []).filter(([k]) => LIB[k]).map(([k, t]) => `<a href="#d-${k}">${fig(LIB[k].fig)}<span><b>${esc(LIB[k].t)}</b><small>${esc(t)}</small></span></a>`).join('')}
       </aside>
@@ -1795,7 +1795,7 @@ const diagsOf = t => Object.entries(LIB).filter(([, d]) => d.tema === t);
 function renderProgram() {
   const covered = ALLTEMAS.filter(t => newsOf(t).length).length, pct = covered / ALLTEMAS.length * 100;
   $('#app').innerHTML = `<div class="wrap">
-    <div class="sec-head"><div><div class="eyebrow">Programa de Economía IB</div><h1>Las noticias por tema</h1><p class="lede">Cada subtema del programa con sus noticias y diagramas. Sirve para repasar un tema con ejemplos reales de Paraguay y para ver qué temas todavía no tienen noticias.</p></div></div>
+    <div class="sec-head"><div><div class="eyebrow">Programa de Economía</div><h1>Las noticias por tema</h1><p class="lede">Cada subtema del programa con sus noticias y diagramas. Sirve para repasar un tema con ejemplos reales de Paraguay y para ver qué temas todavía no tienen noticias.</p></div></div>
     <div class="cover"><div class="barbg"><i style="width:${pct.toFixed(0)}%"></i></div><span><b>${covered} de ${ALLTEMAS.length}</b> subtemas tienen al menos una noticia</span></div>
     ${PROGRAMA.map(([u, name, ts]) => `<section class="unitbox"><h2>Unidad ${u} · ${esc(name)} <small>${ts.filter(t => newsOf(t).length).length} de ${ts.length} subtemas con noticias</small></h2>
       <div class="topics">${ts.map(t => { const k = newsOf(t).length, dg = diagsOf(t).length; return `<a class="topic${k ? '' : ' zero'}" href="#${temaHash(t)}"><span class="c">${t}</span><span class="n">${esc(TEMAS[t] || '')}<small>${k ? (k === 1 ? '1 noticia' : k + ' noticias') : 'Sin noticias todavía'}${dg ? ' · ' + dg + (dg === 1 ? ' diagrama' : ' diagramas') : ''}</small></span><span class="cnt">${k}</span></a>`; }).join('')}</div></section>`).join('')}
@@ -1805,7 +1805,7 @@ function renderTema(t) {
   const i = ALLTEMAS.indexOf(t), unit = PROGRAMA.find(u => u[2].includes(t)), ns = newsOf(t), ds = diagsOf(t);
   const prev = ALLTEMAS[i - 1], next = ALLTEMAS[i + 1];
   $('#app').innerHTML = `<div class="wrap">
-    <a class="crumb" href="#programa">← Programa IB</a>
+    <a class="crumb" href="#programa">← Programa de Economía</a>
     <header class="head"><div class="meta"><span>Unidad ${unit[0]} · ${esc(unit[1])}</span></div><h1>${t} · ${esc(TEMAS[t] || '')}</h1>
       <p class="dek">${ns.length ? `${ns.length === 1 ? 'Una noticia' : ns.length + ' noticias'} de Paraguay para trabajar este subtema.` : 'Todavía no hay noticias de este subtema. La actualización diaria las agregará cuando aparezcan.'}</p></header>
     ${ds.length ? `<div class="sec-head"><h2>Diagramas del tema</h2></div><div class="lib">${ds.map(([k, d]) => `<a class="dcard" href="#d-${k}"><div class="plate">${fig(d.fig)}</div><div class="body"><h3>${esc(d.t)}</h3><span class="note">Interactivo · ${usos(k).length} ${usos(k).length === 1 ? 'noticia' : 'noticias'}</span></div></a>`).join('')}</div>` : ''}
@@ -1829,12 +1829,12 @@ function renderInstituciones() {
     <div class="sec-head"><div><div class="eyebrow">Instituciones</div><h1>Instituciones económicas</h1><p class="lede">Los organismos que deciden, cobran, miden y pagan en la economía paraguaya. El Banco Central maneja la política monetaria y el Ministerio de Economía la política fiscal. La DNIT cobra los impuestos, el INE produce las estadísticas y el IPS paga las jubilaciones. Aquí está quién los dirige, qué hacen y sus últimas decisiones.</p></div></div>
     <div class="tools" style="margin-bottom:14px"><a class="btn primary" href="#quien">Quién es quién: personas y gremios →</a></div>
     <div class="inst-grid">${keys.map(k => { const I = INST[k], lead = (I.autoridades || [])[0], st = instStats(I).slice(0, 4); return `<a class="inst-card" href="#inst-${k}">
-      <div class="inst-top"><span class="mono">${esc(I.sigla)}</span><div><h2>${esc(I.nombre)}</h2><small>${esc(I.area || '')} · Tema ${esc(I.tema)} del programa IB</small></div></div>
+      <div class="inst-top"><span class="mono">${esc(I.sigla)}</span><div><h2>${esc(I.nombre)}</h2><small>${esc(I.area || '')} · Tema ${esc(I.tema)} del programa de Economía</small></div></div>
       <div class="inst-body"><p>${esc(I.que.split(/\.\s/)[0])}.</p>
         ${lead ? `<div class="lead-person"><span class="ini">${esc(initials(lead.nombre))}</span><div><b>${esc(lead.nombre)}</b><span>${esc(lead.cargo)} · ${esc(lead.estado)}</span></div></div>` : ''}
         <div class="minis">${st.map(([v, l]) => `<div class="mini-stat"><b>${esc(v)}</b><span>${esc(l)}</span></div>`).join('')}</div>
         <span class="more">Ver autoridades, decisiones y noticias →</span></div></a>`; }).join('')}</div>
-    <div class="callout" style="margin-bottom:40px"><b>En el examen de IB:</b> el BCP es el ejemplo de <a href="#d-politica-monetaria">política monetaria</a> (3.5) y el MEF de <a href="#d-politica-fiscal">política fiscal</a> (3.6). Las dos mueven la demanda agregada, pero con herramientas distintas: tasa de interés frente a gasto público e impuestos.</div>
+    <div class="callout" style="margin-bottom:40px"><b>En un examen de Economía:</b> el BCP es el ejemplo de <a href="#d-politica-monetaria">política monetaria</a> (3.5) y el MEF de <a href="#d-politica-fiscal">política fiscal</a> (3.6). Las dos mueven la demanda agregada, pero con herramientas distintas: tasa de interés frente a gasto público e impuestos.</div>
   </div>`;
 }
 function renderInst(k) {
@@ -1858,7 +1858,7 @@ function renderInst(k) {
         <div class="block"><h3>Cifras clave</h3><div class="minis">${st.map(([v, l, f]) => `<div class="mini-stat"><b>${esc(v)}</b><span>${esc(l)}${f ? ' · ' + esc(f) : ''}</span></div>`).join('')}</div>
           <a class="more" href="#indicadores">Ver la evolución en Indicadores →</a></div>
         ${(I.agenda || []).length ? `<div class="block"><h3>Agenda</h3><ul class="tline agenda">${I.agenda.map(([f, t]) => `<li><time>${esc(fflex(f))}</time><span>${esc(t)}</span></li>`).join('')}</ul></div>` : ''}
-        ${D ? `<div class="block"><h3>En el programa IB</h3><a class="dl" href="#d-${I.diagrama}">${fig(D.fig)}<span><b>${esc(D.t)}</b><small>Diagrama interactivo · tema ${esc(D.tema)}</small></span></a></div>` : ''}
+        ${D ? `<div class="block"><h3>En el programa de Economía</h3><a class="dl" href="#d-${I.diagrama}">${fig(D.fig)}<span><b>${esc(D.t)}</b><small>Diagrama interactivo · tema ${esc(D.tema)}</small></span></a></div>` : ''}
       </aside>
     </div></div>`;
 }
@@ -1867,7 +1867,7 @@ function renderInst(k) {
 const historyNews = H => (H.noticias || []).map(id => BYID[id]).filter(Boolean).sort((a, b) => a.fecha.localeCompare(b.fecha));
 function renderHistorias() {
   $('#app').innerHTML = `<div class="wrap">
-    <div class="sec-head"><div><div class="eyebrow">Seguimiento</div><h1>Historias</h1><p class="lede">Los grandes temas de la economía paraguaya contados de principio a fin: una línea de tiempo con cada hecho, las noticias que los explican y qué conceptos de IB se aprenden con cada uno.</p></div></div>
+    <div class="sec-head"><div><div class="eyebrow">Seguimiento</div><h1>Historias</h1><p class="lede">Los grandes temas de la economía paraguaya contados de principio a fin: una línea de tiempo con cada hecho, las noticias que los explican y qué conceptos de Economía se aprenden con cada uno.</p></div></div>
     <div class="inst-grid">${HISTORIAS.map(H => { const ns = historyNews(H), last = ns[ns.length - 1]; return `<a class="inst-card" href="#historia-${H.id}">
       <div class="inst-top"><div><h2>${esc(H.titulo)}</h2><small>${esc(H.estado || '')} · ${ns.length} ${ns.length === 1 ? 'noticia' : 'noticias'} · ${(H.hitos || []).length} hechos</small></div></div>
       <div class="inst-body"><p>${esc(H.dek)}</p>${last ? `<div class="lead-person" style="display:block"><span>Lo último</span><b>${esc(last.titulo)}</b><span>${esc(last.medio)} · ${fdate(last.fecha)}</span></div>` : ''}
@@ -1962,8 +1962,8 @@ function renderCronologia() {
   const normal = t => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
   const hs = C.hitos.slice().sort((x,y) => x.f.localeCompare(y.f)).filter(h => h.f >= a && h.f <= b && normal(h.t+' '+h.d+' '+h.ib).includes(normal(CRONO_BUSCA)));
   const all = C.hitos.slice().sort((x,y)=>x.f.localeCompare(y.f));
-  const entry = h => `<li><div class="cr-dt"><b>${esc(h.f.slice(0,4))}</b>${h.f.length > 4 ? `<span>${esc(fflex(h.f).replace(/\s*\d{4}$/, '').replace(/ de$/, ''))}</span>` : ''}</div><article class="cr-bd"><div class="cr-heading"><span class="cr-topic">${icon(h.tema.startsWith('4') ? 'temas' : h.tema.startsWith('2') ? 'sectores' : 'banco')}</span><div><div class="eyebrow">${h.tema.startsWith('4') ? 'Economía global' : h.tema.startsWith('2') ? 'Microeconomía' : 'Macroeconomía'}</div><h2>${esc(h.t)}</h2></div></div><p>${esc(h.d)}</p><div class="cr-ib"><span>${icon('libro')}</span><div><b>Conecta con Economía IB</b><p>${esc(h.ib)}</p>${temaLink(h.tema)}</div></div><div class="cr-ft"><span class="note">${h.url ? `Fuente: <a href="${esc(h.url)}" target="_blank" rel="noopener">${esc(h.fuente)} ↗</a>` : esc(h.fuente)}</span>${h.link ? `<a class="more" href="${esc(h.link[0])}">${esc(h.link[1])} →</a>` : ''}</div></article></li>`;
-  $('#app').innerHTML = `<div class="wrap history-page"><section class="portal-hero history-hero"><div class="portal-copy"><div class="eyebrow">Historia económica · Paraguay</div><h1>El pasado explica lo que viene.</h1><p>${esc(C.intro)}</p><div class="history-facts"><span><b>${all[0].f.slice(0,4)}—${all[all.length-1].f.slice(0,4)}</b>Un recorrido en el tiempo</span><span><b>${C.hitos.length} hitos</b>Con fuentes y conexión IB</span></div></div><div class="portal-cover"><span class="hub-picture sprite-theme-history" role="img" aria-label="Ilustración conceptual de libros, reloj y una línea de tiempo" style="background-image:url('temas-ilustrados.jpg')"></span><small>Ilustración conceptual generada con IA</small></div></section><section class="history-explore" aria-labelledby="history-title"><div class="sec-head"><div><div class="eyebrow">Explora la cronología</div><h2 id="history-title">Cada cambio tiene una historia</h2></div><span class="note" id="history-count" role="status">${hs.length} de ${C.hitos.length} hitos</span></div><div class="history-tools"><div class="filters" role="group" aria-label="Época">${ERAS.map(([k,t])=>`<button type="button" class="chip" data-era="${k}" aria-pressed="${k===ERA}">${t}</button>`).join('')}</div><label class="history-search">${icon('reloj')}<input type="search" id="history-search" placeholder="Buscar un hecho, una institución…" aria-label="Buscar en la historia económica" value="${esc(CRONO_BUSCA)}"></label></div><ol class="crono" id="history-list">${hs.map(entry).join('')}</ol><p class="history-empty note" ${hs.length ? 'hidden' : ''}>No hay hitos con esa búsqueda en este periodo. Prueba otra palabra o elige Todas.</p></section><aside class="learning-strip"><span>${icon('libro')}</span><div><h2>Del hecho histórico al argumento económico</h2><p>Elige un hito, revisa su fuente y úsalo para explicar un concepto del programa.</p></div><a href="#programa" class="btn">Explorar el programa IB →</a></aside><p class="note history-note">${esc(C.nota)}</p></div>`;
+  const entry = h => `<li><div class="cr-dt"><b>${esc(h.f.slice(0,4))}</b>${h.f.length > 4 ? `<span>${esc(fflex(h.f).replace(/\s*\d{4}$/, '').replace(/ de$/, ''))}</span>` : ''}</div><article class="cr-bd"><div class="cr-heading"><span class="cr-topic">${icon(h.tema.startsWith('4') ? 'temas' : h.tema.startsWith('2') ? 'sectores' : 'banco')}</span><div><div class="eyebrow">${h.tema.startsWith('4') ? 'Economía global' : h.tema.startsWith('2') ? 'Microeconomía' : 'Macroeconomía'}</div><h2>${esc(h.t)}</h2></div></div><p>${esc(h.d)}</p><div class="cr-ib"><span>${icon('libro')}</span><div><b>Conecta con la teoría</b><p>${esc(h.ib)}</p>${temaLink(h.tema)}</div></div><div class="cr-ft"><span class="note">${h.url ? `Fuente: <a href="${esc(h.url)}" target="_blank" rel="noopener">${esc(h.fuente)} ↗</a>` : esc(h.fuente)}</span>${h.link ? `<a class="more" href="${esc(h.link[0])}">${esc(h.link[1])} →</a>` : ''}</div></article></li>`;
+  $('#app').innerHTML = `<div class="wrap history-page"><section class="portal-hero history-hero"><div class="portal-copy"><div class="eyebrow">Historia económica · Paraguay</div><h1>El pasado explica lo que viene.</h1><p>${esc(C.intro)}</p><div class="history-facts"><span><b>${all[0].f.slice(0,4)}—${all[all.length-1].f.slice(0,4)}</b>Un recorrido en el tiempo</span><span><b>${C.hitos.length} hitos</b>Con fuentes y conexión con la teoría</span></div></div><div class="portal-cover"><span class="hub-picture sprite-theme-history" role="img" aria-label="Ilustración conceptual de libros, reloj y una línea de tiempo" style="background-image:url('temas-ilustrados.jpg')"></span><small>Ilustración conceptual generada con IA</small></div></section><section class="history-explore" aria-labelledby="history-title"><div class="sec-head"><div><div class="eyebrow">Explora la cronología</div><h2 id="history-title">Cada cambio tiene una historia</h2></div><span class="note" id="history-count" role="status">${hs.length} de ${C.hitos.length} hitos</span></div><div class="history-tools"><div class="filters" role="group" aria-label="Época">${ERAS.map(([k,t])=>`<button type="button" class="chip" data-era="${k}" aria-pressed="${k===ERA}">${t}</button>`).join('')}</div><label class="history-search">${icon('reloj')}<input type="search" id="history-search" placeholder="Buscar un hecho, una institución…" aria-label="Buscar en la historia económica" value="${esc(CRONO_BUSCA)}"></label></div><ol class="crono" id="history-list">${hs.map(entry).join('')}</ol><p class="history-empty note" ${hs.length ? 'hidden' : ''}>No hay hitos con esa búsqueda en este periodo. Prueba otra palabra o elige Todas.</p></section><aside class="learning-strip"><span>${icon('libro')}</span><div><h2>Del hecho histórico al argumento económico</h2><p>Elige un hito, revisa su fuente y úsalo para explicar un concepto del programa.</p></div><a href="#programa" class="btn">Explorar el programa de Economía →</a></aside><p class="note history-note">${esc(C.nota)}</p></div>`;
   document.querySelectorAll('[data-era]').forEach(x => x.onclick=()=>{ERA=x.dataset.era;renderCronologia();});
   $('#history-search').oninput = e => {CRONO_BUSCA=e.target.value; const start=e.target.selectionStart;renderCronologia();const field=$('#history-search');field.focus();try{field.setSelectionRange(start,start);}catch{}};
 }
@@ -1982,7 +1982,7 @@ function renderItaipu() {
     <p class="note" style="margin:-8px 0 20px">Fuentes: ${srcLinks(P.fuentes)}</p>
     ${chartsHTML(I.graficos)}
     <div class="art" style="padding-top:6px"><div class="col">
-      <section class="block"><h2><small>Programa IB</small>Qué conceptos explica Itaipú</h2>${ibList(I.ib)}</section>
+      <section class="block"><h2><small>Programa de Economía</small>Qué conceptos explica Itaipú</h2>${ibList(I.ib)}</section>
       ${ns.length ? `<section class="block"><h2><small>Noticias</small>Itaipú y la energía en las noticias</h2><div class="grid" style="grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr))">${ns.map(card).join('')}</div></section>` : ''}
     </div><aside class="side">
       <div class="block"><h3>Para debatir en clase</h3><ul class="reads" style="margin:0">${I.preguntas.map(q => `<li>${esc(q)}</li>`).join('')}</ul></div>
@@ -1995,7 +1995,7 @@ function renderItaipu() {
 function renderMiradas() {
   if (!MIRADAS.length) return emptyView();
   $('#app').innerHTML = `<div class="wrap">
-    <div class="sec-head"><div><div class="eyebrow">Pensamiento crítico</div><h1>Dos miradas</h1><p class="lede">En los temas polémicos no hay una sola respuesta. Aquí están los argumentos a favor y en contra que dieron economistas, gremios y autoridades en los diarios. Para evaluar como en IB: identifica quién gana y quién pierde, distingue el corto del largo plazo, revisa los supuestos y llega a una conclusión propia.</p></div></div>
+    <div class="sec-head"><div><div class="eyebrow">Pensamiento crítico</div><h1>Dos miradas</h1><p class="lede">En los temas polémicos no hay una sola respuesta. Aquí están los argumentos a favor y en contra que dieron economistas, gremios y autoridades en los diarios. Para evaluar como en un examen: identifica quién gana y quién pierde, distingue el corto del largo plazo, revisa los supuestos y llega a una conclusión propia.</p></div></div>
     <div class="filters">${MIRADAS.map(x => `<a class="chip" href="#mirada-${x.id}" data-go="${x.id}">${esc(x.t)}</a>`).join('')}</div>
     ${MIRADAS.map(x => { const D = LIB[x.diagrama], N = x.noticia && BYID[x.noticia]; return `<section class="mirada" id="mirada-${x.id}">
       <div class="mi-hd"><div><div class="eyebrow">${esc(x.t)}</div><h2>${esc(x.pregunta)}</h2></div>${temaLink(x.tema)}</div>
@@ -2021,7 +2021,7 @@ function renderTrabajo() {
     ${chartsHTML(T.graficos)}
     <p class="note" style="margin:-6px 0 18px">Fuentes: ${srcLinks(T.fuentes)}</p>
     <div class="art" style="padding-top:0"><div class="col">
-      <section class="block"><h2><small>Programa IB</small>Qué conceptos se aprenden</h2>${ibList(T.ib)}</section>
+      <section class="block"><h2><small>Programa de Economía</small>Qué conceptos se aprenden</h2>${ibList(T.ib)}</section>
       ${ns.length ? `<section class="block"><h2><small>Noticias</small>Empleo, salarios y desigualdad</h2><div class="grid" style="grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr))">${ns.map(card).join('')}</div></section>` : ''}
     </div><aside class="side">
       <div class="block"><h3>Para debatir en clase</h3><ul class="reads" style="margin:0">${T.preguntas.map(q => `<li>${esc(q)}</li>`).join('')}</ul></div>
@@ -2116,7 +2116,7 @@ function iaEst(P) {
   return { slots, full, kcs, dup, medios, mdup, pronto };
 }
 function iaMsg(P, nombre) {
-  const { full, kcs, dup, mdup, pronto } = iaEst(P), L = ['Preselección para la evaluación interna (IA) de Economía IB', 'Alumno: ' + nombre, ''];
+  const { full, kcs, dup, mdup, pronto } = iaEst(P), L = ['Preselección para la evaluación interna (IA) de Economía', 'Alumno: ' + nombre, ''];
   full.forEach(s => { const n = s.x.n, r = iaRec(n.id) || {}; L.push(`Unidad ${s.u} · ${IA_UNI[s.u][1]}`, `«${r.to || n.titulo}»`, `${n.medio}, publicado el ${fdate(iaPub(n))}. Concepto clave: ${KC[s.p.kc] || 'sin elegir'}.`, n.url, ''); });
   const ck = (ok, t) => (ok ? '✓ ' : '✗ ') + t;
   L.push('Comprobación:', ck(full.length === 3, `Un artículo por unidad (${full.length} de 3)`), ck(!dup && kcs.length === 3, dup ? 'Hay un concepto clave repetido' : `Tres conceptos clave distintos (${kcs.length} de 3)`), ck(!mdup, mdup ? 'Hay un medio repetido' : 'Un medio distinto para cada comentario'), ck(!pronto.length, pronto.length ? 'Un artículo deja de servir el ' + fdate(iaHasta(pronto[0].x.n)) : 'Artículos con menos de un año'));
@@ -2130,7 +2130,7 @@ function iaPortHTML(P) {
   const nres = full.filter(s => s.p.r).length, ajeno = full.some(s => !s.p.r && iaTomado(P, s.p.id));
   return `${res ? `<div class="ia-res">${nomIn}<p class="note">Reservas <b>un artículo a la vez</b>: tus compañeros lo ven como «Reservado» y no pueden elegirlo. Cuando termines ese comentario, toca «Ya terminé este comentario»: el artículo sigue siendo tuyo y ya puedes reservar el de otra unidad. Si cambias de idea antes de terminar, quítalo y vuelve a quedar libre.</p></div>` : ''}<div class="ia-slots">${slots.map(({ u, p, x }) => `<div class="ia-slot${x ? ' on' : ''}" style="--uc:var(--u-${IA_UNI[u][0]})"><small>Unidad ${u} · ${IA_UNI[u][1]}</small>${x ? `<a href="#n-${x.n.id}">${esc(x.n.titulo)}</a>${rs(u, p)}<label>Concepto clave <select data-slot="${u}"><option value="">Elige uno</option>${Object.entries(KC).map(([k, v]) => `<option value="${k}"${p.kc === k ? ' selected' : ''}>${v}</option>`).join('')}</select></label><button type="button" class="ia-x" data-slot="${u}" aria-label="Quitar el artículo de la Unidad ${u}">×</button>` : `<span class="note">Todavía no elegiste un artículo de esta unidad.</span>`}</div>`).join('')}</div>
     <ul class="ia-checks">${chk(full.length === 3 ? 'ok' : 'wait', `Un artículo por unidad (${full.length} de 3)`)}${chk(dup ? 'bad' : kcs.length === 3 ? 'ok' : 'wait', dup ? 'Repetiste un concepto clave: cada comentario necesita uno distinto' : `Tres conceptos clave distintos (${kcs.length} de 3)`)}${chk(pronto.length ? 'bad' : full.length ? 'ok' : 'wait', pronto.length ? `Escribe pronto: un artículo deja de servir el ${fdate(iaHasta(pronto[0].x.n))}` : 'Artículos con menos de un año')}${chk(new Set(medios).size !== medios.length ? 'bad' : full.length === 3 ? 'ok' : 'wait', new Set(medios).size !== medios.length ? 'Repetiste un medio: cada comentario necesita una fuente distinta' : 'Un medio distinto para cada comentario')}${res ? chk(ajeno ? 'bad' : full.length && nres === full.length ? 'ok' : 'wait', ajeno ? 'Un artículo tuyo ya lo reservó otro alumno: cámbialo' : `Artículos reservados a tu nombre (${nres} de ${full.length || 3})`) : ''}</ul>
-    <div class="ia-send">${full.length ? `<a class="btn primary" href="${iaTaller('esc', full.map(s => iaArt(s.x.n, s.p.kc)))}" target="_blank" rel="noopener">${full.length === 1 ? 'Pasar este artículo al Taller' : `Pasar mis ${full.length} artículos al Taller`} →</a>` : ''}<span class="note">En el <a href="${TALLER}#escribir-ei" target="_blank" rel="noopener">Taller de Economía IB</a> escribes cada comentario con la rúbrica, el planificador y los modelos.</span></div>
+    <div class="ia-send">${full.length ? `<a class="btn primary" href="${iaTaller('esc', full.map(s => iaArt(s.x.n, s.p.kc)))}" target="_blank" rel="noopener">${full.length === 1 ? 'Pasar este artículo al Taller' : `Pasar mis ${full.length} artículos al Taller`} →</a>` : ''}<span class="note">En el <a href="${TALLER}#escribir-ei" target="_blank" rel="noopener">Taller de Economía</a> escribes cada comentario con la rúbrica, el planificador y los modelos.</span></div>
     ${full.length ? `<div class="ia-prof"><div class="ia-prof-t"><strong>Muéstrale tu elección a tu profesor</strong><span class="note">Envíale tus artículos antes de empezar a escribir. Así revisa que cumplen las reglas y que no todos eligieron los mismos.</span><span class="note ia-prof-c">Se envía directo a tu profesor: WhatsApp <a href="https://wa.me/${PROF.wa}" target="_blank" rel="noopener">${PROF.waTxt}</a> · correo <a href="mailto:${PROF.mail}">${PROF.mail}</a></span></div>
       ${res ? '' : nomIn}
       <div class="ia-prof-b"><button type="button" class="btn" data-env="wa">Enviar por WhatsApp</button><button type="button" class="btn" data-env="mail">Enviar por correo</button><button type="button" class="btn" data-env="copy">Copiar el texto</button></div>
@@ -2146,7 +2146,7 @@ function drawIA() {
   const medios = Object.entries(L.reduce((o, x) => (o[x.n.medio] = (o[x.n.medio] || 0) + 1, o), {})).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], 'es'));
   if (IA_F.m !== 'todos' && IA_F.m !== 'nuevos' && !medios.some(([m]) => m === IA_F.m)) IA_F.m = 'todos';
   $('#app').innerHTML = `<div class="wrap ia-page">
-    <div class="sec-head"><div><div class="eyebrow">Evaluación interna · Economía IB</div><h1>Artículos para tus tres comentarios</h1><p class="lede">Noticias económicas de Paraguay elegidas para el portafolio de la evaluación interna. Cada una trae el concepto clave que mejor le queda, el diagrama que puedes usar y qué evaluar. Elige tres, una de cada unidad y de medios distintos, y pásalas al Taller de Economía IB para escribir tus comentarios.</p></div></div>
+    <div class="sec-head"><div><div class="eyebrow">Evaluación interna · Economía</div><h1>Artículos para tus tres comentarios</h1><p class="lede">Noticias económicas de Paraguay elegidas para el portafolio de la evaluación interna. Cada una trae el concepto clave que mejor le queda, el diagrama que puedes usar y qué evaluar. Elige tres, una de cada unidad y de medios distintos, y pásalas al Taller de Economía para escribir tus comentarios.</p></div></div>
     <section class="ia-rules" aria-label="Reglas del portafolio">${IA_REGLAS.map(([n, t, d]) => `<div class="ia-rule"><b>${n}</b><strong>${t}</strong><span>${d}</span></div>`).join('')}</section>
     <details class="ia-more"><summary>Más reglas importantes</summary><ul>${IA_DETALLE.map(t => `<li>${esc(t)}</li>`).join('')}</ul></details>
     <section class="ia-port" id="ia-port"><div class="ia-port-h"><div><div class="eyebrow">Tu elección</div><h2>Mi preselección</h2></div><span class="note">${IA_RES() ? 'Tus reservas las ve toda la clase. La carpeta se escribe en el Taller.' : 'Se guarda en este dispositivo. La carpeta se escribe en el Taller.'}</span></div><div id="ia-port-in">${iaPortHTML(P)}</div></section>
@@ -2158,10 +2158,10 @@ function drawIA() {
       <label class="ia-solo"><input type="checkbox" id="ia-solo"${IA_F.solo ? ' checked' : ''}> Solo los recomendados</label>${IA_RES() ? `<label class="ia-solo"><input type="checkbox" id="ia-libre"${IA_F.libre ? ' checked' : ''}> Ocultar los ya reservados</label>` : ''}</div>
       <div class="ia-grid" id="ia-grid"></div></section>
     <section class="ia-tips"><div class="sec-head"><div><div class="eyebrow">Consejos</div><h2>Cómo elegir un buen artículo</h2></div></div><div class="ia-tip-grid">${IA_TIPS.map(([t, d], i) => `<div class="ia-tip"><b>${i + 1}</b><div><strong>${t}</strong><p>${d}</p></div></div>`).join('')}</div></section>
-    <section class="ia-save" id="ia-guardar"><div class="sec-head"><div><div class="eyebrow">Antes de escribir</div><h2>Cómo guardar tu artículo</h2></div><span class="note">El IB pide adjuntar una copia del artículo a cada comentario</span></div>
+    <section class="ia-save" id="ia-guardar"><div class="sec-head"><div><div class="eyebrow">Antes de escribir</div><h2>Cómo guardar tu artículo</h2></div><span class="note">La guía pide adjuntar una copia del artículo a cada comentario</span></div>
       <div class="ia-save-grid">${IA_GUARDAR.map(([t, pasos]) => `<div class="ia-save-c"><h3>${t}</h3><ol>${pasos.map(x => `<li>${x}</li>`).join('')}</ol></div>`).join('')}</div>
       <ul class="ia-save-tips">${IA_GUARDAR_TIPS.map(([t, d]) => `<li><strong>${t}.</strong> ${d}</li>`).join('')}</ul></section>
-    <p class="note ia-foot">Las reglas siguen la guía de Economía IB vigente (primera evaluación 2022); confirma los detalles con tu profesor. «Sirve hasta» cuenta un año desde la fecha de publicación del artículo. Recomendaciones revisadas el ${fdate((IAREC && IAREC.actualizado) || ACTUALIZADO)}${IAREC && IAREC.enlaces ? `; enlaces de los recomendados comprobados el ${fdate(IAREC.enlaces)}` : ''}.</p>
+    <p class="note ia-foot">Las reglas siguen la guía vigente de la asignatura (primera evaluación 2022); confirma los detalles con tu profesor. «Sirve hasta» cuenta un año desde la fecha de publicación del artículo. Recomendaciones revisadas el ${fdate((IAREC && IAREC.actualizado) || ACTUALIZADO)}${IAREC && IAREC.enlaces ? `; enlaces de los recomendados comprobados el ${fdate(IAREC.enlaces)}` : ''}.</p>
     <div style="height:30px"></div></div>`;
   const grid = () => {
     const P2 = iaPort(), usados = u => Object.entries(P2).filter(([k, p]) => k !== String(u) && BY[p.id]).map(([, p]) => BY[p.id].n.medio);
@@ -2266,7 +2266,7 @@ function renderArchivo() {
   };
   $('#app').innerHTML = `<div class="wrap">
     <div class="sec-head"><div><div class="eyebrow">Hemeroteca</div><h1>Archivo de noticias</h1><p class="lede">Todas las noticias publicadas en el sitio, ordenadas por mes. Las más antiguas salen de la portada, pero se guardan aquí con su análisis completo, para que puedas usarlas en clase o en tus trabajos.</p></div></div>
-    <div class="stats"><div class="stat"><b>${all.length}</b><span>Noticias en total</span></div><div class="stat"><b>${new Set(all.map(n => n.fecha.slice(0, 7))).size}</b><span>Meses</span></div><div class="stat"><b>${temas.length}</b><span>Subtemas del programa IB con noticias</span></div><div class="stat"><b>${new Set(all.map(n => n.medio)).size}</b><span>Medios</span></div></div>
+    <div class="stats"><div class="stat"><b>${all.length}</b><span>Noticias en total</span></div><div class="stat"><b>${new Set(all.map(n => n.fecha.slice(0, 7))).size}</b><span>Meses</span></div><div class="stat"><b>${temas.length}</b><span>Subtemas del programa de Economía con noticias</span></div><div class="stat"><b>${new Set(all.map(n => n.medio)).size}</b><span>Medios</span></div></div>
     <div class="filters">
       ${[['todas', 'Todas'], ...Object.entries(UNI).map(([k, v]) => [k, v.t || v])].map(([k, t]) => `<button type="button" class="chip" data-au="${k}" aria-pressed="${AF.u === k}">${esc(typeof t === 'string' ? t : k)}</button>`).join('')}
       <select id="arch-tema" class="sel" aria-label="Subtema del programa"><option value="todos">Todos los subtemas</option>${temas.map(t => `<option value="${t}"${AF.tema === t ? ' selected' : ''}>${t} · ${esc(TEMAS[t] || '')} (${all.filter(n => n.tema === t).length})</option>`).join('')}</select>
@@ -2322,16 +2322,16 @@ const icon = (k, c) => `<svg class="ic${c ? ' ' + c : ''}" viewBox="0 0 24 24" a
 
 /* ---------- Menú por bloques ---------- */
 const BLOQUES = [
-  { id: 'noticias', t: 'Noticias', ic: 'noticias', home: 'inicio', d: 'Lo que pasa en la economía paraguaya, explicado con diagramas de Economía IB.', items: [
-    ['inicio', 'Portada', 'Las últimas noticias con su análisis IB.', 'noticias'], ['semana', 'Semana', 'El resumen de cada semana y sus noticias clave.', 'semana'], ['historias', 'Historias', 'Los grandes temas contados de principio a fin.', 'historias'], ['calendario', 'Calendario', 'Las próximas fechas que mueven la economía.', 'semana'], ['archivo', 'Archivo', 'Todas las noticias publicadas, por mes y por tema.', 'archivo'], ['diarios', 'Diarios', 'Los medios y las fuentes oficiales.', 'diarios']] },
+  { id: 'noticias', t: 'Noticias', ic: 'noticias', home: 'inicio', d: 'Lo que pasa en la economía paraguaya, explicado con diagramas de Economía.', items: [
+    ['inicio', 'Portada', 'Las últimas noticias con su análisis económico.', 'noticias'], ['semana', 'Semana', 'El resumen de cada semana y sus noticias clave.', 'semana'], ['historias', 'Historias', 'Los grandes temas contados de principio a fin.', 'historias'], ['calendario', 'Calendario', 'Las próximas fechas que mueven la economía.', 'semana'], ['archivo', 'Archivo', 'Todas las noticias publicadas, por mes y por tema.', 'archivo'], ['diarios', 'Diarios', 'Los medios y las fuentes oficiales.', 'diarios']] },
   { id: 'datos', t: 'Datos', ic: 'datos', home: 'bloque-datos', d: 'Las cifras del país: cuánto crece, cuánto gasta el Estado, con quién comercia y cómo se compara.', items: [
     ['paraguay', 'Paraguay en datos', 'Las cifras del país y el mapa por departamentos.', 'pin'], ['indicadores', 'Indicadores', 'La evolución de los indicadores, con los hechos que los movieron.', 'linea'], ['metas', 'Metas', 'Semáforo: ¿cumple el país lo que se propuso?', 'semaforo'], ['cotizaciones', 'Mercados', 'Cotizaciones del dólar, real, peso y euro, y la Bolsa de Asunción.', 'flechas'], ['presupuesto', '¿A dónde van tus impuestos?', 'El Presupuesto en un gráfico simple.', 'monedas'], ['comercio', 'Comercio exterior', 'A quién vende y a quién compra Paraguay.', 'flechas'], ['region', 'Región', 'Paraguay frente a sus vecinos.', 'bandera']] },
   { id: 'sectores', t: 'Sectores', ic: 'sectores', home: 'bloque-sectores', d: 'Quién produce, quién trabaja y quién decide en la economía paraguaya.', items: [
     ['sectores', 'Sectores', 'Agro, energía, industria y comercio.', 'sectores'], ['itaipu', 'Itaipú', 'La represa, la tarifa y el Anexo C.', 'rayo'], ['trabajo', 'Trabajo', 'Informalidad, salario mínimo y brecha de género.', 'maletin'], ['empresas', 'Empresas', 'Cómo deciden empresas reales: competencia y poder de mercado.', 'edificio'], ['cooperativas', 'Cooperativas', 'Ahorro y crédito fuera de los bancos.', 'manos'], ['instituciones', 'Instituciones y actores', 'BCP, MEF, DNIT, INE e IPS, y quién es quién en las noticias.', 'banco']] },
   { id: 'temas', t: 'Temas', ic: 'temas', home: 'bloque-temas', d: 'Para entender la economía más allá del día a día.', items: [
     ['cronologia', 'Historia económica', 'Los hechos que formaron la economía del país.', 'reloj'], ['mundo', 'El mundo y Paraguay', 'Petróleo, Brasil, Argentina, China y EE.UU.', 'temas'], ['desarrollo', 'Desarrollo', 'IDH, pobreza, educación, ambiente y ODS.', 'hoja'], ['miradas', 'Dos miradas', 'Argumentos a favor y en contra en los temas polémicos.', 'balanza']] },
-  { id: 'estudiar', t: 'Estudiar', ic: 'estudiar', home: 'bloque-estudiar', d: 'Para preparar Economía IB con ejemplos de Paraguay.', items: [
-    ['programa', 'Programa IB', 'Cada subtema con sus noticias y diagramas.', 'libro'], ['ia', 'Comentarios IA', 'Artículos recomendados para tu portafolio de tres comentarios.', 'archivo'], ['diagramas', 'Diagramas', 'Diagramas interactivos para mover las curvas.', 'ejes'], ['simulador', 'Simulador', 'Sé el ministro o el BCP y mira qué pasa.', 'sliders'], ['calculadoras', 'Calculadoras', 'Los cálculos que aparecen en las noticias.', 'calc']] },
+  { id: 'estudiar', t: 'Estudiar', ic: 'estudiar', home: 'bloque-estudiar', d: 'Para preparar Economía con ejemplos de Paraguay.', items: [
+    ['programa', 'Programa de Economía', 'Cada subtema con sus noticias y diagramas.', 'libro'], ['ia', 'Comentarios IA', 'Artículos recomendados para tu portafolio de tres comentarios.', 'archivo'], ['diagramas', 'Diagramas', 'Diagramas interactivos para mover las curvas.', 'ejes'], ['simulador', 'Simulador', 'Sé el ministro o el BCP y mira qué pasa.', 'sliders'], ['calculadoras', 'Calculadoras', 'Los cálculos que aparecen en las noticias.', 'calc']] },
 ];
 const PADRE = { mapa: 'paraguay', bolsa: 'cotizaciones', quien: 'instituciones' };
 const bloqueDe = nav0 => { const nav = PADRE[nav0] || nav0; return bloqueDe0(nav); };
@@ -2403,7 +2403,7 @@ const HUB_VISUAL = {
     cooperativas:{src:'sectores-ilustrados.jpg',sprite:'coop',alt:'Ilustración de un grupo que organiza sus ahorros en comunidad',credit:'Ilustración generada con IA',label:'Comunidad'},
     instituciones:{src:'foto-bcp.jpg',alt:'Edificio del Banco Central del Paraguay',credit:'Cmasi · CC BY-SA 4.0',label:'Instituciones'}
   }},
-  estudiar: {image:'estudiar-ilustrado.jpg',sprite:'books',alt:'Ilustración de libros y materiales para estudiar economía',credit:'Ilustración generada con IA',eyebrow:'Tu espacio de aprendizaje',title:'Entiende. Practica. Conecta.',intro:'Aprende Economía IB con noticias de Paraguay, diagramas que puedes mover y herramientas para poner a prueba tus ideas.',cta:'Ver el programa IB',items:{
+  estudiar: {image:'estudiar-ilustrado.jpg',sprite:'books',alt:'Ilustración de libros y materiales para estudiar economía',credit:'Ilustración generada con IA',eyebrow:'Tu espacio de aprendizaje',title:'Entiende. Practica. Conecta.',intro:'Aprende Economía con noticias de Paraguay, diagramas que puedes mover y herramientas para poner a prueba tus ideas.',cta:'Ver el programa de Economía',items:{
     programa:{src:'estudiar-ilustrado.jpg',sprite:'books',alt:'Ilustración de libros y apuntes de estudio',credit:'Ilustración generada con IA',label:'Organiza tu estudio'},
     ia:{src:'estudiar-ilustrado.jpg',sprite:'books',alt:'Ilustración de libros y apuntes para preparar la evaluación interna',credit:'Ilustración generada con IA',label:'Prepara tu evaluación interna'},
     diagramas:{src:'estudiar-ilustrado.jpg',sprite:'charts',alt:'Ilustración de curvas económicas y herramientas de dibujo',credit:'Ilustración generada con IA',label:'Comprende las curvas'},
@@ -2476,7 +2476,7 @@ function renderPresupuesto() {
   if (!P) return emptyView();
   const W = waffle(P.cien);
   $('#app').innerHTML = `<div class="wrap budget-page">
-    <section class="portal-hero budget-hero"><div class="portal-copy"><div class="eyebrow">El dinero público · Economía IB 3.6</div><h1>¿A dónde van tus impuestos?</h1><p>${esc(P.intro)}</p><span class="budget-badge">Presupuesto 2027 · Proyecto</span></div><div class="portal-cover"><img class="hub-picture" src="hacienda.jpg" alt="Palacio Alegre, edificio histórico de Hacienda en Asunción, fotografía de archivo de 2008" loading="eager"><small>Paraguayo1982 · archivo 2008 · CC BY-SA 4.0</small></div></section>
+    <section class="portal-hero budget-hero"><div class="portal-copy"><div class="eyebrow">El dinero público · Tema 3.6</div><h1>¿A dónde van tus impuestos?</h1><p>${esc(P.intro)}</p><span class="budget-badge">Presupuesto 2027 · Proyecto</span></div><div class="portal-cover"><img class="hub-picture" src="hacienda.jpg" alt="Palacio Alegre, edificio histórico de Hacienda en Asunción, fotografía de archivo de 2008" loading="eager"><small>Paraguayo1982 · archivo 2008 · CC BY-SA 4.0</small></div></section>
     <nav class="budget-jumps" aria-label="Explora el presupuesto"><button type="button" data-budget-go="budget-distribution">${icon('monedas')} Cómo se reparte</button><button type="button" data-budget-go="budget-targets">${icon('semaforo')} Frente a las metas</button><button type="button" data-budget-go="budget-iva">${icon('calc')} Calcula tu IVA</button></nav><div class="budget-status">${icon('libro')}<p>${esc(P.nota)}</p></div><div class="sec-head"><div><div class="eyebrow">01 · El presupuesto en perspectiva</div><h2>Imagina que el total son 100 guaraníes</h2></div><span class="note">Selecciona un destino para explorarlo</span></div>
     <section class="cien" id="budget-distribution">
       <div class="cien-head"><div class="cien-tot"><small>Presupuesto 2027 · proyecto</small><b>${esc(P.total[0])}</b><span>${esc(P.total[1])}</span></div>
@@ -2494,7 +2494,7 @@ function renderPresupuesto() {
       <div class="out" id="iva-o"></div></section>
     <section class="budget-chapter budget-understand"><div class="budget-chapter-head"><span class="chapter-number">06</span><div><div class="eyebrow">Del dato a la explicación</div><h2>Lo que el presupuesto te permite entender</h2><p>Conecta las decisiones públicas con sus consecuencias económicas.</p></div></div><div class="budget-reading-grid">${P.lecturas.map((l,i)=>`<article><span>${String(i+1).padStart(2,'0')}</span><p>${esc(l)}</p></article>`).join('')}</div></section>
     <section class="budget-classroom"><div class="budget-classroom-image"><span class="hub-picture sprite-theme-debate" role="img" aria-label="Ilustración conceptual de una balanza y dos perspectivas" style="background-image:url('temas-ilustrados.jpg')"></span><small>Ilustración conceptual generada con IA</small></div><div class="budget-classroom-copy"><div class="eyebrow">07 · Piensa como economista</div><h2>El presupuesto también es un debate</h2><ol>${P.preguntas.map(q=>`<li>${esc(q)}</li>`).join('')}</ol></div></section>
-    <section class="budget-chapter budget-ib"><div class="budget-chapter-head"><span class="chapter-number">08</span><div><div class="eyebrow">Conexión con Economía IB</div><h2>Los conceptos que explican estas decisiones</h2></div></div>${ibList(P.ib)}</section>
+    <section class="budget-chapter budget-ib"><div class="budget-chapter-head"><span class="chapter-number">08</span><div><div class="eyebrow">Conexión con la teoría</div><h2>Los conceptos que explican estas decisiones</h2></div></div>${ibList(P.ib)}</section>
     <section class="budget-chapter"><div class="sec-head"><div><div class="eyebrow">Continúa explorando</div><h2>Del presupuesto a la actualidad</h2></div></div><div class="budget-related"><a href="#mirada-deficit">${icon('balanza')}<b>Dos miradas: el déficit</b><span>¿Está bien gastar más de lo que se recauda?</span><strong>Contrastar argumentos →</strong></a><a href="#metas">${icon('semaforo')}<b>Semáforo de metas</b><span>Déficit y deuda frente a la regla fiscal.</span><strong>Revisar las metas →</strong></a><a href="#inst-mef">${icon('banco')}<b>Ministerio de Economía</b><span>Conoce a la institución que prepara el Presupuesto.</span><strong>Conocer el MEF →</strong></a>${BYID['pgn-suspendido'] ? `<a href="#n-pgn-suspendido">${icon('noticias')}<b>${esc(BYID['pgn-suspendido'].titulo)}</b><span>La noticia y su análisis económico.</span><strong>Leer y analizar →</strong></a>` : ''}</div></section>
     <p class="note" style="padding-bottom:40px">${esc(P.nota)}</p></div>`;
   const hl = i => { document.querySelectorAll('.seg,.cc').forEach(r => { r.classList.toggle('dim', i != null && r.dataset.i !== String(i)); r.classList.toggle('on', r.dataset.i === String(i)); r.setAttribute('aria-pressed', String(r.dataset.i === String(i)));  }); };
@@ -2514,7 +2514,7 @@ function buildIndex() {
   const conc = {}; news.forEach(n => (n.conceptos || []).forEach(([c, def]) => { const k = norm(c); if (!conc[k]) conc[k] = [c, def, n.id]; }));
   Object.values(conc).forEach(([c, def, id]) => add('Conceptos', c, def, '#n-' + id, 'Aparece en una noticia'));
   Object.entries(LIB).forEach(([k, L]) => add('Diagramas', L.t, (L.que || '') + ' ' + (L.lee || []).join(' '), '#d-' + k, 'Tema ' + L.tema));
-  Object.entries(TEMAS).forEach(([k, t]) => add('Programa IB', k + ' · ' + t, '', '#' + temaHash(k), 'Subtema del programa'));
+  Object.entries(TEMAS).forEach(([k, t]) => add('Programa de Economía', k + ' · ' + t, '', '#' + temaHash(k), 'Subtema del programa'));
   MIRADAS.forEach(m => add('Debates', m.pregunta, m.contexto + ' ' + m.lados.map(l => l.args.map(a => a.join(' ')).join(' ')).join(' '), '#mirada-' + m.id, 'Dos miradas'));
   (CRONO ? CRONO.hitos : []).forEach(h => add('Historia', h.t, h.d + ' ' + h.ib, h.link ? h.link[0] : '#cronologia', fflex(h.f)));
   HISTORIAS.forEach(h => add('Historias', h.titulo, h.dek, '#historia-' + h.id, h.estado));
@@ -2543,7 +2543,7 @@ function renderBuscar(q0) {
     if (!toks.length) { $('#sres').innerHTML = '<p class="note">Escribe al menos una palabra.</p>'; return; }
     SIDX = SIDX || buildIndex();
     const hits = SIDX.filter(e => toks.every(t => e.n.includes(t))).map(e => Object.assign({ sc: toks.filter(t => e.nt.includes(t)).length }, e)).sort((a, b) => b.sc - a.sc);
-    const order = ['Secciones', 'Datos', 'Noticias', 'Conceptos', 'Diagramas', 'Programa IB', 'Debates', 'Historia', 'Historias', 'Empresas', 'Personas', 'Instituciones'];
+    const order = ['Secciones', 'Datos', 'Noticias', 'Conceptos', 'Diagramas', 'Programa de Economía', 'Debates', 'Historia', 'Historias', 'Empresas', 'Personas', 'Instituciones'];
     const groups = order.map(g => [g, hits.filter(h => h.tipo === g)]).filter(([, l]) => l.length);
     $('#sres').innerHTML = hits.length ? `<p class="note" style="margin-bottom:10px">${hits.length} resultados para «${esc(q)}»</p>` + groups.map(([g, l]) => `<section class="sgrp"><h2>${esc(g)} <small>${l.length}</small></h2><ul>${l.slice(0, 12).map(h => `<li><a href="${esc(h.href)}">${markQ(h.t, toks)}</a>${h.sub ? `<small>${esc(h.sub)}</small>` : ''}${h.txt && g !== 'Datos' ? `<p>${markQ(snip(h.txt, toks[0]), toks)}</p>` : ''}</li>`).join('')}</ul>${l.length > 12 ? `<p class="note">Y ${l.length - 12} más: agrega otra palabra para afinar la búsqueda.</p>` : ''}</section>`).join('') : `<div class="empty">No se encontró «${esc(q)}». Prueba con otra palabra o sin tildes.</div>`;
   };
@@ -2568,7 +2568,7 @@ function renderCooperativas() {
     <div class="parts">${C.partes.map(x => `<section class="part"><div class="part-hd"><h2>${esc(x.t)}</h2>${temaLink(x.tema)}</div><p>${esc(x.texto)}</p><p class="note">Fuentes: ${srcLinks(x.fuentes)}</p></section>`).join('')}</div>
     ${chartsHTML(C.graficos)}
     <div class="art" style="padding-top:6px"><div class="col">
-      <section class="block"><h2><small>Programa IB</small>Qué conceptos explican las cooperativas</h2>${ibList(C.ib)}</section>
+      <section class="block"><h2><small>Programa de Economía</small>Qué conceptos explican las cooperativas</h2>${ibList(C.ib)}</section>
     </div><aside class="side">
       <div class="block"><h3>Para debatir en clase</h3><ul class="reads" style="margin:0">${C.preguntas.map(q => `<li>${esc(q)}</li>`).join('')}</ul></div>
       <div class="block"><h3>Sigue leyendo</h3><div class="rel"><a href="#historia-crisis-ueno">La crisis de Ueno Bank<small>Cómo funcionó la garantía de depósitos</small></a><a href="#inst-bcp">Banco Central del Paraguay<small>El supervisor de los bancos</small></a><a href="#quien">Quién es quién<small>Fabia Cáceres y otros actores</small></a></div></div>
@@ -2619,7 +2619,7 @@ function renderComercio() {
     ${statsHTML(C.cifras)}
     <div class="art" style="padding-top:0"><div class="col">
       <section class="block"><h2><small>Para leer el mapa</small>Lo que muestran los datos</h2><ul class="reads" style="margin:0">${C.lecturas.map(l => `<li>${esc(l)}</li>`).join('')}</ul></section>
-      <section class="block"><h2><small>Programa IB</small>Conceptos</h2>${ibList(C.ib)}</section>
+      <section class="block"><h2><small>Programa de Economía</small>Conceptos</h2>${ibList(C.ib)}</section>
     </div><aside class="side"><div class="block"><h3>Sigue leyendo</h3><div class="rel"><a href="#sector-comercio">Sector comercio<small>Exportaciones mes a mes</small></a><a href="#mundo">El mundo y Paraguay<small>Brasil, Argentina, China y EE.UU.</small></a><a href="#d-exportaciones">Diagrama de exportaciones<small>Libre comercio</small></a></div></div></aside></div>
     <p class="note" style="padding-bottom:40px">${esc(C.nota)} Fuentes: ${srcLinks(C.fuentes)}</p></div>`;
   document.querySelectorAll('[data-cd]').forEach(b => b.onclick = () => { COMDIR = b.dataset.cd; renderComercio(); });
@@ -2693,13 +2693,13 @@ function bienvenidaHTML() {
       <div class="hero-copy"><div class="eyebrow">Gratis · Con la fuente de cada noticia</div>
       <h1>La economía de Paraguay, explicada en simple</h1>
       <p>Qué pasó, por qué pasó y a quién le afecta.</p>
-      <p class="hero-autor"><img src="profe-hugo.jpg" alt="" width="42" height="42"><span>Por el <b>Profe Hugo Rivarola</b>, profesor de Economía</span></p>
+      <p class="hero-autor"><img src="profe-hugo.jpg" alt="" width="42" height="42"><span>Por el <b>Profe Hugo Rivarola</b></span></p>
       <div class="hello-btns"><a class="btn primary" href="#inicio" data-jump="top3">Ver las noticias de hoy →</a><a class="btn" href="#boletin">Recibir por correo</a></div></div>
       <span class="hero-credit">${esc(photo[2])} · Wikimedia Commons</span>
     </div>
     <aside class="hero-summary"><h2>${icon('datos')} Qué encuentras aquí</h2>
       <a href="#archivo"><span class="summary-icon">${icon('noticias')}</span><span><b>${NOTICIAS.length}</b><small>noticias explicadas paso a paso</small></span></a>
-      <a href="#programa"><span class="summary-icon">${icon('semana')}</span><span><b>${cub} de ${ALLTEMAS.length}</b><small>temas del programa IB con noticias, para alumnos</small></span></a>
+      <a href="#programa"><span class="summary-icon">${icon('semana')}</span><span><b>${cub} de ${ALLTEMAS.length}</b><small>temas del programa de Economía con noticias, para alumnos</small></span></a>
       <a href="#diagramas"><span class="summary-icon">${icon('rayo')}</span><span><b>${Object.keys(LIB).length}</b><small>diagramas para mover y entender</small></span></a>
     </aside></section>`;
 }
@@ -2761,8 +2761,8 @@ function datoHTML(top) {
 }
 function quienSoyHTML() {
   return `<section class="quien" id="quien-soy" aria-labelledby="qs-t"><img src="profe-hugo.jpg" alt="Profe Hugo Rivarola" width="148" height="148" loading="lazy" decoding="async">
-    <div><div class="eyebrow">Quién soy</div><h2 id="qs-t">Hola, soy el Profe Hugo Rivarola</h2>
-    <p>Soy profesor de Economía. Hice esta página para explicar en simple lo que pasa en la economía de Paraguay: qué pasó, por qué pasó y a quién le afecta.</p>
+    <div><div class="eyebrow">Quién soy</div><h2 id="qs-t">Hola, soy Hugo Rivarola</h2>
+    <p>Soy profesor de Economía e hice esta página para explicar en simple lo que pasa en la economía de Paraguay: qué pasó, por qué pasó y a quién le afecta.</p>
     <p>Cada noticia lleva el enlace a su fuente, para que puedas leer el original y sacar tus propias conclusiones.</p></div></section>`;
 }
 function topHTML(top) {
@@ -2840,7 +2840,7 @@ function renderEspecial() {
   const hd = HIST.dolar && HIST.dolar.puntos.slice(-1)[0], he = HIST.embi && HIST.embi.puntos.slice(-1)[0];
   const cif = [...ESP.cifras.map(([v, l, id]) => [v, l, id ? '#n-' + id : '']), ...(hd ? [['G. ' + num(hd[1], 0), 'Dólar (' + fshort(hd[0]) + ')', '#indicadores']] : []), ...(he ? [[num(he[1], 0) + ' pb', 'Riesgo país (' + fshort(he[0]) + ')', '#indicadores']] : [])];
   const hitos = (H.hitos || []).slice().sort((a, b) => a[0].localeCompare(b[0])), today = hoyISO();
-  $('#app').innerHTML = `<div class="wrap"><section class="ueno-cover"><div class="ueno-copy"><div class="eyebrow">Cobertura especial · ${esc(H.estado || '')}</div><h1>Ueno Bank</h1><h2>${esc(H.titulo)}</h2><p>${esc(H.dek)}</p><div class="ueno-meta">Actualizado el ${fdate(ACTUALIZADO)} · ${historyNews(H).length} noticias con análisis IB</div></div><figure><img src="ilustracion-banco.svg" alt="Ilustración de un banco de noche, con la ciudad iluminada detrás" fetchpriority="high"><figcaption>Ilustración propia, no representa un edificio real</figcaption></figure></section><nav class="ueno-sections" aria-label="Dentro de Ueno Bank"><a href="#especial" data-ueno-jump="ueno-noticias">Noticias del caso</a><a href="#especial" data-ueno-jump="ueno-cronologia">Cronología</a><a href="#especial" data-ueno-jump="ueno-actores">Quién es quién</a><a href="#especial" data-ueno-jump="ueno-analisis">Análisis IB</a></nav></div>
+  $('#app').innerHTML = `<div class="wrap"><section class="ueno-cover"><div class="ueno-copy"><div class="eyebrow">Cobertura especial · ${esc(H.estado || '')}</div><h1>Ueno Bank</h1><h2>${esc(H.titulo)}</h2><p>${esc(H.dek)}</p><div class="ueno-meta">Actualizado el ${fdate(ACTUALIZADO)} · ${historyNews(H).length} noticias con análisis económico</div></div><figure><img src="ilustracion-banco.svg" alt="Ilustración de un banco de noche, con la ciudad iluminada detrás" fetchpriority="high"><figcaption>Ilustración propia, no representa un edificio real</figcaption></figure></section><nav class="ueno-sections" aria-label="Dentro de Ueno Bank"><a href="#especial" data-ueno-jump="ueno-noticias">Noticias del caso</a><a href="#especial" data-ueno-jump="ueno-cronologia">Cronología</a><a href="#especial" data-ueno-jump="ueno-actores">Quién es quién</a><a href="#especial" data-ueno-jump="ueno-analisis">Análisis</a></nav></div>
   <div class="wrap">
     <div class="stats">${cif.map(([v, l, h]) => `<a class="stat" href="${h || '#especial'}"><b>${esc(v)}</b><span>${esc(l)}</span></a>`).join('')}</div>
     <section class="block ueno-news" id="ueno-noticias"><div class="sec-head"><div><div class="eyebrow">Cobertura del caso</div><h2>Las noticias de Ueno Bank</h2></div><span class="note">De la más reciente a la más antigua</span></div><div class="ueno-news-grid">${historyNews(H).slice().reverse().map((n, i) => bigCard(n, i + 1)).join('')}</div></section>
@@ -3021,7 +3021,7 @@ const sectNews = k => SORTED.filter(n => (n.sector || []).includes(k));
 function renderSectores() {
   const keys = Object.keys(SECT);
   $('#app').innerHTML = `<div class="wrap">
-    <div class="sec-head"><div><div class="eyebrow">Economía real</div><h1>Sectores clave de Paraguay</h1><p class="lede">Los motores de la economía paraguaya: qué producen, cuánto venden, quiénes participan, qué riesgos enfrentan y cómo se estudian en el programa de IB.</p></div></div>
+    <div class="sec-head"><div><div class="eyebrow">Economía real</div><h1>Sectores clave de Paraguay</h1><p class="lede">Los motores de la economía paraguaya: qué producen, cuánto venden, quiénes participan, qué riesgos enfrentan y cómo se estudian en el programa de Economía.</p></div></div>
     <div class="inst-grid" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))">${keys.map(k => { const S = SECT[k], ns = sectNews(k).length; return `<a class="inst-card" href="#sector-${k}">
       <div class="inst-top"><span class="mono">${esc(S.sigla)}</span><div><h2>${esc(S.nombre)}</h2><small>Tema ${esc(S.tema)} · ${ns} ${ns === 1 ? 'noticia' : 'noticias'}</small></div></div>
       <div class="inst-body"><p>${esc(S.que.split(/\.\s/)[0])}.</p>
@@ -3050,7 +3050,7 @@ function renderSector(k) {
         ${ns.length ? `<section class="block"><h2><small>En las noticias</small>Noticias del sector</h2><div class="grid" style="grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr))">${ns.map(card).join('')}</div></section>` : ''}
       </div>
       <aside class="side">
-        <div class="block"><h3>En el programa IB</h3><div class="rel">${(S.ib || []).map(([t, txt]) => `<a href="#${temaHash(t)}">${esc(txt)}<small>Tema ${esc(t)} · ${esc(TEMAS[t] || '')}</small></a>`).join('')}</div></div>
+        <div class="block"><h3>En el programa de Economía</h3><div class="rel">${(S.ib || []).map(([t, txt]) => `<a href="#${temaHash(t)}">${esc(txt)}<small>Tema ${esc(t)} · ${esc(TEMAS[t] || '')}</small></a>`).join('')}</div></div>
         ${(S.diagramas || []).filter(x => LIB[x]).length ? `<div class="block"><h3>Diagramas para este sector</h3>${S.diagramas.filter(x => LIB[x]).map(x => `<a class="dl" href="#d-${x}">${fig(LIB[x].fig)}<span><b>${esc(LIB[x].t)}</b><small>Interactivo · tema ${esc(LIB[x].tema)}</small></span></a>`).join('')}</div>` : ''}
         <div class="block"><h3>Otros sectores</h3><div class="rel">${Object.keys(SECT).filter(x => x !== k).map(x => `<a href="#sector-${x}">${esc(SECT[x].nombre)}</a>`).join('')}</div></div>
       </aside>
@@ -3083,7 +3083,7 @@ function renderBolsa() {
       </div>
       <aside class="side">
         ${D ? `<div class="sheet"><div class="hd"><span>Bonos y tasa de interés</span><span>3.5</span></div><div class="fig">${fig(D.fig)}</div><div class="cap">Cuando sube la tasa de interés, el precio de los bonos baja. <a href="#d-bonos">Muévelo en el diagrama interactivo →</a></div></div>` : ''}
-        <div class="block"><h3>En el programa IB</h3><div class="rel">${(B.ib || []).map(([t, txt]) => `<a href="#${temaHash(t)}">${esc(txt)}<small>Tema ${esc(t)} · ${esc(TEMAS[t] || '')}</small></a>`).join('')}</div></div>
+        <div class="block"><h3>En el programa de Economía</h3><div class="rel">${(B.ib || []).map(([t, txt]) => `<a href="#${temaHash(t)}">${esc(txt)}<small>Tema ${esc(t)} · ${esc(TEMAS[t] || '')}</small></a>`).join('')}</div></div>
         <div class="block"><h3>Calcula</h3><a class="dl" href="#calculadoras" style="grid-template-columns:1fr"><span><b>Precio de un bono</b><small>Cambia la tasa y mira cómo cambia el precio.</small></span></a></div>
       </aside>
     </div></div>`;
@@ -3091,7 +3091,7 @@ function renderBolsa() {
 
 function renderLib() {
   $('#app').innerHTML = `<div class="wrap">
-    <div class="sec-head"><div><div class="eyebrow">Biblioteca</div><h1>Diagramas</h1><p class="lede">Los diagramas de Economía IB que explican las noticias. Abre uno para moverlo con los controles, ver qué cambia, leer los errores más comunes y encontrar las noticias donde aparece.</p></div></div>
+    <div class="sec-head"><div><div class="eyebrow">Biblioteca</div><h1>Diagramas</h1><p class="lede">Los diagramas de Economía que explican las noticias. Abre uno para moverlo con los controles, ver qué cambia, leer los errores más comunes y encontrar las noticias donde aparece.</p></div></div>
     ${['micro', 'macro', 'global'].map(u => `<div class="sec-head" style="padding-top:8px"><h2>${UNI[u]}</h2></div>
       <div class="lib">${Object.entries(LIB).filter(([, d]) => d.u === u).map(([k, d]) => `<a class="dcard" href="#d-${k}"><div class="plate">${fig(d.fig)}</div><div class="body"><div class="meta">${unitTag(d.u)}<span>Tema ${d.tema}</span></div><h3>${esc(d.t)}</h3><span class="note">${usos(k).length} ${usos(k).length === 1 ? 'noticia' : 'noticias'}</span></div></a>`).join('')}</div>`).join('')}
   </div>`;
@@ -3253,7 +3253,7 @@ function renderIndic() {
       <p class="note">${esc(h.lee || '')}</p>
       <p class="note">Fuente: ${esc(h.fuente || '')}</p></section>`; };
   $('#app').innerHTML = `<div class="wrap">
-    <div class="sec-head"><div><div class="eyebrow">Datos</div><h1>Indicadores de Paraguay</h1><p class="lede">Cómo evolucionaron los principales indicadores de la economía paraguaya, agrupados como en el programa de IB. Cada punto o barra es un dato publicado; el último aparece resaltado. Los círculos rojos numerados marcan los hechos que movieron el dato: debajo de cada gráfico está qué pasó y la noticia.</p></div></div>
+    <div class="sec-head"><div><div class="eyebrow">Datos</div><h1>Indicadores de Paraguay</h1><p class="lede">Cómo evolucionaron los principales indicadores de la economía paraguaya, agrupados como en el programa de Economía. Cada punto o barra es un dato publicado; el último aparece resaltado. Los círculos rojos numerados marcan los hechos que movieron el dato: debajo de cada gráfico está qué pasó y la noticia.</p></div></div>
     <div class="tools" style="margin-bottom:6px">${groups.map(g => `<a class="chip" href="#indicadores" data-g="${esc(g)}">${esc(g)}</a>`).join('')}</div>
     ${groups.map(g => `<div class="sec-head" id="grp-${groups.indexOf(g)}"><h2>${esc(g)}</h2></div><div class="charts">${keys.filter(k => (HIST[k].grupo || 'Otros') === g).map(chart).join('')}</div>`).join('')}
   </div>`;

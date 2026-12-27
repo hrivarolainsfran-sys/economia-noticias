@@ -1,6 +1,6 @@
 # Economía en las Noticias
 
-Noticias económicas de Paraguay explicadas con diagramas de Economía IB. Sitio: https://hrivarolainsfran-sys.github.io/economia-noticias/
+Noticias económicas de Paraguay explicadas en simple, con diagramas de Economía. Sitio: https://hrivarolainsfran-sys.github.io/economia-noticias/
 
 Secciones: noticias con su análisis, resumen semanal, indicadores con su evolución, Paraguay frente a la región, diagramas interactivos, calculadoras y diarios. Se puede instalar como app en el celular.
 

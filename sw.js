@@ -1,7 +1,7 @@
 /* Economía en las Noticias: funciona sin conexión.
    La página y los íconos se guardan al instalar; datos.json se pide primero a la red
    y, si no hay conexión, se usa la última copia guardada. */
-const VERSION = 'enp-v49';
+const VERSION = 'enp-v50';
 const BASE = ['./', 'index.html', 'manifest.webmanifest', 'iconos/icono-180.png', 'iconos/icono-192.png', 'iconos/icono-512.png', 'iconos/icono-512-margen.png', 'hacienda.jpg', 'profe-hugo.jpg', 'ilustracion-banco.svg', 'foto-agro.jpg', 'foto-itaipu.jpg', 'foto-bcp.jpg', 'foto-comercio.jpg', 'estudiar-ilustrado.jpg', 'sectores-ilustrados.jpg', 'datos-ilustrados.jpg', 'temas-ilustrados.jpg'];
 
 self.addEventListener('install', e => {

@@ -1,7 +1,7 @@
 {
   "name": "Economía en las Noticias",
   "short_name": "Econ Noticias",
-  "description": "Noticias económicas de Paraguay explicadas con diagramas de Economía IB.",
+  "description": "Noticias económicas de Paraguay explicadas en simple, con diagramas de Economía.",
   "lang": "es",
   "start_url": "./",
   "scope": "./",
