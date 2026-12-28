@@ -862,6 +862,7 @@ footer .wrap{display:block}
 .card.big .plate.ilu{position:relative;overflow:hidden;min-height:180px}
 .card.big .plate.ilu img.foto{width:100%;height:100%;object-fit:cover;display:block;aspect-ratio:16/9}
 .card.big.first .plate.ilu img.foto{aspect-ratio:auto;min-height:280px}
+.card:not(.big) .plate.ilu{position:relative;padding:0;overflow:hidden}.card:not(.big) .plate.ilu img.foto{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}.art-foto{margin:14px 0 0;max-width:760px}.art-foto img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:14px}.art-foto figcaption{font-size:.82rem;color:var(--ink-2);margin-top:6px}@media print{.art-foto{display:none}}
 .credito{position:absolute;right:6px;bottom:6px;font-size:.66rem;color:#fff;background:rgba(0,0,0,.55);padding:1px 6px;border-radius:4px}
 @media (max-width:760px){ .card.big.first .plate.ilu img.foto{min-height:0;aspect-ratio:16/9} }
 body:not(.home) .ticker,body:not(.home) .edition{display:none}
@@ -1186,6 +1187,7 @@ body.emb .mast .bar,body.emb .mast .blocks,body.emb .mast .edition,body.emb .tic
   </div>
 </footer>
 
+<script src="fotos/catalogo.js"></script>
 <script>
 /* =====================================================================
    1. DATOS: noticias, indicadores, región y semanas viven en datos.json
@@ -1565,7 +1567,7 @@ const frase1 = s => s.replace(/\b(G|Gs|Dr|Dra|Sr|Sra|art|mill|bill|aprox)\. /g, 
 function card(n) {
   const seen = PROG[n.id] && PROG[n.id].v;
   return `<div class="cw"><a class="card" data-u="${n.unidad}" href="#n-${n.id}">
-    <div class="plate">${fig(n.fig)}</div>
+    <div class="plate${fotoDe(n) ? ' ilu' : ''}">${fotoDe(n) ? ilus(n) : fig(n.fig)}</div>
     <div class="body">
       <div class="meta">${isNew(n) ? '<span class="new">Nuevo</span>' : ''}${n.opinion ? '<span class="op">Opinión</span>' : ''}${unitTag(n.unidad)}<span>${esc(n.medio)} · ${fdate(n.fecha)}</span>${seen ? '<span class="seen">✓ Leída</span>' : ''}</div>
       ${secIcons(n)}<h3>${esc(n.titulo)}</h3>
@@ -1684,6 +1686,7 @@ function renderNews(n) {
       <div class="meta">${n.opinion ? '<span class="op">Opinión</span>' : ''}${unitTag(n.unidad)}<a class="tema-link" href="#${temaHash(n.tema)}">Tema ${esc(n.tema)} · ${esc(TEMAS[n.tema] || '')}</a>${KC[n.kc] ? `<span class="tag kc">Concepto clave: ${KC[n.kc]}</span>` : ''}</div>
       <h1>${esc(n.titulo)}</h1>
       <p class="dek">${esc(n.resumen)}</p>
+      ${fotoDe(n) ? `<figure class="art-foto"><img src="fotos/${n.foto}.jpg" alt="${esc(fotoDe(n)[0])}" width="1080" height="608"><figcaption>${esc(fotoDe(n)[0])}. Foto ilustrativa: ${esc(fotoDe(n)[1])}</figcaption></figure>` : ''}
       <p class="print-only">Fuente: ${fuentes.map(([m, u, f]) => esc(m) + ', ' + fdate(f) + ' (' + esc(u) + ')').join(' · ')}</p>
       <div class="srcs">${fuentes.map(([m, u, f], i) => `<a class="btn${i ? '' : ' primary'}" href="${esc(u)}" target="_blank" rel="noopener">Leer en ${esc(m)} · ${fdate(f)} ↗</a>`).join('')}</div>
       <div class="tools">
@@ -2755,7 +2758,10 @@ const FOTOS = {
 FOTOS.dolar = FOTOS.banco;
 FOTOS.grafico = FOTOS.comercio;
 const fiscalIlus = `<rect width="320" height="200" fill="#e9eff8"/><rect x="77" y="24" width="132" height="152" rx="12" fill="#fff"/><path d="M103 57h79M103 74h62M103 93h79" stroke="#b9cbe0" stroke-width="6" stroke-linecap="round"/><path d="M104 151v-28h17v28M132 151v-42h17v42M160 151v-33h17v33" fill="#174f80"/><circle cx="229" cy="129" r="38" fill="#ffca25"/><text x="229" y="142" text-anchor="middle" fill="#09264c" font-size="36" font-family="Arial" font-weight="700">₲</text>`;
+const fotoDe = n => typeof FOTO_CAT !== 'undefined' && FOTO_CAT[n.foto];
 const ilus = n => {
+  const c = fotoDe(n);
+  if (c) return `<img class="foto" src="fotos/${n.foto}.jpg" alt="${esc(c[0])}" width="1080" height="608" loading="lazy" decoding="async"><span class="credito">Foto ilustrativa: ${esc(c[1])}</span>`;
   const kind = temaIlus(n);
   const f = /ueno/i.test(n.titulo) ? FOTOS.ueno : FOTOS[kind] || FOTOS.grafico;
   return `<img class="foto" src="${f[0]}" alt="${esc(f[1])}" loading="lazy" decoding="async"><span class="credito">${/^Ilustración/.test(f[2]) ? '' : 'Foto: '}${esc(f[2])}${f[0].startsWith(WM) ? ' · Wikimedia Commons' : ''}</span>`;

@@ -157,9 +157,12 @@ La lámina `{"k": "bono", "r": 14}` dibuja el precio de un bono según la tasa d
 
 - `noticia/`: una página propia por noticia, para Google y para compartir. Las crea `generar_paginas.py`, junto con `noticia/index.html` y `sitemap.xml`; no se editan a mano y **no se borran nunca** (los enlaces compartidos dejarían de funcionar). El `id` de una noticia solo lleva minúsculas, números y guiones. `404.html` abre dentro del sitio una noticia que todavía no tenga página.
 
+- `fotos/`: fotos ilustrativas de uso libre, con su crédito en `fotos/catalogo.json`. `elegir_foto.py` escribe en cada noticia nueva el campo `"foto"` según las palabras del título. Se puede poner a mano otra clave del catálogo (por ejemplo `"foto": "ganado-2"`) si la elegida no va con el tema. No usar fotos de los diarios ni buscar otras en internet: solo las de esta carpeta. Para sumar una, hace falta una licencia libre, su crédito en el catálogo y en `FUENTES-FOTOS.md`.
+- `noticia/img/`: la imagen de cada noticia para WhatsApp y `historia-del-dia.jpg`, vertical, con el dato del día. Las crea `generar_imagenes.py` con Google Chrome; solo rehace las que cambiaron.
+
 ## Antes de publicar
 
-Después de cambiar `datos.json` o `archivo.json`, crear las páginas y sumarlas al mismo commit (`git add noticia sitemap.xml`):
+Después de cambiar `datos.json` o `archivo.json`, crear las páginas y sumarlas al mismo commit (`git add noticia sitemap.xml datos.json archivo.json fotos`). El programa también le pone una foto a cada noticia nueva y crea su imagen para compartir:
 
 ```bash
 python3 generar_paginas.py

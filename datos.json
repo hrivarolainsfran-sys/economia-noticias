@@ -648,7 +648,8 @@
     ],
     "conclusion": "Las transferencias son la respuesta más rápida y equitativa, pero cuestan recursos y exigen llegar a quienes no figuran en los registros; solas no resuelven la exposición de los barrios inundables."
    },
-   "mas": []
+   "mas": [],
+   "foto": "inundacion-2"
   },
   {
    "id": "exportacion-forestal-industria",
@@ -780,7 +781,8 @@
     ],
     "conclusion": "Exportar madera procesada es un paso de desarrollo mejor que vender troncos, pero su monto todavía es chico y depende de financiamiento, transporte y control ambiental."
    },
-   "mas": []
+   "mas": [],
+   "foto": "madera-1"
   },
   {
    "id": "kuntur-contrato-ande",
@@ -925,7 +927,8 @@
     ],
     "conclusion": "Vender energía a un cliente grande puede convenir, y los pagos mínimos protegen a la ANDE; con más transparencia sobre los dueños y reglas para una escasez, el riesgo público sería menor."
    },
-   "mas": []
+   "mas": [],
+   "foto": "datos-1"
   },
   {
    "id": "deuda-45-borda",
@@ -1087,7 +1090,8 @@
      "https://www.abc.com.py/economia/2026/12/26/inundaciones-en-paraguay-colman-propone-creditos-multilaterales-y-recortes-de-gastos-por-us-300-millones/",
      "2026-12-26"
     ]
-   ]
+   ],
+   "foto": "economia-1"
   },
   {
    "id": "ultragaz-energia-paraguaya",
@@ -1210,7 +1214,8 @@
     ],
     "conclusion": "Más compradores mejora la posición de Paraguay, pero la ganancia real depende del precio y del uso alternativo de esa energía en el país."
    },
-   "mas": []
+   "mas": [],
+   "foto": "torres-3"
   },
   {
    "id": "extracciones-cajeros-nov",
@@ -1346,7 +1351,8 @@
     ],
     "conclusion": "El salto es llamativo y coincide con la crisis de Ueno, pero no prueba la causa: hacen falta los datos de diciembre y de enero."
    },
-   "mas": []
+   "mas": [],
+   "foto": "cajero-1"
   },
   {
    "id": "ipp-noviembre",
@@ -1480,7 +1486,8 @@
      "Que el alza de noviembre no sea un hecho aislado"
     ],
     "conclusion": "Es una señal de alerta, no una prueba de que la inflación se vaya a acelerar: fue un solo mes, el alza interanual es de apenas 0,2 % y los productos nacionales siguen más baratos que hace un año."
-   }
+   },
+   "foto": "fabrica-1"
   },
   {
    "id": "mipymes-ventas-diciembre",
@@ -1623,7 +1630,8 @@
      "Que la baja venga de los ingresos y la confianza, y no solo de los locales cerrados"
     ],
     "conclusion": "La caída desigual es coherente con la teoría de la elasticidad ingreso, aunque aquí se mezclan demanda y oferta. Un crédito blando ayuda a sobrevivir, pero no reemplaza a los clientes."
-   }
+   },
+   "foto": "ropa-2"
   },
   {
    "id": "pib-3t-2026",
@@ -1811,7 +1819,8 @@
      "Que la generación eléctrica siga alta"
     ],
     "conclusion": "Es un buen resultado, pero mira al pasado y está concentrado: para saber si mejora la vida de la gente hay que mirar también el empleo, la distribución y lo que ocurrió desde octubre."
-   }
+   },
+   "foto": "torres-1"
   },
   {
    "id": "reforma-impuestos-10-10-10",
@@ -1956,7 +1965,8 @@
      "Que la informalidad no limite a quiénes se les puede cobrar"
     ],
     "conclusion": "Los dos lados coinciden en que el modelo actual está agotado. Subir impuestos sin mejorar el gasto genera rechazo, y mejorar el gasto sin más ingresos puede no alcanzar: lo más sólido combina ambas cosas."
-   }
+   },
+   "foto": "economia-3"
   },
   {
    "id": "bonos-globales-2027",
@@ -2124,7 +2134,8 @@
      "Que las tasas internacionales no suban mucho más"
     ],
     "conclusion": "Emitir es razonable para no frenar la economía con un ajuste brusco, pero el costo dependerá de la credibilidad: una regla fiscal que no se cumple desde hace años convence poco a los inversores."
-   }
+   },
+   "foto": "bolsa-4"
   },
   {
    "id": "soja-inundacion-logistica",
@@ -2291,7 +2302,8 @@
      "Que Brasil acepte el paso de carga por el nuevo puente"
     ],
     "conclusion": "La crecida es temporal, pero deja ver un problema estructural: con pocas salidas al mar y mucha dependencia de la soja, un problema de transporte puede volverse un problema de toda la economía."
-   }
+   },
+   "foto": "barcaza-4"
   },
   {
    "id": "jubilados-ips-reajuste",
@@ -2437,7 +2449,8 @@
      "Que el IPS no reciba más aportes del Estado"
     ],
     "conclusion": "Proteger las jubilaciones de la inflación es justo y tiene sentido económico. Ir bastante más allá, con el fondo dañado por Ueno, traslada el costo a los futuros jubilados; un ajuste ligado al IPC, con apoyo a los haberes más bajos, equilibraría mejor equidad y sostenibilidad."
-   }
+   },
+   "foto": "mayores-3"
   },
   {
    "id": "cavapy-custodia-nov",
@@ -2585,7 +2598,8 @@
      "https://revistaplus.com.py/2026/12/23/crisis-de-ueno-que-pasara-con-los-titulos-y-los-fondos-mutuos-de-los-inversionistas/",
      "2026-12-23"
     ]
-   ]
+   ],
+   "foto": "bolsa-2"
   },
   {
    "id": "ueno-cartera-mal-clasificada",
@@ -2725,7 +2739,8 @@
      "Que la supervisión no hubiera podido detectarlo antes (algo que el propio caso pone en duda)"
     ],
     "conclusion": "El informe muestra por qué el mercado bancario necesita regulación: sin información confiable, los depositantes no pueden elegir bien. La pregunta abierta es por qué la supervisión no lo vio a tiempo."
-   }
+   },
+   "foto": "contrato-1"
   },
   {
    "id": "tpm-diciembre",
@@ -2882,7 +2897,8 @@
      "Que el petróleo no vuelva a subir por Medio Oriente"
     ],
     "conclusion": "Es una decisión prudente que prioriza la estabilidad del guaraní, pero deja sin estímulo monetario a una economía que pierde ritmo; muestra que un país pequeño y abierto no fija su tasa solo mirando hacia adentro."
-   }
+   },
+   "foto": "oficinas-2"
   },
   {
    "id": "deficit-2026-mef",
@@ -3033,7 +3049,8 @@
      "Que las tasas de interés para Paraguay no suban por Ueno"
     ],
     "conclusion": "Un déficit más alto puede amortiguar los golpes de este año, pero repetir desvíos frente a la regla fiscal debilita la confianza; el desafío es ordenar el gasto sin frenar la economía."
-   }
+   },
+   "foto": "economia-1"
   },
   {
    "id": "ueno-deficit-bcp-12-7",
@@ -3204,7 +3221,8 @@
      "Que el traspaso de depósitos siga sin corridas en otros bancos"
     ],
     "conclusion": "El informe confirma que el problema fue de gestión del riesgo y de supervisión; cubrir a los ahorristas evita una crisis mayor, pero el costo de la información asimétrica termina repartido entre acreedores y el Estado."
-   }
+   },
+   "foto": "boveda-1"
   },
   {
    "id": "ueno-perdidas-reparto",
@@ -3361,7 +3379,8 @@
    "inst": [
     "bcp",
     "mef"
-   ]
+   ],
+   "foto": "ahorro-2"
   },
   {
    "id": "letras-tesoro-cierre-2026",
@@ -3564,7 +3583,8 @@
      "https://www.ultimahora.com/gobierno-se-prepara-para-segunda-subasta-de-letras-del-tesoro-este-lunes",
      "2026-12-26"
     ]
-   ]
+   ],
+   "foto": "bolsa-1"
   },
   {
    "id": "ueno-empleo-credito-2027",
@@ -3702,7 +3722,8 @@
    },
    "inst": [
     "bcp"
-   ]
+   ],
+   "foto": "ahorro-1"
   },
   {
    "id": "fgd-cuota-fija",
@@ -3848,7 +3869,8 @@
    },
    "inst": [
     "bcp"
-   ]
+   ],
+   "foto": "boveda-3"
   },
   {
    "id": "ueno-etapa-especial",
@@ -3997,7 +4019,8 @@
      "https://www.ultimahora.com/caso-ueno-diputados-sancionan-la-ley-especial-de-liquidacion",
      "2026-12-14"
     ]
-   ]
+   ],
+   "foto": "bolsa-4"
   },
   {
    "id": "fondos-mutuos-ueno",
@@ -4131,7 +4154,8 @@
      "Que no haya nuevas pérdidas en emisores vinculados al grupo."
     ],
     "conclusion": "La pérdida es menor que la de un colapso total gracias a la liquidez del BCP, pero deja una lección: más rendimiento implica más riesgo, y el ahorrista necesita información clara para elegir."
-   }
+   },
+   "foto": "bolsa-3"
   },
   {
    "id": "pgn-suspendido",
@@ -4493,7 +4517,8 @@
      "https://www.abc.com.py/economia/2026/12/06/foro-multisectorial-deficit-de-39-del-pgn-2027-es-pan-para-hoy-y-hambre-para-manana/",
      "2026-12-06"
     ]
-   ]
+   ],
+   "foto": "economia-4"
   },
   {
    "id": "bonistas-ueno",
@@ -4690,7 +4715,8 @@
      "Que el Congreso apruebe pronto la ley de liquidación extrajudicial."
     ],
     "conclusion": "Los bonistas asumieron un riesgo mayor a cambio de más interés, pero hubo fallas de información y de supervisión; un rescate total los aliviaría, aunque con un costo fiscal y un riesgo moral para el futuro."
-   }
+   },
+   "foto": "bolsa-3"
   },
   {
    "id": "consumo-cae",
@@ -4920,7 +4946,8 @@
      "Las cifras son de gremios y de los primeros días: falta una medición oficial"
     ],
     "conclusion": "La crisis golpeó primero la confianza y el consumo; el daño duradero depende del empleo y de cuán rápido vuelva la normalidad financiera."
-   }
+   },
+   "foto": "billetera-1"
   },
   {
    "id": "ueno-devolucion",
@@ -5252,7 +5279,8 @@
    },
    "inst": [
     "bcp"
-   ]
+   ],
+   "foto": "billetera-3"
   },
   {
    "id": "vialeras-300m",
@@ -5406,7 +5434,8 @@
      "Que las empresas usen el dinero para pagar a proveedores y trabajadores, y no solo para cancelar deudas bancarias."
     ],
     "conclusion": "Pagar lo adeudado es correcto y llega en buen momento para la economía, pero financiarlo con deuda en un año de déficit alto muestra que el problema de fondo es planificar mejor el gasto en obras."
-   }
+   },
+   "foto": "obra-1"
   },
   {
    "id": "itaipu-ueno-obras",
@@ -5540,7 +5569,8 @@
      "https://www.abc.com.py/economia/2026/12/07/itaipu-tiene-us-778-millones-en-paraguay-pero-su-balance-de-junio-no-decia-en-que-bancos/",
      "2026-12-07"
     ]
-   ]
+   ],
+   "foto": "itaipu-2"
   },
   {
    "id": "itaipu-tarifa-2027",
@@ -5804,7 +5834,8 @@
      "https://www.abc.com.py/economia/2026/12/24/si-baja-tarifa-de-itaipu-ande-puede-reducir-30-la-luz-a-hogares-segun-especialista/",
      "2026-12-24"
     ]
-   ]
+   ],
+   "foto": "itaipu-1"
   },
   {
    "id": "ande-ueno",
@@ -5988,7 +6019,8 @@
      "El artículo no precisa qué obras se postergan"
     ],
     "conclusion": "El monto es chico frente al tamaño de la ANDE, pero muestra cómo una crisis bancaria puede frenar la inversión pública; la clave es recuperar los fondos y no detener la línea de 500 kV."
-   }
+   },
+   "foto": "torres-1"
   },
   {
    "id": "bonos-embi",
@@ -6168,7 +6200,8 @@
      "https://www.abc.com.py/economia/2026/12/05/paraguay-mantiene-uno-de-los-menores-riesgos-pais-dentro-de-america-latina/",
      "2026-12-05"
     ]
-   ]
+   ],
+   "foto": "bolsa-2"
   },
   {
    "id": "indemnizacion-vazquez",
@@ -6342,7 +6375,8 @@
      "Que existan fondos y que el Estado pueda recuperarlos de las empresas."
     ],
     "conclusion": "El adelanto es una respuesta razonable por equidad y para sostener el consumo, con un costo fiscal pequeño, pero solo cubre una parte de la liquidación y no resuelve la reinserción laboral."
-   }
+   },
+   "foto": "ley-1"
   },
   {
    "id": "ueno-plan-fusion",
@@ -6508,7 +6542,8 @@
      "https://www.ultimahora.com/bcp-consintio-fusion-inusual-de-ueno-y-vision-informe-favorable-se-firmo-en-menos-de-una-hora",
      "2026-11-24"
     ]
-   ]
+   ],
+   "foto": "boveda-1"
   },
   {
    "id": "pagos-bancard",
@@ -6645,7 +6680,8 @@
      "Que los datos de Bancard representen al total del comercio"
     ],
     "conclusion": "El shock de Ueno golpeó el consumo de forma clara pero acotada; el dato sirve como señal temprana, aunque no mide las compras en efectivo y puede exagerar la caída real del gasto."
-   }
+   },
+   "foto": "tarjeta-2"
   },
   {
    "id": "capadei-dolar",
@@ -6763,7 +6799,8 @@
      "Capadei aún no tiene un relevamiento de cuántos proyectos se frenaron"
     ],
     "conclusion": "El problema no es que el dólar suba o baje, sino lo rápido que cambia: la incertidumbre frena la inversión, aunque el efecto exacto todavía no está medido."
-   }
+   },
+   "foto": "obra-1"
   },
   {
    "id": "calificadoras-ueno",
@@ -6911,7 +6948,8 @@
      "Que las notas hayan influido en las decisiones de las entidades, algo que los datos no prueban por sí solos"
     ],
     "conclusion": "Las calificadoras reducen la falta de información, pero si dependen del pago del calificado pueden fallar; el caso Ueno muestra que hacen falta supervisión y límites para concentrar fondos públicos en un solo banco."
-   }
+   },
+   "foto": "bolsa-1"
   },
   {
    "id": "tpm-noviembre",
@@ -7068,7 +7106,8 @@
      "Que el dólar no vuelva a dispararse"
     ],
     "conclusion": "Mantener la tasa es una decisión prudente ante la incertidumbre, pero tiene un costo: deja sin estímulo monetario a una economía que se está frenando."
-   }
+   },
+   "foto": "oficinas-3"
   },
   {
    "id": "ueno-vinculadas",
@@ -7201,7 +7240,8 @@
      "Que la ley se aplique solo a empresas realmente vinculadas."
     ],
     "conclusion": "La ley llena un vacío real de la regulación bancaria, pero su éxito depende de la calidad de la administración estatal: sin controles, el remedio puede convertirse en un fallo del gobierno."
-   }
+   },
+   "foto": "ley-2"
   },
   {
    "id": "dolar-6600",
@@ -7443,7 +7483,8 @@
      "https://www.ultimahora.com/dolar-retoma-el-alza-y-cierra-la-semana-en-g-6-400",
      "2026-11-20"
     ]
-   ]
+   ],
+   "foto": "dolar-1"
   },
   {
    "id": "mipymes-fogapy",
@@ -7604,7 +7645,8 @@
      "https://www.ultimahora.com/mipymes-tuvieron-caida-de-hasta-35-en-facturacion-ante-crisis-y-preocupan-pagos-de-fin-de-ano",
      "2026-11-20"
     ]
-   ]
+   ],
+   "foto": "ropa-1"
   },
   {
    "id": "gremios-pgn-recorte",
@@ -7761,7 +7803,8 @@
      "Que el Senado acepte la propuesta"
     ],
     "conclusion": "Gastar mejor es deseable, pero recortar en plena desaceleración tiene costos; el equilibrio está en ahorrar en ineficiencias (compras, padrones) y proteger el gasto social de los más pobres."
-   }
+   },
+   "foto": "economia-1"
   },
   {
    "id": "ueno-deficit",
@@ -7936,7 +7979,8 @@
      "Que no aparezcan más activos en bóvedas o conciliaciones pendientes"
     ],
     "conclusion": "Proteger a los depositantes evita una corrida y es coherente con la ley, pero el agujero muestra una falla de información y de supervisión cuyo costo recae en bonistas, en el Fondo y, quizá, en la reputación del país."
-   }
+   },
+   "foto": "bolsa-4"
   },
   {
    "id": "deficit-octubre",
@@ -8082,7 +8126,8 @@
      "Que el Congreso respete los recortes del Presupuesto 2027"
     ],
     "conclusion": "Una política fiscal expansiva puede sostener la demanda en plena crisis, pero el problema es estructural: los ingresos casi no crecen. Sin más recaudación o menos gasto, volver al 1,5 % en 2028 será difícil."
-   }
+   },
+   "foto": "impuestos-3"
   },
   {
    "id": "bcp-mipymes",
@@ -8220,7 +8265,8 @@
      "https://www.abc.com.py/economia/2026/12/22/bcp-habilita-refinanciacion-de-creditos-para-afectados-por-temporales-y-caso-ueno-bank/",
      "2026-12-22"
     ]
-   ]
+   ],
+   "foto": "contrato-2"
   },
   {
    "id": "isc-diesel",
@@ -8425,7 +8471,8 @@
      "https://www.abc.com.py/economia/2026/12/07/isc-al-0-para-el-diesel-cuanto-dejara-de-recaudar-el-estado/",
      "2026-12-07"
     ]
-   ]
+   ],
+   "foto": "nafta-1"
   },
   {
    "id": "encaje-ueno",
@@ -8579,7 +8626,8 @@
    ],
    "sector": [
     "comercio"
-   ]
+   ],
+   "foto": "bolsa-1"
   },
   {
    "id": "ueno-lotes",
@@ -8715,7 +8763,8 @@
      "Que los bancos se interesen en los lotes."
     ],
     "conclusion": "Repartir Ueno por lotes reduce el riesgo de contagio y protege a los jubilados, pero el éxito depende de la calidad real de sus activos, todavía en revisión."
-   }
+   },
+   "foto": "ahorro-1"
   },
   {
    "id": "fitch-revision",
@@ -8860,7 +8909,8 @@
      "Que el déficit siga cerca de las proyecciones del Gobierno."
     ],
     "conclusion": "La revisión no es todavía una rebaja: depende de cómo se reparta el costo de Ueno y de si el Presupuesto 2027 muestra disciplina fiscal."
-   }
+   },
+   "foto": "bolsa-4"
   },
   {
    "id": "ande-tarifa",
@@ -8989,7 +9039,8 @@
      "https://www.abc.com.py/economia/2026/03/19/ande-necesita-subir-tarifas-para-sostener-el-sistema-electrico-advierte-el-titular/",
      "2026-03-19"
     ]
-   ]
+   ],
+   "foto": "torres-3"
   },
   {
    "id": "dnit-ueno",
@@ -9116,7 +9167,8 @@
      "Todavía no se conocen las nuevas fechas ni el procedimiento"
     ],
     "conclusion": "Es una respuesta razonable y de bajo costo ante un shock que los contribuyentes no causaron, siempre que sea temporal y con controles."
-   }
+   },
+   "foto": "impuestos-2"
   },
   {
    "id": "alliana-gobierno",
@@ -9228,7 +9280,8 @@
    "inst": [
     "bcp",
     "mef"
-   ]
+   ],
+   "foto": "economia-4"
   },
   {
    "id": "sp-calificacion",
@@ -9394,7 +9447,8 @@
      "Que el nuevo gobierno mantenga la orientación macroeconómica."
     ],
     "conclusion": "La decisión de S&P es una buena noticia de corto plazo, pero es condicional: la agencia avisa que el costo fiscal de Ueno y una corrección lenta del déficit pueden poner en riesgo el grado de inversión."
-   }
+   },
+   "foto": "bolsa-4"
   },
   {
    "id": "ueno-intervencion",
@@ -9524,7 +9578,8 @@
    },
    "inst": [
     "bcp"
-   ]
+   ],
+   "foto": "boveda-2"
   },
   {
    "id": "guarani-cae",
@@ -9643,7 +9698,8 @@
    ],
    "sector": [
     "comercio"
-   ]
+   ],
+   "foto": "dolar-4"
   },
   {
    "id": "inflacion-oct",
@@ -9759,7 +9815,8 @@
    },
    "inst": [
     "bcp"
-   ]
+   ],
+   "foto": "super-1"
   },
   {
    "id": "inflacion-nov",
@@ -9927,7 +9984,8 @@
    },
    "sector": [
     "agro"
-   ]
+   ],
+   "foto": "mercado-2"
   },
   {
    "id": "apagon-ande-temporal",
@@ -10129,7 +10187,8 @@
      "Que el temporal no tenga réplicas fuertes en los próximos meses"
     ],
     "conclusion": "El daño es temporal pero llega en el peor momento para las mipymes, que ya venían golpeadas por Ueno. La lección económica es que la infraestructura es la base de toda la producción: invertir en ella es una política de oferta."
-   }
+   },
+   "foto": "torres-2"
   },
   {
    "id": "imaep-octubre",
@@ -10316,7 +10375,8 @@
      "Que la cosecha de soja sea tan buena como prevé el MAG"
     ],
     "conclusion": "La economía todavía crece, pero mucho más despacio y con una base estrecha: la industria y la energía compensan al campo y a los servicios. El dato de octubre no refleja aún el golpe de Ueno."
-   }
+   },
+   "foto": "oficinas-1"
   }
  ],
  "historial": {

@@ -1,11 +1,14 @@
 #!/usr/bin/env python3
 """Crea una página propia por noticia (noticia/<id>.html), el índice noticia/index.html y sitemap.xml.
 
+Antes elige una foto para las noticias que no tienen (elegir_foto.py) y crea las imágenes para compartir (generar_imagenes.py).
 Uso: python3 generar_paginas.py   (después de cada cambio en datos.json o archivo.json)
 Sirve para que Google encuentre cada noticia y para que al compartirla salga su título.
 No borra páginas viejas: un enlace ya compartido tiene que seguir funcionando.
 """
 import datetime, html, json, pathlib, re, sys, urllib.parse
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import elegir_foto, generar_imagenes
 
 RAIZ = pathlib.Path(__file__).resolve().parent
 BASE = 'https://hrivarolainsfran-sys.github.io/economia-noticias/'
@@ -25,7 +28,7 @@ def corto(s, n=155):
 def web(u):
     return u if re.match(r'https?://', str(u)) else BASE
 
-def marco(titulo, desc, canon, cuerpo, tipo='article', extra=''):
+def marco(titulo, desc, canon, cuerpo, tipo='article', extra='', imagen='compartir.png'):
     return f'''<!doctype html>
 <html lang="es">
 <head>
@@ -40,7 +43,7 @@ def marco(titulo, desc, canon, cuerpo, tipo='article', extra=''):
 <meta property="og:title" content="{e(titulo)}">
 <meta property="og:description" content="{e(desc)}">
 <meta property="og:url" content="{canon}">
-<meta property="og:image" content="{BASE}compartir.png">
+<meta property="og:image" content="{BASE}{imagen}">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
@@ -70,6 +73,7 @@ def barras(f, cap):
 def pagina(n, por_id):
     canon = f'{BASE}noticia/{n["id"]}.html'
     desc = corto(n['resumen'])
+    imagen = f'noticia/img/{n["id"]}.jpg' if (RAIZ / f'noticia/img/{n["id"]}.jpg').exists() else 'compartir.png'
     fuentes = [[n['medio'], n['url'], n['fecha']], *(n.get('mas') or [])]
     ev = n.get('evaluacion') or {}
     sec = lambda t, c: f'<section><h2>{t}</h2>{c}</section>\n' if c else ''
@@ -85,21 +89,25 @@ def pagina(n, por_id):
     rel = '<ul class="rel">' + ''.join(f'<li><a href="{r["id"]}.html">{e(r["titulo"])}</a></li>' for r in rel) + '</ul>' if rel else ''
     wa = 'https://wa.me/?text=' + urllib.parse.quote(f'{n["titulo"]}\n\nExplicado en simple, con su fuente: {canon}', safe='')
     ld = json.dumps({'@context': 'https://schema.org', '@type': 'NewsArticle', 'headline': n['titulo'][:110], 'description': desc,
-                     'datePublished': n['fecha'], 'inLanguage': 'es-PY', 'mainEntityOfPage': canon, 'image': [BASE + 'compartir.png'],
+                     'datePublished': n['fecha'], 'inLanguage': 'es-PY', 'mainEntityOfPage': canon, 'image': [BASE + imagen],
                      'author': {'@type': 'Person', 'name': 'Hugo Rivarola', 'url': BASE + '#quien-soy'},
                      'publisher': {'@type': 'Organization', 'name': SITIO, 'logo': {'@type': 'ImageObject', 'url': BASE + 'iconos/icono-512.png'}},
                      'isBasedOn': web(n['url'])}, ensure_ascii=False).replace('<', '\\u003c')
+    guardar = f' <a class="bot cla" href="img/{n["id"]}.jpg" download="{n["id"]}.jpg">Guardar imagen</a>' if imagen != 'compartir.png' else ''
     clave = f'<p class="clave"><b>{e(n["clave"][0])}</b> <span>{e(n["clave"][1])}</span></p>' if n.get('clave') else ''
+    c = generar_imagenes.CATALOGO.get(n.get('foto'))
+    foto = f'<figure class="foto"><img src="../fotos/{n["foto"]}.jpg" alt="{e(c["alt"])}" width="1080" height="608"><figcaption>{e(c["alt"])}. Foto ilustrativa: {e(c["credito"])}</figcaption></figure>' if c else ''
     cuerpo = f'''<article>
 <p class="mig"><a href="./">Todas las noticias</a> · {UNI.get(n["unidad"], "Economía")}{" · Columna de opinión" if n.get("opinion") else ""}</p>
 <h1>{e(n["titulo"])}</h1>
 <p class="aut"><time datetime="{n["fecha"]}">{fecha(n["fecha"])}</time> · Explicado por el Profe Hugo Rivarola</p>
 <p class="dek">{e(n["resumen"])}</p>
+{foto}
 {clave}
-<p class="acc"><a class="bot" href="../#n-{n["id"]}">Ver con el diagrama y la pregunta</a> <a class="bot wa" href="{e(wa)}" target="_blank" rel="noopener">Compartir por WhatsApp</a></p>
+<p class="acc"><a class="bot" href="../#n-{n["id"]}">Ver con el diagrama y la pregunta</a> <a class="bot wa" href="{e(wa)}" target="_blank" rel="noopener">Compartir por WhatsApp</a>{guardar}</p>
 {sec("Por qué importa", f'<p>{e(n["contexto"])}</p>' + ("<p class='nota'>Las cifras de esta nota son cálculos del autor de la columna, no datos oficiales.</p>" if n.get("opinion") else ""))}{sec("Las cifras clave", datos)}{sec("Cómo se explica con economía", pasos)}{sec("¿A quién le afecta?", quien + plazos)}{sec("Palabras para entenderla", conc)}{sec("Fuente", '<ul class="rel">' + "".join(f'<li><a href="{e(web(u))}" target="_blank" rel="noopener">{e(m)}, {fecha(f)} ↗</a></li>' for m, u, f in fuentes) + "</ul>")}{sec("Noticias relacionadas", rel)}</article>
 <aside class="sus"><div><h2>Lo más importante de la semana, en tu correo</h2><p>Gratis. Te das de baja cuando quieras.</p></div><a class="bot" href="../#boletin">Suscribirme gratis</a></aside>'''
-    return marco(n['titulo'], desc, canon, cuerpo, extra=f'<meta property="article:published_time" content="{n["fecha"]}">\n<script type="application/ld+json">{ld}</script>\n')
+    return marco(n['titulo'], desc, canon, cuerpo, imagen=imagen, extra=f'<meta property="article:published_time" content="{n["fecha"]}">\n<script type="application/ld+json">{ld}</script>\n')
 
 def escribir(p, t):
     if p.exists() and p.read_text(encoding='utf-8') == t: return 0
@@ -112,8 +120,16 @@ def main():
     for n in d['noticias'] + (a if isinstance(a, list) else a.get('noticias', [])):
         if not re.fullmatch(r'[a-z0-9-]+', n['id']): sys.exit(f'Id no válido para una página: {n["id"]!r} (solo minúsculas, números y guiones)')
         datetime.date.fromisoformat(n['fecha']); por_id.setdefault(n['id'], n)
+    cat = generar_imagenes.CATALOGO
+    if elegir_foto.asignar(list(por_id.values()), cat):
+        arch = a if isinstance(a, list) else a.get('noticias', [])
+        for n in d['noticias'] + arch: n['foto'] = por_id[n['id']]['foto']
+        for nombre, datos in (('datos.json', d), ('archivo.json', a)):
+            (RAIZ / nombre).write_text(json.dumps(datos, ensure_ascii=False, indent=1), encoding='utf-8')
+    escribir(RAIZ / 'fotos/catalogo.js', '/* Lo crea generar_paginas.py a partir de catalogo.json. */\nconst FOTO_CAT = ' + json.dumps({k: [v['alt'], v['credito']] for k, v in cat.items()}, ensure_ascii=False, separators=(',', ':')) + ';\n')
     todas = sorted(por_id.values(), key=lambda n: (n['fecha'], n['id']), reverse=True)
     dir_ = RAIZ / 'noticia'; dir_.mkdir(exist_ok=True)
+    generar_imagenes.crear(todas, d['noticias'])
     cambios = sum(escribir(dir_ / f'{n["id"]}.html', pagina(n, por_id)) for n in todas)
     meses = {}
     for n in todas: meses.setdefault(n['fecha'][:7], []).append(n)

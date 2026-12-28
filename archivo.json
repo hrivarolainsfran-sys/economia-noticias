@@ -133,7 +133,8 @@
     "Que la inflación baja se deba en parte a la política monetaria y no solo a los alimentos o al dólar"
    ],
    "conclusion": "El gasto se puede ver como el precio de la estabilidad. Vale la pena si evita una inflación más alta, aunque con precios por debajo de la meta conviene revisar cuánta liquidez hace falta retirar."
-  }
+  },
+  "foto": "bcp-1"
  },
  {
   "id": "dolar-escenarios-2027",
@@ -263,7 +264,8 @@
     "Que no cambien otros factores, como las tasas de Estados Unidos"
    ],
    "conclusion": "El techo de G. 7.300 es el extremo de un caso adverso, no lo más probable según el propio autor. Sirve para ver cuánto depende el guaraní de la soja y de los puertos."
-  }
+  },
+  "foto": "dolar-4"
  },
  {
   "id": "suspension-laboral-inundacion",
@@ -392,7 +394,8 @@
     "Que las suspensiones no se conviertan en despidos"
    ],
    "conclusion": "Suspender es mejor que despedir, pero deja a los trabajadores cargando con el costo. Un subsidio temporal repartiría mejor el golpe, aunque el Estado tiene poco margen fiscal."
-  }
+  },
+  "foto": "inundacion-1"
  },
  {
   "id": "ganado-inundacion-chaco",
@@ -530,7 +533,8 @@
     "Que la demanda de carne no caiga tanto como la oferta"
    ],
    "conclusion": "El dato de animales en riesgo asusta más que las muertes registradas, pero el daño que importa es el que tarda: las crías perdidas reducen la oferta de los próximos años."
-  }
+  },
+  "foto": "ganado-2"
  },
  {
   "id": "recaudacion-cierre-2026",
@@ -666,7 +670,8 @@
     "Que en los últimos días del año no entren montos grandes"
    ],
    "conclusion": "El tipo de cambio explica buena parte del estancamiento, pero no todo: Ueno y el freno del consumo tampoco ayudaron. Contar con un 8 % de aumento en 2027 parece optimista."
-  }
+  },
+  "foto": "impuestos-3"
  },
  {
   "id": "linea-emboscada-horqueta-caf",
@@ -783,7 +788,8 @@
     "Que las condiciones del préstamo sean favorables"
    ],
    "conclusion": "Endeudarse para infraestructura es más defendible que hacerlo para gasto corriente. Falta conocer la tasa y el plazo, y asegurar que la línea llegue a quienes hoy tienen peor servicio."
-  }
+  },
+  "foto": "torres-1"
  },
  {
   "id": "frutihorticolas-inundacion-importacion",
@@ -951,7 +957,8 @@
     "Que el precio en Brasil sea menor que el interno, como dicen los importadores"
    ],
    "conclusion": "La inundación explica parte de la escasez, pero las trabas a la importación la agravan: proteger al productor tiene un costo visible para el consumidor cuando la oferta local falla."
-  }
+  },
+  "foto": "mercado-1"
  },
  {
   "id": "subsidio-transporte-obras",
@@ -1077,7 +1084,8 @@
     "Que el dinero de obras se habría usado de forma eficiente"
    ],
    "conclusion": "Subsidiar el transporte se justifica por equidad y por sus beneficios para la ciudad, pero pagarlo con deuda y con dinero de obras es difícil de sostener si no se exige un mejor servicio a cambio."
-  }
+  },
+  "foto": "ruta-1"
  },
  {
   "id": "cemento-inundacion",
@@ -1199,7 +1207,8 @@
     "Que las plantas no tengan daños permanentes"
    ],
    "conclusion": "Es un choque de oferta temporal, pero cae sobre un sector que ya estaba débil por los atrasos del Estado: pagar lo adeudado ayudaría a retomar las obras cuando vuelva el cemento."
-  }
+  },
+  "foto": "ruta-2"
  },
  {
   "id": "inversiones-record-incentivos",
@@ -1324,7 +1333,8 @@
     "Que haya energía, rutas y trabajadores capacitados"
    ],
    "conclusion": "El récord muestra interés por invertir, sobre todo de empresarios locales, pero no es todavía producción ni empleo: hay que comparar lo ejecutado con los impuestos que el Estado dejó de cobrar."
-  }
+  },
+  "foto": "asuncion-1"
  },
  {
   "id": "reservas-diciembre-2026",
@@ -1471,7 +1481,8 @@
     "Que las inundaciones no reduzcan mucho las exportaciones de 2027"
    ],
    "conclusion": "La recuperación es una buena señal después de noviembre, pero es pequeña: las reservas protegen contra un golpe pasajero y no reemplazan a una economía que genere dólares."
-  }
+  },
+  "foto": "dolar-4"
  },
  {
   "id": "asoban-regulacion",
@@ -1583,7 +1594,8 @@
     "Las responsabilidades penales las decide la justicia"
    ],
    "conclusion": "La crítica muestra por qué la regulación bancaria es necesaria ante la información asimétrica, pero también que una mala regulación puede ser una falla del gobierno; la respuesta es supervisar con reglas iguales para todos."
-  }
+  },
+  "foto": "ahorro-2"
  },
  {
   "id": "bcp-cambiaria",
@@ -1696,7 +1708,8 @@
     "Que las intervenciones sean limitadas y no busquen fijar un precio."
    ],
    "conclusion": "Comprar y vender dólares solo para suavizar saltos es compatible con un tipo de cambio flotante; el riesgo es que se use para fijar un precio o que choque con la meta de inflación."
-  }
+  },
+  "foto": "dolar-1"
  },
  {
   "id": "ueno-morosidad",
@@ -1835,7 +1848,8 @@
     "La baja posterior puede deberse a ventas de cartera, no a cobros"
    ],
    "conclusion": "Las cifras muestran que el riesgo era visible para quien sabía mirar; la información asimétrica no desaparece con publicar datos, por eso la supervisión activa es clave."
-  }
+  },
+  "foto": "boveda-3"
  },
  {
   "id": "bcp-caballero",
@@ -1980,7 +1994,8 @@
     "Que la investigación aclare las fallas de supervisión."
    ],
    "conclusion": "Las renuncias abren la puerta a renovar la supervisión, pero dejan al BCP debilitado justo cuando más necesita credibilidad; la rapidez para completar el directorio es clave."
-  }
+  },
+  "foto": "oficinas-1"
  },
  {
   "id": "dcr-crecimiento-2027",
@@ -2168,7 +2183,8 @@
     "https://www.abc.com.py/economia/2026/12/27/paraguay-2027-menor-crecimiento-economico-consumo-debil-y-riesgo-de-un-mayor-deficit-fiscal/",
     "2026-12-27"
    ]
-  ]
+  ],
+  "foto": "economia-4"
  },
  {
   "id": "petropar-descuento-navidad",
@@ -2300,7 +2316,8 @@
     "Que Petropar absorba la diferencia con sus propios ingresos"
    ],
    "conclusion": "Es una medida visible y fácil de aplicar, pero poco dirigida: una ayuda a los hogares afectados por las inundaciones llegaría mejor a quienes más la necesitan."
-  }
+  },
+  "foto": "nafta-2"
  },
  {
   "id": "prestamos-externos-1648",
@@ -2444,7 +2461,8 @@
     "Que las tasas externas y el dólar no encarezcan demasiado los pagos"
    ],
    "conclusion": "Endeudarse para infraestructura con alto retorno puede justificarse; hacerlo para cubrir la caja del año solo gana tiempo. Conviene evaluar proyecto por proyecto, no el monto total."
-  }
+  },
+  "foto": "economia-2"
  },
  {
   "id": "desague-pluvial-asuncion",
@@ -2564,7 +2582,8 @@
     "Que las obras reciban mantenimiento"
    ],
    "conclusion": "Hay un argumento fuerte para que el Estado financie el drenaje, porque es una falla de mercado. Pero con un déficit fiscal alto conviene empezar por los puntos críticos y sumar reglas para que los nuevos edificios retengan su propia agua."
-  }
+  },
+  "foto": "obra-3"
  },
  {
   "id": "maquila-nov-2026",
@@ -2720,7 +2739,8 @@
     "Que Paraguay conserve sus ventajas de costos y de energía"
    ],
    "conclusion": "La maquila muestra los beneficios del comercio basado en la ventaja comparativa, pero su concentración en Brasil y su bajo efecto en el empleo piden prudencia."
-  }
+  },
+  "foto": "fabrica-2"
  },
  {
   "id": "trigo-superficie-2026",
@@ -2863,7 +2883,8 @@
     "Que el trigo importado esté disponible a precios parecidos"
    ],
    "conclusion": "Sembrar menos trigo no es malo en sí: puede ser una decisión racional si otra opción vale más. El costo aparece si el país pierde diversificación y depende más del trigo importado."
-  }
+  },
+  "foto": "trigo-1"
  },
  {
   "id": "ande-regulador-ceal",
@@ -2973,7 +2994,8 @@
     "Que haya interés privado en invertir en generación"
    ],
    "conclusion": "Separar operador y regulador es una respuesta clásica al poder de mercado de un monopolio natural, pero su éxito depende de que el nuevo ente sea realmente independiente."
-  }
+  },
+  "foto": "torres-2"
  },
  {
   "id": "atome-ciadi-enero",
@@ -3107,7 +3129,8 @@
     "Que las condiciones del proyecto fueran o no ventajosas para el país, algo que las partes discuten"
    ],
    "conclusion": "El caso muestra el dilema de la IED: atraer grandes proyectos exige reglas estables, pero el Estado también debe cuidar el precio de sus recursos; cambiar las reglas a mitad de camino tiene costos para ambos lados."
-  }
+  },
+  "foto": "torres-3"
  },
  {
   "id": "argentina-imprevisibilidad-industria",
@@ -3215,7 +3238,8 @@
     "Que las empresas paraguayas sean competitivas en precio y calidad"
    ],
    "conclusion": "El argumento es sólido: la previsibilidad vale tanto como un arancel bajo. Aun así, viene de una de las partes, y parte de la solución está dentro del país: mejor infraestructura, crédito y más mercados de destino."
-  }
+  },
+  "foto": "deposito-1"
  },
  {
   "id": "uip-industria-2026",
@@ -3332,7 +3356,8 @@
     "Que el daño del temporal sea transitorio y no destruya capital de forma permanente"
    ],
    "conclusion": "La industria tuvo un buen año, pero el temporal muestra que la infraestructura (energía y rutas) es una restricción de oferta: invertir en ella es una política de oferta clave."
-  }
+  },
+  "foto": "fabrica-1"
  },
  {
   "id": "caja-fiscal-nov",
@@ -3495,7 +3520,8 @@
     "Que el Gobierno no aumente los aportes ni cambie los beneficios"
    ],
    "conclusion": "La reforma de 2026 redujo un poco la brecha, pero no la cierra: es un problema de equidad entre generaciones y de sostenibilidad fiscal que exige decisiones más profundas."
-  }
+  },
+  "foto": "mayores-2"
  },
  {
   "id": "confianza-consumidor-nov",
@@ -3625,7 +3651,8 @@
     "Que no haya un estímulo fiscal o monetario que compense la caída de la DA"
    ],
    "conclusion": "La caída del ICC es una señal de alerta para la demanda agregada, pero su efecto depende de cuánto dure: con una salida ordenada de la crisis de Ueno puede ser un golpe temporal."
-  }
+  },
+  "foto": "billetera-2"
  },
  {
   "id": "ueno-crisis-90",
@@ -3754,7 +3781,8 @@
     "Que la cosecha 2027 sea normal y el financiamiento siga disponible"
    ],
    "conclusion": "Paraguay está mejor preparado que en los 90, pero el informe recuerda que lo peligroso es la suma de crisis; cuidar la confianza y la política fiscal es clave para que Ueno quede como un golpe aislado."
-  }
+  },
+  "foto": "ahorro-3"
  },
  {
   "id": "empleo-circular-espana",
@@ -3883,7 +3911,8 @@
   ],
   "sector": [
    "agro"
-  ]
+  ],
+  "foto": "tractor-1"
  },
  {
   "id": "certificado-origen-nov",
@@ -4043,7 +4072,8 @@
   "mundo": [
    "brasil",
    "argentina"
-  ]
+  ],
+  "foto": "contenedores-1"
  },
  {
   "id": "temporal-comercio-seguros",
@@ -4195,7 +4225,8 @@
   "sector": [
    "comercio",
    "energia"
-  ]
+  ],
+  "foto": "tormenta-1"
  },
  {
   "id": "salario-minimo-region",
@@ -4326,7 +4357,8 @@
   "mundo": [
    "brasil",
    "argentina"
-  ]
+  ],
+  "foto": "deposito-1"
  },
  {
   "id": "carne-usda-2027",
@@ -4480,7 +4512,8 @@
     "Que los precios internacionales se mantengan"
    ],
    "conclusion": "La carne sigue siendo una ventaja comparativa clara, pero la recuperación es parcial y depende de factores externos. Diversificar destinos reduce el riesgo de depender de pocos compradores."
-  }
+  },
+  "foto": "ganado-4"
  },
  {
   "id": "gasto-social-nov",
@@ -4626,7 +4659,8 @@
   },
   "inst": [
    "mef"
-  ]
+  ],
+  "foto": "impuestos-3"
  },
  {
   "id": "tomate-precio-escasez",
@@ -4738,7 +4772,8 @@
   },
   "sector": [
    "agro"
-  ]
+  ],
+  "foto": "tomate-1"
  },
  {
   "id": "capeco-dolar-1500m",
@@ -4864,7 +4899,8 @@
   "mundo": [
    "china",
    "eeuu"
-  ]
+  ],
+  "foto": "tractor-2"
  },
  {
   "id": "spotify-precios-region",
@@ -5025,7 +5061,8 @@
   "mundo": [
    "argentina",
    "brasil"
-  ]
+  ],
+  "foto": "celular-2"
  },
  {
   "id": "pesca-veda-subsidios",
@@ -5137,7 +5174,8 @@
   },
   "sector": [
    "agro"
-  ]
+  ],
+  "foto": "pesca-2"
  },
  {
   "id": "mercosur-ue-desafios",
@@ -5262,7 +5300,8 @@
   "mundo": [
    "brasil",
    "argentina"
-  ]
+  ],
+  "foto": "europa-2"
  },
  {
   "id": "cavapy-custodia",
@@ -5372,7 +5411,8 @@
     "La custodia prueba que los activos existen, no que valgan lo mismo"
    ],
    "conclusion": "La separación entre negociación y custodia mostró su valor como respuesta a la información asimétrica, pero el caso también deja claro que la regulación reduce el riesgo, no lo elimina."
-  }
+  },
+  "foto": "bolsa-3"
  },
  {
   "id": "itaipu-socioambientales",
@@ -5527,7 +5567,8 @@
   ],
   "mundo": [
    "brasil"
-  ]
+  ],
+  "foto": "itaipu-1"
  },
  {
   "id": "mercosur-cumbre-montevideo",
@@ -5650,7 +5691,8 @@
     "Que no haya un acuerdo intermedio sobre negociaciones a distintas velocidades."
    ],
    "conclusion": "Un bloque más flexible beneficia a quien tiene mercados propios para negociar, pero a una economía pequeña y sin litoral como Paraguay le conviene la negociación conjunta, que le da escala; por eso defiende el bloque y un reparto igualitario de las cuotas."
-  }
+  },
+  "foto": "contenedores-4"
  },
  {
   "id": "biocombustibles-mezcla",
@@ -5799,7 +5841,8 @@
   ],
   "mundo": [
    "petroleo"
-  ]
+  ],
+  "foto": "nafta-3"
  },
  {
   "id": "dende-2027",
@@ -5955,7 +5998,8 @@
     "https://www.abc.com.py/economia/2026/12/04/que-sectores-sostuvieron-la-economia-paraguaya-en-2026-y-cuanto-podria-crecer-en-2027/",
     "2026-12-04"
    ]
-  ]
+  ],
+  "foto": "economia-3"
  },
  {
   "id": "ips-fondo-renta",
@@ -6078,7 +6122,8 @@
     "Que no aparezcan nuevas fuentes de renta (por ejemplo, de sus 800 inmuebles)."
    ],
    "conclusion": "Usar las rentas evita un problema inmediato, pero no resuelve el desequilibrio de fondo; sin cambios en aportes, beneficios o inversiones, el costo se traslada a los trabajadores futuros o al Estado."
-  }
+  },
+  "foto": "mayores-3"
  },
  {
   "id": "bancos-ganancias-oct",
@@ -6235,7 +6280,8 @@
     "Que no entren nuevos competidores al mercado"
    ],
    "conclusion": "La baja de las ganancias es sobre todo contable (salió Ueno) y no muestra una crisis del sistema. Lo interesante es evaluar si un margen de 9,75 % y tanta concentración reflejan riesgo real o falta de competencia."
-  }
+  },
+  "foto": "boveda-2"
  },
  {
   "id": "cupos-ue-mercosur",
@@ -6380,7 +6426,8 @@
     "https://www.abc.com.py/economia/2026/12/04/cumbre-del-mercosur-socios-buscaran-definir-el-reparto-de-cuotas-de-exportacion-a-la-ue/",
     "2026-12-04"
    ]
-  ]
+  ],
+  "foto": "ganado-3"
  },
  {
   "id": "avicola-exporta-2026",
@@ -6517,7 +6564,8 @@
     "Que el dólar no se aprecie tanto que reste competitividad."
    ],
    "conclusion": "El crecimiento muestra que la apertura de mercados y la inversión extranjera pueden diversificar exportaciones, aunque el sector todavía es pequeño y depende de pocos compradores."
-  }
+  },
+  "foto": "pollo-1"
  },
  {
   "id": "farmacias-fusion",
@@ -6642,7 +6690,8 @@
   },
   "sector": [
    "comercio"
-  ]
+  ],
+  "foto": "farmacia-1"
  },
  {
   "id": "itaipu-transferencias-nov",
@@ -6784,7 +6833,8 @@
     "Que los fondos se usen en gasto productivo"
    ],
    "conclusion": "Los US$ 419 millones son un apoyo importante para las finanzas públicas, pero no reemplazan una recaudación sólida: dependen del clima y de una negociación binacional."
-  }
+  },
+  "foto": "itaipu-2"
  },
  {
   "id": "expectativas-empresariales-nov",
@@ -6926,7 +6976,8 @@
     "Que la devolución de depósitos de Ueno avance en diciembre"
    ],
    "conclusion": "El índice está apenas bajo 50: muestra cautela más que pesimismo profundo, pero confirma que la crisis de Ueno llegó a las decisiones de las empresas."
-  }
+  },
+  "foto": "economia-2"
  },
  {
   "id": "havan-inversion",
@@ -7062,7 +7113,8 @@
     "Que la financiación en cuotas no aumente en exceso el endeudamiento de los hogares"
    ],
    "conclusion": "La IED es positiva para el empleo y la inversión, pero sus beneficios dependen de que se concrete y de cuánto reemplace a comercio local en lugar de sumar actividad nueva."
-  }
+  },
+  "foto": "ropa-1"
  },
  {
   "id": "el-nino-cosecha",
@@ -7176,7 +7228,8 @@
     "Que los precios internacionales de la soja no cambien mucho"
    ],
    "conclusion": "Por ahora es un riesgo moderado, porque el cultivo va bien encaminado, pero muestra lo expuesta que está la oferta de Paraguay al clima: un mal año agrícola se sumaría a la crisis financiera."
-  }
+  },
+  "foto": "soja-2"
  },
  {
   "id": "biodiesel-b100-fluvial",
@@ -7299,7 +7352,8 @@
     "Que los controles eviten desvíos y adulteración."
    ],
    "conclusion": "Es una regulación que abre una opción más limpia y local sin costo fiscal directo; sin un precio competitivo o un incentivo, su impacto ambiental puede ser pequeño."
-  }
+  },
+  "foto": "barcaza-2"
  },
  {
   "id": "tasa-usuraria-diciembre",
@@ -7453,7 +7507,8 @@
     "Que no haya un salto de riesgo tras la crisis de Ueno que suba las tasas de equilibrio."
    ],
    "conclusion": "El tope protege al consumidor sin crear escasez porque está lejos del promedio; su costo aparece solo en los créditos más riesgosos, que pueden irse al mercado informal."
-  }
+  },
+  "foto": "tarjeta-1"
  },
  {
   "id": "uranio-ia",
@@ -7585,7 +7640,8 @@
     "Que sobre energía para el país y para los centros de datos"
    ],
    "conclusion": "Es una oportunidad de diversificar el crecimiento con inversión extranjera, pero las cifras de empleo e impuestos son estimaciones de la propia empresa y hay que pesar los costos ambientales."
-  }
+  },
+  "foto": "datos-1"
  },
  {
   "id": "che-roga-pora",
@@ -7709,7 +7765,8 @@
     "Que la oferta de viviendas responda a la mayor demanda"
    ],
    "conclusion": "El subsidio cumple su objetivo de ampliar el acceso a la vivienda, pero su éxito lo vuelve caro: con déficit alto, el Gobierno tendrá que decidir cuánto más endeudarse para sostenerlo."
-  }
+  },
+  "foto": "casa-2"
  },
  {
   "id": "cadiem-fondos",
@@ -7821,7 +7878,8 @@
     "Que los bancos decidan comprar esos títulos"
    ],
    "conclusion": "El caso muestra que un fondo puede ser seguro en papel pero poco líquido en una crisis; la salida depende de encontrar compradores y de informar mejor a los inversores."
-  }
+  },
+  "foto": "bolsa-2"
  },
  {
   "id": "bancos-felaban",
@@ -7966,7 +8024,8 @@
     "Que las reglas de previsiones sean comparables entre países: el informe advierte que no siempre lo son"
    ],
    "conclusion": "Paraguay tenía bancos rentables y con baja morosidad, pero con un colchón menor que sus vecinos; la crisis de Ueno muestra que hace falta mirar a cada banco y no solo los promedios."
-  }
+  },
+  "foto": "cajero-1"
  },
  {
   "id": "brasilenos-vivienda",
@@ -8080,7 +8139,8 @@
     "Que el interés no sea solo una reacción pasajera a la elección"
    ],
    "conclusion": "El dato muestra un posible aumento de la demanda por un factor externo, pero mide interés y no ventas; conviene esperar datos de operaciones antes de hablar de un alza de precios."
-  }
+  },
+  "foto": "casa-1"
  },
  {
   "id": "soja-record",
@@ -8221,7 +8281,8 @@
   "sector": [
    "agro",
    "comercio"
-  ]
+  ],
+  "foto": "soja-1"
  },
  {
   "id": "maiz-exportaciones",
@@ -8352,7 +8413,8 @@
     "Que la caída se deba a la demanda interna, como dice Capeco, y no solo a los precios o a las demoras en el puente"
    ],
    "conclusion": "Exportar menos grano no es necesariamente malo: si el maíz se transforma en etanol y carne, se crea más valor dentro del país, aunque por ahora entran menos dólares."
-  }
+  },
+  "foto": "maiz-1"
  },
  {
   "id": "caja-fiscal-octubre",
@@ -8513,7 +8575,8 @@
     "https://www.abc.com.py/economia/2026/11/20/recursos-de-la-caja-fiscal-en-el-bcp-se-redujeron-815-desde-febrero-de-2025/",
     "2026-11-20"
    ]
-  ]
+  ],
+  "foto": "mayores-2"
  },
  {
   "id": "faena-bovina-octubre",
@@ -8638,7 +8701,8 @@
     "Que los datos de la ARP reflejen toda la faena de exportación"
    ],
    "conclusion": "La caída de la faena es un problema de oferta que no se resuelve en meses: la industria tiene capacidad, pero le faltan animales, y recuperarlos requiere inversión y tiempo."
-  }
+  },
+  "foto": "ganado-2"
  },
  {
   "id": "ips-ueno",
@@ -8802,7 +8866,8 @@
     "Que el proceso de resolución devuelva una parte importante del dinero."
    ],
    "conclusion": "Garantizar los pagos calma a los jubilados, pero el problema de fondo es cómo se invierte el ahorro previsional y quién lo supervisa."
-  }
+  },
+  "foto": "ley-1"
  },
  {
   "id": "remesas-2026",
@@ -8970,7 +9035,8 @@
     "https://www.5dias.com.py/article/paraguay-cerrara-el-2026-con-la-mayor-cada-de-remesas-de-sudamrica",
     "2026-12-27"
    ]
-  ]
+  ],
+  "foto": "dolar-1"
  },
  {
   "id": "ventas-setiembre",
@@ -9106,7 +9172,8 @@
   "sector": [
    "comercio",
    "industria"
-  ]
+  ],
+  "foto": "ropa-1"
  },
  {
   "id": "emblemas-gasoil-isc",
@@ -9232,7 +9299,8 @@
     "Rebaja temporal hasta el 31 de diciembre."
    ],
    "conclusion": "La rebaja del impuesto se traslada casi toda al precio, como predice una demanda inelástica."
-  }
+  },
+  "foto": "nafta-2"
  },
  {
   "id": "topes-tarjetas",
@@ -9351,7 +9419,8 @@
     "Que los comercios trasladen el ahorro a sus precios."
    ],
    "conclusion": "Un precio máximo bien calibrado puede bajar costos sin crear escasez del servicio."
-  }
+  },
+  "foto": "tarjeta-1"
  },
  {
   "id": "tabaco-isc-proyecto",
@@ -9472,7 +9541,8 @@
     "Cifras del diputado, no verificadas por separado."
    ],
    "conclusion": "Un impuesto al tabaco puede corregir una externalidad y recaudar, pero hay que vigilar el contrabando y su efecto en los más pobres."
-  }
+  },
+  "foto": "tabaco-1"
  },
  {
   "id": "atome-tarifa",
@@ -9606,7 +9676,8 @@
     "Que la energía no haga falta en el país en los próximos años."
    ],
    "conclusion": "Si la energía se pierde a US$ 10, venderla a US$ 30 parece mejor; el debate es si otros pagarían más."
-  }
+  },
+  "foto": "torres-1"
  },
  {
   "id": "autos-electricos-iva",
@@ -9745,7 +9816,8 @@
     "https://marketdata.com.py/noticias/vehiculos-electricos-e-hibridos-crecen-181-pero-nuevos-impuestos-podrian-frenar-su-expansion-158023/",
     "2026-12-25"
    ]
-  ]
+  ],
+  "foto": "electrico-1"
  },
  {
   "id": "productividad-laboral",
@@ -9874,7 +9946,8 @@
     "Comparaciones en dólares, que dependen del tipo de cambio."
    ],
    "conclusion": "Paraguay no necesita trabajar más horas, sino producir más por hora: ahí entran las políticas de oferta."
-  }
+  },
+  "foto": "deposito-1"
  },
  {
   "id": "fmi-fiscal",
@@ -10000,7 +10073,8 @@
     "Proyecciones de septiembre, antes de la crisis de Ueno."
    ],
    "conclusion": "El FMI pide ordenar las cuentas, pero el cómo define quién paga."
-  }
+  },
+  "foto": "impuestos-1"
  },
  {
   "id": "arancel-eeuu-julio",
@@ -10133,7 +10207,8 @@
     "Datos de julio de 2026."
    ],
    "conclusion": "Un arancel menor ayuda, pero la competitividad depende también de producir mejor y más barato."
-  }
+  },
+  "foto": "contenedores-3"
  },
  {
   "id": "dolar-5880",
@@ -10251,7 +10326,8 @@
     "Que los flujos de dólares sigan."
    ],
    "conclusion": "La apreciación muestra confianza en el país, pero reparte ganancias y pérdidas; por eso el BCP evalúa intervenir."
-  }
+  },
+  "foto": "dolar-2"
  },
  {
   "id": "ied-brasil",
@@ -10377,7 +10453,8 @@
     "Que Brasil siga creciendo y demandando."
    ],
    "conclusion": "La integración con Brasil impulsa la industria, pero concentra el riesgo en un solo socio."
-  }
+  },
+  "foto": "economia-3"
  },
  {
   "id": "pasaje-subsidio",
@@ -10506,7 +10583,8 @@
     "Tarifas técnicas de mayo de 2026; la de junio sigue en discusión."
    ],
    "conclusion": "El subsidio protege a los pasajeros, pero su costo para el Estado crece cada vez que sube el combustible."
-  }
+  },
+  "foto": "bus-1"
  },
  {
   "id": "tomate-sobreoferta",
@@ -10623,7 +10701,8 @@
     "Precios de octubre de 2026."
    ],
    "conclusion": "El exceso de oferta baja el precio, y en productos perecederos el productor casi no tiene forma de esperar."
-  }
+  },
+  "foto": "tomate-2"
  },
  {
   "id": "empleo-1t-2026",
@@ -10748,7 +10827,8 @@
     "Datos del primer trimestre: hay variaciones por estación del año."
    ],
    "conclusion": "La tasa de desempleo mejoró, pero la subocupación muestra que el mercado laboral tiene problemas de calidad."
-  }
+  },
+  "foto": "fabrica-1"
  },
  {
   "id": "eve-inflacion-2027",
@@ -10878,7 +10958,8 @@
     "Que la crisis de Ueno no cambie el escenario."
    ],
    "conclusion": "Las expectativas ancladas en la meta muestran confianza en el BCP, aunque se espera más inflación el próximo año."
-  }
+  },
+  "foto": "mercado-1"
  },
  {
   "id": "carne-99m",
@@ -11008,7 +11089,8 @@
     "Datos de enero a octubre."
    ],
    "conclusion": "El buen precio amortigua la caída, pero el problema de fondo es que hay menos ganado."
-  }
+  },
+  "foto": "ganado-3"
  },
  {
   "id": "energia-29-mwh",
@@ -11126,7 +11208,8 @@
     "El costo de US$ 29 es una estimación del especialista."
    ],
    "conclusion": "La energía limpia y barata es una gran ventaja, pero hay que cuidarla reduciendo pérdidas y planificando el futuro."
-  }
+  },
+  "foto": "torres-2"
  },
  {
   "id": "exportaciones-brasil-industria",
@@ -11260,7 +11343,8 @@
     "Datos hasta el tercer trimestre de 2026."
    ],
    "conclusion": "La integración con Brasil ayuda a industrializar las exportaciones, aunque concentra el riesgo en un solo socio."
-  }
+  },
+  "foto": "fabrica-2"
  },
  {
   "id": "cpc-tomador-precios",
@@ -11373,7 +11457,8 @@
     "La CPC es parte interesada: representa a la industria."
    ],
    "conclusion": "Ser tomador de precios afuera no descarta tener poder de compra adentro: eso es lo que analiza la Conacom."
-  }
+  },
+  "foto": "ganado-1"
  },
  {
   "id": "chia-superficie",
@@ -11514,7 +11599,8 @@
     "El precio varía según el tipo de producto y el mercado."
    ],
    "conclusion": "La chía muestra cómo un buen precio atrae productores hasta que la mayor oferta hace bajar ese precio."
-  }
+  },
+  "foto": "chia-1"
  },
  {
   "id": "riesgo-pais-119",
@@ -11653,7 +11739,8 @@
     "Datos al 13 de noviembre."
    ],
    "conclusion": "El riesgo país muestra confianza en el Estado, pero no resuelve los problemas del sistema financiero."
-  }
+  },
+  "foto": "bolsa-3"
  },
  {
   "id": "pgn-adenda",
@@ -11775,7 +11862,8 @@
     "El detalle de las partidas todavía no se conoce."
    ],
    "conclusion": "El presupuesto obliga a elegir: cada guaraní para salud sale de otra parte o de más deuda."
-  }
+  },
+  "foto": "impuestos-2"
  },
  {
   "id": "dolar-sube-noviembre",
@@ -11893,7 +11981,8 @@
     "Cotizaciones del 5 y 9 de noviembre."
    ],
    "conclusion": "La depreciación reparte ganancias y pérdidas: ayuda a quien vende afuera y perjudica a quien compra afuera."
-  }
+  },
+  "foto": "dolar-2"
  },
  {
   "id": "nuevos-destinos-rediex",
@@ -12019,7 +12108,8 @@
     "Datos de enero a julio."
    ],
    "conclusion": "Es un buen comienzo para diversificar, pero todavía pesa poco frente a la soja y la carne."
-  }
+  },
+  "foto": "contenedores-2"
  },
  {
   "id": "desempleo-41",
@@ -12145,7 +12235,8 @@
   },
   "inst": [
    "ine"
-  ]
+  ],
+  "foto": "deposito-1"
  },
  {
   "id": "ied-record",
@@ -12282,7 +12373,8 @@
     "Que el clima de inversión se mantenga tras la crisis de noviembre."
    ],
    "conclusion": "Un récord de IED es una señal de confianza, pero la crisis bancaria y política de noviembre pone a prueba esa confianza."
-  }
+  },
+  "foto": "economia-2"
  },
  {
   "id": "combustibles",
@@ -12406,7 +12498,8 @@
   },
   "sector": [
    "energia"
-  ]
+  ],
+  "foto": "nafta-1"
  },
  {
   "id": "ande-electrointensivas",
@@ -12542,7 +12635,8 @@
     "Que las empresas generen empleo y actividad en el país"
    ],
    "conclusion": "Vender energía a industrias nuevas puede ser buena idea, pero solo si el precio refleja su costo de oportunidad: la energía de hoy no estará disponible mañana."
-  }
+  },
+  "foto": "datos-2"
  },
  {
   "id": "pena-dolar",
@@ -12656,7 +12750,8 @@
   ],
   "sector": [
    "comercio"
-  ]
+  ],
+  "foto": "dolar-3"
  },
  {
   "id": "pepino-precio",
@@ -12774,7 +12869,8 @@
   ],
   "mundo": [
    "brasil"
-  ]
+  ],
+  "foto": "pepino-1"
  },
  {
   "id": "deforestacion-chaco",
@@ -12886,7 +12982,8 @@
     "Que los datos de 2020-2022 sigan representando la tendencia actual."
    ],
    "conclusion": "El desmonte legal no significa que sea eficiente para la sociedad: sin impuestos, regulación o incentivos, el mercado no tiene en cuenta el costo ambiental."
-  }
+  },
+  "foto": "bosque-1"
  },
  {
   "id": "apuestas-online",
@@ -12979,7 +13076,8 @@
     "Que la publicidad influya en sus decisiones"
    ],
    "conclusion": "Las apuestas muestran los límites del consumidor racional: con sesgos tan fuertes, regular e informar se justifica, sobre todo para menores."
-  }
+  },
+  "foto": "celular-1"
  },
  {
   "id": "arancel-eeuu",
@@ -13095,7 +13193,8 @@
     "Que no haya acuerdos que amplíen la cuota"
    ],
    "conclusion": "Los aranceles de un país grande trasladan costos a sus socios: por eso a Paraguay le conviene diversificar mercados."
-  }
+  },
+  "foto": "carne-1"
  },
  {
   "id": "tomate-precio",
@@ -13195,7 +13294,8 @@
     "Que no haya contrabando que aumente la oferta"
    ],
    "conclusion": "El precio alto es la señal del mercado de que falta tomate; limitar la importación protege a los productores, pero el costo lo pagan los consumidores."
-  }
+  },
+  "foto": "tomate-1"
  },
  {
   "id": "china-taiwan-uip",
@@ -13337,7 +13437,8 @@
     "Supone que se pierde el mercado de Taiwán"
    ],
    "conclusion": "El libre comercio suele aumentar el bienestar total, pero crea ganadores y perdedores; el debate es cómo compensar a los perdedores."
-  }
+  },
+  "foto": "contenedores-1"
  },
  {
   "id": "ganado-oferta",
@@ -13454,7 +13555,8 @@
     "Que la demanda internacional siga firme"
    ],
    "conclusion": "El ganado muestra que el tiempo es clave en la elasticidad de la oferta: lo que hoy no se puede ofrecer, puede ofrecerse en dos o tres años."
-  }
+  },
+  "foto": "ganado-2"
  },
  {
   "id": "corredor-bioceanico",
@@ -13568,7 +13670,8 @@
     "Que se controle el impacto ambiental."
    ],
    "conclusion": "Es una apuesta de largo plazo por la productividad; su éxito depende de terminar los tramos y de cuidar el ambiente del Chaco."
-  }
+  },
+  "foto": "camino-1"
  },
  {
   "id": "pobreza-16",
@@ -13701,7 +13804,8 @@
   },
   "inst": [
    "ine"
-  ]
+  ],
+  "foto": "billetera-1"
  },
  {
   "id": "gini-2025",
@@ -13806,7 +13910,8 @@
     "Que la encuesta capte bien los ingresos más altos, que suelen subestimarse."
    ],
    "conclusion": "La desigualdad baja, pero despacio y con mucha diferencia entre regiones: es uno de los principales frenos al desarrollo humano."
-  }
+  },
+  "foto": "billetera-2"
  },
  {
   "id": "bomberos-bien-publico",
@@ -13916,7 +14021,8 @@
     "Que los fondos se usen y se rindan bien"
    ],
    "conclusion": "Los bienes públicos necesitan financiamiento público estable; pagos esporádicos dejan el servicio en riesgo."
-  }
+  },
+  "foto": "bomberos-1"
  },
  {
   "id": "salario-minimo",
@@ -14022,7 +14128,8 @@
     "Que se cumpla: muchos trabajadores informales no lo cobran."
    ],
    "conclusion": "Con inflación baja, el reajuste mejora el poder de compra; su efecto sobre el empleo depende de cuánto se aleje del salario de mercado."
-  }
+  },
+  "foto": "fabrica-2"
  },
  {
   "id": "hambre-cero",
@@ -14129,7 +14236,8 @@
     "Que la comida llegue con calidad a todas las escuelas"
    ],
    "conclusion": "Es una estrategia prometedora, pero necesita evaluaciones independientes de sus resultados en aprendizaje."
-  }
+  },
+  "foto": "almuerzo-1"
  },
  {
   "id": "bcp-proyeccion",
@@ -14254,7 +14362,8 @@
     "Que no haya shocks como una crisis financiera"
    ],
    "conclusion": "Los modelos son útiles aunque fallen: lo importante es entender sus supuestos y actualizarlos con datos nuevos."
-  }
+  },
+  "foto": "bcp-1"
  },
  {
   "id": "pobreza-multidimensional",
@@ -14372,7 +14481,8 @@
     "Que la medición incluya a todo el país: hoy faltan Boquerón y Alto Paraguay."
    ],
    "conclusion": "La brecha entre el campo (30,3 %) y la ciudad (6,8 %) muestra que el crecimiento no llega igual a todos."
-  }
+  },
+  "foto": "billetera-3"
  },
  {
   "id": "hidrovia-2026",
@@ -14478,7 +14588,8 @@
     "Que el dragado se complete con los requisitos ambientales."
    ],
    "conclusion": "La geografía es una barrera, pero la infraestructura puede reducirla: Paraguay ya tiene una de las mayores flotas fluviales del mundo."
-  }
+  },
+  "foto": "barcaza-1"
  },
  {
   "id": "adultos-mayores",
@@ -14589,7 +14700,8 @@
     "Que la pensión llegue a quienes más la necesitan"
    ],
    "conclusion": "Es una herramienta eficaz para la equidad, pero su sostenibilidad depende de recaudar más o gastar mejor en otras áreas."
-  }
+  },
+  "foto": "mayores-1"
  },
  {
   "id": "pisa-2025",
@@ -14717,7 +14829,8 @@
     "Que PISA mida bien las competencias que necesita la economía."
    ],
    "conclusion": "La educación es la política de oferta más lenta pero más profunda: invertir hoy define el crecimiento de las próximas décadas."
-  }
+  },
+  "foto": "aula-1"
  },
  {
   "id": "pgn-2027",
@@ -14859,7 +14972,8 @@
   },
   "inst": [
    "mef"
-  ]
+  ],
+  "foto": "impuestos-2"
  },
  {
   "id": "pib-2t-2026",
@@ -14994,7 +15108,8 @@
     "Que la medición capte bien la economía informal"
    ],
    "conclusion": "El PIB creció, pero mirar sus componentes muestra un punto débil: la caída de la inversión."
-  }
+  },
+  "foto": "asuncion-1"
  },
  {
   "id": "agro-oferta",
@@ -15099,7 +15214,8 @@
     "Que los precios internacionales no bajen tanto como para compensar el mayor volumen"
    ],
    "conclusion": "Una buena cosecha impulsa la economía, pero muestra lo dependiente que es Paraguay del clima."
-  }
+  },
+  "foto": "soja-1"
  },
  {
   "id": "bolsa-acciones",
@@ -15214,7 +15330,8 @@
   },
   "sector": [
    "industria"
-  ]
+  ],
+  "foto": "bolsa-1"
  },
  {
   "id": "maquila",
@@ -15347,7 +15464,8 @@
   "sector": [
    "industria",
    "comercio"
-  ]
+  ],
+  "foto": "fabrica-1"
  },
  {
   "id": "bcp-tpm",
@@ -15470,7 +15588,8 @@
   },
   "inst": [
    "bcp"
-  ]
+  ],
+  "foto": "economia-1"
  },
  {
   "id": "carne-sustitutos",
@@ -15583,7 +15702,8 @@
   },
   "sector": [
    "agro"
-  ]
+  ],
+  "foto": "pollo-1"
  },
  {
   "id": "energia-cedida",
@@ -15713,7 +15833,8 @@
   },
   "sector": [
    "energia"
-  ]
+  ],
+  "foto": "itaipu-1"
  },
  {
   "id": "bolsa-octubre",
@@ -15833,7 +15954,8 @@
     "Que se compare usando el mismo tipo de cambio."
    ],
    "conclusion": "El récord en dólares es en parte un efecto del tipo de cambio: en guaraníes el mercado se achicó un poco."
-  }
+  },
+  "foto": "bolsa-2"
  },
  {
   "id": "carne-cae",
@@ -15947,7 +16069,8 @@
   "sector": [
    "agro",
    "comercio"
-  ]
+  ],
+  "foto": "carne-2"
  },
  {
   "id": "conatel-ueno",
@@ -16082,7 +16205,8 @@
     "Lo que dicen los funcionarios de Conatel no fue verificado por la Justicia"
    ],
    "conclusion": "El caso muestra que el riesgo de un banco se traslada al presupuesto cuando el Estado deposita allí; más que buscar más interés, las entidades públicas necesitan reglas de diversificación y transparencia."
-  }
+  },
+  "foto": "boveda-1"
  },
  {
   "id": "cooperativas-garantia",
@@ -16207,7 +16331,8 @@
     "2026-11-15"
    ]
   ],
-  "inst": []
+  "inst": [],
+  "foto": "ahorro-3"
  },
  {
   "id": "confianza-octubre",
@@ -16341,7 +16466,8 @@
   "sector": [
    "comercio"
   ],
-  "opinion": false
+  "opinion": false,
+  "foto": "ropa-2"
  },
  {
   "id": "el-nino-fitch",
@@ -16447,7 +16573,8 @@
    "agro",
    "energia"
   ],
-  "opinion": false
+  "opinion": false,
+  "foto": "tractor-1"
  },
  {
   "id": "indice-miseria",
@@ -16604,7 +16731,8 @@
   "mundo": [
    "argentina",
    "brasil"
-  ]
+  ],
+  "foto": "super-2"
  },
  {
   "id": "balanz-cadiem",
@@ -16728,7 +16856,8 @@
     "Que la crisis de Ueno no empeore la confianza en el mercado"
    ],
    "conclusion": "Es una señal de confianza en el mercado de capitales paraguayo en un mal momento. Sus beneficios dependerán de que mejore la competencia y no solo cambie el dueño."
-  }
+  },
+  "foto": "bolsa-2"
  },
  {
   "id": "bolsa-ueno-bonos",
@@ -16841,7 +16970,8 @@
     "https://www.abc.com.py/economia/2026/11/06/ueno-bank-bva-suspende-a-ueno-y-valores-casa-de-bolsa-por-falta-de-fondos-para-cumplir-operaciones/",
     "2026-11-06"
    ]
-  ]
+  ],
+  "foto": "bolsa-3"
  },
  {
   "id": "recaudacion-dnit",
@@ -16966,7 +17096,8 @@
   ],
   "sector": [
    "comercio"
-  ]
+  ],
+  "foto": "impuestos-3"
  },
  {
   "id": "itaipu-opinion",
@@ -17074,7 +17205,8 @@
   },
   "sector": [
    "energia"
-  ]
+  ],
+  "foto": "itaipu-2"
  },
  {
   "id": "deuda-setiembre",
@@ -17205,7 +17337,8 @@
     "Que las tasas internacionales no suban"
    ],
    "conclusion": "La deuda de Paraguay todavía es baja frente a la región, pero crece rápido; la clave es que el Presupuesto 2027 reduzca el déficit para que el ratio no siga en aumento."
-  }
+  },
+  "foto": "impuestos-1"
  },
  {
   "id": "imaep-setiembre",
@@ -17336,7 +17469,8 @@
     "Que el clima acompañe a la próxima cosecha."
    ],
    "conclusion": "La economía llegó fuerte a la crisis, lo que da margen, pero el freno del crédito puede bajar el crecimiento de fin de año."
-  }
+  },
+  "foto": "oficinas-2"
  },
  {
   "id": "comercio-octubre",
@@ -17493,7 +17627,8 @@
     "Que la crisis de Ueno no frene las importaciones de insumos ni el crédito al comercio."
    ],
    "conclusion": "El superávit es una buena noticia para la balanza de pagos y el guaraní, pero muestra a la vez la dependencia de pocos productos primarios."
-  }
+  },
+  "foto": "soja-2"
  },
  {
   "id": "mercosur-ue",
@@ -17627,7 +17762,8 @@
   "sector": [
    "agro",
    "comercio"
-  ]
+  ],
+  "foto": "europa-1"
  },
  {
   "id": "pollo-exportaciones",
@@ -17750,7 +17886,8 @@
   },
   "sector": [
    "agro"
-  ]
+  ],
+  "foto": "pollo-2"
  },
  {
   "id": "petroleo-baja",
@@ -17884,7 +18021,8 @@
     "https://www.abc.com.py/edicion-impresa/suplementos/economico/2026/11/15/trump-hablo-de-iran-y-subio-el-crudo/",
     "2026-11-15"
    ]
-  ]
+  ],
+  "foto": "petroleo-1"
  },
  {
   "id": "liquidez-tasas",
@@ -18024,7 +18162,8 @@
     "El plazo de dos meses es una estimación, no un dato oficial"
    ],
    "conclusion": "Hay presión sobre algunas tasas, pero los datos oficiales todavía no muestran una suba general; la respuesta del BCP será decisiva para que el problema de liquidez no se vuelva un freno al crecimiento."
-  }
+  },
+  "foto": "contrato-1"
  },
  {
   "id": "consumo-electrico",
@@ -18149,7 +18288,8 @@
   "sector": [
    "energia"
   ],
-  "opinion": false
+  "opinion": false,
+  "foto": "itaipu-1"
  },
  {
   "id": "eve-noviembre",
@@ -18313,7 +18453,8 @@
     "Que la encuesta refleje bien lo que piensan los agentes"
    ],
    "conclusion": "El mercado ve la crisis de Ueno como un golpe al tipo de cambio y al crecimiento, no a la inflación. Eso da tranquilidad al BCP, pero un dólar mucho más alto podría poner a prueba esas expectativas."
-  }
+  },
+  "foto": "super-3"
  },
  {
   "id": "mtess-ueno",
@@ -18443,7 +18584,8 @@
     "https://www.ultimahora.com/mtess-realiza-expo-empleo-para-ex-trabajadores-de-ueno",
     "2026-11-17"
    ]
-  ]
+  ],
+  "foto": "contrato-2"
  },
  {
   "id": "conacom-frigorificos",
@@ -18567,7 +18709,8 @@
     "Que no se reduzca la cantidad de frigoríficos que compran ganado"
    ],
    "conclusion": "La regulación de la competencia corrige una falla de mercado, pero su efecto depende de que las medidas correctivas se cumplan; una multa sin cambios en las prácticas aportaría poco a los ganaderos."
-  }
+  },
+  "foto": "ganado-4"
  },
  {
   "id": "frigorifico-concepcion-bonos",
@@ -18711,7 +18854,8 @@
     "Que la investigación de la Conacom no agrave su situación"
    ],
    "conclusion": "La reestructuración es una salida racional para ambos lados frente a una quiebra, pero traslada el riesgo al futuro y muestra que los bonos corporativos no son libres de riesgo."
-  }
+  },
+  "foto": "ganado-1"
  },
  {
   "id": "itau-proyeccion",
@@ -18881,7 +19025,8 @@
     "Que la depreciación no se traslade mucho a los precios"
    ],
    "conclusion": "Los fundamentos (crecimiento, inflación baja, deuda moderada) siguen sólidos, pero el informe muestra que el riesgo se mudó del lado monetario al fiscal; es una proyección de un banco privado, no un dato oficial."
-  }
+  },
+  "foto": "asuncion-1"
  },
  {
   "id": "dolar-agro",
@@ -19005,7 +19150,8 @@
     "Que los precios internacionales de la soja no caigan"
    ],
    "conclusion": "La depreciación ayuda a los exportadores, pero el propio ministro no sabe si es duradera; para invertir, al campo le importa más un tipo de cambio estable que uno alto."
-  }
+  },
+  "foto": "tractor-2"
  },
  {
   "id": "exportaciones-rediex",
@@ -19159,7 +19305,8 @@
     "Que la energía siga siendo barata"
    ],
    "conclusion": "El récord y el avance industrial son buenas noticias para el desarrollo, pero buena parte del aumento sigue viniendo de la cosecha; la diversificación todavía es incipiente."
-  }
+  },
+  "foto": "fabrica-1"
  },
  {
   "id": "hambre-cero-recorte",
@@ -19349,7 +19496,8 @@
     "https://www.ultimahora.com/pgn-2027-recortan-usd-64-millones-de-hambre-cero-y-reponen-gastos-salariales-extras",
     "2026-11-24"
    ]
-  ]
+  ],
+  "foto": "almuerzo-2"
  },
  {
   "id": "ue-auditoria-carne",
@@ -19457,7 +19605,8 @@
     "Que la demanda europea y egipcia de carne se mantenga"
    ],
    "conclusion": "Las normas sanitarias encarecen la producción, pero también son la llave de los mercados que mejor pagan: para un exportador de carne, cumplirlas es una inversión más que un costo."
-  }
+  },
+  "foto": "carne-1"
  },
  {
   "id": "municipalidad-bonos",
@@ -19612,7 +19761,8 @@
     "Que la recaudación de enero mejore la caja, como espera la comuna"
    ],
    "conclusion": "El caso muestra por qué la deuda pública debe financiar inversión y no gasto corriente: el costo lo pagan los inversores y los vecinos; una reestructuración ordenada y más transparencia son el camino menos dañino."
-  }
+  },
+  "foto": "bolsa-1"
  },
  {
   "id": "indice-hambre-2026",
@@ -19775,7 +19925,8 @@
     "Que el empleo y los ingresos reales sigan creciendo."
    ],
    "conclusion": "Paraguay muestra un avance real en una dimensión clave del desarrollo, pero un indicador bajo no garantiza que todos los hogares accedan a alimentos; recortar programas de nutrición es un riesgo para sostenerlo."
-  }
+  },
+  "foto": "almuerzo-1"
  },
  {
   "id": "soja-molienda-record",
@@ -19943,7 +20094,8 @@
     "Que la Cappro y otras fuentes midan con la misma base"
    ],
    "conclusion": "El récord muestra que la industria agrega valor, pero la mayor parte sigue saliendo como grano; para reducir el riesgo, el país necesita industrializar más y diversificar fuera de la soja."
-  }
+  },
+  "foto": "soja-1"
  },
  {
   "id": "viviendas-bid-2030",
@@ -20061,7 +20213,8 @@
     "Que haya financiamiento para viviendas e infraestructura."
    ],
    "conclusion": "El crecimiento urbano es una oportunidad de desarrollo, pero solo si la oferta de viviendas e infraestructura crece al mismo ritmo; si no, el ajuste será por precios más altos."
-  }
+  },
+  "foto": "casa-1"
  },
  {
   "id": "gas-petropar-600",
@@ -20172,7 +20325,8 @@
     "Que los ahorros administrativos de Petropar sean reales y duraderos."
    ],
    "conclusion": "La rebaja tiene base económica, porque bajaron los costos, y ayuda más a los hogares pobres; su duración depende de factores externos que el Gobierno no controla."
-  }
+  },
+  "foto": "gas-1"
  },
  {
   "id": "dragado-puertos",
@@ -20289,7 +20443,8 @@
     "Que el beneficio supere el costo del dragado"
    ],
    "conclusion": "El dragado es un caso típico de bien público que el mercado no provee solo; tiene sentido que el Estado lo financie, quizás con un peaje a los usuarios, pero en plena estrechez fiscal tendrá que competir con otros gastos."
-  }
+  },
+  "foto": "barcaza-3"
  },
  {
   "id": "informalidad-bid",
@@ -20466,7 +20621,8 @@
     "https://www.abc.com.py/economia/2026/11/28/la-informalidad-laboral-afecta-al-568-de-los-ocupados-en-paraguay/",
     "2026-11-28"
    ]
-  ]
+  ],
+  "foto": "fabrica-2"
  },
  {
   "id": "maquinaria-agricola-27",
@@ -20587,7 +20743,8 @@
     "Que el clima y los precios permitan rentabilizarla"
    ],
    "conclusion": "Es una buena señal para la capacidad productiva del agro, aunque depende de un tipo de cambio que ya cambió con la crisis de noviembre y de cosechas que El Niño puede afectar."
-  }
+  },
+  "foto": "tractor-1"
  },
  {
   "id": "pib-2025-71",
@@ -20793,7 +20950,8 @@
     "Que no cuente la economía informal que el PIB no mide bien."
    ],
    "conclusion": "El 7,1 % es un buen dato de producción, pero el PIB no muestra cómo se reparte: las ganancias crecieron más que los salarios y buena parte del salto se explica por la recuperación del agro tras años malos."
-  }
+  },
+  "foto": "bcp-1"
  },
  {
   "id": "pesca-veda-subsidio",
@@ -20914,7 +21072,8 @@
     "Que el clima y el caudal de los ríos no cambien mucho la población de peces."
    ],
    "conclusion": "Combinar una prohibición con un subsidio es una forma razonable de cuidar un recurso común sin dejar sin ingreso a los pescadores, pero solo funciona si el pago está bien focalizado, que es justamente lo que reclama el sector."
-  }
+  },
+  "foto": "pesca-1"
  },
  {
   "id": "black-friday-cde",
@@ -21067,7 +21226,8 @@
     "https://www.abc.com.py/economia/2026/11/30/mas-de-us-350-millones-movio-el-black-friday-en-frontera-dice-viceministro-de-comercio/",
     "2026-11-30"
    ]
-  ]
+  ],
+  "foto": "ropa-2"
  },
  {
   "id": "carne-exporta-menos",
@@ -21197,7 +21357,8 @@
     "Que el tipo de cambio no cambie bruscamente."
    ],
    "conclusion": "El caso muestra que el ingreso depende del precio y de la cantidad: una oferta inelástica protege los dólares en el corto plazo, pero no reemplaza la necesidad de producir más ganado."
-  }
+  },
+  "foto": "carne-2"
  },
  {
   "id": "recaudacion-noviembre",
@@ -21352,7 +21513,8 @@
     "Que la rebaja del ISC termine el 31 de diciembre."
    ],
    "conclusion": "Los impuestos internos muestran que la economía sigue creciendo, pero la caída de la aduana y las rebajas de impuestos dejan al fisco con poco margen; el desafío es no cerrar el año con más deuda de corto plazo."
-  }
+  },
+  "foto": "impuestos-1"
  },
  {
   "id": "dolar-6700-2027",
@@ -21490,7 +21652,8 @@
     "Que la cosecha y los precios de la soja sean normales."
    ],
    "conclusion": "Una proyección no es un pronóstico seguro: sirve para ver cómo se conectan tasas, comercio y capitales; para el BCP el desafío es cuidar la estabilidad sin encarecer el crédito."
-  }
+  },
+  "foto": "dolar-3"
  },
  {
   "id": "carne-porcina-mercados",
@@ -21615,7 +21778,8 @@
     "Que la producción crezca para abastecer nuevos mercados."
    ],
    "conclusion": "Abrir mercados ayuda a diversificar exportaciones y depender menos de Taiwán, pero el beneficio depende de producir más con buena sanidad; el anuncio es una oportunidad, no un resultado."
-  }
+  },
+  "foto": "cerdo-1"
  },
  {
   "id": "letras-tesoro-600m",
@@ -21778,7 +21942,8 @@
     "Que el mercado compre las letras a una tasa razonable"
    ],
    "conclusion": "Endeudarse en una caída de la recaudación puede ser razonable para no cortar pagos en plena crisis, pero solo si viene con un plan creíble para bajar el déficit; si no, posterga el problema."
-  }
+  },
+  "foto": "bolsa-1"
  },
  {
   "id": "tarjetas-mora-oct",
@@ -21921,7 +22086,8 @@
   },
   "inst": [
    "bcp"
-  ]
+  ],
+  "foto": "tarjeta-2"
  },
  {
   "id": "pension-tributos",
@@ -22025,7 +22191,8 @@
   },
   "inst": [
    "mef"
-  ]
+  ],
+  "foto": "mayores-1"
  },
  {
   "id": "financiamiento-2027",
@@ -22204,7 +22371,8 @@
     "Dependen del tipo de cambio, del clima y de la demanda de los inversores por bonos paraguayos"
    ],
    "conclusion": "El déficit puede ser útil para sostener la demanda agregada en una crisis, pero el informe muestra que el problema es estructural (gasto rígido, recaudación débil y fin de los fondos de Itaipú); sin una corrección, el costo recae en más deuda y más riesgo cambiario."
-  }
+  },
+  "foto": "impuestos-2"
  },
  {
   "id": "mopc-licitaciones",
@@ -22363,7 +22531,8 @@
     "Puede haber razones técnicas no publicadas para descartar ofertas"
    ],
    "conclusion": "La infraestructura es una política de oferta valiosa, pero su efecto depende de cuánto se paga por ella: licitaciones poco transparentes y atrasos de pago reducen la eficiencia del gasto justo cuando el déficit está en el límite."
-  }
+  },
+  "foto": "obra-2"
  },
  {
   "id": "carne-faena-appec",
@@ -22478,7 +22647,8 @@
     "Que la demanda mundial de carne se mantenga alta en 2027"
    ],
    "conclusion": "Es un ejemplo de poder de mercado en una cadena exportadora, pero se basa en la versión de los productores: la evaluación de la Conacom es clave para saber si hay abuso o solo un mercado concentrado."
-  }
+  },
+  "foto": "ganado-1"
  },
  {
   "id": "indice-inversion-paraguay",
@@ -22643,7 +22813,8 @@
   "mundo": [
    "brasil",
    "argentina"
-  ]
+  ],
+  "foto": "oficinas-3"
  },
  {
   "id": "catedral-farmacenter-conacom",
@@ -22760,7 +22931,8 @@
     "Que las promesas de la empresa (más variedad y beneficios) se cumplan"
    ],
    "conclusion": "La aprobación muestra cómo el Estado vigila el poder de mercado, pero el resultado para los consumidores dependerá de que la competencia siga viva; conviene leer la resolución completa de la Conacom."
-  }
+  },
+  "foto": "farmacia-1"
  },
  {
   "id": "inflacion-region-nov",
@@ -22930,7 +23102,8 @@
     "Que los precios internacionales de los combustibles no sigan subiendo"
    ],
    "conclusion": "La inflación baja es una fortaleza de Paraguay frente a la región, pero no lo aísla: como economía abierta, depende de lo que pase con los combustibles, el dólar y sus vecinos."
-  }
+  },
+  "foto": "mercado-3"
  },
  {
   "id": "recaudacion-sectores-2026",
@@ -23072,6 +23245,7 @@
     "Que el agro no pague otros tributos fuera de la DNIT que cambien el cuadro"
    ],
    "conclusion": "La recaudación se apoya en el consumo y en el comercio más que en el agro; es eficiente para cobrar, pero plantea dudas de equidad que el debate fiscal no puede ignorar."
-  }
+  },
+  "foto": "impuestos-1"
  }
 ]
