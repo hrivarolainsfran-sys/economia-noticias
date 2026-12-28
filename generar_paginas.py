@@ -6,12 +6,14 @@ Uso: python3 generar_paginas.py   (después de cada cambio en datos.json o archi
 Sirve para que Google encuentre cada noticia y para que al compartirla salga su título.
 No borra páginas viejas: un enlace ya compartido tiene que seguir funcionando.
 """
-import datetime, html, json, pathlib, re, sys, unicodedata, urllib.parse
+import datetime, hashlib, html, json, pathlib, re, sys, unicodedata, urllib.parse
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import elegir_foto, generar_imagenes
 
 RAIZ = pathlib.Path(__file__).resolve().parent
 BASE = 'https://hrivarolainsfran-sys.github.io/economia-noticias/'
+# Cambia sola cuando cambia el diseño: así ningún navegador muestra una página nueva con el estilo viejo.
+ESTILO = hashlib.md5((RAIZ / 'noticia/estilo.css').read_bytes()).hexdigest()[:8]
 SITIO = 'Economía en las Noticias'
 UNI = {'micro': 'Microeconomía', 'macro': 'Macroeconomía', 'global': 'Economía global'}
 MESES = 'enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre'.split()
@@ -65,7 +67,7 @@ def marco(titulo, desc, canon, cuerpo, tipo='article', extra='', imagen='compart
 <meta name="theme-color" content="#09264C">
 <link rel="icon" type="image/png" href="../iconos/icono-192.png">
 <link rel="apple-touch-icon" href="../iconos/icono-180.png">
-<link rel="stylesheet" href="estilo.css">
+<link rel="stylesheet" href="estilo.css?v={ESTILO}">
 {extra}</head>
 <body>
 <header class="cab"><div class="in"><a class="marca" href="../"><img src="../iconos/icono-192.png" alt="" width="40" height="40"><b>Economía en las <i>Noticias</i></b></a><a class="bot" href="../">Ver lo de hoy</a></div></header>
@@ -138,7 +140,7 @@ TERMINO_DE = {plano(x): t for t in TERMINOS for x in t['nombres']}
 
 def en_explicado(h):
     """Ajusta los enlaces del marco (pensado para noticia/) a la carpeta explicado/."""
-    return h.replace('href="estilo.css"', 'href="../noticia/estilo.css"').replace('href="./">Todas', 'href="../noticia/">Todas').replace('href="../explicado/"', 'href="./"')
+    return h.replace('href="estilo.css?', 'href="../noticia/estilo.css?').replace('href="./">Todas', 'href="../noticia/">Todas').replace('href="../explicado/"', 'href="./"')
 
 def pagina_termino(t, todas, por_id):
     canon = f'{BASE}explicado/{t["id"]}.html'
@@ -149,7 +151,7 @@ def pagina_termino(t, todas, por_id):
     ld = json.dumps({'@context': 'https://schema.org', '@type': 'DefinedTerm', 'name': t['t'], 'description': t['que'], 'url': canon, 'inLanguage': 'es-PY',
                      'inDefinedTermSet': {'@type': 'DefinedTermSet', 'name': 'Explicado simple', 'url': BASE + 'explicado/'}}, ensure_ascii=False).replace('<', '\\u003c')
     wa = 'https://wa.me/?text=' + urllib.parse.quote(f'*{t["p"]}*\n{t["que"]}\n\nCon un ejemplo de Paraguay: {canon}', safe='')
-    noticias = f'<h2>Noticias donde aparece</h2><ul class="rel">' + ''.join(f'<li><a href="../noticia/{x["id"]}.html">{e(x["titulo"])}</a></li>' for x in rel) + '</ul>'
+    noticias = f'<h2>Noticias donde aparece</h2><ul class="filas">' + ''.join(f'<li><a href="../noticia/{x["id"]}.html">{e(x["titulo"])}</a></li>' for x in rel) + '</ul>'
     cuerpo = f'''<article>
 <p class="mig"><a href="./">Explicado simple</a> · {e(t["grupo"])}</p>
 <h1>{e(t["p"])}</h1>
@@ -165,22 +167,28 @@ def pagina_termino(t, todas, por_id):
 
 def indice_terminos():
     grupos = list(dict.fromkeys(t['grupo'] for t in TERMINOS))
-    lista = ''.join(f'<section class="grupo"><h2>{e(g)}</h2><div class="terms">' + ''.join(f'<a href="{t["id"]}.html" data-b="{e(plano(" ".join([t["t"], t["que"], *t["nombres"]])))}"><b>{e(t["t"])}</b><span>{e(corto(t["que"], 110))}</span></a>' for t in TERMINOS if t['grupo'] == g) + '</div></section>\n' for g in grupos)
+    temas = '<button type="button" aria-pressed="true" data-g="">Todas</button>' + ''.join(f'<button type="button" aria-pressed="false" data-g="{i}">{e(g)}</button>' for i, g in enumerate(grupos))
+    lista = ''.join(f'<section class="grupo" data-g="{i}"><h2>{e(g)}</h2><ul class="filas">' + ''.join(f'<li><a href="{t["id"]}.html" data-b="{e(plano(" ".join([t["t"], t["corta"], t["que"], *t["nombres"]])))}"><b>{e(t["t"])}</b><span>{e(t["corta"])}</span></a></li>' for t in sorted(TERMINOS, key=lambda t: plano(t['t'])) if t['grupo'] == g) + '</ul></section>\n' for i, g in enumerate(grupos))
     cuerpo = f'''<h1>Explicado simple</h1>
-<p class="dek">Las palabras de la economía que aparecen en las noticias, en pocas líneas y con un ejemplo de Paraguay.</p>
+<p class="dek">Las palabras de la economía que aparecen en las noticias, con un ejemplo de Paraguay. Toca una palabra para ver su explicación.</p>
 <p class="busca"><label for="q">Busca una palabra</label><input id="q" type="search" placeholder="Por ejemplo: inflación" autocomplete="off"></p>
 <p id="nada" role="status" hidden>No está esa palabra todavía. <a href="../#buscar">Búscala en las noticias</a>.</p>
+<div class="temas" role="group" aria-label="Elige un tema">{temas}</div>
 {lista}<script>
 (function () {{
-  var q = document.getElementById('q'), P = function (s) {{ return s.toLowerCase().normalize('NFD').replace(/[\\u0300-\\u036f]/g, '').trim(); }};
-  q.addEventListener('input', function () {{
+  var q = document.getElementById('q'), g = '', P = function (s) {{ return s.toLowerCase().normalize('NFD').replace(/[\\u0300-\\u036f]/g, '').trim(); }};
+  var bs = document.querySelectorAll('.temas button');
+  function ver() {{
     var v = P(q.value), hay = 0;
-    document.querySelectorAll('.grupo').forEach(function (g) {{
-      var n = 0; g.querySelectorAll('a').forEach(function (a) {{ var ok = a.dataset.b.indexOf(v) > -1; a.hidden = !ok; if (ok) n++; }});
-      g.hidden = !n; hay += n;
+    bs.forEach(function (b) {{ b.setAttribute('aria-pressed', String(b.dataset.g === g)); }});
+    document.querySelectorAll('.grupo').forEach(function (s) {{
+      var n = 0; s.querySelectorAll('li').forEach(function (l) {{ var ok = l.firstChild.dataset.b.indexOf(v) > -1; l.hidden = !ok; if (ok) n++; }});
+      s.hidden = !n || (g !== '' && s.dataset.g !== g); if (!s.hidden) hay++;
     }});
     document.getElementById('nada').hidden = !!hay;
-  }});
+  }}
+  q.addEventListener('input', function () {{ g = ''; ver(); }});
+  bs.forEach(function (b) {{ b.addEventListener('click', function () {{ g = b.dataset.g; q.value = ''; ver(); }}); }});
 }})();
 </script>'''
     return en_explicado(marco('Explicado simple: palabras de economía', 'Qué es la inflación, el déficit fiscal, el riesgo país o el PIB: 30 palabras de economía explicadas en simple, con ejemplos de Paraguay.'.replace('30', str(len(TERMINOS))), BASE + 'explicado/', cuerpo, 'website'))
@@ -201,7 +209,7 @@ def pagina_autor():
 <section><h2>¿Encontraste un error?</h2><p>Escríbeme a <a href="mailto:hrivarola@faith.edu.py">hrivarola@faith.edu.py</a> con el enlace de la noticia y el dato que hay que corregir.</p></section>
 <p class="acc"><a class="bot" href="../">Ver las noticias de hoy</a> <a class="bot cla" href="../#boletin">Recibir el boletín gratis</a></p>'''
     t = marco('Quién escribe: Hugo Rivarola', 'Hugo Rivarola, economista y profesor de Economía, explica en simple las noticias económicas de Paraguay, con la fuente de cada una.', canon, cuerpo, 'profile', f'<script type="application/ld+json">{ld}</script>\n')
-    return t.replace('href="estilo.css"', 'href="../noticia/estilo.css"').replace('href="./"', 'href="../noticia/"').replace('href="../autor/"', 'href="./"')
+    return t.replace('href="estilo.css?', 'href="../noticia/estilo.css?').replace('href="./"', 'href="../noticia/"').replace('href="../autor/"', 'href="./"')
 
 def escribir(p, t):
     if p.exists() and p.read_text(encoding='utf-8') == t: return 0

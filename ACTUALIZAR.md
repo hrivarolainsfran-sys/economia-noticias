@@ -155,7 +155,7 @@ La lámina `{"k": "bono", "r": 14}` dibuja el precio de un bono según la tasa d
 - `index.html`: la página. `sw.js` y `manifest.webmanifest`: la app instalable. `iconos/`: íconos de la app.
 - Si se cambia `index.html` o `sw.js`, hay que subir el número de `VERSION` en `sw.js` (por ejemplo `enp-v3`) para que los celulares descarguen la versión nueva.
 
-- `explicado/`: sección «Explicado simple». Los términos se escriben en `explicado/terminos.json` (`que`, `importa`, `ejemplo` con cifra y fecha, `noticia` = id de donde sale el dato, `nombres` = cómo aparece en `conceptos`); el resto lo crea `generar_paginas.py`, que también suma solas las noticias nuevas a cada término. No hace falta tocarla cada día.
+- `explicado/`: sección «Explicado simple». Los términos se escriben en `explicado/terminos.json` (`corta` = una frase para la lista, `que`, `importa`, `ejemplo` con cifra y fecha, `noticia` = id de donde sale el dato, `nombres` = cómo aparece en `conceptos`); el resto lo crea `generar_paginas.py`, que también suma solas las noticias nuevas a cada término. No hace falta tocarla cada día.
 - `autor/`: página «Quién escribe», también la crea `generar_paginas.py`; el texto está en `pagina_autor()`. Solo lleva datos que el profesor confirmó: no agregar títulos, años ni lugares de trabajo sin preguntarle.
 - `noticia/`: una página propia por noticia, para Google y para compartir. Las crea `generar_paginas.py`, junto con `noticia/index.html` y `sitemap.xml`; no se editan a mano y **no se borran nunca** (los enlaces compartidos dejarían de funcionar). El `id` de una noticia solo lleva minúsculas, números y guiones. `404.html` abre dentro del sitio una noticia que todavía no tenga página.
 
