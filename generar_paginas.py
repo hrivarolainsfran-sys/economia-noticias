@@ -25,6 +25,17 @@ def corto(s, n=155):
     s = ' '.join(s.split())
     return s if len(s) <= n else s[:n].rsplit(' ', 1)[0].rstrip(' ,;:.(') + '…'
 
+def fecha_url(u):
+    m = re.search(r'/(20\d\d)[/-](\d\d?)[/-](\d\d?)(?=[/-]|$)', str(u))
+    return f'{m[1]}-{int(m[2]):02d}-{int(m[3]):02d}' if m else ''
+
+def fuentes_de(n):
+    """[medio, enlace, fecha del artículo]. `fecha` de la noticia es la de su última actualización: si puede no ser la del original, va vacía.
+    La misma regla está en fuentesDe() de index.html."""
+    mas = n.get('mas') or []
+    propia = fecha_url(n['url']) or ('' if any(x[2] >= n['fecha'] for x in mas) else n['fecha'])
+    return [[n['medio'], n['url'], propia], *([m, u, fecha_url(u) or f] for m, u, f in mas)]
+
 def web(u):
     return u if re.match(r'https?://', str(u)) else BASE
 
@@ -61,7 +72,7 @@ def marco(titulo, desc, canon, cuerpo, tipo='article', extra='', imagen='compart
 <main class="in">
 {cuerpo}
 </main>
-<footer><div class="in"><p>© 2026 Prof. Econ. Hugo Rivarola · {SITIO}</p><p>Los resúmenes y análisis son propios. Las cifras se toman de los artículos citados.</p><p><a href="../#quien-soy">Quién soy</a> · <a href="./">Todas las noticias</a> · <a href="../#boletin">Boletín por correo</a> · <a href="../#privacidad">Privacidad</a></p></div></footer>
+<footer><div class="in"><p>© 2026 Prof. Econ. Hugo Rivarola · {SITIO}</p><p>Los resúmenes y análisis son propios. Las cifras se toman de los artículos citados.</p><p><a href="../autor/">Quién escribe</a> · <a href="./">Todas las noticias</a> · <a href="../#boletin">Boletín por correo</a> · <a href="../#privacidad">Privacidad</a></p></div></footer>
 {CONTADOR}</body>
 </html>
 '''
@@ -78,9 +89,11 @@ def pagina(n, por_id):
     canon = f'{BASE}noticia/{n["id"]}.html'
     desc = corto(n['resumen'])
     imagen = f'noticia/img/{n["id"]}.jpg' if (RAIZ / f'noticia/img/{n["id"]}.jpg').exists() else 'compartir.png'
-    fuentes = [[n['medio'], n['url'], n['fecha']], *(n.get('mas') or [])]
+    fuentes = fuentes_de(n)
+    f0 = fuentes[0][2]; actualizada = not f0 or f0 < n['fecha']
+    con_fecha = lambda m, f: e(m) + (', ' + fecha(f) if f else '')
     ev = n.get('evaluacion') or {}
-    sec = lambda t, c: f'<section><h2>{t}</h2>{c}</section>\n' if c else ''
+    sec = lambda t, c: f'<section{" id=fuentes" if t.startswith("Fuente") else ""}><h2>{t}</h2>{c}</section>\n' if c else ''
     grupo = lambda t, L: f'<div><h3>{t}</h3><ul>' + ''.join(f'<li><b>{e(a)}.</b> {e(b)}</li>' for a, b in L) + '</ul></div>' if L else ''
     datos = '<dl class="datos">' + ''.join(f'<div><dt>{e(v)}</dt><dd>{e(d)}</dd></div>' for v, d in n['datos']) + '</dl>' if n.get('datos') else ''
     if (n.get('fig') or {}).get('k') == 'barras': datos += barras(n['fig'], n.get('cap', ''))
@@ -93,10 +106,12 @@ def pagina(n, por_id):
     rel = '<ul class="rel">' + ''.join(f'<li><a href="{r["id"]}.html">{e(r["titulo"])}</a></li>' for r in rel) + '</ul>' if rel else ''
     wa = 'https://wa.me/?text=' + urllib.parse.quote(f'{n["titulo"]}\n\nExplicado en simple, con su fuente: {canon}', safe='')
     ld = json.dumps({'@context': 'https://schema.org', '@type': 'NewsArticle', 'headline': n['titulo'][:110], 'description': desc,
-                     'datePublished': n['fecha'], 'inLanguage': 'es-PY', 'mainEntityOfPage': canon, 'image': [BASE + imagen],
-                     'author': {'@type': 'Person', 'name': 'Hugo Rivarola', 'url': BASE + '#quien-soy'},
+                     'datePublished': min(f0 or n['fecha'], n['fecha']), 'dateModified': n['fecha'], 'inLanguage': 'es-PY', 'mainEntityOfPage': canon, 'image': [BASE + imagen],
+                     'author': {'@type': 'Person', 'name': 'Hugo Rivarola', 'url': BASE + 'autor/', 'jobTitle': 'Profesor de Economía'},
                      'publisher': {'@type': 'Organization', 'name': SITIO, 'logo': {'@type': 'ImageObject', 'url': BASE + 'iconos/icono-512.png'}},
                      'isBasedOn': web(n['url'])}, ensure_ascii=False).replace('<', '\\u003c')
+    otras = len(fuentes) - 1
+    origen = f'<p class="origen"><span><b>Fuente:</b> {con_fecha(n["medio"], f0)}{f" <a href=#fuentes>y {otras} más</a>" if otras else ""}</span> <a href="{e(web(n["url"]))}" target="_blank" rel="noopener">Leer el original ↗</a></p>'
     guardar = f' <a class="bot cla" href="img/{n["id"]}.jpg" download="{n["id"]}.jpg">Guardar imagen</a>' if imagen != 'compartir.png' else ''
     clave = f'<p class="clave"><b>{e(n["clave"][0])}</b> <span>{e(n["clave"][1])}</span></p>' if n.get('clave') else ''
     c = generar_imagenes.CATALOGO.get(n.get('foto'))
@@ -104,14 +119,33 @@ def pagina(n, por_id):
     cuerpo = f'''<article>
 <p class="mig"><a href="./">Todas las noticias</a> · {UNI.get(n["unidad"], "Economía")}{" · Columna de opinión" if n.get("opinion") else ""}</p>
 <h1>{e(n["titulo"])}</h1>
-<p class="aut"><time datetime="{n["fecha"]}">{fecha(n["fecha"])}</time> · Explicado por el Profe Hugo Rivarola</p>
+<p class="aut">{"Actualizada el " if actualizada else ""}<time datetime="{n["fecha"]}">{fecha(n["fecha"])}</time> · Explicado por el <a href="../autor/" rel="author">Profe Hugo Rivarola</a></p>
+{origen}
 <p class="dek">{e(n["resumen"])}</p>
 {foto}
 {clave}
 <p class="acc"><a class="bot" href="../#n-{n["id"]}">Ver con el diagrama y la pregunta</a> <a class="bot wa" href="{e(wa)}" target="_blank" rel="noopener">Compartir por WhatsApp</a>{guardar}</p>
-{sec("Por qué importa", f'<p>{e(n["contexto"])}</p>' + ("<p class='nota'>Las cifras de esta nota son cálculos del autor de la columna, no datos oficiales.</p>" if n.get("opinion") else ""))}{sec("Las cifras clave", datos)}{sec("Cómo se explica con economía", pasos)}{sec("¿A quién le afecta?", quien + plazos)}{sec("Palabras para entenderla", conc)}{sec("Fuente", '<ul class="rel">' + "".join(f'<li><a href="{e(web(u))}" target="_blank" rel="noopener">{e(m)}, {fecha(f)} ↗</a></li>' for m, u, f in fuentes) + "</ul>")}{sec("Noticias relacionadas", rel)}</article>
+{sec("Por qué importa", f'<p>{e(n["contexto"])}</p>' + ("<p class='nota'>Las cifras de esta nota son cálculos del autor de la columna, no datos oficiales.</p>" if n.get("opinion") else ""))}{sec("Las cifras clave", datos)}{sec("Cómo se explica con economía", pasos)}{sec("¿A quién le afecta?", quien + plazos)}{sec("Palabras para entenderla", conc)}{sec("Fuentes" if otras else "Fuente", '<ul class="rel">' + "".join(f'<li><a href="{e(web(u))}" target="_blank" rel="noopener">{con_fecha(m, f)} ↗</a></li>' for m, u, f in fuentes) + "</ul>")}{sec("Noticias relacionadas", rel)}</article>
 <aside class="sus"><div><h2>Lo más importante de la semana, en tu correo</h2><p>Gratis. Te das de baja cuando quieras.</p></div><a class="bot" href="../#boletin">Suscribirme gratis</a></aside>'''
-    return marco(n['titulo'], desc, canon, cuerpo, imagen=imagen, extra=f'<meta property="article:published_time" content="{n["fecha"]}">\n<script type="application/ld+json">{ld}</script>\n')
+    return marco(n['titulo'], desc, canon, cuerpo, imagen=imagen, extra=f'<meta property="article:published_time" content="{min(f0 or n["fecha"], n["fecha"])}">\n<meta property="article:modified_time" content="{n["fecha"]}">\n<script type="application/ld+json">{ld}</script>\n')
+
+def pagina_autor():
+    """Página «Quién escribe» (autor/index.html). Solo datos confirmados por el profesor."""
+    canon = BASE + 'autor/'
+    ld = json.dumps({'@context': 'https://schema.org', '@type': 'ProfilePage', 'inLanguage': 'es-PY', 'url': canon,
+                     'mainEntity': {'@type': 'Person', 'name': 'Hugo Rivarola', 'jobTitle': 'Profesor de Economía', 'url': canon, 'image': BASE + 'profe-hugo.jpg'}}, ensure_ascii=False)
+    cuerpo = '''<div class="autor"><img src="../profe-hugo.jpg" alt="Profe Hugo Rivarola" width="148" height="148"><div><p class="mig">Quién escribe</p><h1>Hugo Rivarola</h1><p class="dek">Economista y profesor de Economía en Paraguay.</p></div></div>
+<section><h2>Por qué hago esta página</h2><p>Para explicar en simple lo que pasa en la economía de Paraguay: qué pasó, por qué pasó y a quién le afecta. Está pensada para cualquier persona, no hace falta haber estudiado economía.</p></section>
+<section id="como-trabajo"><h2>Cómo se arma cada noticia</h2><ul>
+<li><b>Con su fuente a la vista.</b> Arriba de cada noticia están el medio y el enlace al artículo original.</li>
+<li><b>Las cifras vienen de los artículos citados.</b> Los resúmenes y las explicaciones no se copian de los diarios.</li>
+<li><b>La opinión se avisa.</b> Cuando el original es una columna de opinión, la página lo dice.</li>
+<li><b>Las fotos son ilustrativas.</b> Acompañan el tema, no muestran el hecho, y llevan el nombre de su autor.</li>
+</ul></section>
+<section><h2>¿Encontraste un error?</h2><p>Escríbeme a <a href="mailto:hrivarola@faith.edu.py">hrivarola@faith.edu.py</a> con el enlace de la noticia y el dato que hay que corregir.</p></section>
+<p class="acc"><a class="bot" href="../">Ver las noticias de hoy</a> <a class="bot cla" href="../#boletin">Recibir el boletín gratis</a></p>'''
+    t = marco('Quién escribe: Hugo Rivarola', 'Hugo Rivarola, economista y profesor de Economía, explica en simple las noticias económicas de Paraguay, con la fuente de cada una.', canon, cuerpo, 'profile', f'<script type="application/ld+json">{ld}</script>\n')
+    return t.replace('href="estilo.css"', 'href="../noticia/estilo.css"').replace('href="./"', 'href="../noticia/"').replace('href="../autor/"', 'href="./"')
 
 def escribir(p, t):
     if p.exists() and p.read_text(encoding='utf-8') == t: return 0
@@ -139,8 +173,10 @@ def main():
     for n in todas: meses.setdefault(n['fecha'][:7], []).append(n)
     lista = ''.join(f'<section><h2>{MESES[int(m[5:]) - 1].capitalize()} de {m[:4]}</h2><ul class="lis">' + ''.join(f'<li><time datetime="{n["fecha"]}">{int(n["fecha"][8:])}/{int(n["fecha"][5:7])}</time><a href="{n["id"]}.html">{e(n["titulo"])}</a></li>' for n in L) + '</ul></section>\n' for m, L in meses.items())
     cambios += escribir(dir_ / 'index.html', marco('Todas las noticias', 'Todas las noticias económicas de Paraguay explicadas en simple por el Profe Hugo Rivarola, ordenadas por fecha y con su fuente.', BASE + 'noticia/', f'<h1>Todas las noticias</h1>\n<p class="dek">Noticias económicas de Paraguay explicadas en simple, con su fuente.</p>\n{lista}', 'website'))
+    (RAIZ / 'autor').mkdir(exist_ok=True)
+    cambios += escribir(RAIZ / 'autor/index.html', pagina_autor())
     url = lambda u, f: f'  <url><loc>{u}</loc><lastmod>{f}</lastmod></url>\n'
-    cambios += escribir(RAIZ / 'sitemap.xml', '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + url(BASE, d['actualizado']) + url(BASE + 'noticia/', todas[0]['fecha']) + ''.join(url(f'{BASE}noticia/{n["id"]}.html', n['fecha']) for n in todas) + '</urlset>\n')
+    cambios += escribir(RAIZ / 'sitemap.xml', '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + url(BASE, d['actualizado']) + url(BASE + 'noticia/', todas[0]['fecha']) + url(BASE + 'autor/', '2026-12-27') + ''.join(url(f'{BASE}noticia/{n["id"]}.html', n['fecha']) for n in todas) + '</urlset>\n')
     ib = [p.name for p in dir_.glob('*.html') if re.search(r'\bIB\b', p.read_text(encoding='utf-8'))]
     if ib: print('AVISO: aparece «IB» en', ', '.join(ib))
     print(f'{len(todas)} noticias con página propia; {cambios} archivos nuevos o cambiados')

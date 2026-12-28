@@ -155,6 +155,7 @@ La lámina `{"k": "bono", "r": 14}` dibuja el precio de un bono según la tasa d
 - `index.html`: la página. `sw.js` y `manifest.webmanifest`: la app instalable. `iconos/`: íconos de la app.
 - Si se cambia `index.html` o `sw.js`, hay que subir el número de `VERSION` en `sw.js` (por ejemplo `enp-v3`) para que los celulares descarguen la versión nueva.
 
+- `autor/`: página «Quién escribe», también la crea `generar_paginas.py`; el texto está en `pagina_autor()`. Solo lleva datos que el profesor confirmó: no agregar títulos, años ni lugares de trabajo sin preguntarle.
 - `noticia/`: una página propia por noticia, para Google y para compartir. Las crea `generar_paginas.py`, junto con `noticia/index.html` y `sitemap.xml`; no se editan a mano y **no se borran nunca** (los enlaces compartidos dejarían de funcionar). El `id` de una noticia solo lleva minúsculas, números y guiones. `404.html` abre dentro del sitio una noticia que todavía no tenga página.
 
 - `fotos/`: fotos ilustrativas de uso libre, con su crédito en `fotos/catalogo.json`. `elegir_foto.py` escribe en cada noticia nueva el campo `"foto"` según las palabras del título. Se puede poner a mano otra clave del catálogo (por ejemplo `"foto": "ganado-2"`) si la elegida no va con el tema. No usar fotos de los diarios ni buscar otras en internet: solo las de esta carpeta. Para sumar una, hace falta una licencia libre, su crédito en el catálogo y en `FUENTES-FOTOS.md`.
@@ -162,7 +163,7 @@ La lámina `{"k": "bono", "r": 14}` dibuja el precio de un bono según la tasa d
 
 ## Antes de publicar
 
-Después de cambiar `datos.json` o `archivo.json`, crear las páginas y sumarlas al mismo commit (`git add noticia sitemap.xml datos.json archivo.json fotos`). El programa también le pone una foto a cada noticia nueva y crea su imagen para compartir:
+Después de cambiar `datos.json` o `archivo.json`, crear las páginas y sumarlas al mismo commit (`git add noticia sitemap.xml datos.json archivo.json fotos autor`). El programa también le pone una foto a cada noticia nueva y crea su imagen para compartir:
 
 ```bash
 python3 generar_paginas.py
