@@ -155,7 +155,15 @@ La lámina `{"k": "bono", "r": 14}` dibuja el precio de un bono según la tasa d
 - `index.html`: la página. `sw.js` y `manifest.webmanifest`: la app instalable. `iconos/`: íconos de la app.
 - Si se cambia `index.html` o `sw.js`, hay que subir el número de `VERSION` en `sw.js` (por ejemplo `enp-v3`) para que los celulares descarguen la versión nueva.
 
+- `noticia/`: una página propia por noticia, para Google y para compartir. Las crea `generar_paginas.py`, junto con `noticia/index.html` y `sitemap.xml`; no se editan a mano y **no se borran nunca** (los enlaces compartidos dejarían de funcionar). El `id` de una noticia solo lleva minúsculas, números y guiones. `404.html` abre dentro del sitio una noticia que todavía no tenga página.
+
 ## Antes de publicar
+
+Después de cambiar `datos.json` o `archivo.json`, crear las páginas y sumarlas al mismo commit (`git add noticia sitemap.xml`):
+
+```bash
+python3 generar_paginas.py
+```
 
 ```bash
 python3 -m json.tool datos.json > /dev/null && echo "JSON válido"
