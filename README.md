@@ -10,3 +10,5 @@ Secciones: noticias con su análisis, resumen semanal, indicadores con su evoluc
 - `ACTUALIZAR.md`: formato y reglas para actualizar los datos.
 
 © 2026 Prof. Econ. Hugo Rivarola.
+
+`google918c203029fd4a84.html` y `sitemap.xml` son para Google Search Console: no borrarlos.
