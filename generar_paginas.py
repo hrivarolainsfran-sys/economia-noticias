@@ -6,7 +6,7 @@ Uso: python3 generar_paginas.py   (después de cada cambio en datos.json o archi
 Sirve para que Google encuentre cada noticia y para que al compartirla salga su título.
 No borra páginas viejas: un enlace ya compartido tiene que seguir funcionando.
 """
-import datetime, html, json, pathlib, re, sys, urllib.parse
+import datetime, html, json, pathlib, re, sys, unicodedata, urllib.parse
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import elegir_foto, generar_imagenes
 
@@ -72,7 +72,7 @@ def marco(titulo, desc, canon, cuerpo, tipo='article', extra='', imagen='compart
 <main class="in">
 {cuerpo}
 </main>
-<footer><div class="in"><p>© 2026 Prof. Econ. Hugo Rivarola · {SITIO}</p><p>Los resúmenes y análisis son propios. Las cifras se toman de los artículos citados.</p><p><a href="../autor/">Quién escribe</a> · <a href="./">Todas las noticias</a> · <a href="../#boletin">Boletín por correo</a> · <a href="../#privacidad">Privacidad</a></p></div></footer>
+<footer><div class="in"><p>© 2026 Prof. Econ. Hugo Rivarola · {SITIO}</p><p>Los resúmenes y análisis son propios. Las cifras se toman de los artículos citados.</p><p><a href="../autor/">Quién escribe</a> · <a href="./">Todas las noticias</a> · <a href="../explicado/">Explicado simple</a> · <a href="../#boletin">Boletín por correo</a> · <a href="../#privacidad">Privacidad</a></p></div></footer>
 {CONTADOR}</body>
 </html>
 '''
@@ -100,8 +100,9 @@ def pagina(n, por_id):
     pasos = '<ol>' + ''.join(f'<li>{e(p)}</li>' for p in n['pasos']) + '</ol>' if n.get('pasos') else ''
     quien = grupo('Ganan', ev.get('ganan')) + grupo('Pierden', ev.get('pierden'))
     quien = f'<div class="dos">{quien}</div>' if quien else ''
+    termino = lambda a: f'<a href="../explicado/{TERMINO_DE[plano(a)]["id"]}.html">{e(a)}</a>' if plano(a) in TERMINO_DE else e(a)
     plazos = ''.join(f'<p><b>{t}:</b> {e(ev[k])}</p>' for t, k in (('En los próximos meses', 'corto'), ('Más adelante', 'largo'), ('En resumen', 'conclusion')) if ev.get(k))
-    conc = '<dl class="conc">' + ''.join(f'<div><dt>{e(a)}</dt><dd>{e(b)}</dd></div>' for a, b in n['conceptos']) + '</dl>' if n.get('conceptos') else ''
+    conc = '<dl class="conc">' + ''.join(f'<div><dt>{termino(a)}</dt><dd>{e(b)}</dd></div>' for a, b in n['conceptos']) + '</dl>' if n.get('conceptos') else ''
     rel = [por_id[i] for i in n.get('rel') or [] if i in por_id and i != n['id']]
     rel = '<ul class="rel">' + ''.join(f'<li><a href="{r["id"]}.html">{e(r["titulo"])}</a></li>' for r in rel) + '</ul>' if rel else ''
     wa = 'https://wa.me/?text=' + urllib.parse.quote(f'{n["titulo"]}\n\nExplicado en simple, con su fuente: {canon}', safe='')
@@ -128,6 +129,61 @@ def pagina(n, por_id):
 {sec("Por qué importa", f'<p>{e(n["contexto"])}</p>' + ("<p class='nota'>Las cifras de esta nota son cálculos del autor de la columna, no datos oficiales.</p>" if n.get("opinion") else ""))}{sec("Las cifras clave", datos)}{sec("Cómo se explica con economía", pasos)}{sec("¿A quién le afecta?", quien + plazos)}{sec("Palabras para entenderla", conc)}{sec("Fuentes" if otras else "Fuente", '<ul class="rel">' + "".join(f'<li><a href="{e(web(u))}" target="_blank" rel="noopener">{con_fecha(m, f)} ↗</a></li>' for m, u, f in fuentes) + "</ul>")}{sec("Noticias relacionadas", rel)}</article>
 <aside class="sus"><div><h2>Lo más importante de la semana, en tu correo</h2><p>Gratis. Te das de baja cuando quieras.</p></div><a class="bot" href="../#boletin">Suscribirme gratis</a></aside>'''
     return marco(n['titulo'], desc, canon, cuerpo, imagen=imagen, extra=f'<meta property="article:published_time" content="{min(f0 or n["fecha"], n["fecha"])}">\n<meta property="article:modified_time" content="{n["fecha"]}">\n<script type="application/ld+json">{ld}</script>\n')
+
+def plano(s):
+    return ''.join(c for c in unicodedata.normalize('NFD', str(s).lower()) if unicodedata.category(c) != 'Mn').strip()
+
+TERMINOS = json.loads((RAIZ / 'explicado/terminos.json').read_text(encoding='utf-8'))
+TERMINO_DE = {plano(x): t for t in TERMINOS for x in t['nombres']}
+
+def en_explicado(h):
+    """Ajusta los enlaces del marco (pensado para noticia/) a la carpeta explicado/."""
+    return h.replace('href="estilo.css"', 'href="../noticia/estilo.css"').replace('href="./">Todas', 'href="../noticia/">Todas').replace('href="../explicado/"', 'href="./"')
+
+def pagina_termino(t, todas, por_id):
+    canon = f'{BASE}explicado/{t["id"]}.html'
+    n = por_id[t['noticia']]
+    rx = re.compile(t['patron'])
+    rel = [x for x in todas if x['id'] != n['id'] and (rx.search(x['titulo'].lower()) or any(rx.search(c[0].lower()) for c in x['conceptos']))][:5]
+    ver = [x for i in t['ver'] for x in TERMINOS if x['id'] == i]
+    ld = json.dumps({'@context': 'https://schema.org', '@type': 'DefinedTerm', 'name': t['t'], 'description': t['que'], 'url': canon, 'inLanguage': 'es-PY',
+                     'inDefinedTermSet': {'@type': 'DefinedTermSet', 'name': 'Explicado simple', 'url': BASE + 'explicado/'}}, ensure_ascii=False).replace('<', '\\u003c')
+    wa = 'https://wa.me/?text=' + urllib.parse.quote(f'*{t["p"]}*\n{t["que"]}\n\nCon un ejemplo de Paraguay: {canon}', safe='')
+    noticias = f'<h2>Noticias donde aparece</h2><ul class="rel">' + ''.join(f'<li><a href="../noticia/{x["id"]}.html">{e(x["titulo"])}</a></li>' for x in rel) + '</ul>'
+    cuerpo = f'''<article>
+<p class="mig"><a href="./">Explicado simple</a> · {e(t["grupo"])}</p>
+<h1>{e(t["p"])}</h1>
+<p class="dek">{e(t["que"])}</p>
+<section><h2>Por qué te importa</h2><p>{e(t["importa"])}</p></section>
+<section class="ejem"><h2>Un ejemplo de Paraguay</h2><p>{e(t["ejemplo"])}</p><p class="nota">Dato de esta noticia: <a href="../noticia/{n["id"]}.html">{e(n["titulo"])}</a></p></section>
+{f"<section>{noticias}</section>" if rel else ""}
+<section><h2>Sigue con</h2><p class="chips">{"".join(f'<a href="{x["id"]}.html">{e(x["t"])}</a>' for x in ver)}</p></section>
+<p class="acc"><a class="bot wa" href="{e(wa)}" target="_blank" rel="noopener">Compartir por WhatsApp</a> <a class="bot cla" href="./">Ver todos los términos</a></p>
+</article>
+<aside class="sus"><div><h2>Lo más importante de la semana, en tu correo</h2><p>Gratis. Te das de baja cuando quieras.</p></div><a class="bot" href="../#boletin">Suscribirme gratis</a></aside>'''
+    return en_explicado(marco(t['p'], corto(t['que']), canon, cuerpo, extra=f'<script type="application/ld+json">{ld}</script>\n'))
+
+def indice_terminos():
+    grupos = list(dict.fromkeys(t['grupo'] for t in TERMINOS))
+    lista = ''.join(f'<section class="grupo"><h2>{e(g)}</h2><div class="terms">' + ''.join(f'<a href="{t["id"]}.html" data-b="{e(plano(" ".join([t["t"], t["que"], *t["nombres"]])))}"><b>{e(t["t"])}</b><span>{e(corto(t["que"], 110))}</span></a>' for t in TERMINOS if t['grupo'] == g) + '</div></section>\n' for g in grupos)
+    cuerpo = f'''<h1>Explicado simple</h1>
+<p class="dek">Las palabras de la economía que aparecen en las noticias, en pocas líneas y con un ejemplo de Paraguay.</p>
+<p class="busca"><label for="q">Busca una palabra</label><input id="q" type="search" placeholder="Por ejemplo: inflación" autocomplete="off"></p>
+<p id="nada" role="status" hidden>No está esa palabra todavía. <a href="../#buscar">Búscala en las noticias</a>.</p>
+{lista}<script>
+(function () {{
+  var q = document.getElementById('q'), P = function (s) {{ return s.toLowerCase().normalize('NFD').replace(/[\\u0300-\\u036f]/g, '').trim(); }};
+  q.addEventListener('input', function () {{
+    var v = P(q.value), hay = 0;
+    document.querySelectorAll('.grupo').forEach(function (g) {{
+      var n = 0; g.querySelectorAll('a').forEach(function (a) {{ var ok = a.dataset.b.indexOf(v) > -1; a.hidden = !ok; if (ok) n++; }});
+      g.hidden = !n; hay += n;
+    }});
+    document.getElementById('nada').hidden = !!hay;
+  }});
+}})();
+</script>'''
+    return en_explicado(marco('Explicado simple: palabras de economía', 'Qué es la inflación, el déficit fiscal, el riesgo país o el PIB: 30 palabras de economía explicadas en simple, con ejemplos de Paraguay.'.replace('30', str(len(TERMINOS))), BASE + 'explicado/', cuerpo, 'website'))
 
 def pagina_autor():
     """Página «Quién escribe» (autor/index.html). Solo datos confirmados por el profesor."""
@@ -175,8 +231,11 @@ def main():
     cambios += escribir(dir_ / 'index.html', marco('Todas las noticias', 'Todas las noticias económicas de Paraguay explicadas en simple por el Profe Hugo Rivarola, ordenadas por fecha y con su fuente.', BASE + 'noticia/', f'<h1>Todas las noticias</h1>\n<p class="dek">Noticias económicas de Paraguay explicadas en simple, con su fuente.</p>\n{lista}', 'website'))
     (RAIZ / 'autor').mkdir(exist_ok=True)
     cambios += escribir(RAIZ / 'autor/index.html', pagina_autor())
+    for t in TERMINOS: cambios += escribir(RAIZ / f'explicado/{t["id"]}.html', pagina_termino(t, todas, por_id))
+    cambios += escribir(RAIZ / 'explicado/index.html', indice_terminos())
+    escribir(RAIZ / 'explicado/terminos.js', '/* Lo crea generar_paginas.py a partir de terminos.json. */\nconst EXPLICA = ' + json.dumps([[t['id'], t['t'], t['que'], [plano(x) for x in t['nombres']]] for t in TERMINOS], ensure_ascii=False, separators=(',', ':')) + ';\n')
     url = lambda u, f: f'  <url><loc>{u}</loc><lastmod>{f}</lastmod></url>\n'
-    cambios += escribir(RAIZ / 'sitemap.xml', '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + url(BASE, d['actualizado']) + url(BASE + 'noticia/', todas[0]['fecha']) + url(BASE + 'autor/', '2026-12-27') + ''.join(url(f'{BASE}noticia/{n["id"]}.html', n['fecha']) for n in todas) + '</urlset>\n')
+    cambios += escribir(RAIZ / 'sitemap.xml', '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + url(BASE, d['actualizado']) + url(BASE + 'noticia/', todas[0]['fecha']) + url(BASE + 'autor/', '2026-12-27') + url(BASE + 'explicado/', '2026-12-27') + ''.join(url(f'{BASE}explicado/{t["id"]}.html', '2026-12-27') for t in TERMINOS) + ''.join(url(f'{BASE}noticia/{n["id"]}.html', n['fecha']) for n in todas) + '</urlset>\n')
     ib = [p.name for p in dir_.glob('*.html') if re.search(r'\bIB\b', p.read_text(encoding='utf-8'))]
     if ib: print('AVISO: aparece «IB» en', ', '.join(ib))
     print(f'{len(todas)} noticias con página propia; {cambios} archivos nuevos o cambiados')

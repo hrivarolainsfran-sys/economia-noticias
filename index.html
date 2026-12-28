@@ -1187,7 +1187,7 @@ body.emb .mast .bar,body.emb .mast .blocks,body.emb .mast .edition,body.emb .tic
     <div class="ft-bot">
       <span>© 2026 Prof. Econ. Hugo Rivarola · Economía en las Noticias</span>
       <span>Los resúmenes y análisis son propios. Cifras tomadas de los artículos citados; para datos oficiales consulta el BCP, el INE y el MEF.</span>
-      <span><a href="autor/">Quién escribe</a> · <a href="noticia/">Todas las noticias</a> · <a href="#boletin">Boletín por correo</a> · <a href="#privacidad">Privacidad</a></span>
+      <span><a href="autor/">Quién escribe</a> · <a href="noticia/">Todas las noticias</a> · <a href="explicado/">Explicado simple</a> · <a href="#boletin">Boletín por correo</a> · <a href="#privacidad">Privacidad</a></span>
       <span id="ios-tip" hidden>En iPhone o iPad: toca Compartir y luego «Agregar a pantalla de inicio» para instalar la app.</span>
       <span id="offline" hidden>Sin conexión: estás viendo la última versión guardada.</span>
     </div>
@@ -1195,6 +1195,7 @@ body.emb .mast .bar,body.emb .mast .blocks,body.emb .mast .edition,body.emb .tic
 </footer>
 
 <script src="fotos/catalogo.js"></script>
+<script src="explicado/terminos.js"></script>
 <script>
 /* =====================================================================
    1. DATOS: noticias, indicadores, región y semanas viven en datos.json
@@ -1680,6 +1681,9 @@ function renderPrivacidad() {
 }
 function jump() { const f = $('.filters'); if (f) window.scrollTo(0, f.getBoundingClientRect().top + window.scrollY - 90); }
 
+/* Página de «Explicado simple» de un concepto, si la tiene. */
+const EXPL = new Map((typeof EXPLICA === 'undefined' ? [] : EXPLICA).flatMap(([id, , , ns]) => ns.map(x => [x, id])));
+const explicaDe = t => EXPL.get(String(t).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').trim());
 /* Fecha real de cada artículo: `fecha` de la noticia es la de su última actualización (misma regla que fuentes_de() de generar_paginas.py). */
 const fechaUrl = u => { const m = /\/(20\d\d)[/-](\d\d?)[/-](\d\d?)(?=[/-]|$)/.exec(u || ''); return m ? `${m[1]}-${m[2].padStart(2, '0')}-${m[3].padStart(2, '0')}` : ''; };
 const fuentesDe = n => { const mas = n.mas || []; return [[n.medio, n.url, fechaUrl(n.url) || (mas.some(x => x[2] >= n.fecha) ? '' : n.fecha)], ...mas.map(([m, u, f]) => [m, u, fechaUrl(u) || f])]; };
@@ -1719,7 +1723,7 @@ function renderNews(n) {
           <ol class="steps">${n.pasos.map(s => `<li><span>${esc(s)}</span></li>`).join('')}</ol></section>` : ''}
         ${evalBlock(n.evaluacion)}
         ${n.conceptos.length ? `<section class="block" id="r-conc"><h2><small>Vocabulario</small>Conceptos para entenderla</h2>
-          <dl class="terms">${n.conceptos.map(([t, d]) => `<div><dt>${esc(t)}</dt><dd>${esc(d)}</dd></div>`).join('')}</dl></section>` : ''}
+          <dl class="terms">${n.conceptos.map(([t, d]) => `<div><dt>${explicaDe(t) ? `<a href="explicado/${explicaDe(t)}.html">${esc(t)}</a>` : esc(t)}</dt><dd>${esc(d)}</dd></div>`).join('')}</dl></section>` : ''}
         ${pr ? `<section class="block"><h2><small>Comprueba</small>¿Lo entendiste?</h2>
           <div class="quiz" id="quiz">
             <p><b>${esc(pr.q)}</b></p>
@@ -2361,7 +2365,7 @@ const BLOQUES = [
   { id: 'sectores', t: 'Sectores', ic: 'sectores', home: 'bloque-sectores', d: 'Quién produce, quién trabaja y quién decide en la economía paraguaya.', items: [
     ['sectores', 'Sectores', 'Agro, energía, industria y comercio.', 'sectores'], ['itaipu', 'Itaipú', 'La represa, la tarifa y el Anexo C.', 'rayo'], ['trabajo', 'Trabajo', 'Informalidad, salario mínimo y brecha de género.', 'maletin'], ['empresas', 'Empresas', 'Cómo deciden empresas reales: competencia y poder de mercado.', 'edificio'], ['cooperativas', 'Cooperativas', 'Ahorro y crédito fuera de los bancos.', 'manos'], ['instituciones', 'Instituciones y actores', 'BCP, MEF, DNIT, INE e IPS, y quién es quién en las noticias.', 'banco']] },
   { id: 'temas', t: 'Temas', ic: 'temas', home: 'bloque-temas', d: 'Para entender la economía más allá del día a día.', items: [
-    ['cronologia', 'Historia económica', 'Los hechos que formaron la economía del país.', 'reloj'], ['mundo', 'El mundo y Paraguay', 'Petróleo, Brasil, Argentina, China y EE.UU.', 'temas'], ['desarrollo', 'Desarrollo', 'IDH, pobreza, educación, ambiente y ODS.', 'hoja'], ['miradas', 'Dos miradas', 'Argumentos a favor y en contra en los temas polémicos.', 'balanza']] },
+    ['explicado', 'Explicado simple', 'Inflación, déficit, riesgo país: qué significa cada palabra, con ejemplos.', 'libro'], ['cronologia', 'Historia económica', 'Los hechos que formaron la economía del país.', 'reloj'], ['mundo', 'El mundo y Paraguay', 'Petróleo, Brasil, Argentina, China y EE.UU.', 'temas'], ['desarrollo', 'Desarrollo', 'IDH, pobreza, educación, ambiente y ODS.', 'hoja'], ['miradas', 'Dos miradas', 'Argumentos a favor y en contra en los temas polémicos.', 'balanza']] },
   { id: 'estudiar', t: 'Estudiar', ic: 'estudiar', home: 'bloque-estudiar', d: 'Mueve los diagramas, prueba decisiones y haz los cálculos.', items: [
     ['diagramas', 'Diagramas', 'Diagramas interactivos para mover las curvas.', 'ejes'], ['simulador', 'Simulador', 'Sé el ministro o el BCP y mira qué pasa.', 'sliders'], ['calculadoras', 'Calculadoras', 'Los cálculos que aparecen en las noticias.', 'calc']] },
   { id: 'alumnos', t: 'Para alumnos', ic: 'estudiar', home: 'bloque-alumnos', d: 'Materiales para los alumnos del Profe Hugo.', items: [
@@ -2414,6 +2418,7 @@ function renderBloque(id) {
 /* Portales visuales: fotos de Paraguay e ilustraciones de aprendizaje. */
 const HUB_VISUAL = {
   temas: {image:'temas-ilustrados.jpg',sprite:'theme-world',alt:'Ilustración conceptual del mundo conectado por el comercio',credit:'Ilustración generada con IA',eyebrow:'Una mirada más amplia',title:'Entiende el contexto. Conecta las ideas.',intro:'Explora la historia, las conexiones globales y los debates que ayudan a comprender la economía de Paraguay.',cta:'Explorar la historia',ctaRoute:'cronologia',countText:'perspectivas para entender la economía',sectionTitle:'Mira más allá del titular',sectionNote:'Historia, mundo, desarrollo y debate',items:{
+    explicado:{src:'fotos/economia-1.jpg',alt:'Gráficos económicos sobre un escritorio',credit:'Nataliya Vaitkevich / Pexels',label:'Entiende las palabras'},
     cronologia:{src:'temas-ilustrados.jpg',sprite:'theme-history',alt:'Ilustración de libros de archivo, reloj y tarjetas de una cronología',credit:'Ilustración generada con IA',label:'Aprende del pasado'},
     mundo:{src:'temas-ilustrados.jpg',sprite:'theme-world',alt:'Ilustración de un globo con Sudamérica y conexiones comerciales',credit:'Ilustración generada con IA',label:'Conecta con el mundo'},
     desarrollo:{src:'temas-ilustrados.jpg',sprite:'theme-development',alt:'Ilustración de educación, vivienda y energía sostenible',credit:'Ilustración generada con IA',label:'Piensa en el futuro'},
@@ -2549,6 +2554,7 @@ function buildIndex() {
   Object.values(conc).forEach(([c, def, id]) => add('Conceptos', c, def, '#n-' + id, 'Aparece en una noticia'));
   Object.entries(LIB).forEach(([k, L]) => add('Diagramas', L.t, (L.que || '') + ' ' + (L.lee || []).join(' '), '#d-' + k, 'Tema ' + L.tema));
   Object.entries(TEMAS).forEach(([k, t]) => add('Programa de Economía', k + ' · ' + t, '', '#' + temaHash(k), 'Subtema del programa'));
+  if (typeof EXPLICA !== 'undefined') EXPLICA.forEach(([id, t, q]) => add('Explicado simple', t, q, 'explicado/' + id + '.html', 'Explicado simple'));
   MIRADAS.forEach(m => add('Debates', m.pregunta, m.contexto + ' ' + m.lados.map(l => l.args.map(a => a.join(' ')).join(' ')).join(' '), '#mirada-' + m.id, 'Dos miradas'));
   (CRONO ? CRONO.hitos : []).forEach(h => add('Historia', h.t, h.d + ' ' + h.ib, h.link ? h.link[0] : '#cronologia', fflex(h.f)));
   HISTORIAS.forEach(h => add('Historias', h.titulo, h.dek, '#historia-' + h.id, h.estado));
@@ -2577,7 +2583,7 @@ function renderBuscar(q0) {
     if (!toks.length) { $('#sres').innerHTML = '<p class="note">Escribe al menos una palabra.</p>'; return; }
     SIDX = SIDX || buildIndex();
     const hits = SIDX.filter(e => toks.every(t => e.n.includes(t))).map(e => Object.assign({ sc: toks.filter(t => e.nt.includes(t)).length }, e)).sort((a, b) => b.sc - a.sc);
-    const order = ['Secciones', 'Datos', 'Noticias', 'Conceptos', 'Diagramas', 'Programa de Economía', 'Debates', 'Historia', 'Historias', 'Empresas', 'Personas', 'Instituciones'];
+    const order = ['Explicado simple', 'Secciones', 'Datos', 'Noticias', 'Conceptos', 'Diagramas', 'Programa de Economía', 'Debates', 'Historia', 'Historias', 'Empresas', 'Personas', 'Instituciones'];
     const groups = order.map(g => [g, hits.filter(h => h.tipo === g)]).filter(([, l]) => l.length);
     $('#sres').innerHTML = hits.length ? `<p class="note" style="margin-bottom:10px">${hits.length} resultados para «${esc(q)}»</p>` + groups.map(([g, l]) => `<section class="sgrp"><h2>${esc(g)} <small>${l.length}</small></h2><ul>${l.slice(0, 12).map(h => `<li><a href="${esc(h.href)}">${markQ(h.t, toks)}</a>${h.sub ? `<small>${esc(h.sub)}</small>` : ''}${h.txt && g !== 'Datos' ? `<p>${markQ(snip(h.txt, toks[0]), toks)}</p>` : ''}</li>`).join('')}</ul>${l.length > 12 ? `<p class="note">Y ${l.length - 12} más: agrega otra palabra para afinar la búsqueda.</p>` : ''}</section>`).join('') : `<div class="empty">No se encontró «${esc(q)}». Prueba con otra palabra o sin tildes.</div>`;
   };
@@ -3406,6 +3412,7 @@ function render() {
   else if (r === 'comercio') { nav = 'comercio'; renderComercio(); }
   else if (r === 'quien') { nav = 'quien'; renderQuien(); }
   else if (r.startsWith('emp-')) { nav = 'empresas'; renderEmpresas(); const t = document.getElementById(r); if (t) t.scrollIntoView(); }
+  else if (r === 'explicado') { location.replace('explicado/'); return; }
   else if (r === 'quien-soy') { $('#app').innerHTML = `<div class="wrap" style="padding-block:10px 40px">${quienSoyHTML()}${boletinHTML()}</div>`; bindBoletin(); }
   else if (r === 'boletin') { nav = 'boletin'; renderBoletin(); }
   else if (r === 'privacidad') { nav = 'privacidad'; renderPrivacidad(); }

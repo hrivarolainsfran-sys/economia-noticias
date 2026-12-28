@@ -1,0 +1,604 @@
+[
+ {
+  "id": "inflacion",
+  "t": "Inflación",
+  "p": "¿Qué es la inflación?",
+  "grupo": "Precios y dólar",
+  "que": "Es la subida general de los precios. Si la inflación anual es de 2,2 %, lo que hace un año costaba G. 100.000 hoy cuesta, en promedio, unos G. 102.200.",
+  "importa": "Si tu ingreso sube menos que los precios, con la misma plata compras menos cosas.",
+  "ejemplo": "En noviembre de 2026 la inflación de los últimos doce meses en Paraguay fue de 2,2 %, la más baja del Mercosur. La meta del Banco Central es 3,5 %.",
+  "noticia": "inflacion-region-nov",
+  "patron": "inflaci",
+  "nombres": [
+   "inflación",
+   "inflación interanual",
+   "meta de inflación"
+  ],
+  "ver": [
+   "tasa-de-politica-monetaria",
+   "salario-minimo",
+   "tipo-de-cambio"
+  ]
+ },
+ {
+  "id": "tipo-de-cambio",
+  "t": "Tipo de cambio",
+  "p": "¿Qué es el tipo de cambio?",
+  "grupo": "Precios y dólar",
+  "que": "Es el precio de una moneda en otra: cuántos guaraníes hacen falta para comprar un dólar. En Paraguay lo mueven sobre todo la oferta y la demanda de dólares.",
+  "importa": "Cuando el dólar sube, se encarece lo importado, como celulares, autos y combustible. Cuando baja, quien exporta recibe menos guaraníes.",
+  "ejemplo": "En noviembre de 2026 el dólar volvió a G. 6.400, después de haber tocado un mínimo de G. 5.800 semanas antes, según ABC Color.",
+  "noticia": "dolar-agro",
+  "patron": "tipo de cambio|dólar",
+  "nombres": [
+   "tipo de cambio",
+   "tipo de cambio flotante",
+   "tipo de cambio flexible"
+  ],
+  "ver": [
+   "depreciacion",
+   "reservas-internacionales",
+   "balanza-comercial"
+  ]
+ },
+ {
+  "id": "depreciacion",
+  "t": "Depreciación",
+  "p": "¿Qué es la depreciación de una moneda?",
+  "grupo": "Precios y dólar",
+  "que": "Es cuando una moneda pierde valor frente a otra. Si el guaraní se deprecia, hacen falta más guaraníes para comprar un dólar. Lo contrario se llama apreciación.",
+  "importa": "Encarece los productos importados y las deudas en dólares, pero ayuda a quienes venden al exterior.",
+  "ejemplo": "Tras la caída de Ueno Bank, en noviembre de 2026, el guaraní perdió 8,17 % frente al dólar en cinco días.",
+  "noticia": "guarani-cae",
+  "patron": "depreciaci|apreciaci",
+  "nombres": [
+   "depreciación",
+   "apreciación",
+   "depreciación del guaraní",
+   "apreciación del guaraní"
+  ],
+  "ver": [
+   "tipo-de-cambio",
+   "inflacion",
+   "reservas-internacionales"
+  ]
+ },
+ {
+  "id": "reservas-internacionales",
+  "t": "Reservas internacionales",
+  "p": "¿Qué son las reservas internacionales?",
+  "grupo": "Precios y dólar",
+  "que": "Son los ahorros del país en dólares, oro y otros activos que administra el Banco Central.",
+  "importa": "Sirven de colchón: permiten pagar compromisos en el exterior y calmar el mercado si falta el dólar.",
+  "ejemplo": "Al 18 de diciembre de 2026 Paraguay tenía US$ 11.092 millones en reservas, por debajo de los US$ 11.740 millones de agosto.",
+  "noticia": "reservas-diciembre-2026",
+  "patron": "reservas internacionales|intervención cambiaria",
+  "nombres": [
+   "reservas internacionales",
+   "reservas internacionales netas"
+  ],
+  "ver": [
+   "tipo-de-cambio",
+   "riesgo-pais"
+  ]
+ },
+ {
+  "id": "tasa-de-politica-monetaria",
+  "t": "Tasa de política monetaria",
+  "p": "¿Qué es la tasa de política monetaria?",
+  "grupo": "Precios y dólar",
+  "que": "Es la tasa de interés de referencia que fija el Banco Central. Influye en lo que cobran y pagan los bancos por los préstamos y los ahorros.",
+  "importa": "Si sube, los créditos tienden a ser más caros y la gente gasta menos, lo que ayuda a frenar los precios. Si baja, pasa lo contrario.",
+  "ejemplo": "El 17 de diciembre de 2026 el Banco Central la dejó en 5,50 %, sin cambios.",
+  "noticia": "tpm-diciembre",
+  "patron": "tasa de política monetaria|política monetaria",
+  "nombres": [
+   "tasa de política monetaria",
+   "tasa de interés de referencia",
+   "política monetaria",
+   "tpm"
+  ],
+  "ver": [
+   "inflacion",
+   "encaje-legal",
+   "liquidez"
+  ]
+ },
+ {
+  "id": "deficit-fiscal",
+  "t": "Déficit fiscal",
+  "p": "¿Qué es el déficit fiscal?",
+  "grupo": "El Estado",
+  "que": "Es lo que le falta al Estado cuando gasta más de lo que recauda en un período.",
+  "importa": "Para cubrirlo, el Estado se endeuda, sube impuestos o recorta gastos. Cualquiera de las tres opciones llega al bolsillo de la gente.",
+  "ejemplo": "En los doce meses hasta octubre de 2026 el déficit de Paraguay fue de US$ 2.135 millones, el 3,2 % del PIB.",
+  "noticia": "deficit-octubre",
+  "patron": "déficit fiscal|regla fiscal",
+  "nombres": [
+   "déficit fiscal",
+   "regla fiscal"
+  ],
+  "ver": [
+   "deuda-publica",
+   "presion-tributaria",
+   "pib"
+  ]
+ },
+ {
+  "id": "deuda-publica",
+  "t": "Deuda pública",
+  "p": "¿Qué es la deuda pública?",
+  "grupo": "El Estado",
+  "que": "Es todo lo que debe el Estado por los préstamos que pidió y los bonos que vendió.",
+  "importa": "Los intereses se pagan con impuestos: cuanto más se paga por la deuda, menos queda para salud, educación u obras.",
+  "ejemplo": "En septiembre de 2026 llegó a US$ 22.569 millones, el 35,4 % del PIB.",
+  "noticia": "deuda-setiembre",
+  "patron": "deuda pública",
+  "nombres": [
+   "deuda pública"
+  ],
+  "ver": [
+   "deficit-fiscal",
+   "bono",
+   "riesgo-pais"
+  ]
+ },
+ {
+  "id": "presion-tributaria",
+  "t": "Presión tributaria",
+  "p": "¿Qué es la presión tributaria?",
+  "grupo": "El Estado",
+  "que": "Es cuánto recauda el Estado en impuestos comparado con el tamaño de la economía. Se mide como porcentaje del PIB.",
+  "importa": "Muestra de cuánto dinero dispone el Estado para dar servicios, y cuánto aportan en conjunto personas y empresas.",
+  "ejemplo": "En Paraguay es de alrededor del 11 % del PIB, sin contar los aportes a la seguridad social.",
+  "noticia": "reforma-impuestos-10-10-10",
+  "patron": "presión tributaria|impuesto progresivo|base imponible|base tributaria",
+  "nombres": [
+   "presión tributaria"
+  ],
+  "ver": [
+   "deficit-fiscal",
+   "pib"
+  ]
+ },
+ {
+  "id": "subsidio",
+  "t": "Subsidio",
+  "p": "¿Qué es un subsidio?",
+  "grupo": "El Estado",
+  "que": "Es dinero que pone el Estado para que un producto o servicio cueste menos, o para apoyar a un grupo de personas.",
+  "importa": "Baja lo que pagas en el momento, pero se financia con impuestos: alguien lo paga.",
+  "ejemplo": "En mayo de 2026 un pasaje de bus diferencial costaba hasta G. 6.669, pero el pasajero pagaba G. 3.400. La diferencia la cubría el Estado.",
+  "noticia": "pasaje-subsidio",
+  "patron": "subsidio",
+  "nombres": [
+   "subsidio",
+   "subsidios"
+  ],
+  "ver": [
+   "costo-de-oportunidad",
+   "deficit-fiscal"
+  ]
+ },
+ {
+  "id": "riesgo-pais",
+  "t": "Riesgo país",
+  "p": "¿Qué es el riesgo país?",
+  "grupo": "Bancos y finanzas",
+  "que": "Mide cuánto interés de más piden los inversores para prestarle a un país, comparado con prestarle a Estados Unidos. Se expresa en puntos: 100 puntos equivalen a 1 %.",
+  "importa": "Si sube, al país le cuesta más endeudarse, y eso puede encarecer también los créditos de empresas y familias.",
+  "ejemplo": "A fines de noviembre de 2026 el de Paraguay era de 139 puntos; el promedio de América Latina, 219.",
+  "noticia": "bonos-embi",
+  "patron": "riesgo país|embi",
+  "nombres": [
+   "riesgo país",
+   "riesgo país (embi)",
+   "embi"
+  ],
+  "ver": [
+   "grado-de-inversion",
+   "deuda-publica",
+   "bono"
+  ]
+ },
+ {
+  "id": "grado-de-inversion",
+  "t": "Grado de inversión",
+  "p": "¿Qué es el grado de inversión?",
+  "grupo": "Bancos y finanzas",
+  "que": "Es la nota que dan las calificadoras a los países o empresas con bajo riesgo de no pagar sus deudas.",
+  "importa": "Con esa nota más inversores se animan a prestar, y a menor interés.",
+  "ejemplo": "El 1 de diciembre de 2026 la calificadora S&P mantuvo la nota de Paraguay en BBB−, el primer escalón del grado de inversión.",
+  "noticia": "sp-calificacion",
+  "patron": "grado de inversión|calificación de riesgo|calificación soberana",
+  "nombres": [
+   "grado de inversión",
+   "calificación de riesgo",
+   "calificación soberana"
+  ],
+  "ver": [
+   "riesgo-pais",
+   "deuda-publica",
+   "inversion-extranjera-directa"
+  ]
+ },
+ {
+  "id": "bono",
+  "t": "Bono",
+  "p": "¿Qué es un bono?",
+  "grupo": "Bancos y finanzas",
+  "que": "Es un préstamo en forma de papel: quien lo compra le presta dinero a un gobierno o a una empresa, que promete devolverlo con intereses en una fecha.",
+  "importa": "Suele pagar más que un ahorro, pero tiene riesgo: no lo cubre la garantía de depósitos si el emisor no paga.",
+  "ejemplo": "En diciembre de 2026 la Municipalidad de Asunción tenía bonos vigentes por G. 817.500 millones y no había pagado intereses por G. 30.247 millones.",
+  "noticia": "municipalidad-bonos",
+  "patron": "\\bbonos?\\b",
+  "nombres": [
+   "bono",
+   "bonos",
+   "bono del tesoro",
+   "bonos del tesoro",
+   "bono soberano"
+  ],
+  "ver": [
+   "riesgo-pais",
+   "deuda-publica",
+   "fondo-de-garantia"
+  ]
+ },
+ {
+  "id": "encaje-legal",
+  "t": "Encaje legal",
+  "p": "¿Qué es el encaje legal?",
+  "grupo": "Bancos y finanzas",
+  "que": "Es la parte de los depósitos que los bancos tienen que guardar y no pueden prestar. El porcentaje lo fija el Banco Central.",
+  "importa": "Si baja, los bancos tienen más dinero para prestar. Si sube, hay menos crédito, pero más reserva guardada.",
+  "ejemplo": "El 13 de noviembre de 2026 el Banco Central lo bajó de forma temporal de 18 % a 13 % para los depósitos en guaraníes de hasta 360 días, para dar más liquidez tras la caída de Ueno.",
+  "noticia": "encaje-ueno",
+  "patron": "encaje",
+  "nombres": [
+   "encaje legal",
+   "encaje"
+  ],
+  "ver": [
+   "liquidez",
+   "tasa-de-politica-monetaria"
+  ]
+ },
+ {
+  "id": "liquidez",
+  "t": "Liquidez",
+  "p": "¿Qué es la liquidez?",
+  "grupo": "Bancos y finanzas",
+  "que": "Es la facilidad para convertir algo en dinero disponible. El efectivo es lo más líquido; una casa, en cambio, tarda en venderse.",
+  "importa": "Una familia, una empresa o un banco pueden tener bienes y aun así no poder pagar hoy, porque les falta liquidez.",
+  "ejemplo": "En noviembre de 2026, el mes de la caída de Ueno, se retiraron de los cajeros G. 3,07 billones, 16,7 % más que en octubre.",
+  "noticia": "extracciones-cajeros-nov",
+  "patron": "liquidez",
+  "nombres": [
+   "liquidez"
+  ],
+  "ver": [
+   "solvencia",
+   "encaje-legal"
+  ]
+ },
+ {
+  "id": "solvencia",
+  "t": "Solvencia",
+  "p": "¿Qué es la solvencia de un banco?",
+  "grupo": "Bancos y finanzas",
+  "que": "Un banco es solvente cuando lo que tiene alcanza para cubrir lo que debe, incluso si algunos clientes no devuelven sus préstamos.",
+  "importa": "Si un banco pierde solvencia, el dinero de los ahorristas queda en riesgo y el Banco Central puede intervenirlo.",
+  "ejemplo": "El Banco Central intervino Ueno Bank el 3 de noviembre de 2026, cuando su índice de solvencia cayó por debajo de la mitad del mínimo exigido.",
+  "noticia": "ueno-intervencion",
+  "patron": "solvencia",
+  "nombres": [
+   "solvencia",
+   "solvencia bancaria",
+   "insolvencia"
+  ],
+  "ver": [
+   "liquidez",
+   "fondo-de-garantia",
+   "riesgo-moral"
+  ]
+ },
+ {
+  "id": "fondo-de-garantia",
+  "t": "Fondo de garantía de depósitos",
+  "p": "¿Qué es el fondo de garantía de depósitos?",
+  "grupo": "Bancos y finanzas",
+  "que": "Es un fondo que devuelve sus ahorros a los clientes de un banco que cierra, hasta un límite por persona. En Paraguay ese límite es de 75 salarios mínimos.",
+  "importa": "Protege cuentas y certificados de ahorro. No cubre los bonos ni otras inversiones.",
+  "ejemplo": "Hasta el 11 de noviembre de 2026, el anticipo por la caída de Ueno llegó a 1.812.348 personas.",
+  "noticia": "ueno-devolucion",
+  "patron": "garantía de depósitos|fondo de garantía",
+  "nombres": [
+   "fondo de garantía de depósitos",
+   "garantía de depósitos",
+   "fondo de garantía"
+  ],
+  "ver": [
+   "solvencia",
+   "riesgo-moral",
+   "bono"
+  ]
+ },
+ {
+  "id": "desempleo",
+  "t": "Desempleo",
+  "p": "¿Qué es la tasa de desempleo?",
+  "grupo": "Trabajo y hogares",
+  "que": "Es la parte de las personas que trabajan o buscan trabajo que no lo encuentra. Quien no busca empleo no se cuenta.",
+  "importa": "Una tasa baja es buena señal, pero no dice si los empleos son estables, bien pagados o con jubilación.",
+  "ejemplo": "Entre julio y septiembre de 2026 fue de 4,1 %; un año antes era de 4,9 %.",
+  "noticia": "desempleo-41",
+  "patron": "desempleo",
+  "nombres": [
+   "desempleo",
+   "tasa de desempleo"
+  ],
+  "ver": [
+   "informalidad",
+   "salario-minimo",
+   "pib"
+  ]
+ },
+ {
+  "id": "informalidad",
+  "t": "Informalidad",
+  "p": "¿Qué es el trabajo informal?",
+  "grupo": "Trabajo y hogares",
+  "que": "Es el trabajo sin las protecciones de la ley: sin aportes para la jubilación ni seguro médico, o en negocios que no están registrados.",
+  "importa": "Quien trabaja así queda sin ingresos si se enferma o lo despiden, y no junta aportes para jubilarse.",
+  "ejemplo": "En el tercer trimestre de 2026, el 56,8 % de los ocupados fuera del campo en Paraguay era informal.",
+  "noticia": "informalidad-bid",
+  "patron": "informalidad|trabajo informal|empleo informal",
+  "nombres": [
+   "informalidad",
+   "informalidad laboral",
+   "trabajo informal",
+   "empleo informal"
+  ],
+  "ver": [
+   "desempleo",
+   "salario-minimo",
+   "pobreza"
+  ]
+ },
+ {
+  "id": "salario-minimo",
+  "t": "Salario mínimo",
+  "p": "¿Qué es el salario mínimo?",
+  "grupo": "Trabajo y hogares",
+  "que": "Es lo menos que un empleador puede pagar por ley por un mes de trabajo a tiempo completo.",
+  "importa": "Además de fijar un piso, muchos montos se calculan con él, como la garantía de los ahorros en un banco.",
+  "ejemplo": "Desde el 1 de julio de 2026 es de G. 3.044.000 por mes en Paraguay, 5 % más que antes.",
+  "noticia": "salario-minimo",
+  "patron": "salario mínimo|salario real",
+  "nombres": [
+   "salario mínimo"
+  ],
+  "ver": [
+   "inflacion",
+   "informalidad"
+  ]
+ },
+ {
+  "id": "pobreza",
+  "t": "Pobreza",
+  "p": "¿Cómo se mide la pobreza?",
+  "grupo": "Trabajo y hogares",
+  "que": "Se considera pobre a un hogar cuando su ingreso no alcanza para pagar una canasta básica de alimentos, bienes y servicios.",
+  "importa": "Ayuda a saber dónde hace falta apoyo. También existe la pobreza multidimensional, que mira vivienda, salud, trabajo y educación.",
+  "ejemplo": "En 2025 alcanzó al 16 % de la población de Paraguay (19 % en 2024). En el campo fue de 22,1 %.",
+  "noticia": "pobreza-16",
+  "patron": "pobreza",
+  "nombres": [
+   "pobreza",
+   "pobreza monetaria",
+   "pobreza total"
+  ],
+  "ver": [
+   "coeficiente-de-gini",
+   "informalidad"
+  ]
+ },
+ {
+  "id": "coeficiente-de-gini",
+  "t": "Coeficiente de Gini",
+  "p": "¿Qué es el coeficiente de Gini?",
+  "grupo": "Trabajo y hogares",
+  "que": "Es un número de 0 a 1 que mide la desigualdad de ingresos. Cero significa que todos ganan lo mismo; uno, que una sola persona se queda con todo.",
+  "importa": "Muestra cómo se reparte el ingreso: un país puede crecer mucho y seguir siendo muy desigual.",
+  "ejemplo": "En Paraguay pasó de 0,439 en 2024 a 0,431 en 2025: la desigualdad bajó un poco.",
+  "noticia": "gini-2025",
+  "patron": "\\bgini\\b|lorenz|desigualdad",
+  "nombres": [
+   "coeficiente de gini",
+   "gini",
+   "índice de gini",
+   "desigualdad"
+  ],
+  "ver": [
+   "pobreza",
+   "pib"
+  ]
+ },
+ {
+  "id": "pib",
+  "t": "PIB",
+  "p": "¿Qué es el PIB?",
+  "grupo": "Comercio y producción",
+  "que": "El Producto Interno Bruto es el valor de todos los bienes y servicios finales que produce un país en un período. Cuando se dice que la economía creció, se habla del PIB sin el efecto de los precios.",
+  "importa": "Si crece, suele haber más empleo e ingresos. Pero no dice cómo se reparten.",
+  "ejemplo": "En el tercer trimestre de 2026 el PIB de Paraguay creció 5,7 % frente al mismo trimestre de 2025.",
+  "noticia": "pib-3t-2026",
+  "patron": "\\bpib\\b",
+  "nombres": [
+   "pib",
+   "pib real",
+   "producto interno bruto",
+   "crecimiento económico"
+  ],
+  "ver": [
+   "desempleo",
+   "coeficiente-de-gini",
+   "deficit-fiscal"
+  ]
+ },
+ {
+  "id": "balanza-comercial",
+  "t": "Balanza comercial",
+  "p": "¿Qué es la balanza comercial?",
+  "grupo": "Comercio y producción",
+  "que": "Es la diferencia entre lo que un país vende al exterior y lo que compra. Si vende más de lo que compra tiene superávit; si compra más, déficit.",
+  "importa": "Influye en cuántos dólares entran al país y, por eso, en el precio del dólar.",
+  "ejemplo": "Entre enero y octubre de 2026 Paraguay tuvo un superávit de US$ 668,6 millones.",
+  "noticia": "comercio-octubre",
+  "patron": "superávit comercial|balanza comercial|déficit comercial|exportaciones netas",
+  "nombres": [
+   "balanza comercial",
+   "superávit comercial",
+   "déficit comercial"
+  ],
+  "ver": [
+   "tipo-de-cambio",
+   "arancel"
+  ]
+ },
+ {
+  "id": "arancel",
+  "t": "Arancel",
+  "p": "¿Qué es un arancel?",
+  "grupo": "Comercio y producción",
+  "que": "Es un impuesto que se cobra a los productos que entran desde otro país.",
+  "importa": "Protege a los productores locales de la competencia, pero encarece lo importado para quien compra.",
+  "ejemplo": "Estados Unidos bajó en 2026 el arancel promedio a los productos paraguayos de 12,8 % a 7,1 %.",
+  "noticia": "arancel-eeuu-julio",
+  "patron": "arancel",
+  "nombres": [
+   "arancel",
+   "aranceles"
+  ],
+  "ver": [
+   "balanza-comercial",
+   "oferta-y-demanda"
+  ]
+ },
+ {
+  "id": "inversion-extranjera-directa",
+  "t": "Inversión extranjera directa",
+  "p": "¿Qué es la inversión extranjera directa?",
+  "grupo": "Comercio y producción",
+  "que": "Es el dinero que una empresa de otro país pone para crear o controlar un negocio aquí, como una fábrica o una tienda.",
+  "importa": "Puede traer empleo, tecnología y dólares. Una parte de las ganancias vuelve al país de origen.",
+  "ejemplo": "En 2025 Paraguay recibió US$ 1.151 millones, un récord.",
+  "noticia": "ied-record",
+  "patron": "inversión extranjera directa",
+  "nombres": [
+   "inversión extranjera directa",
+   "ied"
+  ],
+  "ver": [
+   "grado-de-inversion",
+   "pib"
+  ]
+ },
+ {
+  "id": "oferta-y-demanda",
+  "t": "Oferta y demanda",
+  "p": "¿Qué son la oferta y la demanda?",
+  "grupo": "Mercados y decisiones",
+  "que": "La oferta es cuánto quieren vender los productores a cada precio; la demanda, cuánto quiere comprar la gente. Entre las dos se forma el precio.",
+  "importa": "Explica por qué sube o baja lo que compras: si hay mucho de algo, baja; si falta, sube.",
+  "ejemplo": "En noviembre de 2026 la caja de 20 kilos de pepino bajó de G. 100.000 a G. 40.000 en dos semanas. El Ministerio de Agricultura lo atribuyó a la alta producción.",
+  "noticia": "pepino-precio",
+  "patron": "\\boferta y demanda|ley de la oferta|ley de la demanda|equilibrio de mercado|exceso de oferta|determinantes de la oferta|shock de oferta",
+  "nombres": [
+   "oferta y demanda",
+   "equilibrio de mercado",
+   "oferta",
+   "demanda"
+  ],
+  "ver": [
+   "elasticidad",
+   "inflacion"
+  ]
+ },
+ {
+  "id": "elasticidad",
+  "t": "Elasticidad",
+  "p": "¿Qué es la elasticidad?",
+  "grupo": "Mercados y decisiones",
+  "que": "Mide cuánto cambia lo que compramos cuando cambia el precio o el ingreso. Si cambia mucho, se dice que la demanda es elástica; si casi no cambia, inelástica.",
+  "importa": "Explica por qué, cuando falta dinero, se deja de comprar ropa mucho antes que comida.",
+  "ejemplo": "En diciembre de 2026 las ventas de ropa cayeron hasta 50 % en algunas mipymes; las de productos básicos, entre 8 % y 10 %, según estimó la federación del sector.",
+  "noticia": "mipymes-ventas-diciembre",
+  "patron": "elasticidad",
+  "nombres": [
+   "elasticidad",
+   "elasticidad precio de la demanda",
+   "elasticidad ingreso de la demanda",
+   "elasticidad-ingreso"
+  ],
+  "ver": [
+   "oferta-y-demanda",
+   "costo-de-oportunidad"
+  ]
+ },
+ {
+  "id": "costo-de-oportunidad",
+  "t": "Costo de oportunidad",
+  "p": "¿Qué es el costo de oportunidad?",
+  "grupo": "Mercados y decisiones",
+  "que": "Es lo que dejas de tener cuando eliges otra cosa. El dinero y el tiempo que usas en algo ya no sirven para lo demás.",
+  "importa": "Ayuda a ver el costo completo de una decisión, no solo lo que se paga.",
+  "ejemplo": "En diciembre de 2026 el Estado pasó unos G. 46.000 millones de obras a subsidiar el pasaje: el costo de oportunidad son las obras que no se hacen.",
+  "noticia": "subsidio-transporte-obras",
+  "patron": "costo de oportunidad",
+  "nombres": [
+   "costo de oportunidad"
+  ],
+  "ver": [
+   "subsidio",
+   "elasticidad"
+  ]
+ },
+ {
+  "id": "informacion-asimetrica",
+  "t": "Información asimétrica",
+  "p": "¿Qué es la información asimétrica?",
+  "grupo": "Mercados y decisiones",
+  "que": "Pasa cuando una de las partes de un trato sabe más que la otra, como quien vende un auto usado y conoce sus fallas.",
+  "importa": "Quien sabe menos puede decidir mal. Por eso existen los controles, las auditorías y las etiquetas.",
+  "ejemplo": "Según un informe del Banco Central, más de la mitad de la cartera de créditos de Ueno (51,8 %) figuraba con menos riesgo del que tenía. El informe se conoció después de la caída del banco.",
+  "noticia": "ueno-cartera-mal-clasificada",
+  "patron": "información asimétrica",
+  "nombres": [
+   "información asimétrica"
+  ],
+  "ver": [
+   "riesgo-moral",
+   "solvencia"
+  ]
+ },
+ {
+  "id": "riesgo-moral",
+  "t": "Riesgo moral",
+  "p": "¿Qué es el riesgo moral?",
+  "grupo": "Mercados y decisiones",
+  "que": "Es cuando alguien se arriesga más porque sabe que, si sale mal, otro paga parte del costo.",
+  "importa": "Aparece en los seguros y en los rescates de bancos: si siempre hay quien cubra la pérdida, se cuida menos el dinero.",
+  "ejemplo": "La ley para liquidar Ueno permite cubrir con bonos del Estado hasta G. 300.000 millones de pérdidas del fondo de garantía. Una crítica posible es que eso crea riesgo moral.",
+  "noticia": "ueno-etapa-especial",
+  "patron": "riesgo moral",
+  "nombres": [
+   "riesgo moral"
+  ],
+  "ver": [
+   "informacion-asimetrica",
+   "fondo-de-garantia"
+  ]
+ }
+]
