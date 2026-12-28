@@ -1,5 +1,700 @@
 [
  {
+  "id": "exportacion-forestal-industria",
+  "fecha": "2026-12-26",
+  "medio": "ABC Color",
+  "url": "https://www.abc.com.py/negocios/abc-campo/2026/12/26/99-del-volumen-forestal-exportado-sale-industrializado/",
+  "opinion": false,
+  "titulo": "De vender troncos a vender láminas: el 99 % de la madera que exporta Paraguay ya sale industrializada",
+  "unidad": "global",
+  "tema": "4.10",
+  "kc": "cambio",
+  "sector": [
+   "industria",
+   "agro"
+  ],
+  "resumen": "El 99 % del volumen forestal exportado por Paraguay sale procesado, según ABC Color. Hasta septiembre se enviaron 139.000 toneladas, dijo Diego Puente Yugovich, presidente de la federación de madereros (Fepama). En el primer semestre las ventas a 50 países superaron los US$ 50 millones. El dólar bajo, los fletes, los trámites y la falta de crédito a largo plazo limitan al sector.",
+  "contexto": "Una estrategia de desarrollo es dejar de exportar materia prima y vender productos con más valor agregado: el país suma empleo industrial y depende menos de los precios de los productos primarios. La madera muestra ese camino, con más de 20 laminadoras que exportan. Pero el cambio tiene obstáculos: el árbol tarda entre 7 y 15 años en dar ingresos y pocos bancos prestan a ese plazo. Además, un guaraní fuerte sube los costos medidos en dólares y resta competitividad. Las plantaciones ocupan solo 0,9 % del territorio, así que crecer sin presionar el bosque nativo depende de plantar más.",
+  "datos": [
+   [
+    "99 %",
+    "Volumen forestal exportado que sale industrializado"
+   ],
+   [
+    "139.000 t",
+    "Exportadas hasta septiembre de 2026"
+   ],
+   [
+    "> US$ 50 M",
+    "Exportaciones del primer semestre, a 50 países"
+   ],
+   [
+    "> 20",
+    "Laminadoras enfocadas en la exportación"
+   ],
+   [
+    "US$ 300 M",
+    "Dos proyectos de capital: US$ 200 M de una plataforma forestal y US$ 100 M del Banco Mundial a través de la AFD"
+   ],
+   [
+    "7 a 15 años",
+    "Plazo de crédito que necesita el ciclo forestal"
+   ],
+   [
+    "0,9 %",
+    "Territorio con plantaciones forestales (más de 350.000 ha)"
+   ]
+  ],
+  "clave": [
+   "99 %",
+   "de la madera exportada sale procesada"
+  ],
+  "fig": {
+   "k": "oalp",
+   "s": 35
+  },
+  "cap": "Más plantas industriales, bosques plantados y técnicos aumentan la capacidad productiva: la OALP se desplaza a la derecha y crece el producto potencial.",
+  "pasos": [
+   "Las empresas invierten en laminadoras y tableros",
+   "La madera se procesa en el país antes de exportarse",
+   "Cada tonelada exportada incorpora más trabajo y tecnología",
+   "Aumentan el empleo industrial y el ingreso de divisas",
+   "El país diversifica sus exportaciones y depende menos de productos primarios"
+  ],
+  "conceptos": [
+   [
+    "Valor agregado",
+    "Lo que cada etapa de producción suma al valor de los insumos."
+   ],
+   [
+    "Diversificación de exportaciones",
+    "Vender más tipos de productos a más mercados para reducir riesgos."
+   ],
+   [
+    "Competitividad",
+    "Capacidad de vender en el exterior a un precio y una calidad atractivos."
+   ],
+   [
+    "Costo de la mediterraneidad",
+    "Gasto extra de transporte por no tener salida al mar."
+   ]
+  ],
+  "diagramas": [
+   "politicas-oferta",
+   "exportaciones",
+   "tipo-cambio"
+  ],
+  "rel": [
+   "soja-molienda-record",
+   "exportaciones-rediex",
+   "deforestacion-chaco"
+  ],
+  "pregunta": {
+   "q": "¿Por qué un guaraní más fuerte perjudica a los exportadores de madera?",
+   "opts": [
+    "Porque sus costos en guaraníes pesan más frente a lo que cobran en dólares",
+    "Porque los compradores extranjeros pagan impuestos más altos",
+    "Porque sube el precio mundial de la madera",
+    "Porque baja el costo de los fletes"
+   ],
+   "ok": 0,
+   "fb": "Cobran en dólares y pagan salarios y servicios en guaraníes: cada dólar les rinde menos guaraníes y su margen se achica."
+  },
+  "evaluacion": {
+   "ganan": [
+    [
+     "Industrias madereras y sus trabajadores",
+     "Procesar en el país genera más empleo por tonelada que vender troncos."
+    ],
+    [
+     "Dueños de plantaciones",
+     "Tienen más compradores locales y nuevos mercados posibles, como Japón."
+    ]
+   ],
+   "pierden": [
+    [
+     "Exportadores con márgenes chicos",
+     "El dólar bajo y los fletes les restan competitividad."
+    ],
+    [
+     "Ambiente, si faltan controles",
+     "Más demanda de madera puede presionar el bosque nativo si no se certifica el origen."
+    ]
+   ],
+   "corto": "El sector sigue exportando, pero con márgenes ajustados por el dólar y la logística.",
+   "largo": "Con crédito largo, trazabilidad y más plantaciones puede ser una fuente estable de divisas y empleo; sin eso, el crecimiento se frena.",
+   "supuestos": [
+    "Que se concreten los proyectos de inversión anunciados",
+    "Que la madera nueva venga de plantaciones y no del bosque nativo"
+   ],
+   "conclusion": "Exportar madera procesada es un paso de desarrollo mejor que vender troncos, pero su monto todavía es chico y depende de financiamiento, transporte y control ambiental."
+  },
+  "mas": [],
+  "foto": "madera-1"
+ },
+ {
+  "id": "kuntur-contrato-ande",
+  "fecha": "2026-12-26",
+  "medio": "Última Hora",
+  "url": "https://www.ultimahora.com/contrato-con-la-ande-permite-a-kuntur-retirarse-sin-dar-motivos",
+  "opinion": false,
+  "titulo": "Un centro de datos de IA usará hasta 286 MW: qué dice (y qué no dice) su contrato con la ANDE",
+  "unidad": "micro",
+  "tema": "2.10",
+  "kc": "intervencion",
+  "sector": [
+   "energia"
+  ],
+  "resumen": "La ANDE firmó un contrato de 15 años para vender hasta 286 MW a Kuntur SA, que planea un centro de datos de inteligencia artificial en Yguazú. Según Última Hora, que accedió al documento, la empresa puede retirarse sin dar motivos y la ANDE no tiene un derecho equivalente. A cambio, Kuntur debe pagar toda la potencia reservada y al menos el 80 % de la energía asociada, aunque no la consuma. El contrato no identifica a los accionistas ni fija compromisos de inversión o empleo.",
+  "contexto": "En un contrato largo, una parte suele saber más que la otra: la empresa conoce sus planes, sus dueños y su capacidad de pago mejor que la ANDE. Eso es información asimétrica. Las garantías, los pagos mínimos y las auditorías sirven para reducir ese riesgo, y aquí hay discusión sobre si alcanzan: la garantía completa sería de unos US$ 26,2 millones, cerca de una quinta parte del mayor costo de salida que calcula el diario. También hay un costo de oportunidad: la potencia reservada para el centro no queda libre para otras industrias u hogares. Dos organizaciones citadas sostienen que la tarifa está por debajo del costo técnico de la ANDE; el presidente de Kuntur afirma que pagará 50 % más que las industrias actuales.",
+  "datos": [
+   [
+    "286 MW",
+    "Potencia máxima desde abril de 2029 (6 MW desde diciembre de 2026)"
+   ],
+   [
+    "15 años",
+    "Duración del contrato"
+   ],
+   [
+    "80 %",
+    "Energía mínima que debe pagar, la use o no"
+   ],
+   [
+    "US$ 104,7 M",
+    "Factura mínima por año a plena potencia, según el diario"
+   ],
+   [
+    "US$ 48,91/MWh",
+    "Promedio en 220 kV informado por la ANDE, a plena carga"
+   ],
+   [
+    "US$ 63,4/MWh",
+    "Tarifa técnica según Itaipú Causa Nacional e Itaipú es también soberanía"
+   ],
+   [
+    "US$ 26,2 M",
+    "Garantía de tres meses de consumo"
+   ]
+  ],
+  "clave": [
+   "286 MW",
+   "reservados para un solo cliente"
+  ],
+  "fig": {
+   "k": "barras",
+   "u": "US$ M que pagaría Kuntur por irse, según la fecha del aviso",
+   "rows": [
+    [
+     "Setiembre 2027",
+     0.9
+    ],
+    [
+     "Octubre 2027",
+     41.4
+    ],
+    [
+     "Octubre 2030",
+     131.1,
+     1
+    ]
+   ]
+  },
+  "cap": "Cálculos de Última Hora con las tarifas del contrato. Avisar antes del 30 de setiembre sale mucho más barato que hacerlo un mes después: el incentivo cambia según la fecha.",
+  "pasos": [
+   "Una empresa pide mucha energía por 15 años",
+   "La ANDE no conoce del todo a sus dueños ni sus planes",
+   "El contrato exige pagos mínimos y una garantía",
+   "La empresa conserva la opción de retirarse",
+   "Si se va, la ANDE cobra una penalidad, pero asume parte del riesgo"
+  ],
+  "conceptos": [
+   [
+    "Información asimétrica",
+    "Una parte de la transacción sabe más que la otra."
+   ],
+   [
+    "Riesgo moral",
+    "Tomar más riesgo porque otro paga parte de las consecuencias."
+   ],
+   [
+    "Costo de oportunidad",
+    "Lo que se deja de hacer con un recurso al destinarlo a otro uso."
+   ],
+   [
+    "Contrato «tome o pague»",
+    "El comprador paga un mínimo aunque no consuma el producto."
+   ]
+  ],
+  "diagramas": [
+   "oferta-demanda",
+   "monopolio"
+  ],
+  "rel": [
+   "ande-tarifa",
+   "consumo-electrico",
+   "uranio-ia"
+  ],
+  "pregunta": {
+   "q": "¿Qué cláusula reduce el problema de información asimétrica para la ANDE?",
+   "opts": [
+    "Exigir una garantía y un pago mínimo antes de entregar la energía",
+    "Permitir que la empresa se retire sin dar motivos",
+    "No identificar a los accionistas de la empresa",
+    "Impedir que los técnicos entren sin autorización"
+   ],
+   "ok": 0,
+   "fb": "La garantía y el pago mínimo obligan a la empresa a mostrar que puede cumplir y cubren parte de la pérdida si se retira."
+  },
+  "evaluacion": {
+   "ganan": [
+    [
+     "Kuntur",
+     "Se asegura energía por 15 años y puede salir pagando una penalidad."
+    ],
+    [
+     "ANDE",
+     "Suma un cliente grande con pago mínimo y recibe sin costo la ampliación de la subestación Yguazú."
+    ]
+   ],
+   "pierden": [
+    [
+     "Otros usuarios, si falta energía",
+     "El contrato no fija prioridades entre hogares, industrias y centros de datos."
+    ],
+    [
+     "Contribuyentes",
+     "Si la tarifa no cubre el costo real, la diferencia recae en la empresa estatal."
+    ]
+   ],
+   "corto": "La demanda inicial es chica (6 MW); lo urgente es que se cumplan los pagos y la garantía.",
+   "largo": "Desde 2029 usaría 286 MW en un país cuya energía disponible se achica; el beneficio depende del precio, del empleo que genere y de que haya oferta suficiente.",
+   "supuestos": [
+    "Los costos de salida son cálculos del diario, no cifras de la ANDE",
+    "No se encontró información pública que confirme el depósito inicial ni la lista de financistas"
+   ],
+   "conclusion": "Vender energía a un cliente grande puede convenir, y los pagos mínimos protegen a la ANDE; con más transparencia sobre los dueños y reglas para una escasez, el riesgo público sería menor."
+  },
+  "mas": [],
+  "foto": "datos-1"
+ },
+ {
+  "id": "extracciones-cajeros-nov",
+  "fecha": "2026-12-26",
+  "medio": "MarketData",
+  "url": "https://marketdata.com.py/noticias/nacionales/extracciones-en-cajeros-aumentan-167-en-noviembre-y-superan-los-g-3-billones-158002/",
+  "opinion": false,
+  "inst": [
+   "bcp"
+  ],
+  "titulo": "Los retiros de efectivo saltan 16,7 % en noviembre: ¿la gente prefiere tener billetes?",
+  "unidad": "macro",
+  "tema": "3.5",
+  "kc": "cambio",
+  "resumen": "En noviembre se retiraron G. 3,07 billones de los cajeros automáticos, 16,7 % más que en octubre, según datos del BCP que publica MarketData. Hubo 3,76 millones de extracciones y el retiro promedio subió de G. 772.788 a G. 818.480. En el mismo mes, los pagos con QR bajaron 7,2 % en cantidad. El medio aclara que es pronto para hablar de un cambio de preferencias.",
+  "contexto": "El dinero se puede tener en efectivo o en depósitos. Cuando la gente quiere más billetes, los bancos tienen que entregar parte de sus reservas y les queda menos margen para prestar. Noviembre fue el mes en que el BCP intervino Ueno Bank, así que la desconfianza o la falta de acceso a una cuenta son explicaciones posibles, pero el artículo no lo afirma. Además hay un problema con los datos: desde octubre las estadísticas no incluyen a la procesadora Upay, por lo que comparar con meses anteriores tiene límites.",
+  "datos": [
+   [
+    "G. 3,07 billones",
+    "Efectivo retirado en noviembre (US$ 497,4 M)"
+   ],
+   [
+    "+16,7 %",
+    "Aumento frente a octubre (G. 2,64 billones)"
+   ],
+   [
+    "3,76 M",
+    "Extracciones, 10,2 % más que en octubre"
+   ],
+   [
+    "G. 818.480",
+    "Retiro promedio (+5,9 %)"
+   ],
+   [
+    "97,2 %",
+    "Parte retirada con tarjetas de débito"
+   ],
+   [
+    "−7,2 %",
+    "Cantidad de pagos con QR frente a octubre (−1,8 % en monto)"
+   ]
+  ],
+  "clave": [
+   "+16,7 %",
+   "efectivo retirado en noviembre"
+  ],
+  "fig": {
+   "k": "barras",
+   "u": "G. billones retirados de cajeros",
+   "rows": [
+    [
+     "Octubre 2026",
+     2.64
+    ],
+    [
+     "Noviembre 2026",
+     3.07,
+     1
+    ]
+   ]
+  },
+  "cap": "El monto retirado creció más que la cantidad de retiros: hubo más extracciones y cada una fue más grande.",
+  "pasos": [
+   "Las personas retiran más efectivo de sus cuentas",
+   "Los bancos entregan billetes y bajan sus reservas",
+   "Les queda menos margen para dar créditos",
+   "Si faltara liquidez, las tasas entre bancos tenderían a subir",
+   "El banco central puede inyectar liquidez para mantener su tasa"
+  ],
+  "conceptos": [
+   [
+    "Demanda de dinero",
+    "Cuánto dinero quieren tener las personas para comprar, por precaución o por falta de mejores opciones."
+   ],
+   [
+    "Liquidez",
+    "Facilidad para usar un activo como medio de pago; el efectivo es el más líquido."
+   ],
+   [
+    "Reservas bancarias",
+    "Dinero que los bancos mantienen disponible y no prestan."
+   ],
+   [
+    "Correlación y causalidad",
+    "Que dos hechos ocurran juntos no prueba que uno cause el otro."
+   ]
+  ],
+  "diagramas": [
+   "politica-monetaria"
+  ],
+  "rel": [
+   "pagos-bancard",
+   "ueno-intervencion",
+   "encaje-ueno"
+  ],
+  "pregunta": {
+   "q": "Si aumenta la demanda de dinero y el banco central no cambia la oferta, ¿qué pasa con la tasa de interés?",
+   "opts": [
+    "Tiende a subir",
+    "Tiende a bajar",
+    "No puede cambiar",
+    "Se vuelve negativa"
+   ],
+   "ok": 0,
+   "fb": "La demanda de dinero se desplaza a la derecha; con una oferta fija, la tasa de equilibrio sube. El BCP puede evitarlo aumentando la liquidez."
+  },
+  "evaluacion": {
+   "ganan": [
+    [
+     "Personas sin acceso a su cuenta o app",
+     "El efectivo les permite seguir comprando."
+    ],
+    [
+     "Comercios que solo cobran en efectivo",
+     "Venden a clientes que antes pagaban con QR."
+    ]
+   ],
+   "pierden": [
+    [
+     "Bancos",
+     "Pierden depósitos que podrían prestar."
+    ],
+    [
+     "DNIT",
+     "Los pagos en efectivo dejan menos rastro y facilitan la informalidad."
+    ]
+   ],
+   "corto": "Más uso de billetes y algo menos de pagos digitales.",
+   "largo": "Si vuelve la confianza, el efectivo retorna a los bancos; si no, el crédito se encarece y se frena la digitalización.",
+   "supuestos": [
+    "Un solo mes no alcanza para hablar de tendencia",
+    "Los datos no incluyen a Upay"
+   ],
+   "conclusion": "El salto es llamativo y coincide con la crisis de Ueno, pero no prueba la causa: hacen falta los datos de diciembre y de enero."
+  },
+  "mas": [],
+  "foto": "cajero-1"
+ },
+ {
+  "id": "ipp-noviembre",
+  "fecha": "2026-12-26",
+  "medio": "MarketData",
+  "url": "https://marketdata.com.py/noticias/precios-del-productor-vuelven-a-subir-tras-nueve-meses-de-caidas-impulsados-por-bienes-importados-158028/",
+  "titulo": "Producir vuelve a costar más: los precios del productor suben 1,4 % en noviembre por los bienes importados",
+  "unidad": "macro",
+  "tema": "3.3",
+  "kc": "cambio",
+  "inst": [
+   "bcp"
+  ],
+  "sector": [
+   "industria"
+  ],
+  "resumen": "El Índice de Precios del Productor (IPP) subió 1,4 % en noviembre, su mayor alza mensual del año, según MarketData con datos del BCP. Frente a un año antes aumentó 0,2 %, después de nueve meses seguidos de variaciones negativas. El motor fueron los bienes importados (+2,9 % en el mes); los nacionales subieron 0,6 %.",
+  "contexto": "El IPP mide los precios en la etapa del productor y del importador, antes de que los bienes lleguen al consumidor. Por eso sirve como señal temprana de presiones sobre la inflación. MarketData relaciona el dato con la depreciación del guaraní de los últimos meses: con un dólar más caro, los insumos y las máquinas de afuera cuestan más guaraníes. Si las empresas trasladan ese costo a sus precios, aparece una inflación de costos, que en el modelo DA-OA se ve como un desplazamiento de la OACP a la izquierda. Pero el traslado no es automático: con una demanda débil, muchas empresas prefieren ganar menos antes que perder ventas.",
+  "datos": [
+   [
+    "1,4 %",
+    "Variación mensual del IPP en noviembre (−0,1 % en octubre)"
+   ],
+   [
+    "0,2 %",
+    "Variación interanual del IPP (−1,1 % en octubre)"
+   ],
+   [
+    "+2,9 %",
+    "Precios de los productos importados en el mes"
+   ],
+   [
+    "+0,6 %",
+    "Precios de los productos nacionales en el mes (−0,8 % interanual)"
+   ],
+   [
+    "+9,1 %",
+    "Equipos de transporte importados, en el mes"
+   ],
+   [
+    "+3,7 %",
+    "Maquinarias y equipos importados, en el mes"
+   ],
+   [
+    "0,6 %",
+    "Inflación al consumidor (IPC) en el mismo mes"
+   ]
+  ],
+  "clave": [
+   "1,4 %",
+   "subieron en un mes los precios del productor"
+  ],
+  "fig": {
+   "k": "macro",
+   "mueve": "O",
+   "dir": -1
+  },
+  "cap": "Si los insumos importados cuestan más, producir es más caro: la OACP se desplaza a la izquierda, sube el nivel de precios y baja el PIB real. El tamaño del efecto depende de cuánto trasladen las empresas.",
+  "pasos": [
+   "El guaraní se deprecia frente al dólar",
+   "Los insumos y las máquinas importadas cuestan más guaraníes",
+   "Suben los costos de producción de las empresas",
+   "La OACP se desplaza a la izquierda",
+   "Presión al alza sobre los precios al consumidor y menos producción"
+  ],
+  "conceptos": [
+   [
+    "Índice de Precios del Productor (IPP)",
+    "Mide cómo cambian los precios en la etapa del productor y del importador, antes del consumidor."
+   ],
+   [
+    "Inflación de costos",
+    "Suba general de precios causada por un aumento de los costos de producción."
+   ],
+   [
+    "Traslado a precios",
+    "Parte de un aumento de costos que la empresa pasa al precio que paga el consumidor."
+   ],
+   [
+    "Depreciación",
+    "Pérdida de valor de una moneda frente a otra en un sistema de tipo de cambio flexible."
+   ]
+  ],
+  "diagramas": [
+   "da-oa-oacp",
+   "tipo-cambio"
+  ],
+  "rel": [
+   "inflacion-nov",
+   "tpm-diciembre",
+   "dolar-escenarios-2027",
+   "costo-politica-monetaria-nov"
+  ],
+  "pregunta": {
+   "q": "¿Cómo se muestra en el modelo DA-OA un aumento general del costo de los insumos importados?",
+   "opts": [
+    "La OACP se desplaza a la izquierda",
+    "La DA se desplaza a la derecha",
+    "La OACP se desplaza a la derecha",
+    "Hay un movimiento a lo largo de la OACP, sin que ninguna curva se mueva"
+   ],
+   "ok": 0,
+   "fb": "Los costos de producción determinan la OACP. Si suben, las empresas ofrecen menos a cada nivel de precios: la curva se desplaza a la izquierda."
+  },
+  "evaluacion": {
+   "ganan": [
+    [
+     "Productores agrícolas nacionales",
+     "Los precios de la agricultura y horticultura subieron 3,8 % en el mes: reciben más por lo que venden."
+    ],
+    [
+     "Productores que compiten con importaciones",
+     "Si lo importado se encarece, sus productos resultan relativamente más baratos."
+    ]
+   ],
+   "pierden": [
+    [
+     "Empresas que usan insumos o máquinas importadas",
+     "Suben sus costos y se achica su margen si no pueden subir los precios."
+    ],
+    [
+     "Consumidores",
+     "Pagan más si las empresas trasladan los mayores costos."
+    ]
+   ],
+   "corto": "Las empresas eligen entre subir precios o ganar menos; con el consumo débil, el traslado puede ser parcial.",
+   "largo": "Si el alza de costos continúa, puede frenar la inversión en maquinaria y llegar a la inflación, lo que influiría en las decisiones del BCP en 2027.",
+   "supuestos": [
+    "Que el dólar no vuelva a bajar con fuerza",
+    "Que la demanda permita trasladar parte de los costos",
+    "Que el alza de noviembre no sea un hecho aislado"
+   ],
+   "conclusion": "Es una señal de alerta, no una prueba de que la inflación se vaya a acelerar: fue un solo mes, el alza interanual es de apenas 0,2 % y los productos nacionales siguen más baratos que hace un año."
+  },
+  "foto": "fabrica-1"
+ },
+ {
+  "id": "mipymes-ventas-diciembre",
+  "fecha": "2026-12-26",
+  "medio": "La Nación",
+  "url": "https://www.lanacion.com.py/negocios/2026/12/26/mipymes-reportan-caidas-de-hasta-50-en-las-ventas/",
+  "mas": [
+   [
+    "La Nación",
+    "https://www.lanacion.com.py/negocios/2026/12/24/bares-y-restaurantes-cerrarian-el-2026-con-una-caida-de-hasta-35-en-su-facturacion/",
+    "2026-12-25"
+   ]
+  ],
+  "titulo": "La ropa cae hasta 50 % y la comida menos de 10 %: qué se deja de comprar cuando el dinero no alcanza",
+  "unidad": "micro",
+  "tema": "2.5",
+  "kc": "eleccion",
+  "sector": [
+   "comercio"
+  ],
+  "resumen": "Las ventas de algunas mipymes, como las textiles, cayeron hasta 50 % en diciembre, mientras que en productos de primera necesidad la baja en el comercio minorista sería de 8 % a 10 %, estimó Luis Tavella, de Fedemipymes, en La Nación. Los bares facturan cerca de 20 % menos que en diciembre de 2025, según su gremio. Tavella culpa a la crisis de Ueno, la tormenta y la inundación.",
+  "contexto": "Cuando un hogar tiene menos ingreso o teme perderlo, no recorta todo por igual. Los alimentos básicos son bienes necesarios: su demanda responde poco al ingreso (elasticidad ingreso entre 0 y 1). La ropa nueva y las salidas se pueden postergar, y su demanda responde más. Los datos encajan con esa idea, pero no alcanzan para calcular la elasticidad: falta saber cuánto cayó el ingreso, y parte de la baja se debe a locales sin luz o inundados. A las mipymes se les suma un problema de crédito: cerca de la mitad está fuera del sistema financiero, según Tavella.",
+  "datos": [
+   [
+    "−50 %",
+    "Caída máxima de ventas en rubros como el textil, en diciembre (Fedemipymes)"
+   ],
+   [
+    "−8 a −10 %",
+    "Caída estimada en productos de primera necesidad en el comercio minorista"
+   ],
+   [
+    "≈ −20 %",
+    "Facturación de bares en diciembre frente a 2025 (Asobar)"
+   ],
+   [
+    "−30 a −35 %",
+    "Caída de la facturación anual que estiman los bares"
+   ],
+   [
+    "≈ 50 %",
+    "Mipymes que están fuera del sistema financiero"
+   ],
+   [
+    "36 meses",
+    "Plazo mínimo de crédito que pide el gremio, con 6 meses de gracia"
+   ]
+  ],
+  "clave": [
+   "−50 %",
+   "ventas de ropa en algunas mipymes en diciembre"
+  ],
+  "fig": {
+   "k": "barras",
+   "u": "% de caída",
+   "rows": [
+    [
+     "Textil (hasta)",
+     50,
+     1
+    ],
+    [
+     "Bares (aprox.)",
+     20
+    ],
+    [
+     "Primera necesidad (hasta)",
+     10
+    ]
+   ]
+  },
+  "cap": "Caída de ventas de diciembre según los gremios: lo que se puede postergar cae mucho más que los productos de primera necesidad.",
+  "pasos": [
+   "Ueno y el temporal reducen ingresos y confianza",
+   "Los hogares protegen el gasto en comida",
+   "Postergan ropa y salidas",
+   "La demanda de bienes no esenciales se desplaza mucho a la izquierda",
+   "Las mipymes de esos rubros venden menos y necesitan crédito"
+  ],
+  "conceptos": [
+   [
+    "Elasticidad ingreso de la demanda (YED)",
+    "Cuánto cambia la cantidad demandada cuando cambia el ingreso."
+   ],
+   [
+    "Bien necesario",
+    "Bien normal cuya demanda cambia poco con el ingreso (YED entre 0 y 1)."
+   ],
+   [
+    "Bien de lujo",
+    "Bien cuya demanda cambia más que el ingreso (YED mayor que 1)."
+   ],
+   [
+    "Ceteris paribus",
+    "Suponer que todo lo demás queda igual; aquí no se cumple, porque también hubo cortes de luz."
+   ]
+  ],
+  "diagramas": [
+   "oferta-demanda",
+   "da-oa-da"
+  ],
+  "rel": [
+   "consumo-cae",
+   "apagon-ande-temporal",
+   "mipymes-fogapy",
+   "confianza-consumidor-nov"
+  ],
+  "pregunta": {
+   "q": "¿Qué dato falta para calcular la elasticidad ingreso de la demanda de ropa?",
+   "opts": [
+    "Cuánto cambió, en porcentaje, el ingreso de los consumidores",
+    "El precio del cemento",
+    "La tasa del BCP",
+    "El número de tiendas de ropa"
+   ],
+   "ok": 0,
+   "fb": "La YED es el cambio porcentual de la cantidad demandada dividido por el cambio porcentual del ingreso. Sin el segundo dato no se puede calcular."
+  },
+  "evaluacion": {
+   "ganan": [
+    [
+     "Vendedores de productos básicos",
+     "Pierden menos, porque su demanda es más estable."
+    ]
+   ],
+   "pierden": [
+    [
+     "Mipymes de ropa y gastronomía",
+     "Pierden ventas justo en su mejor mes."
+    ],
+    [
+     "Trabajadores de esos rubros",
+     "Sus empleos dependen de que las ventas se recuperen."
+    ]
+   ],
+   "corto": "El gremio espera un primer trimestre con poco movimiento, que podría alargarse a seis meses por las inundaciones.",
+   "largo": "Si vuelven los ingresos y la confianza, los rubros no esenciales pueden rebotar más; sin crédito, algunas mipymes pueden cerrar antes.",
+   "supuestos": [
+    "Que las estimaciones de los gremios representen a todo el sector",
+    "Que la baja venga de los ingresos y la confianza, y no solo de los locales cerrados"
+   ],
+   "conclusion": "La caída desigual es coherente con la teoría de la elasticidad ingreso, aunque aquí se mezclan demanda y oferta. Un crédito blando ayuda a sobrevivir, pero no reemplaza a los clientes."
+  },
+  "foto": "ropa-2"
+ },
+ {
   "id": "costo-politica-monetaria-nov",
   "fecha": "2026-12-25",
   "medio": "ABC Color",
@@ -1212,7 +1907,7 @@
  },
  {
   "id": "inversiones-record-incentivos",
-  "fecha": "2026-12-24",
+  "fecha": "2026-12-28",
   "medio": "Revista Plus",
   "url": "https://revistaplus.com.py/2026/12/24/inversiones-aprobadas-superan-los-us-2-167-millones-y-marcan-un-record-historico/",
   "titulo": "Récord de inversiones con incentivos fiscales: US$ 2.167 millones aprobados, pero todavía en el papel",
@@ -1222,7 +1917,7 @@
   "sector": [
    "industria"
   ],
-  "resumen": "El Consejo de Inversiones autorizó 207 proyectos por US$ 2.167,2 millones en 2026, el mayor número y el mayor monto desde que existe el régimen de incentivos fiscales, según Revista Plus. Prevén 5.881 empleos y el 88,9 % del capital es nacional. En la última sesión del año se aprobaron 15 proyectos que suman el 64 % del total.",
+  "resumen": "El Consejo de Inversiones autorizó 207 proyectos por US$ 2.167,2 millones en 2026, el mayor número y el mayor monto desde que existe el régimen de incentivos fiscales, según Revista Plus. Prevén 5.881 empleos y el 88,9 % del capital es nacional. En la última sesión del año se aprobaron 15 proyectos que suman el 64 % del total. El viceministro de Industria, Javier Viveros, calcula en cerca de 85 % la parte de capital nacional y destaca una fábrica de vidrio de US$ 85 millones y un proyecto avícola de US$ 150 millones (La Nación, 28 dic).",
   "contexto": "El régimen baja impuestos a quien invierte para que las empresas amplíen su capacidad. Es una política del lado de la oferta: si las inversiones se concretan, la economía puede producir más y la OALP se desplaza a la derecha. Pero hay tres cuidados. Los montos son proyectados, no ejecutados. El récord depende mucho de una sola tanda: 15 proyectos por US$ 1.387,7 millones que prevén solo 381 empleos, es decir, inversiones que usan mucho capital y poco trabajo. Y cada incentivo es un impuesto que el Estado deja de cobrar, justo cuando el déficit es alto y se discute si revisar las exoneraciones.",
   "datos": [
    [
@@ -1334,7 +2029,14 @@
    ],
    "conclusion": "El récord muestra interés por invertir, sobre todo de empresarios locales, pero no es todavía producción ni empleo: hay que comparar lo ejecutado con los impuestos que el Estado dejó de cobrar."
   },
-  "foto": "asuncion-1"
+  "foto": "asuncion-1",
+  "mas": [
+   [
+    "La Nación",
+    "https://www.lanacion.com.py/negocios/2026/12/28/paraguay-batio-record-de-inversiones-industriales-y-exportaciones-de-maquila-durante-2026/",
+    "2026-12-28"
+   ]
+  ]
  },
  {
   "id": "reservas-diciembre-2026",
@@ -3361,7 +4063,7 @@
  },
  {
   "id": "caja-fiscal-nov",
-  "fecha": "2026-12-18",
+  "fecha": "2026-12-27",
   "medio": "ABC Color",
   "url": "https://www.abc.com.py/economia/2026/12/18/agujero-de-la-caja-fiscal-crece-y-llego-a-us-361-millones-en-once-meses/",
   "titulo": "La Caja Fiscal pierde US$ 1,1 millones por día: el déficit ya suma G. 2,26 billones en once meses",
@@ -3371,7 +4073,7 @@
   "inst": [
    "mef"
   ],
-  "resumen": "Según un informe del MEF citado por ABC Color, la caja de jubilaciones del sector público (Caja Fiscal) acumuló de enero a noviembre un déficit de G. 2,26 billones (unos US$ 361 millones): los aportes sumaron G. 3,64 billones y los pagos, G. 5,90 billones. En noviembre el saldo negativo fue de G. 197.811 millones, apenas menor que en octubre. Además, unos US$ 40 millones del fondo estaban invertidos en Ueno.",
+  "resumen": "Según un informe del MEF citado por ABC Color, la caja de jubilaciones del sector público (Caja Fiscal) acumuló de enero a noviembre un déficit de G. 2,26 billones (unos US$ 361 millones): los aportes sumaron G. 3,64 billones y los pagos, G. 5,90 billones. En noviembre el saldo negativo fue de G. 197.811 millones, apenas menor que en octubre. Además, unos US$ 40 millones del fondo estaban invertidos en Ueno. En una década el problema se agrandó: entre 2016 y 2025 los gastos subieron 164,7 % y los ingresos 85,2 %, y el déficit anual pasó de G. 429.061 millones a G. 2,5 billones (Última Hora, 27 dic).",
   "contexto": "La Caja Fiscal paga las jubilaciones de funcionarios públicos, docentes, militares y policías; como los aportes no alcanzan, la diferencia se cubre con impuestos generales del Presupuesto. Los sectores más deficitarios son militares (72 %), policías (59 %) y magisterio (45 %). La reforma aplicada este año redujo un poco la brecha (del 43 % en mayo al 38 % acumulado), pero el déficit diario sigue en US$ 1,1 millones. En dólares el agujero creció 8 % frente a 2025 porque el guaraní se apreció, aunque en guaraníes es algo menor (G. 2,33 billones un año antes). Para la política fiscal es un gasto difícil de recortar que presiona el déficit y la deuda.",
   "datos": [
    [
@@ -3405,6 +4107,14 @@
    [
     "87.340",
     "Jubilados (74.881) y pensionados (12.459)"
+   ],
+   [
+    "+164,7 % / +85,2 %",
+    "Gastos / ingresos de la Caja Fiscal entre 2016 y 2025 (MEF, vía Última Hora)"
+   ],
+   [
+    "G. 429.061 M → G. 2,5 billones",
+    "Déficit anual en 2016 y en 2025"
    ]
   ],
   "clave": [
@@ -3521,7 +4231,14 @@
    ],
    "conclusion": "La reforma de 2026 redujo un poco la brecha, pero no la cierra: es un problema de equidad entre generaciones y de sostenibilidad fiscal que exige decisiones más profundas."
   },
-  "foto": "mayores-2"
+  "foto": "mayores-2",
+  "mas": [
+   [
+    "Última Hora",
+    "https://www.ultimahora.com/los-gastos-de-la-caja-fiscal-crecieron-casi-el-doble-que-sus-ingresos-en-la-ultima-decada",
+    "2026-12-27"
+   ]
+  ]
  },
  {
   "id": "confianza-consumidor-nov",

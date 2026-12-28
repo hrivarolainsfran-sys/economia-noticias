@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27",
+ "actualizado": "2026-12-28",
  "indicadores": [
   {
    "n": "Tasa del BCP",
@@ -477,6 +477,11 @@
     "27 dic",
     "César Barreto estima que el déficit de Ueno podría rondar los US$ 2.500 millones.",
     "ueno-deficit-bcp-12-7"
+   ],
+   [
+    "27 dic",
+    "Cerca del 90 % del fideicomiso de la fusión de Ueno no se pudo transferir a otros bancos.",
+    "ueno-plan-fusion"
    ]
   ],
   "lentes": [
@@ -495,6 +500,705 @@
   ]
  },
  "noticias": [
+  {
+   "id": "fletes-inundacion-importaciones",
+   "fecha": "2026-12-28",
+   "medio": "ABC Color",
+   "url": "https://www.abc.com.py/economia/2026/12/28/inundaciones-encarecen-hasta-20-los-fletes-y-complican-el-ingreso-de-importaciones/",
+   "mas": [
+    [
+     "Revista Plus",
+     "https://revistaplus.com.py/2026/12/28/inundaciones-encarecen-hasta-20-los-fletes-de-importacion/",
+     "2026-12-28"
+    ],
+    [
+     "ABC Color",
+     "https://www.abc.com.py/economia/2026/12/27/asicofru-advierte-perdidas-superiores-a-g-10000-millones-por-trabas-en-paso-posadas-encarnacion/",
+     "2026-12-27"
+    ],
+    [
+     "La Tribuna",
+     "https://www.latribuna.com.py/negocios/economia/2026/12/28/trabas-en-frontera-amenazan-el-precio-de-los-alimentos/",
+     "2026-12-28"
+    ]
+   ],
+   "opinion": false,
+   "titulo": "Traer mercadería cuesta hasta 20 % más en flete: ¿quién paga el desvío, el importador o el consumidor?",
+   "unidad": "micro",
+   "tema": "2.3",
+   "kc": "escasez",
+   "inst": [
+    "dnit"
+   ],
+   "sector": [
+    "comercio"
+   ],
+   "mundo": [
+    "argentina"
+   ],
+   "resumen": "El cierre del paso Falcón–Clorinda obliga a desviar las cargas a Encarnación–Posadas: el flete sube entre 15 % y 20 % y la mercadería tarda casi ocho días más, según Iván Dumot, presidente del Centro de Importadores (ABC Color). El gremio dice que no piensa pasar ese costo a los precios. Los importadores de frutas y verduras, en cambio, ya calculan pérdidas de más de G. 10.000 millones en la frontera y advierten posibles nuevos aumentos.",
+   "contexto": "El flete es un costo de producción: si sube, la oferta se desplaza a la izquierda y el precio de equilibrio tiende a subir. Cuánto llega al consumidor depende del tiempo y del producto. Quien tiene depósitos llenos por las compras de fin de año puede esperar y achicar su ganancia. Quien vende tomate o pescado fresco no puede: la carga se pudre en la fila, que el domingo superaba los cinco kilómetros. Por eso el mismo desvío casi no se nota en unos productos y amenaza con faltantes en otros. Las promesas de no subir precios también tienen un límite: si el problema dura, cada empresa decide según sus costos y su competencia.",
+   "datos": [
+    [
+     "15 %-20 %",
+     "Aumento estimado del flete por el desvío (Centro de Importadores)"
+    ],
+    [
+     "≈ 8 días",
+     "Demora adicional de las cargas desviadas"
+    ],
+    [
+     "G. 10.000 M+",
+     "Pérdidas que estima Asicofru en el paso Posadas–Encarnación"
+    ],
+    [
+     "Más de 5 km",
+     "Fila de camiones en los accesos al puente (DNIT)"
+    ],
+    [
+     "G. 200.000",
+     "Precio desde el que se vende la caja de tomate en el Abasto, según Asicofru"
+    ],
+    [
+     "45 días",
+     "Inventario promedio de combustibles"
+    ],
+    [
+     "2.ª quincena de enero",
+     "Cuándo podrían volver a operar los puertos, según el gremio"
+    ]
+   ],
+   "clave": [
+    "15-20 %",
+    "más caro el flete de las cargas desviadas"
+   ],
+   "fig": {
+    "k": "mercado",
+    "mueve": "O",
+    "dir": -1
+   },
+   "cap": "El flete más caro sube el costo de cada unidad y desplaza la oferta (O) de productos importados a la izquierda: el precio de equilibrio tiende a subir y la cantidad, a bajar.",
+   "pasos": [
+    "La crecida cierra el paso Falcón–Clorinda",
+    "Los camiones se desvían a Encarnación–Posadas",
+    "Sube el flete y se pierden días de viaje",
+    "La oferta de productos importados se desplaza a la izquierda",
+    "Los perecederos escasean primero; el resto usa sus inventarios"
+   ],
+   "conceptos": [
+    [
+     "Costos de producción",
+     "Lo que cuesta producir o traer un bien; si suben, baja la oferta."
+    ],
+    [
+     "Traslado de costos",
+     "Parte de un aumento de costos que la empresa pasa al precio final."
+    ],
+    [
+     "Inventario",
+     "Mercadería guardada que permite seguir vendiendo cuando se corta el suministro."
+    ],
+    [
+     "Bien perecedero",
+     "Producto que se echa a perder rápido, por lo que casi no se puede almacenar."
+    ]
+   ],
+   "diagramas": [
+    "oferta-demanda",
+    "da-oa-oacp"
+   ],
+   "rel": [
+    "frutihorticolas-inundacion-importacion",
+    "soja-inundacion-logistica",
+    "cemento-inundacion"
+   ],
+   "pregunta": {
+    "q": "¿Por qué el desvío amenaza más al tomate que a los electrodomésticos?",
+    "opts": [
+     "Porque el tomate casi no se puede almacenar y los otros productos tienen inventarios altos",
+     "Porque los electrodomésticos no pagan flete",
+     "Porque la demanda de tomate se desplaza a la izquierda",
+     "Porque el Estado fija el precio de los electrodomésticos"
+    ],
+    "ok": 0,
+    "fb": "Con inventarios se puede cubrir la demanda durante semanas. Un producto perecedero depende de que lleguen cargas nuevas todo el tiempo."
+   },
+   "evaluacion": {
+    "ganan": [
+     [
+      "Productores nacionales con cosecha disponible",
+      "Compiten con menos producto importado y pueden vender a mejor precio, si logran llegar al mercado."
+     ],
+     [
+      "Transportistas que cubren la ruta larga",
+      "Los viajes son más largos y el flete se paga más caro."
+     ]
+    ],
+    "pierden": [
+     [
+      "Importadores",
+      "Pagan más flete, esperan más días y pierden mercadería en la frontera y en los puertos inundados."
+     ],
+     [
+      "Consumidores de frutas, verduras y pescado",
+      "Encuentran menos variedad y pueden pagar más."
+     ]
+    ],
+    "corto": "Los inventarios de fin de año amortiguan el golpe en la mayoría de los productos; en los perecederos la oferta cae enseguida.",
+    "largo": "Si los pasos y los puertos reabren en enero, el efecto será pasajero. Si estos cortes se repiten, convendrá tener más de una ruta y depósitos lejos de la ribera, aunque eso también cuesta.",
+    "supuestos": [
+     "Que los pasos reabran hacia fines de enero, como espera el gremio",
+     "Que los inventarios alcancen hasta entonces",
+     "Las cifras son estimaciones de los gremios, no una medición oficial"
+    ],
+    "conclusion": "Que el consumidor no pague depende menos de la voluntad de los importadores que de cuánto dure el cierre: con pocas semanas alcanza con los inventarios, pero en los alimentos frescos el ajuste ya empezó."
+   },
+   "foto": "contenedores-2"
+  },
+  {
+   "id": "aguateras-tarifa-inversion",
+   "fecha": "2026-12-28",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.py/politica_edicion_impresa/2026/12/28/segun-erssan-70-mil-familias-sufren-deficiencias-de-aguateras-privadas/",
+   "mas": [],
+   "opinion": false,
+   "titulo": "Agua barata, pero no alcanza: 70.204 familias dependen de aguateras que producen menos de lo que se necesita",
+   "unidad": "micro",
+   "tema": "2.7",
+   "kc": "intervencion",
+   "resumen": "En Paraguay hay 436 aguateras privadas y 68 no producen el agua que piden sus conexiones, según datos del ente regulador (Erssan) que publica La Nación. Eso afecta a 70.204 familias, sobre todo en el departamento Central. La presidenta del ente, Cristina Muñoz, explica que con tarifas entre las más bajas de la región es difícil recuperar una inversión.",
+   "contexto": "Llevar agua por cañerías es casi un monopolio natural: no conviene tender dos redes en la misma calle, así que cada barrio depende de una sola empresa. Por eso el Estado regula la tarifa, para que no se cobre de más. Pero una tarifa muy baja también tiene un costo. Si no cubre la inversión, la empresa no perfora pozos nuevos ni compra generadores, y la cantidad ofrecida queda por debajo de la demandada. Muñoz da un ejemplo: sistemas pensados para 300 familias hoy atienden a 1.000. El dilema es de equidad: los usuarios son familias humildes y una suba les pesa mucho, pero quedarse sin agua también. Clausurar a las que fallan tampoco ayuda, porque dejaría a más gente sin servicio.",
+   "datos": [
+    [
+     "436",
+     "Aguateras privadas en el país"
+    ],
+    [
+     "68",
+     "No producen el agua que necesitan sus conexiones"
+    ],
+    [
+     "70.204",
+     "Familias afectadas"
+    ],
+    [
+     "Hasta 4 veces menos",
+     "Lo que producen algunas frente a lo requerido"
+    ],
+    [
+     "4.800",
+     "Usuarios de una sola aguatera con problemas en San Lorenzo"
+    ],
+    [
+     "300 → 1.000",
+     "Familias previstas y familias atendidas hoy, en el ejemplo de la Erssan"
+    ]
+   ],
+   "clave": [
+    "70.204",
+    "familias con un servicio de agua insuficiente"
+   ],
+   "fig": {
+    "k": "barras",
+    "u": "aguateras privadas",
+    "rows": [
+     [
+      "Total del país",
+      436
+     ],
+     [
+      "No cubren la demanda",
+      68,
+      1
+     ]
+    ]
+   },
+   "cap": "De 436 aguateras privadas, 68 no producen lo que piden sus usuarios. Una tarifa regulada por debajo de lo que cuesta ampliar el servicio funciona como un precio máximo: se demanda más de lo que se ofrece.",
+   "pasos": [
+    "El Estado regula una tarifa baja para que el agua sea accesible",
+    "La población de Central crece y pide más conexiones",
+    "Con esa tarifa cuesta recuperar la inversión en pozos y redes",
+    "La producción no crece al ritmo de la demanda",
+    "Aparecen cortes y baja presión: hay exceso de demanda"
+   ],
+   "conceptos": [
+    [
+     "Precio máximo",
+     "Precio tope fijado por el Estado; si está por debajo del de equilibrio, genera escasez."
+    ],
+    [
+     "Monopolio natural",
+     "Mercado en el que una sola empresa abastece a menor costo que varias."
+    ],
+    [
+     "Exceso de demanda",
+     "Se quiere comprar más de lo que se ofrece a ese precio."
+    ],
+    [
+     "Ente regulador",
+     "Organismo que controla tarifas y calidad de un servicio."
+    ]
+   ],
+   "diagramas": [
+    "monopolio",
+    "oferta-demanda"
+   ],
+   "rel": [
+    "ande-tarifa",
+    "desague-pluvial-asuncion"
+   ],
+   "pregunta": {
+    "q": "¿Qué efecto puede tener una tarifa de agua fijada por debajo del costo de ampliar el servicio?",
+    "opts": [
+     "Menos inversión y, con el tiempo, menos agua de la que se demanda",
+     "Más competencia entre aguateras en la misma calle",
+     "Un exceso de oferta de agua",
+     "Ninguno, porque la demanda de agua es inelástica"
+    ],
+    "ok": 0,
+    "fb": "Si la tarifa no cubre lo que cuesta crecer, la empresa no invierte. La demanda sigue subiendo con la población y aparece la escasez."
+   },
+   "evaluacion": {
+    "ganan": [
+     [
+      "Familias con servicio normal",
+      "Pagan una de las tarifas más bajas de la región, según el regulador."
+     ]
+    ],
+    "pierden": [
+     [
+      "Las 70.204 familias afectadas",
+      "Tienen conexión, pero no siempre agua."
+     ],
+     [
+      "Aguateras privadas",
+      "Les cuesta recuperar lo que invierten y se exponen a sumarios y multas."
+     ]
+    ],
+    "corto": "La demanda de agua es muy inelástica: sin alternativas, las familias soportan los cortes o buscan agua por otras vías.",
+    "largo": "Sin inversión, el faltante crece con la población. Una tarifa algo mayor con subsidio directo a los hogares pobres daría incentivos para invertir sin dejar a nadie afuera.",
+    "supuestos": [
+     "Que la tarifa sea la causa principal y no la mala gestión, que la Erssan también menciona",
+     "Que una tarifa mayor se invierta de verdad en pozos y redes"
+    ],
+    "conclusion": "La tarifa baja protege el bolsillo, pero no sirve de mucho si no sale agua. La salida más equilibrada combina una tarifa que cubra costos, ayuda dirigida a quienes menos tienen y controles que se cumplan."
+   },
+   "foto": "casa-1"
+  },
+  {
+   "id": "derrame-rio-astillero",
+   "fecha": "2026-12-28",
+   "medio": "RDN",
+   "url": "https://www.rdn.com.py/2026/12/28/detectan-dos-fugas-de-combustible-en-un-astillero-de-asuncion/",
+   "mas": [
+    [
+     "Diario Hoy",
+     "https://www.hoy.com.py/nacionales/2026/12/27/desastre-ecologico-en-plena-crecida-reportan-derrame-de-combustible-en-el-rio-paraguay",
+     "2026-12-27"
+    ],
+    [
+     "El Nacional",
+     "https://elnacional.com.py/politica/confirman-contaminacion-derrame-combustible-bahia-asuncion-n117396",
+     "2026-12-27"
+    ]
+   ],
+   "opinion": false,
+   "titulo": "Combustible en el río en plena crecida: ¿quién paga la limpieza de un derrame?",
+   "unidad": "micro",
+   "tema": "2.8",
+   "kc": "sostenibilidad",
+   "resumen": "El Ministerio del Ambiente (Mades) confirmó que un derrame de combustible contaminó el río Paraguay en la Reserva Ecológica Banco San Miguel, en Asunción. Los técnicos controlaron dos fugas en un astillero que quedó inundado por la crecida, según RDN. El ministro Víctor González dijo que exigirá a la empresa responsable que limpie la zona y presente un plan de contingencia.",
+   "contexto": "El combustible en el agua es un costo que no paga quien lo causa, sino los vecinos, la reserva y todos los que usan el río: una externalidad negativa. Si la empresa no carga con ese costo, tiene pocos motivos para gastar en prevención, por ejemplo en retirar motores antes de que llegue el agua. Obligarla a limpiar aplica el principio de que quien contamina paga y convierte el costo externo en un costo propio. La dificultad está en medirlo: el laboratorio del Mades todavía analiza hasta dónde llegó la mancha. Además, una de las fugas salió de un tinglado abandonado, y ahí es más difícil encontrar a quién cobrarle.",
+   "datos": [
+    [
+     "2",
+     "Fugas detectadas y controladas en el astillero"
+    ],
+    [
+     "3",
+     "Posibles focos que identificó el Mades al inicio"
+    ],
+    [
+     "9,17 m",
+     "Nivel del río en el puerto de Asunción durante el operativo"
+    ],
+    [
+     "Sin dato",
+     "Superficie contaminada: el laboratorio del Mades aún la mide"
+    ]
+   ],
+   "clave": [
+    "2",
+    "fugas de combustible en un astillero inundado"
+   ],
+   "fig": {
+    "k": "externalidad",
+    "t": 0
+   },
+   "cap": "El costo social (CMS) está por encima del costo privado (CMP) porque el derrame daña a terceros. Sin sanciones ni prevención obligatoria, la actividad contamina más de lo que conviene a la sociedad.",
+   "pasos": [
+    "La crecida inunda un astillero con motores y combustible",
+    "Hay fugas y el combustible llega al río",
+    "El daño recae en los vecinos y en la reserva, no en la empresa",
+    "El Estado instala barreras y mide la contaminación",
+    "Exigir la limpieza al responsable le traslada el costo externo"
+   ],
+   "conceptos": [
+    [
+     "Externalidad negativa",
+     "Costo que una actividad impone a terceros que no participan en ella."
+    ],
+    [
+     "Quien contamina paga",
+     "Principio por el que el responsable cubre la prevención y la reparación del daño."
+    ],
+    [
+     "Costo marginal social",
+     "Costo privado más el costo que soportan los demás."
+    ],
+    [
+     "Recurso de acceso común",
+     "Bien como un río: es difícil excluir a alguien, pero su uso o su daño perjudica al resto."
+    ]
+   ],
+   "diagramas": [
+    "externalidad"
+   ],
+   "rel": [
+    "biocombustibles-mezcla",
+    "deforestacion-chaco",
+    "inundacion-hogares-pobreza"
+   ],
+   "pregunta": {
+    "q": "¿Cómo ayuda a reducir la externalidad obligar a la empresa a pagar la limpieza?",
+    "opts": [
+     "Hace que el costo del daño entre en sus decisiones y le da motivos para prevenir",
+     "Elimina toda la contaminación del río",
+     "Reduce el costo marginal social a cero",
+     "Aumenta la cantidad de combustible que conviene usar"
+    ],
+    "ok": 0,
+    "fb": "Cuando el responsable paga el daño, el costo externo pasa a ser privado. Prevenir le resulta más barato que limpiar."
+   },
+   "evaluacion": {
+    "ganan": [
+     [
+      "Vecinos y usuarios del río",
+      "Si la empresa limpia, recuperan una zona sin combustible y no la pagan con sus impuestos."
+     ]
+    ],
+    "pierden": [
+     [
+      "Familias inundadas de la zona",
+      "Además del agua en sus casas, soportan combustible."
+     ],
+     [
+      "Astillero responsable",
+      "Debe pagar la recuperación y preparar un plan de contingencia."
+     ],
+     [
+      "Estado",
+      "Usa personal y equipos en plena emergencia."
+     ]
+    ],
+    "corto": "Las barreras flotantes frenan la mancha, pero la corriente y la crecida dificultan recuperar todo el combustible.",
+    "largo": "Si la sanción se cumple, otras empresas de la ribera tendrán motivos para prevenir; si queda en un anuncio, el incentivo sigue siendo no gastar.",
+    "supuestos": [
+     "Que se pueda probar quién causó cada fuga",
+     "Que el Mades logre medir el daño y hacer cumplir la limpieza",
+     "Los resultados del laboratorio todavía no se conocen"
+    ],
+    "conclusion": "Hacer pagar al responsable es justo y eficiente, pero llega después del daño. En una ribera que se inunda, exigir la prevención antes de la crecida costaría menos que limpiar."
+   },
+   "foto": "barcaza-4"
+  },
+  {
+   "id": "desindexar-salario-minimo",
+   "fecha": "2026-12-27",
+   "medio": "Última Hora",
+   "url": "https://www.ultimahora.com/salario-minimo-gremios-califican-el-ano-como-perdido-por-falta-de-avances-en-politica-salarial",
+   "mas": [],
+   "opinion": false,
+   "titulo": "Cuando sube el salario mínimo también suben las multas y las tasas: el plan para separarlos sigue sin llegar al Congreso",
+   "unidad": "macro",
+   "tema": "3.3",
+   "kc": "equidad",
+   "resumen": "Muchas multas, tasas y cargas judiciales se calculan en jornales mínimos, así que cada reajuste salarial también las encarece. Un borrador del Ministerio de Trabajo propone reemplazar esa referencia por una unidad nueva, la UVP, que arrancaría en G. 117.077 y subiría una vez al año con la inflación, según Última Hora. El dirigente sindical José Pineda, de la CUT-A, llama a 2026 un «año perdido» porque el proyecto todavía no se presentó.",
+   "contexto": "Indexar es atar un valor a otro para que se ajuste solo. Hoy el salario mínimo cumple dos trabajos: fijar el piso de los sueldos y servir de medida para cobrar tasas. El problema aparece cuando el salario sube más que los precios, como en 2026, con un reajuste de 5 %, por encima de la inflación: las tasas también suben en términos reales, y parte de la mejora se va en trámites. Con la UVP, las tasas seguirían a la inflación y el salario podría subir sin arrastrarlas. No todos ganan: las instituciones que cobran esas tasas recaudarían menos que con el sistema actual. Queda abierta otra discusión, la de cómo medir el costo de vida: los gremios pedían un aumento de 20 % y rechazan que el IPC sea la única referencia.",
+   "datos": [
+    [
+     "G. 117.077",
+     "Valor inicial de la UVP: igual al jornal mínimo vigente"
+    ],
+    [
+     "5 %",
+     "Reajuste del salario mínimo en 2026"
+    ],
+    [
+     "20 %",
+     "Aumento que pedían los gremios"
+    ],
+    [
+     "1 vez al año",
+     "Actualización de la UVP, según el IPC de diciembre a noviembre"
+    ],
+    [
+     "62",
+     "Artículos del borrador, que aún necesita revisión técnica"
+    ]
+   ],
+   "clave": [
+    "G. 117.077",
+    "valor inicial de la unidad que reemplazaría al jornal"
+   ],
+   "fig": {
+    "k": "barras",
+    "u": "miles de G. · multa de 10 jornales (ejemplo propio)",
+    "rows": [
+     [
+      "Hoy",
+      1170.8
+     ],
+     [
+      "Atada al salario (+5 %)",
+      1229.3,
+      1
+     ],
+     [
+      "Atada a la inflación (+2,2 %)",
+      1196.5
+     ]
+    ]
+   },
+   "cap": "Ejemplo propio: una multa de 10 jornales cuesta hoy G. 1.170.770. Si sigue a un salario que sube 5 %, llega a unos G. 1.229.300; si sigue a una inflación de 2,2 % (la de noviembre), a unos G. 1.196.500.",
+   "pasos": [
+    "El Gobierno sube el salario mínimo",
+    "Las multas y tasas medidas en jornales suben en la misma proporción",
+    "Parte del aumento del trabajador se va en esos pagos",
+    "Con la UVP, las tasas seguirían solo a la inflación",
+    "El salario puede subir en términos reales sin encarecerlas"
+   ],
+   "conceptos": [
+    [
+     "Indexación",
+     "Atar un valor a un índice o a otro precio para que se ajuste de forma automática."
+    ],
+    [
+     "Ingreso real",
+     "Lo que se puede comprar con el ingreso, una vez descontada la inflación."
+    ],
+    [
+     "IPC",
+     "Índice que mide cómo cambia el precio de una canasta de bienes de consumo."
+    ],
+    [
+     "Unidad de cuenta",
+     "Medida en la que se expresan precios y deudas."
+    ]
+   ],
+   "diagramas": [
+    "salario-minimo"
+   ],
+   "rel": [
+    "salario-minimo",
+    "salario-minimo-region",
+    "jubilados-ips-reajuste"
+   ],
+   "pregunta": {
+    "q": "Si el salario mínimo sube 5 % y la inflación es 2,2 %, ¿qué pasa con una multa fijada en jornales mínimos?",
+    "opts": [
+     "Sube 5 %, más que los precios: se encarece en términos reales",
+     "Sube 2,2 %, igual que los precios",
+     "No cambia, porque las multas son fijas",
+     "Baja en términos reales"
+    ],
+    "ok": 0,
+    "fb": "La multa sigue al jornal. Como el jornal sube más que los precios, la multa cuesta más en términos reales, unos 2,7 %."
+   },
+   "evaluacion": {
+    "ganan": [
+     [
+      "Trabajadores que ganan el mínimo",
+      "Conservarían una parte mayor de cada aumento."
+     ],
+     [
+      "Personas y empresas que pagan tasas",
+      "Sus costos subirían al ritmo de los precios."
+     ]
+    ],
+    "pierden": [
+     [
+      "Instituciones que cobran multas y tasas",
+      "Recaudarían menos que con el sistema actual cuando el salario suba más que la inflación."
+     ]
+    ],
+    "corto": "Nada cambia: el borrador no entró al Congreso y necesita revisión técnica.",
+    "largo": "Separar las dos cosas haría más fácil discutir el salario por sus propios efectos, sin temor a encarecer trámites, aunque habría que cambiar muchas leyes.",
+    "supuestos": [
+     "Que el salario mínimo siga subiendo más que la inflación",
+     "Que el proyecto conserve la forma del borrador"
+    ],
+    "conclusion": "Desindexar es un cambio técnico con apoyo de los dos lados, según el dirigente sindical: protege el aumento de los trabajadores a un costo fiscal acotado. No resuelve la discusión de fondo sobre cuánto debe subir el salario."
+   },
+   "foto": "ley-1"
+  },
+  {
+   "id": "empleo-empresas-2027",
+   "fecha": "2026-12-26",
+   "medio": "Última Hora",
+   "url": "https://www.ultimahora.com/empresas-proyectan-mantener-y-reorganizar-sus-plantillas-ante-la-incertidumbre",
+   "mas": [
+    [
+     "Última Hora",
+     "https://www.ultimahora.com/entre-2-y-5-de-empleos-podrian-ser-automatizados-por-ia-generativa-segun-la-oit",
+     "2026-12-27"
+    ]
+   ],
+   "opinion": false,
+   "titulo": "Hay más postulantes, pero cuesta cubrir los puestos: qué planean las empresas para el empleo en 2027",
+   "unidad": "macro",
+   "tema": "3.3",
+   "kc": "cambio",
+   "resumen": "El 69 % de las empresas decidió mantener a su personal en 2027 y el 55 % considera sumar gente, según un estudio de la consultora Jobs con más de 71 firmas que publica Última Hora. El 48 % recibe más postulantes, pero solo el 31 % siente que es más fácil cubrir sus vacantes. Al 51 % le preocupa el tipo de cambio.",
+   "contexto": "Puede haber gente que busca trabajo y puestos sin cubrir al mismo tiempo. Pasa cuando las habilidades de los candidatos no son las que piden las empresas, y se llama desempleo estructural. No se arregla solo con más gasto o tasas más bajas, porque falta formación, no demanda. La incertidumbre por Ueno, El Niño y el dólar agrega un componente cíclico: el 46 % de las firmas actúa con más cautela y el 25 % posterga inversiones. La tecnología suma otra presión. La OIT estima que entre 2 % y 5 % de los empleos de América Latina están en ocupaciones con alto potencial de automatización por inteligencia artificial, mientras que entre 20 % y 22 % podrían volverse más productivos con ella.",
+   "datos": [
+    [
+     "69 %",
+     "Empresas que decidieron mantener su personal"
+    ],
+    [
+     "55 %",
+     "Consideran ampliar su personal en 2027"
+    ],
+    [
+     "48 % / 31 %",
+     "Reciben más postulantes / les resulta más fácil cubrir vacantes"
+    ],
+    [
+     "38 %",
+     "Aumentará su presupuesto de capacitación"
+    ],
+    [
+     "25 %",
+     "Posterga inversiones"
+    ],
+    [
+     "51 %",
+     "Menciona el tipo de cambio entre sus preocupaciones"
+    ],
+    [
+     "2 %-5 %",
+     "Empleo de la región con mayor potencial de automatización por IA (OIT)"
+    ]
+   ],
+   "clave": [
+    "31 %",
+    "de las empresas cubre sus vacantes con más facilidad"
+   ],
+   "fig": {
+    "k": "barras",
+    "u": "% de las empresas encuestadas",
+    "rows": [
+     [
+      "Mantiene su personal",
+      69
+     ],
+     [
+      "Considera ampliar",
+      55
+     ],
+     [
+      "Recibe más postulantes",
+      48
+     ],
+     [
+      "Halla el perfil buscado",
+      40
+     ],
+     [
+      "Cubre vacantes más fácil",
+      31,
+      1
+     ]
+    ]
+   },
+   "cap": "Encuesta de Jobs a más de 71 empresas. La distancia entre recibir más postulantes (48 %) y cubrir las vacantes con más facilidad (31 %) sugiere un desajuste de habilidades.",
+   "pasos": [
+    "Las empresas buscan perfiles más especializados",
+    "Llegan más postulantes, pero no todos tienen esas habilidades",
+    "Quedan vacantes sin cubrir y personas sin empleo",
+    "Una parte de las firmas aumenta la capacitación",
+    "Con más formación, baja el desempleo estructural"
+   ],
+   "conceptos": [
+    [
+     "Desempleo estructural",
+     "Se debe a que las habilidades o la ubicación de los trabajadores no coinciden con los puestos."
+    ],
+    [
+     "Desempleo cíclico",
+     "Aparece cuando cae la demanda agregada y las empresas necesitan menos gente."
+    ],
+    [
+     "Capital humano",
+     "Conocimientos y habilidades que hacen más productivo a un trabajador."
+    ],
+    [
+     "Automatización",
+     "Uso de tecnología para hacer tareas que antes hacían personas."
+    ]
+   ],
+   "diagramas": [
+    "politicas-oferta",
+    "da-oa-da"
+   ],
+   "rel": [
+    "ueno-empleo-credito-2027",
+    "productividad-laboral",
+    "suspension-laboral-inundacion"
+   ],
+   "pregunta": {
+    "q": "¿Qué política ataca mejor el desempleo estructural que sugiere la encuesta?",
+    "opts": [
+     "Capacitación laboral ligada a lo que piden las empresas",
+     "Bajar la tasa de interés para aumentar el consumo",
+     "Subir los aranceles a la importación",
+     "Depreciar el guaraní"
+    ],
+    "ok": 0,
+    "fb": "Si el problema es la falta de habilidades, más demanda no alcanza: hace falta formar a los trabajadores, una política del lado de la oferta."
+   },
+   "evaluacion": {
+    "ganan": [
+     [
+      "Trabajadores con formación técnica",
+      "Son los más buscados y tienen más poder para negociar su sueldo."
+     ],
+     [
+      "Rubros de tecnología, importación y comercio",
+      "Son los que más piensan ampliar su personal."
+     ]
+    ],
+    "pierden": [
+     [
+      "Personas con poca formación",
+      "Compiten con más postulantes por menos puestos a su alcance."
+     ],
+     [
+      "Trabajadores industriales",
+      "El 45 % de las industrias considera reducir personal."
+     ]
+    ],
+    "corto": "El empleo se sostiene con cautela: muchas empresas reorganizan tareas antes que contratar o despedir.",
+    "largo": "Con más capacitación, la economía puede producir más y adoptar mejor la inteligencia artificial; sin ella, las brechas entre trabajadores se agrandan.",
+    "supuestos": [
+     "Son planes de algo más de 71 empresas, en su mayoría medianas y grandes: no representan a las pequeñas ni al empleo informal",
+     "Que la crisis de Ueno y las inundaciones no empeoren"
+    ],
+    "conclusion": "Los planes son mejores de lo que se esperaría tras un trimestre de crisis, pero son intenciones y no contratos. La capacitación es la respuesta más duradera, aunque tarda más que cualquier estímulo."
+   },
+   "foto": "oficinas-1"
+  },
   {
    "id": "inundacion-hogares-pobreza",
    "fecha": "2026-12-27",
@@ -650,285 +1354,6 @@
    },
    "mas": [],
    "foto": "inundacion-2"
-  },
-  {
-   "id": "exportacion-forestal-industria",
-   "fecha": "2026-12-26",
-   "medio": "ABC Color",
-   "url": "https://www.abc.com.py/negocios/abc-campo/2026/12/26/99-del-volumen-forestal-exportado-sale-industrializado/",
-   "opinion": false,
-   "titulo": "De vender troncos a vender láminas: el 99 % de la madera que exporta Paraguay ya sale industrializada",
-   "unidad": "global",
-   "tema": "4.10",
-   "kc": "cambio",
-   "sector": [
-    "industria",
-    "agro"
-   ],
-   "resumen": "El 99 % del volumen forestal exportado por Paraguay sale procesado, según ABC Color. Hasta septiembre se enviaron 139.000 toneladas, dijo Diego Puente Yugovich, presidente de la federación de madereros (Fepama). En el primer semestre las ventas a 50 países superaron los US$ 50 millones. El dólar bajo, los fletes, los trámites y la falta de crédito a largo plazo limitan al sector.",
-   "contexto": "Una estrategia de desarrollo es dejar de exportar materia prima y vender productos con más valor agregado: el país suma empleo industrial y depende menos de los precios de los productos primarios. La madera muestra ese camino, con más de 20 laminadoras que exportan. Pero el cambio tiene obstáculos: el árbol tarda entre 7 y 15 años en dar ingresos y pocos bancos prestan a ese plazo. Además, un guaraní fuerte sube los costos medidos en dólares y resta competitividad. Las plantaciones ocupan solo 0,9 % del territorio, así que crecer sin presionar el bosque nativo depende de plantar más.",
-   "datos": [
-    [
-     "99 %",
-     "Volumen forestal exportado que sale industrializado"
-    ],
-    [
-     "139.000 t",
-     "Exportadas hasta septiembre de 2026"
-    ],
-    [
-     "> US$ 50 M",
-     "Exportaciones del primer semestre, a 50 países"
-    ],
-    [
-     "> 20",
-     "Laminadoras enfocadas en la exportación"
-    ],
-    [
-     "US$ 300 M",
-     "Dos proyectos de capital: US$ 200 M de una plataforma forestal y US$ 100 M del Banco Mundial a través de la AFD"
-    ],
-    [
-     "7 a 15 años",
-     "Plazo de crédito que necesita el ciclo forestal"
-    ],
-    [
-     "0,9 %",
-     "Territorio con plantaciones forestales (más de 350.000 ha)"
-    ]
-   ],
-   "clave": [
-    "99 %",
-    "de la madera exportada sale procesada"
-   ],
-   "fig": {
-    "k": "oalp",
-    "s": 35
-   },
-   "cap": "Más plantas industriales, bosques plantados y técnicos aumentan la capacidad productiva: la OALP se desplaza a la derecha y crece el producto potencial.",
-   "pasos": [
-    "Las empresas invierten en laminadoras y tableros",
-    "La madera se procesa en el país antes de exportarse",
-    "Cada tonelada exportada incorpora más trabajo y tecnología",
-    "Aumentan el empleo industrial y el ingreso de divisas",
-    "El país diversifica sus exportaciones y depende menos de productos primarios"
-   ],
-   "conceptos": [
-    [
-     "Valor agregado",
-     "Lo que cada etapa de producción suma al valor de los insumos."
-    ],
-    [
-     "Diversificación de exportaciones",
-     "Vender más tipos de productos a más mercados para reducir riesgos."
-    ],
-    [
-     "Competitividad",
-     "Capacidad de vender en el exterior a un precio y una calidad atractivos."
-    ],
-    [
-     "Costo de la mediterraneidad",
-     "Gasto extra de transporte por no tener salida al mar."
-    ]
-   ],
-   "diagramas": [
-    "politicas-oferta",
-    "exportaciones",
-    "tipo-cambio"
-   ],
-   "rel": [
-    "soja-molienda-record",
-    "exportaciones-rediex",
-    "deforestacion-chaco"
-   ],
-   "pregunta": {
-    "q": "¿Por qué un guaraní más fuerte perjudica a los exportadores de madera?",
-    "opts": [
-     "Porque sus costos en guaraníes pesan más frente a lo que cobran en dólares",
-     "Porque los compradores extranjeros pagan impuestos más altos",
-     "Porque sube el precio mundial de la madera",
-     "Porque baja el costo de los fletes"
-    ],
-    "ok": 0,
-    "fb": "Cobran en dólares y pagan salarios y servicios en guaraníes: cada dólar les rinde menos guaraníes y su margen se achica."
-   },
-   "evaluacion": {
-    "ganan": [
-     [
-      "Industrias madereras y sus trabajadores",
-      "Procesar en el país genera más empleo por tonelada que vender troncos."
-     ],
-     [
-      "Dueños de plantaciones",
-      "Tienen más compradores locales y nuevos mercados posibles, como Japón."
-     ]
-    ],
-    "pierden": [
-     [
-      "Exportadores con márgenes chicos",
-      "El dólar bajo y los fletes les restan competitividad."
-     ],
-     [
-      "Ambiente, si faltan controles",
-      "Más demanda de madera puede presionar el bosque nativo si no se certifica el origen."
-     ]
-    ],
-    "corto": "El sector sigue exportando, pero con márgenes ajustados por el dólar y la logística.",
-    "largo": "Con crédito largo, trazabilidad y más plantaciones puede ser una fuente estable de divisas y empleo; sin eso, el crecimiento se frena.",
-    "supuestos": [
-     "Que se concreten los proyectos de inversión anunciados",
-     "Que la madera nueva venga de plantaciones y no del bosque nativo"
-    ],
-    "conclusion": "Exportar madera procesada es un paso de desarrollo mejor que vender troncos, pero su monto todavía es chico y depende de financiamiento, transporte y control ambiental."
-   },
-   "mas": [],
-   "foto": "madera-1"
-  },
-  {
-   "id": "kuntur-contrato-ande",
-   "fecha": "2026-12-26",
-   "medio": "Última Hora",
-   "url": "https://www.ultimahora.com/contrato-con-la-ande-permite-a-kuntur-retirarse-sin-dar-motivos",
-   "opinion": false,
-   "titulo": "Un centro de datos de IA usará hasta 286 MW: qué dice (y qué no dice) su contrato con la ANDE",
-   "unidad": "micro",
-   "tema": "2.10",
-   "kc": "intervencion",
-   "sector": [
-    "energia"
-   ],
-   "resumen": "La ANDE firmó un contrato de 15 años para vender hasta 286 MW a Kuntur SA, que planea un centro de datos de inteligencia artificial en Yguazú. Según Última Hora, que accedió al documento, la empresa puede retirarse sin dar motivos y la ANDE no tiene un derecho equivalente. A cambio, Kuntur debe pagar toda la potencia reservada y al menos el 80 % de la energía asociada, aunque no la consuma. El contrato no identifica a los accionistas ni fija compromisos de inversión o empleo.",
-   "contexto": "En un contrato largo, una parte suele saber más que la otra: la empresa conoce sus planes, sus dueños y su capacidad de pago mejor que la ANDE. Eso es información asimétrica. Las garantías, los pagos mínimos y las auditorías sirven para reducir ese riesgo, y aquí hay discusión sobre si alcanzan: la garantía completa sería de unos US$ 26,2 millones, cerca de una quinta parte del mayor costo de salida que calcula el diario. También hay un costo de oportunidad: la potencia reservada para el centro no queda libre para otras industrias u hogares. Dos organizaciones citadas sostienen que la tarifa está por debajo del costo técnico de la ANDE; el presidente de Kuntur afirma que pagará 50 % más que las industrias actuales.",
-   "datos": [
-    [
-     "286 MW",
-     "Potencia máxima desde abril de 2029 (6 MW desde diciembre de 2026)"
-    ],
-    [
-     "15 años",
-     "Duración del contrato"
-    ],
-    [
-     "80 %",
-     "Energía mínima que debe pagar, la use o no"
-    ],
-    [
-     "US$ 104,7 M",
-     "Factura mínima por año a plena potencia, según el diario"
-    ],
-    [
-     "US$ 48,91/MWh",
-     "Promedio en 220 kV informado por la ANDE, a plena carga"
-    ],
-    [
-     "US$ 63,4/MWh",
-     "Tarifa técnica según Itaipú Causa Nacional e Itaipú es también soberanía"
-    ],
-    [
-     "US$ 26,2 M",
-     "Garantía de tres meses de consumo"
-    ]
-   ],
-   "clave": [
-    "286 MW",
-    "reservados para un solo cliente"
-   ],
-   "fig": {
-    "k": "barras",
-    "u": "US$ M que pagaría Kuntur por irse, según la fecha del aviso",
-    "rows": [
-     [
-      "Setiembre 2027",
-      0.9
-     ],
-     [
-      "Octubre 2027",
-      41.4
-     ],
-     [
-      "Octubre 2030",
-      131.1,
-      1
-     ]
-    ]
-   },
-   "cap": "Cálculos de Última Hora con las tarifas del contrato. Avisar antes del 30 de setiembre sale mucho más barato que hacerlo un mes después: el incentivo cambia según la fecha.",
-   "pasos": [
-    "Una empresa pide mucha energía por 15 años",
-    "La ANDE no conoce del todo a sus dueños ni sus planes",
-    "El contrato exige pagos mínimos y una garantía",
-    "La empresa conserva la opción de retirarse",
-    "Si se va, la ANDE cobra una penalidad, pero asume parte del riesgo"
-   ],
-   "conceptos": [
-    [
-     "Información asimétrica",
-     "Una parte de la transacción sabe más que la otra."
-    ],
-    [
-     "Riesgo moral",
-     "Tomar más riesgo porque otro paga parte de las consecuencias."
-    ],
-    [
-     "Costo de oportunidad",
-     "Lo que se deja de hacer con un recurso al destinarlo a otro uso."
-    ],
-    [
-     "Contrato «tome o pague»",
-     "El comprador paga un mínimo aunque no consuma el producto."
-    ]
-   ],
-   "diagramas": [
-    "oferta-demanda",
-    "monopolio"
-   ],
-   "rel": [
-    "ande-tarifa",
-    "consumo-electrico",
-    "uranio-ia"
-   ],
-   "pregunta": {
-    "q": "¿Qué cláusula reduce el problema de información asimétrica para la ANDE?",
-    "opts": [
-     "Exigir una garantía y un pago mínimo antes de entregar la energía",
-     "Permitir que la empresa se retire sin dar motivos",
-     "No identificar a los accionistas de la empresa",
-     "Impedir que los técnicos entren sin autorización"
-    ],
-    "ok": 0,
-    "fb": "La garantía y el pago mínimo obligan a la empresa a mostrar que puede cumplir y cubren parte de la pérdida si se retira."
-   },
-   "evaluacion": {
-    "ganan": [
-     [
-      "Kuntur",
-      "Se asegura energía por 15 años y puede salir pagando una penalidad."
-     ],
-     [
-      "ANDE",
-      "Suma un cliente grande con pago mínimo y recibe sin costo la ampliación de la subestación Yguazú."
-     ]
-    ],
-    "pierden": [
-     [
-      "Otros usuarios, si falta energía",
-      "El contrato no fija prioridades entre hogares, industrias y centros de datos."
-     ],
-     [
-      "Contribuyentes",
-      "Si la tarifa no cubre el costo real, la diferencia recae en la empresa estatal."
-     ]
-    ],
-    "corto": "La demanda inicial es chica (6 MW); lo urgente es que se cumplan los pagos y la garantía.",
-    "largo": "Desde 2029 usaría 286 MW en un país cuya energía disponible se achica; el beneficio depende del precio, del empleo que genere y de que haya oferta suficiente.",
-    "supuestos": [
-     "Los costos de salida son cálculos del diario, no cifras de la ANDE",
-     "No se encontró información pública que confirme el depósito inicial ni la lista de financistas"
-    ],
-    "conclusion": "Vender energía a un cliente grande puede convenir, y los pagos mínimos protegen a la ANDE; con más transparencia sobre los dueños y reglas para una escasez, el riesgo público sería menor."
-   },
-   "mas": [],
-   "foto": "datos-1"
   },
   {
    "id": "deuda-45-borda",
@@ -1218,422 +1643,6 @@
    "foto": "torres-3"
   },
   {
-   "id": "extracciones-cajeros-nov",
-   "fecha": "2026-12-26",
-   "medio": "MarketData",
-   "url": "https://marketdata.com.py/noticias/nacionales/extracciones-en-cajeros-aumentan-167-en-noviembre-y-superan-los-g-3-billones-158002/",
-   "opinion": false,
-   "inst": [
-    "bcp"
-   ],
-   "titulo": "Los retiros de efectivo saltan 16,7 % en noviembre: ¿la gente prefiere tener billetes?",
-   "unidad": "macro",
-   "tema": "3.5",
-   "kc": "cambio",
-   "resumen": "En noviembre se retiraron G. 3,07 billones de los cajeros automáticos, 16,7 % más que en octubre, según datos del BCP que publica MarketData. Hubo 3,76 millones de extracciones y el retiro promedio subió de G. 772.788 a G. 818.480. En el mismo mes, los pagos con QR bajaron 7,2 % en cantidad. El medio aclara que es pronto para hablar de un cambio de preferencias.",
-   "contexto": "El dinero se puede tener en efectivo o en depósitos. Cuando la gente quiere más billetes, los bancos tienen que entregar parte de sus reservas y les queda menos margen para prestar. Noviembre fue el mes en que el BCP intervino Ueno Bank, así que la desconfianza o la falta de acceso a una cuenta son explicaciones posibles, pero el artículo no lo afirma. Además hay un problema con los datos: desde octubre las estadísticas no incluyen a la procesadora Upay, por lo que comparar con meses anteriores tiene límites.",
-   "datos": [
-    [
-     "G. 3,07 billones",
-     "Efectivo retirado en noviembre (US$ 497,4 M)"
-    ],
-    [
-     "+16,7 %",
-     "Aumento frente a octubre (G. 2,64 billones)"
-    ],
-    [
-     "3,76 M",
-     "Extracciones, 10,2 % más que en octubre"
-    ],
-    [
-     "G. 818.480",
-     "Retiro promedio (+5,9 %)"
-    ],
-    [
-     "97,2 %",
-     "Parte retirada con tarjetas de débito"
-    ],
-    [
-     "−7,2 %",
-     "Cantidad de pagos con QR frente a octubre (−1,8 % en monto)"
-    ]
-   ],
-   "clave": [
-    "+16,7 %",
-    "efectivo retirado en noviembre"
-   ],
-   "fig": {
-    "k": "barras",
-    "u": "G. billones retirados de cajeros",
-    "rows": [
-     [
-      "Octubre 2026",
-      2.64
-     ],
-     [
-      "Noviembre 2026",
-      3.07,
-      1
-     ]
-    ]
-   },
-   "cap": "El monto retirado creció más que la cantidad de retiros: hubo más extracciones y cada una fue más grande.",
-   "pasos": [
-    "Las personas retiran más efectivo de sus cuentas",
-    "Los bancos entregan billetes y bajan sus reservas",
-    "Les queda menos margen para dar créditos",
-    "Si faltara liquidez, las tasas entre bancos tenderían a subir",
-    "El banco central puede inyectar liquidez para mantener su tasa"
-   ],
-   "conceptos": [
-    [
-     "Demanda de dinero",
-     "Cuánto dinero quieren tener las personas para comprar, por precaución o por falta de mejores opciones."
-    ],
-    [
-     "Liquidez",
-     "Facilidad para usar un activo como medio de pago; el efectivo es el más líquido."
-    ],
-    [
-     "Reservas bancarias",
-     "Dinero que los bancos mantienen disponible y no prestan."
-    ],
-    [
-     "Correlación y causalidad",
-     "Que dos hechos ocurran juntos no prueba que uno cause el otro."
-    ]
-   ],
-   "diagramas": [
-    "politica-monetaria"
-   ],
-   "rel": [
-    "pagos-bancard",
-    "ueno-intervencion",
-    "encaje-ueno"
-   ],
-   "pregunta": {
-    "q": "Si aumenta la demanda de dinero y el banco central no cambia la oferta, ¿qué pasa con la tasa de interés?",
-    "opts": [
-     "Tiende a subir",
-     "Tiende a bajar",
-     "No puede cambiar",
-     "Se vuelve negativa"
-    ],
-    "ok": 0,
-    "fb": "La demanda de dinero se desplaza a la derecha; con una oferta fija, la tasa de equilibrio sube. El BCP puede evitarlo aumentando la liquidez."
-   },
-   "evaluacion": {
-    "ganan": [
-     [
-      "Personas sin acceso a su cuenta o app",
-      "El efectivo les permite seguir comprando."
-     ],
-     [
-      "Comercios que solo cobran en efectivo",
-      "Venden a clientes que antes pagaban con QR."
-     ]
-    ],
-    "pierden": [
-     [
-      "Bancos",
-      "Pierden depósitos que podrían prestar."
-     ],
-     [
-      "DNIT",
-      "Los pagos en efectivo dejan menos rastro y facilitan la informalidad."
-     ]
-    ],
-    "corto": "Más uso de billetes y algo menos de pagos digitales.",
-    "largo": "Si vuelve la confianza, el efectivo retorna a los bancos; si no, el crédito se encarece y se frena la digitalización.",
-    "supuestos": [
-     "Un solo mes no alcanza para hablar de tendencia",
-     "Los datos no incluyen a Upay"
-    ],
-    "conclusion": "El salto es llamativo y coincide con la crisis de Ueno, pero no prueba la causa: hacen falta los datos de diciembre y de enero."
-   },
-   "mas": [],
-   "foto": "cajero-1"
-  },
-  {
-   "id": "ipp-noviembre",
-   "fecha": "2026-12-26",
-   "medio": "MarketData",
-   "url": "https://marketdata.com.py/noticias/precios-del-productor-vuelven-a-subir-tras-nueve-meses-de-caidas-impulsados-por-bienes-importados-158028/",
-   "titulo": "Producir vuelve a costar más: los precios del productor suben 1,4 % en noviembre por los bienes importados",
-   "unidad": "macro",
-   "tema": "3.3",
-   "kc": "cambio",
-   "inst": [
-    "bcp"
-   ],
-   "sector": [
-    "industria"
-   ],
-   "resumen": "El Índice de Precios del Productor (IPP) subió 1,4 % en noviembre, su mayor alza mensual del año, según MarketData con datos del BCP. Frente a un año antes aumentó 0,2 %, después de nueve meses seguidos de variaciones negativas. El motor fueron los bienes importados (+2,9 % en el mes); los nacionales subieron 0,6 %.",
-   "contexto": "El IPP mide los precios en la etapa del productor y del importador, antes de que los bienes lleguen al consumidor. Por eso sirve como señal temprana de presiones sobre la inflación. MarketData relaciona el dato con la depreciación del guaraní de los últimos meses: con un dólar más caro, los insumos y las máquinas de afuera cuestan más guaraníes. Si las empresas trasladan ese costo a sus precios, aparece una inflación de costos, que en el modelo DA-OA se ve como un desplazamiento de la OACP a la izquierda. Pero el traslado no es automático: con una demanda débil, muchas empresas prefieren ganar menos antes que perder ventas.",
-   "datos": [
-    [
-     "1,4 %",
-     "Variación mensual del IPP en noviembre (−0,1 % en octubre)"
-    ],
-    [
-     "0,2 %",
-     "Variación interanual del IPP (−1,1 % en octubre)"
-    ],
-    [
-     "+2,9 %",
-     "Precios de los productos importados en el mes"
-    ],
-    [
-     "+0,6 %",
-     "Precios de los productos nacionales en el mes (−0,8 % interanual)"
-    ],
-    [
-     "+9,1 %",
-     "Equipos de transporte importados, en el mes"
-    ],
-    [
-     "+3,7 %",
-     "Maquinarias y equipos importados, en el mes"
-    ],
-    [
-     "0,6 %",
-     "Inflación al consumidor (IPC) en el mismo mes"
-    ]
-   ],
-   "clave": [
-    "1,4 %",
-    "subieron en un mes los precios del productor"
-   ],
-   "fig": {
-    "k": "macro",
-    "mueve": "O",
-    "dir": -1
-   },
-   "cap": "Si los insumos importados cuestan más, producir es más caro: la OACP se desplaza a la izquierda, sube el nivel de precios y baja el PIB real. El tamaño del efecto depende de cuánto trasladen las empresas.",
-   "pasos": [
-    "El guaraní se deprecia frente al dólar",
-    "Los insumos y las máquinas importadas cuestan más guaraníes",
-    "Suben los costos de producción de las empresas",
-    "La OACP se desplaza a la izquierda",
-    "Presión al alza sobre los precios al consumidor y menos producción"
-   ],
-   "conceptos": [
-    [
-     "Índice de Precios del Productor (IPP)",
-     "Mide cómo cambian los precios en la etapa del productor y del importador, antes del consumidor."
-    ],
-    [
-     "Inflación de costos",
-     "Suba general de precios causada por un aumento de los costos de producción."
-    ],
-    [
-     "Traslado a precios",
-     "Parte de un aumento de costos que la empresa pasa al precio que paga el consumidor."
-    ],
-    [
-     "Depreciación",
-     "Pérdida de valor de una moneda frente a otra en un sistema de tipo de cambio flexible."
-    ]
-   ],
-   "diagramas": [
-    "da-oa-oacp",
-    "tipo-cambio"
-   ],
-   "rel": [
-    "inflacion-nov",
-    "tpm-diciembre",
-    "dolar-escenarios-2027",
-    "costo-politica-monetaria-nov"
-   ],
-   "pregunta": {
-    "q": "¿Cómo se muestra en el modelo DA-OA un aumento general del costo de los insumos importados?",
-    "opts": [
-     "La OACP se desplaza a la izquierda",
-     "La DA se desplaza a la derecha",
-     "La OACP se desplaza a la derecha",
-     "Hay un movimiento a lo largo de la OACP, sin que ninguna curva se mueva"
-    ],
-    "ok": 0,
-    "fb": "Los costos de producción determinan la OACP. Si suben, las empresas ofrecen menos a cada nivel de precios: la curva se desplaza a la izquierda."
-   },
-   "evaluacion": {
-    "ganan": [
-     [
-      "Productores agrícolas nacionales",
-      "Los precios de la agricultura y horticultura subieron 3,8 % en el mes: reciben más por lo que venden."
-     ],
-     [
-      "Productores que compiten con importaciones",
-      "Si lo importado se encarece, sus productos resultan relativamente más baratos."
-     ]
-    ],
-    "pierden": [
-     [
-      "Empresas que usan insumos o máquinas importadas",
-      "Suben sus costos y se achica su margen si no pueden subir los precios."
-     ],
-     [
-      "Consumidores",
-      "Pagan más si las empresas trasladan los mayores costos."
-     ]
-    ],
-    "corto": "Las empresas eligen entre subir precios o ganar menos; con el consumo débil, el traslado puede ser parcial.",
-    "largo": "Si el alza de costos continúa, puede frenar la inversión en maquinaria y llegar a la inflación, lo que influiría en las decisiones del BCP en 2027.",
-    "supuestos": [
-     "Que el dólar no vuelva a bajar con fuerza",
-     "Que la demanda permita trasladar parte de los costos",
-     "Que el alza de noviembre no sea un hecho aislado"
-    ],
-    "conclusion": "Es una señal de alerta, no una prueba de que la inflación se vaya a acelerar: fue un solo mes, el alza interanual es de apenas 0,2 % y los productos nacionales siguen más baratos que hace un año."
-   },
-   "foto": "fabrica-1"
-  },
-  {
-   "id": "mipymes-ventas-diciembre",
-   "fecha": "2026-12-26",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.py/negocios/2026/12/26/mipymes-reportan-caidas-de-hasta-50-en-las-ventas/",
-   "mas": [
-    [
-     "La Nación",
-     "https://www.lanacion.com.py/negocios/2026/12/24/bares-y-restaurantes-cerrarian-el-2026-con-una-caida-de-hasta-35-en-su-facturacion/",
-     "2026-12-25"
-    ]
-   ],
-   "titulo": "La ropa cae hasta 50 % y la comida menos de 10 %: qué se deja de comprar cuando el dinero no alcanza",
-   "unidad": "micro",
-   "tema": "2.5",
-   "kc": "eleccion",
-   "sector": [
-    "comercio"
-   ],
-   "resumen": "Las ventas de algunas mipymes, como las textiles, cayeron hasta 50 % en diciembre, mientras que en productos de primera necesidad la baja en el comercio minorista sería de 8 % a 10 %, estimó Luis Tavella, de Fedemipymes, en La Nación. Los bares facturan cerca de 20 % menos que en diciembre de 2025, según su gremio. Tavella culpa a la crisis de Ueno, la tormenta y la inundación.",
-   "contexto": "Cuando un hogar tiene menos ingreso o teme perderlo, no recorta todo por igual. Los alimentos básicos son bienes necesarios: su demanda responde poco al ingreso (elasticidad ingreso entre 0 y 1). La ropa nueva y las salidas se pueden postergar, y su demanda responde más. Los datos encajan con esa idea, pero no alcanzan para calcular la elasticidad: falta saber cuánto cayó el ingreso, y parte de la baja se debe a locales sin luz o inundados. A las mipymes se les suma un problema de crédito: cerca de la mitad está fuera del sistema financiero, según Tavella.",
-   "datos": [
-    [
-     "−50 %",
-     "Caída máxima de ventas en rubros como el textil, en diciembre (Fedemipymes)"
-    ],
-    [
-     "−8 a −10 %",
-     "Caída estimada en productos de primera necesidad en el comercio minorista"
-    ],
-    [
-     "≈ −20 %",
-     "Facturación de bares en diciembre frente a 2025 (Asobar)"
-    ],
-    [
-     "−30 a −35 %",
-     "Caída de la facturación anual que estiman los bares"
-    ],
-    [
-     "≈ 50 %",
-     "Mipymes que están fuera del sistema financiero"
-    ],
-    [
-     "36 meses",
-     "Plazo mínimo de crédito que pide el gremio, con 6 meses de gracia"
-    ]
-   ],
-   "clave": [
-    "−50 %",
-    "ventas de ropa en algunas mipymes en diciembre"
-   ],
-   "fig": {
-    "k": "barras",
-    "u": "% de caída",
-    "rows": [
-     [
-      "Textil (hasta)",
-      50,
-      1
-     ],
-     [
-      "Bares (aprox.)",
-      20
-     ],
-     [
-      "Primera necesidad (hasta)",
-      10
-     ]
-    ]
-   },
-   "cap": "Caída de ventas de diciembre según los gremios: lo que se puede postergar cae mucho más que los productos de primera necesidad.",
-   "pasos": [
-    "Ueno y el temporal reducen ingresos y confianza",
-    "Los hogares protegen el gasto en comida",
-    "Postergan ropa y salidas",
-    "La demanda de bienes no esenciales se desplaza mucho a la izquierda",
-    "Las mipymes de esos rubros venden menos y necesitan crédito"
-   ],
-   "conceptos": [
-    [
-     "Elasticidad ingreso de la demanda (YED)",
-     "Cuánto cambia la cantidad demandada cuando cambia el ingreso."
-    ],
-    [
-     "Bien necesario",
-     "Bien normal cuya demanda cambia poco con el ingreso (YED entre 0 y 1)."
-    ],
-    [
-     "Bien de lujo",
-     "Bien cuya demanda cambia más que el ingreso (YED mayor que 1)."
-    ],
-    [
-     "Ceteris paribus",
-     "Suponer que todo lo demás queda igual; aquí no se cumple, porque también hubo cortes de luz."
-    ]
-   ],
-   "diagramas": [
-    "oferta-demanda",
-    "da-oa-da"
-   ],
-   "rel": [
-    "consumo-cae",
-    "apagon-ande-temporal",
-    "mipymes-fogapy",
-    "confianza-consumidor-nov"
-   ],
-   "pregunta": {
-    "q": "¿Qué dato falta para calcular la elasticidad ingreso de la demanda de ropa?",
-    "opts": [
-     "Cuánto cambió, en porcentaje, el ingreso de los consumidores",
-     "El precio del cemento",
-     "La tasa del BCP",
-     "El número de tiendas de ropa"
-    ],
-    "ok": 0,
-    "fb": "La YED es el cambio porcentual de la cantidad demandada dividido por el cambio porcentual del ingreso. Sin el segundo dato no se puede calcular."
-   },
-   "evaluacion": {
-    "ganan": [
-     [
-      "Vendedores de productos básicos",
-      "Pierden menos, porque su demanda es más estable."
-     ]
-    ],
-    "pierden": [
-     [
-      "Mipymes de ropa y gastronomía",
-      "Pierden ventas justo en su mejor mes."
-     ],
-     [
-      "Trabajadores de esos rubros",
-      "Sus empleos dependen de que las ventas se recuperen."
-     ]
-    ],
-    "corto": "El gremio espera un primer trimestre con poco movimiento, que podría alargarse a seis meses por las inundaciones.",
-    "largo": "Si vuelven los ingresos y la confianza, los rubros no esenciales pueden rebotar más; sin crédito, algunas mipymes pueden cerrar antes.",
-    "supuestos": [
-     "Que las estimaciones de los gremios representen a todo el sector",
-     "Que la baja venga de los ingresos y la confianza, y no solo de los locales cerrados"
-    ],
-    "conclusion": "La caída desigual es coherente con la teoría de la elasticidad ingreso, aunque aquí se mezclan demanda y oferta. Un crédito blando ayuda a sobrevivir, pero no reemplaza a los clientes."
-   },
-   "foto": "ropa-2"
-  },
-  {
    "id": "pib-3t-2026",
    "fecha": "2026-12-23",
    "medio": "Última Hora",
@@ -1824,7 +1833,7 @@
   },
   {
    "id": "reforma-impuestos-10-10-10",
-   "fecha": "2026-12-25",
+   "fecha": "2026-12-27",
    "medio": "Última Hora",
    "url": "https://www.ultimahora.com/para-baruja-paraguay-es-casi-un-paraiso-fiscal-y-apunta-a-subir-impuestos",
    "mas": [
@@ -1847,6 +1856,11 @@
      "Última Hora",
      "https://www.ultimahora.com/borda-plantea-elevar-deuda-reforma-tributaria-y-otras-medidas-ante-crisis",
      "2026-12-27"
+    ],
+    [
+     "Última Hora",
+     "https://www.ultimahora.com/cuestionan-argumentos-para-postergar-una-reforma-tributaria-en-paraguay",
+     "2026-12-27"
     ]
    ],
    "titulo": "¿Se agotó el 10-10-10? Un ministro propone que paguen más quienes más ganan y un senador pide achicar el Estado",
@@ -1857,7 +1871,7 @@
     "mef",
     "dnit"
    ],
-   "resumen": "El ministro de Obras Públicas, Juan Carlos Baruja, dijo que Paraguay es casi un «paraíso fiscal» y que el esquema 10-10-10 (10 % de IVA, de impuesto a las empresas y de impuesto personal) está agotado, según Última Hora. Propone un sistema más progresivo y llevar la presión tributaria de cerca de 11 % a 15 % del PIB, pero en el próximo gobierno. El senador Gustavo Leite respondió que hay que recaudar más sin subir impuestos: reducir instituciones, comprar mejor y eliminar la corrupción. El 25 de diciembre, Héctor Cristaldo, presidente de la UGP, rechazó cualquier suba mientras no se racionalice el gasto público y la llamó una «línea roja» (Última Hora).",
+   "resumen": "El ministro de Obras Públicas, Juan Carlos Baruja, dijo que Paraguay es casi un «paraíso fiscal» y que el esquema 10-10-10 (10 % de IVA, de impuesto a las empresas y de impuesto personal) está agotado, según Última Hora. Propone un sistema más progresivo y llevar la presión tributaria de cerca de 11 % a 15 % del PIB, pero en el próximo gobierno. El senador Gustavo Leite respondió que hay que recaudar más sin subir impuestos: reducir instituciones, comprar mejor y eliminar la corrupción. El 25 de diciembre, Héctor Cristaldo, presidente de la UGP, rechazó cualquier suba mientras no se racionalice el gasto público y la llamó una «línea roja» (Última Hora). El 27, el economista Rodrigo Ibarrola, del Cadep, respondió que gastar mejor es necesario pero no alcanza: el Presupuesto 2026 preveía recaudar 9,2 % más y el aumento es de apenas 0,03 %.",
    "contexto": "Un impuesto es progresivo cuando quien gana más paga un porcentaje mayor de su ingreso. Una tasa única de 10 % sobre los ingresos es proporcional, y el IVA suele ser regresivo, porque los hogares pobres gastan casi todo lo que ganan. Por eso cambiar los impuestos puede modificar la curva de Lorenz, no solo la recaudación. Los que se oponen temen que Paraguay pierda atractivo para invertir; Baruja sostiene que con 15 % seguiría siendo competitivo. Los economistas Sergio Sapena y Hugo Royg señalan que las ventajas fiscales ya no bastan, por la calidad de los servicios públicos, la infraestructura y la seguridad jurídica. El presidente Pedro Alliana descartó subir impuestos.",
    "datos": [
     [
@@ -1879,6 +1893,10 @@
     [
      "25 años",
      "Tiempo que lleva vigente el esquema, según el ministro"
+    ],
+    [
+     "9,2 % / 0,03 %",
+     "Aumento de la recaudación previsto en el Presupuesto 2026 / logrado hasta ahora, según Ibarrola"
     ]
    ],
    "clave": [
@@ -4159,7 +4177,7 @@
   },
   {
    "id": "pgn-suspendido",
-   "fecha": "2026-12-06",
+   "fecha": "2026-12-27",
    "medio": "ABC Color",
    "url": "https://www.abc.com.py/economia/2026/11/27/pgn-2027-senado-repone-remuneraciones-extras-y-recorta-rubros-para-hambre-cero/",
    "titulo": "Presupuesto 2027 sancionado: Diputados acepta la versión del Senado y lo envía al Ejecutivo",
@@ -4169,7 +4187,7 @@
    "inst": [
     "mef"
    ],
-   "resumen": "El 12 de noviembre, en sesión extraordinaria, Diputados dio media sanción al Presupuesto 2027 tomando como base la versión del Ejecutivo con su adenda, según Última Hora. El plan suma unos G. 164 billones (US$ 25.478,2 millones), 11,1 % más que lo aprobado para 2026, con un recorte de G. 1,7 billones (US$ 276 millones) en gastos de funcionamiento. El déficit previsto se mantiene en 3,9 % del PIB y el proyecto pasa al Senado, que tiene 15 días para estudiarlo. Para el exministro de Hacienda Benigno López, citado por Última Hora, el recorte es «un gesto, no una reforma»: hacen falta más formalidad y más recaudación genuina. El 16 de noviembre, el presidente Alliana y los gremios (UIP, Centro de Importadores y otros) acordaron crear un «Gabinete de Impulso Económico» para proponer cambios al proyecto en el Senado; el presidente de la UIP, Enrique Duarte, dijo a Última Hora que tras la crisis el Presupuesto está «aún más desfasado de la realidad». Alliana anunció además un recorte de hasta US$ 100 millones en Hambre Cero, según La Nación. El 18 de noviembre, Última Hora informó que el Senado prevé estudiar el proyecto el lunes 23 con el ministro de Economía, Oscar Lovera, y votarlo el martes 24; el Congreso tiene hasta el 20 de diciembre para enviarlo al Ejecutivo. Ese día, funcionarios del Hospital de Clínicas marcharon contra un recorte que, según su sindicato, reduciría hasta G. 1,3 millones los ingresos de unos 6.000 trabajadores (ABC Color). El 22 de noviembre, Última Hora informó que el Senado empieza el lunes 23 con el ministro Lovera y prevé votar en plenaria el martes 24. Según ese diario, la versión con media sanción de Diputados suma G. 164,9 billones (US$ 25.546,5 millones), 10,7 % más que en 2026, con un déficit de 3,8 % del PIB, levemente por debajo del 3,9 % inicial; Diputados sumó, entre otros, fondos para el salario de médicos, la Justicia Electoral y las universidades. El 23 de noviembre, la Comisión de Hacienda del Senado recibió al ministro Oscar Lovera. Su presidente, Silvio Ovelar, dijo a Última Hora que varios senadores rechazan los recortes generalizados a remuneraciones extraordinarias y bonificaciones y prefieren revisar entidad por entidad, protegiendo a las universidades y al MEC. Diputados había sumado G. 44.000 millones para las universidades nacionales. El Senado puede aprobar la versión inicial, la de la Comisión Bicameral, la de Diputados o una propia. El 24 de noviembre, tras unas 11 horas de estudio, la Comisión de Hacienda del Senado dejó el proyecto en unos US$ 25.500 millones, US$ 200 millones menos que la propuesta del Ejecutivo (US$ 25.754 millones), según su presidente Silvio Ovelar (ABC Color). Repuso fondos para Salud, la UNA y las universidades del interior, y todas las remuneraciones extraordinarias y bonificaciones que había recortado Diputados; Hambre Cero pierde US$ 64 millones, pero la alimentación escolar cubriría 155 días (Última Hora). El pleno lo trata el jueves 26 de noviembre; por ley debe votarlo antes del 30 de noviembre y luego vuelve a Diputados. El 26 de noviembre, tras una sesión de más de 10 horas, el pleno del Senado aprobó el Presupuesto con cambios y lo remitió a Diputados, según ABC Color. Sobre la base de la Comisión de Hacienda, el total ronda G. 165,3 billones (US$ 25.596 millones al tipo de cambio presupuestado de G. 6.458), G. 1 billón menos que el proyecto del Ejecutivo, aunque el monto final todavía se recalculaba. Según el presidente de la comisión, Silvio Ovelar, el déficit previsto es 3,9 % del PIB (unos US$ 2.615 millones) y Hambre Cero tendrá un recorte de G. 830.000 millones (unos US$ 130 millones); los días de entrega de alimentos bajan de cerca de 190 a 153. El Senado repuso las remuneraciones complementarias que habían recortado el Ejecutivo y Diputados, G. 159.000 millones para máquinas de votación y G. 45.000 millones para combustible de la Policía. Ese mismo día, la Unión Industrial Paraguaya pidió al Congreso un recorte equivalente al 1,5 % del PIB y criticó que el proyecto use deuda para gastos corrientes (ABC Color). El 27 de noviembre, la Asociación Rural del Paraguay (ARP) rechazó la versión del Senado y reiteró la propuesta del Foro Multisectorial (más de 100 gremios): recortar hasta US$ 670 millones y bajar el déficit un punto, a 2,9 % del PIB. También pidió explicar un proyecto de ley que prevé emitir Letras del Tesoro por G. 3,1 billones (US$ 482 millones) para cubrir el Presupuesto 2026 (Última Hora). El 2 de diciembre, en sesión extraordinaria, Diputados aceptó con 54 votos las modificaciones del Senado y el Presupuesto 2027 quedó sancionado; pasa al Poder Ejecutivo para su promulgación, según La Nación. Entre los cambios figuran un recorte de US$ 80 millones a Hambre Cero, la transferencia de G. 367.000 millones del Mitic al MOPC, G. 10.000 millones para cada gobernación y fondos para el Ministerio Público, la Justicia y la equiparación salarial de médicos del IPS. Ese mismo día, según ABC Color, la Coordinadora Agrícola del Paraguay anunció una movilización de productores para el 17 de diciembre en Yguazú (Alto Paraná) contra el mal gasto público, el endeudamiento y una eventual suba de impuestos; el presidente Alliana respondió en X que no subirá impuestos. El 4 de diciembre, Gustavo Egüez (Cámara de Anunciantes) dijo a Última Hora que los gremios del Foro Multisectorial rechazan el Presupuesto sancionado, de unos US$ 25.500 millones con un déficit de 3,9 % del PIB (2,6 veces el límite de la ley), y que el jueves 10 de diciembre presentarán nuevas recomendaciones. Según ABC Color (6 dic), Mario Apodaca, vicepresidente de la ARP y vocero del Foro Multisectorial (más de 120 organizaciones), ve muy difícil que el Ejecutivo vete el Presupuesto; el economista Jorge Garicoche advirtió que, con un crecimiento proyectado de 3,5 % a 4 % y un costo de endeudamiento en alza, la deuda puede crecer más rápido que la economía (un «efecto bola de nieve»).",
+   "resumen": "El 12 de noviembre, en sesión extraordinaria, Diputados dio media sanción al Presupuesto 2027 tomando como base la versión del Ejecutivo con su adenda, según Última Hora. El plan suma unos G. 164 billones (US$ 25.478,2 millones), 11,1 % más que lo aprobado para 2026, con un recorte de G. 1,7 billones (US$ 276 millones) en gastos de funcionamiento. El déficit previsto se mantiene en 3,9 % del PIB y el proyecto pasa al Senado, que tiene 15 días para estudiarlo. Para el exministro de Hacienda Benigno López, citado por Última Hora, el recorte es «un gesto, no una reforma»: hacen falta más formalidad y más recaudación genuina. El 16 de noviembre, el presidente Alliana y los gremios (UIP, Centro de Importadores y otros) acordaron crear un «Gabinete de Impulso Económico» para proponer cambios al proyecto en el Senado; el presidente de la UIP, Enrique Duarte, dijo a Última Hora que tras la crisis el Presupuesto está «aún más desfasado de la realidad». Alliana anunció además un recorte de hasta US$ 100 millones en Hambre Cero, según La Nación. El 18 de noviembre, Última Hora informó que el Senado prevé estudiar el proyecto el lunes 23 con el ministro de Economía, Oscar Lovera, y votarlo el martes 24; el Congreso tiene hasta el 20 de diciembre para enviarlo al Ejecutivo. Ese día, funcionarios del Hospital de Clínicas marcharon contra un recorte que, según su sindicato, reduciría hasta G. 1,3 millones los ingresos de unos 6.000 trabajadores (ABC Color). El 22 de noviembre, Última Hora informó que el Senado empieza el lunes 23 con el ministro Lovera y prevé votar en plenaria el martes 24. Según ese diario, la versión con media sanción de Diputados suma G. 164,9 billones (US$ 25.546,5 millones), 10,7 % más que en 2026, con un déficit de 3,8 % del PIB, levemente por debajo del 3,9 % inicial; Diputados sumó, entre otros, fondos para el salario de médicos, la Justicia Electoral y las universidades. El 23 de noviembre, la Comisión de Hacienda del Senado recibió al ministro Oscar Lovera. Su presidente, Silvio Ovelar, dijo a Última Hora que varios senadores rechazan los recortes generalizados a remuneraciones extraordinarias y bonificaciones y prefieren revisar entidad por entidad, protegiendo a las universidades y al MEC. Diputados había sumado G. 44.000 millones para las universidades nacionales. El Senado puede aprobar la versión inicial, la de la Comisión Bicameral, la de Diputados o una propia. El 24 de noviembre, tras unas 11 horas de estudio, la Comisión de Hacienda del Senado dejó el proyecto en unos US$ 25.500 millones, US$ 200 millones menos que la propuesta del Ejecutivo (US$ 25.754 millones), según su presidente Silvio Ovelar (ABC Color). Repuso fondos para Salud, la UNA y las universidades del interior, y todas las remuneraciones extraordinarias y bonificaciones que había recortado Diputados; Hambre Cero pierde US$ 64 millones, pero la alimentación escolar cubriría 155 días (Última Hora). El pleno lo trata el jueves 26 de noviembre; por ley debe votarlo antes del 30 de noviembre y luego vuelve a Diputados. El 26 de noviembre, tras una sesión de más de 10 horas, el pleno del Senado aprobó el Presupuesto con cambios y lo remitió a Diputados, según ABC Color. Sobre la base de la Comisión de Hacienda, el total ronda G. 165,3 billones (US$ 25.596 millones al tipo de cambio presupuestado de G. 6.458), G. 1 billón menos que el proyecto del Ejecutivo, aunque el monto final todavía se recalculaba. Según el presidente de la comisión, Silvio Ovelar, el déficit previsto es 3,9 % del PIB (unos US$ 2.615 millones) y Hambre Cero tendrá un recorte de G. 830.000 millones (unos US$ 130 millones); los días de entrega de alimentos bajan de cerca de 190 a 153. El Senado repuso las remuneraciones complementarias que habían recortado el Ejecutivo y Diputados, G. 159.000 millones para máquinas de votación y G. 45.000 millones para combustible de la Policía. Ese mismo día, la Unión Industrial Paraguaya pidió al Congreso un recorte equivalente al 1,5 % del PIB y criticó que el proyecto use deuda para gastos corrientes (ABC Color). El 27 de noviembre, la Asociación Rural del Paraguay (ARP) rechazó la versión del Senado y reiteró la propuesta del Foro Multisectorial (más de 100 gremios): recortar hasta US$ 670 millones y bajar el déficit un punto, a 2,9 % del PIB. También pidió explicar un proyecto de ley que prevé emitir Letras del Tesoro por G. 3,1 billones (US$ 482 millones) para cubrir el Presupuesto 2026 (Última Hora). El 2 de diciembre, en sesión extraordinaria, Diputados aceptó con 54 votos las modificaciones del Senado y el Presupuesto 2027 quedó sancionado; pasa al Poder Ejecutivo para su promulgación, según La Nación. Entre los cambios figuran un recorte de US$ 80 millones a Hambre Cero, la transferencia de G. 367.000 millones del Mitic al MOPC, G. 10.000 millones para cada gobernación y fondos para el Ministerio Público, la Justicia y la equiparación salarial de médicos del IPS. Ese mismo día, según ABC Color, la Coordinadora Agrícola del Paraguay anunció una movilización de productores para el 17 de diciembre en Yguazú (Alto Paraná) contra el mal gasto público, el endeudamiento y una eventual suba de impuestos; el presidente Alliana respondió en X que no subirá impuestos. El 4 de diciembre, Gustavo Egüez (Cámara de Anunciantes) dijo a Última Hora que los gremios del Foro Multisectorial rechazan el Presupuesto sancionado, de unos US$ 25.500 millones con un déficit de 3,9 % del PIB (2,6 veces el límite de la ley), y que el jueves 10 de diciembre presentarán nuevas recomendaciones. Según ABC Color (6 dic), Mario Apodaca, vicepresidente de la ARP y vocero del Foro Multisectorial (más de 120 organizaciones), ve muy difícil que el Ejecutivo vete el Presupuesto; el economista Jorge Garicoche advirtió que, con un crecimiento proyectado de 3,5 % a 4 % y un costo de endeudamiento en alza, la deuda puede crecer más rápido que la economía (un «efecto bola de nieve»). El 27 de diciembre, un informe del diputado Raúl Benítez advirtió que en 2027 los préstamos del Presupuesto crecerán 59 % (de G. 20,4 a G. 32,5 billones) y lo que se paga con impuestos, solo 7 % (Última Hora).",
    "contexto": "El recorte se concentra en pasajes, viáticos y traslados (G. 741.562 millones, sobre todo de la Presidencia), además de mantenimiento, publicidad, consultorías y bonificaciones; los gastos reservados del presidente bajan a la mitad. Salud, IPS, Educación, Obras Públicas y la Diben quedaron fuera de los recortes, y US$ 95,1 millones se reasignaron a medicamentos, obras y educación. Como no se tocó la Fuente 20 (crédito público), el Gobierno sigue previendo endeudarse por US$ 469,9 millones más US$ 1.520,6 millones para pagar deudas con proveedores, explicó el ministro Óscar Lovera. Es un caso de reasignación del gasto público: cambia su composición más que su tamaño total, por eso el déficit no baja. El 13 de noviembre el ministro Oscar Lovera dijo a Diputados que la crisis de Ueno es un caso puntual y que espera mantener la emisión de bonos en el exterior: el plan prevé colocar G. 17,4 billones (US$ 2.708,7 millones), hasta 70 % más que en 2026, el 99 % en el mercado internacional (Última Hora). En la versión del Senado, Salud recibe unos G. 18 billones, de los cuales G. 6,3 billones (US$ 975 millones) son deudas pendientes con proveedores; Ovelar atribuyó parte del déficit a esas cuentas atrasadas con proveedores de medicamentos y empresas de obras (ABC Color, 27 nov). También se suman 30.000 adultos mayores a la pensión alimentaria (406.000 en total) y Tekoporã recibe G. 587.000 millones. Para el analista Jorge Garicoche, citado por ABC Color (26 nov), un déficit de 3,9 % «no es sostenible en el mediano plazo»: el proyecto incluye US$ 870 millones de «otros ingresos» que considera difíciles de concretar, y habría que conseguir unos US$ 2.500 millones en deuda, cerca de US$ 1.000 millones más si esos ingresos no llegan. El 30 de noviembre, el presidente de la UIP, Enrique Duarte, advirtió en ABC Color que el déficit puede volverse «una bola de nieve» y pidió focalizar los programas sociales y volver a la disciplina fiscal. El 30 de noviembre, el economista Rodrigo Ibarrola (Cadep) dijo a Última Hora que el endeudamiento previsto pasa de G. 13,9 a G. 23,74 billones y que la deuda subiría de 35 % a 38 % del PIB en un año; criticó que el MEF conserve la facultad de emitir hasta US$ 1.990 millones sin ratificación del Congreso y que la meta tributaria (G. 48,68 billones, +7,4 %) sea optimista. Jorge Garicoche (Mentu) señaló que el servicio de la deuda ya supera el presupuesto de Obras Públicas.",
    "datos": [
     [
@@ -4267,6 +4285,14 @@
     [
      "35 % → 38 %",
      "Deuda pública sobre el PIB con el Presupuesto 2027, según Rodrigo Ibarrola (Cadep)"
+    ],
+    [
+     "+59 % / +7 %",
+     "Aumento en 2027 de lo que se financia con préstamos / con impuestos (informe del diputado Benítez)"
+    ],
+    [
+     "+14,3 %",
+     "Lo que debería crecer la recaudación para llegar a la meta de la DNIT de G. 48,7 billones"
     ]
    ],
    "clave": [
@@ -4516,6 +4542,11 @@
      "ABC Color",
      "https://www.abc.com.py/economia/2026/12/06/foro-multisectorial-deficit-de-39-del-pgn-2027-es-pan-para-hoy-y-hambre-para-manana/",
      "2026-12-06"
+    ],
+    [
+     "Última Hora",
+     "https://www.ultimahora.com/advierten-que-el-pgn-tendra-menos-ingresos-y-mas-presion-de-deuda-rumbo-al-2030",
+     "2026-12-27"
     ]
    ],
    "foto": "economia-4"
@@ -6380,7 +6411,7 @@
   },
   {
    "id": "ueno-plan-fusion",
-   "fecha": "2026-11-24",
+   "fecha": "2026-12-27",
    "medio": "Última Hora",
    "url": "https://www.ultimahora.com/sin-beneficios-del-bcp-no-hubiera-existido-las-facilidades-regulatorias-y-contables-que-otorgaron-a-ueno",
    "opinion": false,
@@ -6391,7 +6422,7 @@
    "inst": [
     "bcp"
    ],
-   "resumen": "Última Hora accedió al plan de factibilidad con el que Ueno Bank absorbió a Visión Banco en 2024. El plan pedía repartir en 20 años G. 2,68 billones de cartera deteriorada de Visión (unos US$ 420 millones) y crear un fideicomiso de G. 2,52 billones para gastos de la fusión, y que ambos montos contaran con riesgo 0 % al calcular la solvencia. La Superintendencia de Bancos consideró las proyecciones «ambiciosas pero logrables» y el directorio del BCP autorizó la fusión en mayo y junio de 2024. El 24 de noviembre, Última Hora agregó que el informe técnico favorable se firmó en menos de una hora: 12 funcionarios lo firmaron entre las 16:12 y las 17:11 del 16 de mayo de 2024.",
+   "resumen": "Última Hora accedió al plan de factibilidad con el que Ueno Bank absorbió a Visión Banco en 2024. El plan pedía repartir en 20 años G. 2,68 billones de cartera deteriorada de Visión (unos US$ 420 millones) y crear un fideicomiso de G. 2,52 billones para gastos de la fusión, y que ambos montos contaran con riesgo 0 % al calcular la solvencia. La Superintendencia de Bancos consideró las proyecciones «ambiciosas pero logrables» y el directorio del BCP autorizó la fusión en mayo y junio de 2024. El 24 de noviembre, Última Hora agregó que el informe técnico favorable se firmó en menos de una hora: 12 funcionarios lo firmaron entre las 16:12 y las 17:11 del 16 de mayo de 2024. El 27 de diciembre, Última Hora informó que, al caer el banco, cerca del 90 % de ese fideicomiso no se pudo transferir: la mitad eran licencias de un sistema que pertenecía a un proveedor y el 40 %, gastos operativos.",
    "contexto": "Un banco debe guardar previsiones (reservas) cuando sus créditos se vuelven incobrables, y eso reduce sus ganancias y su capital. Al diferir esas pérdidas por 20 años, el banco fusionado mostraba indicadores mejores que los reales: según el artículo, la morosidad proyectada bajaba de 7,27 % a cerca de 1 %. Es un caso de información asimétrica: depositantes, bonistas y calificadoras ven los balances, pero no lo que esconden los tratamientos especiales. También hay riesgo moral: si el regulador flexibiliza las reglas para evitar una crisis hoy, los bancos tienen menos incentivos para cuidar su riesgo. En enero de 2025, el BCP aceptó además que Ueno emitiera hasta US$ 500 millones como bonos comunes y no subordinados, que dejan de contar como capital.",
    "datos": [
     [
@@ -6425,6 +6456,10 @@
     [
      "12 firmas",
      "Del informe técnico favorable de la Superintendencia, entre las 16:12 y las 17:11 del 16 de mayo de 2024"
+    ],
+    [
+     "≈ 90 %",
+     "Del fideicomiso de la fusión (registrado en G. 1,962 billones) no pudo transferirse, según la Superintendencia de Bancos"
     ]
    ],
    "clave": [
@@ -6541,6 +6576,11 @@
      "Última Hora",
      "https://www.ultimahora.com/bcp-consintio-fusion-inusual-de-ueno-y-vision-informe-favorable-se-firmo-en-menos-de-una-hora",
      "2026-11-24"
+    ],
+    [
+     "Última Hora",
+     "https://www.ultimahora.com/el-fideicomiso-de-ueno-g-2-5-billones-en-gastos-licencias-ajenas-y-un-activo-que-no-aparecio",
+     "2026-12-27"
     ]
    ],
    "foto": "boveda-1"
@@ -11022,6 +11062,17 @@
     "reforma-impuestos-10-10-10",
     "inundacion-hogares-pobreza"
    ]
+  },
+  "2026-12-28": {
+   "titulo": "El agua llega a los costos: fletes, frontera y servicios",
+   "texto": "La semana empieza con el río Paraguay en niveles récord y con la inundación metida en los costos de las empresas. El desvío de cargas por Encarnación encarece los fletes entre 15 % y 20 %, y los importadores de frutas y verduras calculan pérdidas de más de G. 10.000 millones. En Asunción, dos fugas de combustible en un astillero inundado abren la pregunta de quién paga la limpieza. En las cuentas públicas, el Tesoro tiene prevista para este lunes su segunda subasta de Letras, mientras un informe advierte que el Presupuesto 2027 crece sobre todo con préstamos.",
+   "claves": [
+    "fletes-inundacion-importaciones",
+    "aguateras-tarifa-inversion",
+    "derrame-rio-astillero",
+    "letras-tesoro-cierre-2026",
+    "pgn-suspendido"
+   ]
   }
  },
  "instituciones": {
@@ -11144,6 +11195,10 @@
     ]
    ],
    "agenda": [
+    [
+     "2026-12-31",
+     "Feriado bancario: ventanillas de 8:45 a 10:45 solo para vencimientos del día."
+    ],
     [
      "2027-01-22",
      "Próxima reunión del Comité de Política Monetaria (comunicado desde las 15:00)."
@@ -12647,6 +12702,15 @@
     "fuente": "ABC Color"
    },
    {
+    "f": "2026-12-31",
+    "t": "Feriado bancario de fin de año",
+    "d": "Los bancos abren ventanillas de 8:45 a 10:45 solo para vencimientos de ese día; las transferencias por SIP de hasta G. 10 millones funcionan normalmente.",
+    "tipo": "BCP",
+    "tema": "3.5",
+    "url": "https://www.hoy.com.py/nacionales/2026/12/28/bcp-recuerda-que-el-jueves-sera-feriado-bancario-con-atencion-limitada-y-sip-habilitado",
+    "fuente": "Diario Hoy"
+   },
+   {
     "f": "2027-01-01",
     "t": "La mezcla obligatoria de biodiésel sube a 8 %",
     "d": "El diésel común deberá llevar 8 % de biodiésel (hoy 7 %): más demanda para la industria local.",
@@ -13275,6 +13339,10 @@
     [
      "US$ 63",
      "De cada US$ 100 nuevos exportados, los aportó la soja (a septiembre)"
+    ],
+    [
+     "63 %",
+     "De las exportaciones registradas van a Argentina y Brasil (ene-nov 2026; Prensa Mercosur, 27 dic)"
     ]
    ],
    "graficos": [
@@ -13907,6 +13975,11 @@
      "2026-12-27",
      "César Barreto estima que el déficit de Ueno podría rondar los US$ 2.500 millones.",
      "ueno-deficit-bcp-12-7"
+    ],
+    [
+     "2026-12-27",
+     "Se conoce que cerca del 90 % del fideicomiso de la fusión con Visión no se pudo transferir.",
+     "ueno-plan-fusion"
     ]
    ]
   },
@@ -13945,7 +14018,8 @@
     "subsidio-transporte-obras",
     "reforma-impuestos-10-10-10",
     "recaudacion-cierre-2026",
-    "deuda-45-borda"
+    "deuda-45-borda",
+    "caja-fiscal-nov"
    ],
    "hitos": [
     [
@@ -14172,6 +14246,16 @@
      "2026-12-27",
      "Dionisio Borda propone subir la deuda hasta 45 % del PIB con impuestos más progresivos; Humberto Colmán pide recortar US$ 300 millones.",
      "deuda-45-borda"
+    ],
+    [
+     "2026-12-27",
+     "Un informe del diputado Benítez advierte que en 2027 los préstamos crecen 59 % y lo financiado con impuestos, 7 %.",
+     "pgn-suspendido"
+    ],
+    [
+     "2026-12-27",
+     "En diez años los gastos de la Caja Fiscal crecieron 164,7 % y sus ingresos, 85,2 %.",
+     "caja-fiscal-nov"
     ]
    ]
   },
@@ -14530,7 +14614,9 @@
     "suspension-laboral-inundacion",
     "ganado-inundacion-chaco",
     "mipymes-ventas-diciembre",
-    "inundacion-hogares-pobreza"
+    "inundacion-hogares-pobreza",
+    "fletes-inundacion-importaciones",
+    "derrame-rio-astillero"
    ],
    "hitos": [
     [
@@ -14635,6 +14721,16 @@
      "2026-12-27",
      "Un análisis del Cadep cuenta 121.000 personas desplazadas y advierte que el golpe es mayor en los departamentos más pobres.",
      "inundacion-hogares-pobreza"
+    ],
+    [
+     "2026-12-28",
+     "El desvío de cargas por Encarnación encarece los fletes entre 15 % y 20 % y suma casi ocho días.",
+     "fletes-inundacion-importaciones"
+    ],
+    [
+     "2026-12-28",
+     "El Mades controla dos fugas de combustible en un astillero inundado de Asunción.",
+     "derrame-rio-astillero"
     ]
    ]
   }
@@ -15033,7 +15129,7 @@
   "nota": "No hay un dato reciente y confiable de acceso a agua potable; se agregará cuando se publique."
  },
  "mundo": {
-  "actualizado": "2026-12-27",
+  "actualizado": "2026-12-28",
   "intro": "Paraguay es una economía pequeña y abierta: lo que pasa con el petróleo, sus vecinos, China o las tasas de Estados Unidos llega rápido a los precios, al dólar y a las exportaciones. Cada tarjeta explica por qué importa y por dónde llega el efecto.",
   "actores": [
    {
@@ -15043,8 +15139,8 @@
     "por": "Paraguay importa todos sus combustibles. Su precio llega al transporte, a los alimentos y a la inflación.",
     "datos": [
      [
-      "US$ 90,80",
-      "Brent al cierre del 24 de diciembre (EFE, Infobae)"
+      "US$ 90,87",
+      "Brent (futuros) en la mañana del 28 de diciembre (Diario Financiero)"
      ],
      [
       "US$ 85,6",
@@ -16289,6 +16385,13 @@
        "Última Hora",
        "https://www.ultimahora.com/borda-plantea-elevar-deuda-reforma-tributaria-y-otras-medidas-ante-crisis",
        "2026-12-27"
+      ],
+      [
+       "Rodrigo Ibarrola, economista del Cadep",
+       "Mejorar el gasto hace falta, pero no es motivo para postergar la reforma: recortar gastos superfluos ahorra poco y la solvencia también depende de cuánto se recauda.",
+       "Última Hora",
+       "https://www.ultimahora.com/cuestionan-argumentos-para-postergar-una-reforma-tributaria-en-paraguay",
+       "2026-12-27"
       ]
      ]
     },
@@ -17151,7 +17254,7 @@
   ]
  },
  "comercio": {
-  "actualizado": "2026-11-09",
+  "actualizado": "2026-12-28",
   "intro": "Paraguay vende sobre todo a sus vecinos y compra sobre todo a China y Brasil. Las flechas del mapa son proporcionales al monto. Los datos son del primer semestre de 2026, del Informe de Comercio Exterior del BCP.",
   "periodo": "Enero a junio de 2026",
   "paises": {
@@ -17248,6 +17351,11 @@
     "148 · 184",
     "Países a los que Paraguay vendió y de los que compró en 2025",
     "BCP, vía ABC Color"
+   ],
+   [
+    "63 %",
+    "Parte de las exportaciones registradas que compraron Argentina (35,1 %) y Brasil (27,9 %) entre enero y noviembre de 2026",
+    "BCP, vía Prensa Mercosur (27 dic 2026)"
    ]
   ],
   "lecturas": [
@@ -17287,6 +17395,10 @@
    [
     "Última Hora (13 nov 2025)",
     "https://www.ultimahora.com/saldo-negativo-del-comercio-exterior-a-octubre-asciende-a-usd-791-millones"
+   ],
+   [
+    "Prensa Mercosur (27 dic 2026)",
+    "https://prensamercosur.org/2026/12/27/paraguay-mercosur-el-comercio-exterior-cierra-2026-con-cifras-favorables-pero-la-dependencia-regional-y-los-desafios-logisticos-ponen-a-prueba-el-crecimiento-en-2027/"
    ]
   ]
  },
@@ -18226,8 +18338,8 @@
   }
  },
  "cambios": {
-  "fecha": "2026-12-27",
-  "hora": "11:04",
+  "fecha": "2026-12-28",
+  "hora": "10:00",
   "fuente": "Maxicambios (Asunción)",
   "url": "https://www.maxicambios.com.py/",
   "nota": "Precios de referencia de Maxicambios en Asunción, en guaraníes por cada unidad de moneda extranjera. Pueden variar entre casas de cambio, sucursales y a lo largo del día.",
@@ -18458,6 +18570,11 @@
      "2026-12-27",
      5800,
      6170
+    ],
+    [
+     "2026-12-28",
+     5800,
+     6170
     ]
    ],
    "ARS": [
@@ -18658,6 +18775,11 @@
     ],
     [
      "2026-12-27",
+     3.0,
+     3.7
+    ],
+    [
+     "2026-12-28",
      3.0,
      3.7
     ]
@@ -18862,6 +18984,11 @@
      "2026-12-27",
      1060,
      1130
+    ],
+    [
+     "2026-12-28",
+     1060,
+     1130
     ]
    ],
    "EUR": [
@@ -19064,6 +19191,11 @@
      "2026-12-27",
      5800,
      6600
+    ],
+    [
+     "2026-12-28",
+     5800,
+     6600
     ]
    ]
   }
@@ -19247,6 +19379,11 @@
     "≈ US$ 2.500 M",
     "Déficit posible de Ueno según el economista César Barreto; el BCP informa US$ 2.019 M",
     "ueno-deficit-bcp-12-7"
+   ],
+   [
+    "≈ 90 %",
+    "Del fideicomiso de la fusión con Visión no pudo transferirse (Superintendencia de Bancos, vía Última Hora)",
+    "ueno-plan-fusion"
    ]
   ],
   "actores": [
@@ -19440,7 +19577,7 @@
   ]
  },
  "ia": {
-  "actualizado": "2026-12-24",
+  "actualizado": "2026-12-28",
   "recomendados": [
    {
     "id": "isc-diesel",
@@ -21231,9 +21368,47 @@
       ]
      ]
     }
+   },
+   {
+    "id": "derrame-rio-astillero",
+    "to": "Detectan dos fugas de combustible en un astillero de Asunción",
+    "fo": "2026-12-28",
+    "e": 2,
+    "niv": "Media",
+    "por": "Un problema claro y local: una empresa causa un daño que pagan los vecinos y el río. Tiene una respuesta del Estado para evaluar. Hay pocas cifras, así que el análisis debe apoyarse en el diagrama.",
+    "kc": [
+     [
+      "sostenibilidad",
+      "La contaminación daña un recurso que también necesitarán otros."
+     ],
+     [
+      "intervencion",
+      "¿Alcanza con obligar a limpiar o hace falta exigir prevención?"
+     ]
+    ],
+    "dg": "Externalidad negativa de la producción: el costo marginal social está por encima del privado y hay pérdida de bienestar.",
+    "ev": "Obligar a limpiar frente a multas, impuestos o normas de prevención; dificultad de medir el daño y de probar quién lo causó.",
+    "g": {
+     "p": [
+      "¿De dónde salió el combustible y qué hicieron las autoridades?",
+      "¿Quién soporta el costo del derrame y quién debería pagarlo?",
+      "¿Qué falta saber todavía para calcular el daño?"
+     ],
+     "d": "El ministerio exigirá a la empresa responsable la recuperación ambiental y un plan de contingencia.",
+     "a": [
+      [
+       "ext-neg-prod",
+       "Externalidad negativa de la producción"
+      ],
+      [
+       "eficiencia",
+       "Eficiencia y pérdida de bienestar"
+      ]
+     ]
+    }
    }
   ],
-  "enlaces": "2026-12-27",
+  "enlaces": "2026-12-28",
   "reservas": "https://script.google.com/macros/s/AKfycbzXOrEyQdhJYrYTNBw5-G-DvkYBoUF6obGpfHGQMsS06-GmLXMW5z4EjEbcPj_3LqSouw/exec"
  }
 }
