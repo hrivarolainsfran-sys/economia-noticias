@@ -2359,7 +2359,7 @@ const BLOQUES = [
 const PADRE = { mapa: 'paraguay', bolsa: 'cotizaciones', quien: 'instituciones' };
 const bloqueDe = nav0 => { const nav = PADRE[nav0] || nav0; return bloqueDe0(nav); };
 const bloqueDe0 = nav => EMB ? BLOQUES[0] : nav === 'buscar' ? null : BLOQUES.find(b => b.home === nav || b.items.some(i => i[0] === nav)) || BLOQUES[0];
-const CONTADOR = ''; /* código de GoatCounter, por ejemplo 'economianoticias'; vacío = desactivado */
+const CONTADOR = 'economianoticias'; /* código de GoatCounter, por ejemplo 'economianoticias'; vacío = desactivado */
 function contarVisita() { if (!CONTADOR) return; const go = () => window.goatcounter && window.goatcounter.count && window.goatcounter.count({ path: '/' + (location.hash.slice(1).split('/')[0] || 'inicio'), title: document.title }); if (window.goatcounter && window.goatcounter.count) go(); else if (!document.getElementById('gc-js')) { window.goatcounter = { no_onload: true }; const sc = document.createElement('script'); sc.id = 'gc-js'; sc.async = true; sc.src = 'https://gc.zgo.at/count.js'; sc.dataset.goatcounter = 'https://' + CONTADOR + '.goatcounter.com/count'; sc.onload = go; document.head.appendChild(sc); } }
 function updateNav(nav) {
   contarVisita();

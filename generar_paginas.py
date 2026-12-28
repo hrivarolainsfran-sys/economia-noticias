@@ -28,6 +28,10 @@ def corto(s, n=155):
 def web(u):
     return u if re.match(r'https?://', str(u)) else BASE
 
+# El mismo código de GoatCounter que usa index.html (vacío = sin contador).
+_c = re.search(r"const CONTADOR = '([a-z0-9-]*)'", (RAIZ / 'index.html').read_text(encoding='utf-8'))
+CONTADOR = f'<script data-goatcounter="https://{_c[1]}.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>\n' if _c and _c[1] else ''
+
 def marco(titulo, desc, canon, cuerpo, tipo='article', extra='', imagen='compartir.png'):
     return f'''<!doctype html>
 <html lang="es">
@@ -58,7 +62,7 @@ def marco(titulo, desc, canon, cuerpo, tipo='article', extra='', imagen='compart
 {cuerpo}
 </main>
 <footer><div class="in"><p>© 2026 Prof. Econ. Hugo Rivarola · {SITIO}</p><p>Los resúmenes y análisis son propios. Las cifras se toman de los artículos citados.</p><p><a href="../#quien-soy">Quién soy</a> · <a href="./">Todas las noticias</a> · <a href="../#boletin">Boletín por correo</a> · <a href="../#privacidad">Privacidad</a></p></div></footer>
-</body>
+{CONTADOR}</body>
 </html>
 '''
 
