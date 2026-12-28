@@ -1134,6 +1134,11 @@ h1,h2,h3{letter-spacing:-.035em;font-weight:700;line-height:1.12}
 .quien img{width:148px;height:148px;border-radius:50%;border:4px solid #FFCA25;object-fit:cover;display:block}.quien h2{font-size:1.45rem;line-height:1.2;margin-top:4px}.quien p{color:var(--ink-2);margin-top:8px;line-height:1.6;max-width:68ch}
 @media(max-width:760px){.cw.first{grid-column:1/-1}.dato{grid-template-columns:minmax(0,1fr);padding:18px 20px;gap:10px}.quien{grid-template-columns:minmax(0,1fr);justify-items:center;text-align:center;padding:22px 20px;gap:14px}.quien img{width:120px;height:120px}}
 @media print{.wa,.dato,.quien{display:none}}
+/* Suscripción arriba de todo. */
+@media(max-width:760px){.hero-cover .hero-copy{padding-bottom:50px}}
+.hero-summary.hero-sus{display:flex;flex-direction:column;justify-content:center;gap:12px;padding:22px 24px}.hero-sus .eyebrow{color:#FFCA25}.hero-sus h2{display:block;font-size:1.35rem;line-height:1.2;margin:0}
+.hero-sus .bol-caja .btn{background:#FFCA25;border-color:#FFCA25;color:#09264C;font-size:1rem}.hero-sus .bol-caja small{font-size:.76rem;margin:0;color:#d3dcec}.hero-sus .bol-caja small a{color:#fff}.hero-sus .bol-caja iframe{height:230px;border:0}
+.hero-nums{display:flex;flex-wrap:wrap;gap:6px 18px;border-top:1px solid #ffffff24;padding-top:11px;font-size:.8rem}.hero-nums a{color:#e0e8f6;text-decoration:none}.hero-nums a:hover{text-decoration:underline}.hero-nums b{display:inline;font-size:.95rem;color:#fff}
 </style>
 </head>
 <body>
@@ -1141,7 +1146,7 @@ h1,h2,h3{letter-spacing:-.035em;font-weight:700;line-height:1.12}
   <div class="wrap bar">
     <a class="brand" href="#inicio"><span class="logo" aria-hidden="true"><img src="iconos/icono-192.png" alt="" width="44" height="44"></span><span class="brand-tx"><b>Economía en las <i>Noticias</i></b><small>Análisis · Datos · Paraguay</small></span></a>
     <a class="header-search" href="#buscar" aria-label="Buscar en el sitio"><span aria-hidden="true">⌕</span> Buscar…</a>
-    <a class="header-study" href="#programa">Para alumnos</a>
+    <a class="header-study" href="#bloque-alumnos" data-block="alumnos">Para alumnos</a>
     <button type="button" class="install" id="install" hidden>Instalar app</button>
   </div>
   <div class="wrap">
@@ -1623,16 +1628,15 @@ function boletinHTML() {
   return `<section class="boletin" aria-labelledby="bol-t">
     <div><div class="eyebrow">Boletín semanal · gratis</div><h2 id="bol-t">Recibe la economía de Paraguay en tu correo</h2>
     <p>Las noticias económicas más importantes de la semana, explicadas en simple y con el enlace a cada fuente.</p></div>
-    <div class="bol-caja" id="bol-caja"><button type="button" class="btn primary" id="bol-btn">Suscribirme gratis</button>
+    <div class="bol-caja" data-bol><button type="button" class="btn primary">Suscribirme gratis</button>
     <small>Se abre el formulario de Substack, el servicio que envía el boletín. Puedes darte de baja cuando quieras. <a href="#privacidad">Privacidad</a></small></div>
   </section>`;
 }
 function bindBoletin() {
-  const b = $('#bol-btn'); if (!b) return;
-  b.onclick = () => {
-    $('#bol-caja').innerHTML = `<iframe src="${BOLETIN}/embed" title="Formulario para suscribirte al boletín" tabindex="0"></iframe><small>¿No ves el formulario? <a href="${BOLETIN}/subscribe" target="_blank" rel="noopener">Ábrelo en Substack</a>. <a href="#privacidad">Privacidad</a></small>`;
-    $('#bol-caja iframe').focus();
-  };
+  document.querySelectorAll('[data-bol]').forEach(c => { const b = c.querySelector('button'); if (b) b.onclick = () => {
+    c.innerHTML = `<iframe src="${BOLETIN}/embed" title="Formulario para suscribirte al boletín" tabindex="0"></iframe><small>¿No ves el formulario? <a href="${BOLETIN}/subscribe" target="_blank" rel="noopener">Ábrelo en Substack</a>. <a href="#privacidad">Privacidad</a></small>`;
+    c.querySelector('iframe').focus();
+  }; });
 }
 function renderBoletin() { $('#app').innerHTML = `<div class="wrap" style="padding-block:10px 40px">${boletinHTML()}</div>`; bindBoletin(); }
 function renderPrivacidad() {
@@ -1642,11 +1646,11 @@ function renderPrivacidad() {
     <h2>Boletín por correo</h2>
     <p>Si te suscribes, tu correo se usa solo para enviarte el boletín. Lo guarda <a href="https://substack.com/privacy" target="_blank" rel="noopener">Substack</a>, el servicio que hace los envíos, según su propia política de privacidad. El formulario de Substack se carga cuando tocas «Suscribirme gratis». Cada correo trae un enlace para darte de baja.</p>
     <h2>Reserva de artículos para alumnos</h2>
-    <p>Si reservas un artículo en «Comentarios IA», tu nombre y el artículo elegido se guardan en una hoja de Google que administra el profesor. El sitio no muestra los nombres a otros alumnos.</p>
+    <p>Si reservas un artículo en «Comentarios de clase», tu nombre y el artículo elegido se guardan en una hoja de Google que administra el profesor. El sitio no muestra los nombres a otros alumnos.</p>
     <h2>Lo que queda en tu navegador</h2>
     <p>Tus filtros, avances y artículos preseleccionados se guardan en tu propio dispositivo. Puedes borrarlos desde la configuración del navegador.</p>
     <h2>Servicios externos</h2>
-    <p>El sitio está alojado en GitHub Pages y usa letras de Google Fonts. Esos servicios reciben datos técnicos de la visita, como la dirección IP.</p>
+    <p>El sitio está alojado en GitHub Pages y usa letras de Google Fonts.${CONTADOR ? ' Para saber cuántas visitas hay y qué noticias se leen más, usa GoatCounter, que no pone cookies ni identifica a las personas.' : ''} Esos servicios reciben datos técnicos de la visita, como la dirección IP.</p>
     <h2>Consultas</h2>
     <p>Para pedir que se corrijan o borren tus datos, escribe a <a href="mailto:hrivarola@faith.edu.py">hrivarola@faith.edu.py</a>. Si eres menor de edad, pide permiso a tu madre, padre o tutor antes de suscribirte.</p>
     <p><small>Última actualización: 27 de diciembre de 2026.</small></p>
@@ -2330,8 +2334,10 @@ const BLOQUES = [
     ['sectores', 'Sectores', 'Agro, energía, industria y comercio.', 'sectores'], ['itaipu', 'Itaipú', 'La represa, la tarifa y el Anexo C.', 'rayo'], ['trabajo', 'Trabajo', 'Informalidad, salario mínimo y brecha de género.', 'maletin'], ['empresas', 'Empresas', 'Cómo deciden empresas reales: competencia y poder de mercado.', 'edificio'], ['cooperativas', 'Cooperativas', 'Ahorro y crédito fuera de los bancos.', 'manos'], ['instituciones', 'Instituciones y actores', 'BCP, MEF, DNIT, INE e IPS, y quién es quién en las noticias.', 'banco']] },
   { id: 'temas', t: 'Temas', ic: 'temas', home: 'bloque-temas', d: 'Para entender la economía más allá del día a día.', items: [
     ['cronologia', 'Historia económica', 'Los hechos que formaron la economía del país.', 'reloj'], ['mundo', 'El mundo y Paraguay', 'Petróleo, Brasil, Argentina, China y EE.UU.', 'temas'], ['desarrollo', 'Desarrollo', 'IDH, pobreza, educación, ambiente y ODS.', 'hoja'], ['miradas', 'Dos miradas', 'Argumentos a favor y en contra en los temas polémicos.', 'balanza']] },
-  { id: 'estudiar', t: 'Estudiar', ic: 'estudiar', home: 'bloque-estudiar', d: 'Para preparar Economía con ejemplos de Paraguay.', items: [
-    ['programa', 'Programa de Economía', 'Cada subtema con sus noticias y diagramas.', 'libro'], ['ia', 'Comentarios IA', 'Artículos recomendados para tu portafolio de tres comentarios.', 'archivo'], ['diagramas', 'Diagramas', 'Diagramas interactivos para mover las curvas.', 'ejes'], ['simulador', 'Simulador', 'Sé el ministro o el BCP y mira qué pasa.', 'sliders'], ['calculadoras', 'Calculadoras', 'Los cálculos que aparecen en las noticias.', 'calc']] },
+  { id: 'estudiar', t: 'Estudiar', ic: 'estudiar', home: 'bloque-estudiar', d: 'Mueve los diagramas, prueba decisiones y haz los cálculos.', items: [
+    ['diagramas', 'Diagramas', 'Diagramas interactivos para mover las curvas.', 'ejes'], ['simulador', 'Simulador', 'Sé el ministro o el BCP y mira qué pasa.', 'sliders'], ['calculadoras', 'Calculadoras', 'Los cálculos que aparecen en las noticias.', 'calc']] },
+  { id: 'alumnos', t: 'Para alumnos', ic: 'estudiar', home: 'bloque-alumnos', d: 'Materiales para los alumnos del Profe Hugo.', items: [
+    ['programa', 'Programa de Economía', 'Cada subtema con sus noticias y diagramas.', 'libro'], ['ia', 'Comentarios de clase', 'Artículos recomendados para tu portafolio de tres comentarios.', 'archivo']] },
 ];
 const PADRE = { mapa: 'paraguay', bolsa: 'cotizaciones', quien: 'instituciones' };
 const bloqueDe = nav0 => { const nav = PADRE[nav0] || nav0; return bloqueDe0(nav); };
@@ -2353,7 +2359,7 @@ function updateNav(nav) {
   if (sn) {
     sn.hidden = hh === 'especial';
     const navS = PADRE[nav] || nav;
-    sn.innerHTML = B ? (B.id === 'noticias' ? '' : `<a href="#${B.home}" class="${nav === B.home ? 'cur' : ''}">${B.id === 'datos' ? 'Todos los datos' : B.id === 'temas' ? 'Todos los temas' : 'Todo ' + esc(B.t.toLowerCase())}</a>`) + B.items.map(([r, t]) => `<a href="#${r}" class="${r === navS ? 'cur' : ''}"${r === navS ? ' aria-current="page"' : ''}>${esc(t)}</a>`).join('') : '';
+    sn.innerHTML = B ? (B.id === 'noticias' ? '' : `<a href="#${B.home}" class="${nav === B.home ? 'cur' : ''}">${B.id === 'datos' ? 'Todos los datos' : B.id === 'temas' ? 'Todos los temas' : B.id === 'alumnos' ? 'Inicio de alumnos' : 'Todo ' + esc(B.t.toLowerCase())}</a>`) + B.items.map(([r, t]) => `<a href="#${r}" class="${r === navS ? 'cur' : ''}"${r === navS ? ' aria-current="page"' : ''}>${esc(t)}</a>`).join('') : '';
     const cur = sn.querySelector('.cur'); if (cur && cur.scrollIntoView) cur.scrollIntoView({ block: 'nearest', inline: 'nearest' });
   }
 }
@@ -2403,7 +2409,7 @@ const HUB_VISUAL = {
     cooperativas:{src:'sectores-ilustrados.jpg',sprite:'coop',alt:'Ilustración de un grupo que organiza sus ahorros en comunidad',credit:'Ilustración generada con IA',label:'Comunidad'},
     instituciones:{src:'foto-bcp.jpg',alt:'Edificio del Banco Central del Paraguay',credit:'Cmasi · CC BY-SA 4.0',label:'Instituciones'}
   }},
-  estudiar: {image:'estudiar-ilustrado.jpg',sprite:'books',alt:'Ilustración de libros y materiales para estudiar economía',credit:'Ilustración generada con IA',eyebrow:'Tu espacio de aprendizaje',title:'Entiende. Practica. Conecta.',intro:'Aprende Economía con noticias de Paraguay, diagramas que puedes mover y herramientas para poner a prueba tus ideas.',cta:'Ver el programa de Economía',items:{
+  estudiar: {image:'estudiar-ilustrado.jpg',sprite:'books',alt:'Ilustración de libros y materiales para estudiar economía',credit:'Ilustración generada con IA',eyebrow:'Tu espacio de aprendizaje',title:'Entiende. Practica. Conecta.',intro:'Aprende Economía con noticias de Paraguay, diagramas que puedes mover y herramientas para poner a prueba tus ideas.',cta:'Abrir los diagramas',items:{
     programa:{src:'estudiar-ilustrado.jpg',sprite:'books',alt:'Ilustración de libros y apuntes de estudio',credit:'Ilustración generada con IA',label:'Organiza tu estudio'},
     ia:{src:'estudiar-ilustrado.jpg',sprite:'books',alt:'Ilustración de libros y apuntes para preparar la evaluación interna',credit:'Ilustración generada con IA',label:'Prepara tu evaluación interna'},
     diagramas:{src:'estudiar-ilustrado.jpg',sprite:'charts',alt:'Ilustración de curvas económicas y herramientas de dibujo',credit:'Ilustración generada con IA',label:'Comprende las curvas'},
@@ -2418,7 +2424,7 @@ function renderVisualBloque(id) {
   const B = BLOQUES.find(b => b.id === id), V = HUB_VISUAL[id];
   $('#app').innerHTML = `<div class="wrap visual-portal portal-${id}">
     <section class="portal-hero"><div class="portal-copy"><div class="eyebrow">${esc(V.eyebrow)}</div><h1>${esc(V.title)}</h1><p>${esc(V.intro)}</p><a class="btn primary" href="#${V.ctaRoute || B.items[0][0]}">${esc(V.cta)} →</a><span class="portal-count">${B.items.length} ${V.countText || (id === 'estudiar' ? 'formas de aprender' : 'puertas de entrada a la economía')}</span></div><div class="portal-cover">${hubImage(V,true)}<small>${esc(V.credit)}</small></div></section>
-    <div class="sec-head"><div><div class="eyebrow">${id === 'estudiar' ? 'Aprende a tu ritmo' : 'Explora por tema'}</div><h2>${V.sectionTitle || (id === 'estudiar' ? 'Elige cómo quieres aprender' : 'La economía tiene protagonistas')}</h2></div><span class="note">${V.sectionNote || (id === 'estudiar' ? 'Teoría, práctica y ejemplos reales' : 'Producción, personas e instituciones')}</span></div>
+    <div class="sec-head"><div><div class="eyebrow">${id === 'estudiar' ? 'Aprende a tu ritmo' : 'Explora por tema'}</div><h2>${V.sectionTitle || (id === 'estudiar' ? 'Elige cómo quieres aprender' : 'La economía tiene protagonistas')}</h2></div><span class="note">${V.sectionNote || (id === 'estudiar' ? 'Práctica con ejemplos reales' : 'Producción, personas e instituciones')}</span></div>
     <div class="portal-grid">${B.items.map(([r,t,d,ic]) => { const v=V.items[r]; return `<a class="portal-card" href="#${r}"><div class="portal-card-image">${hubImage(v,false)}<small>${esc(v.credit)}</small><span class="portal-card-icon">${icon(ic)}</span></div><div class="portal-card-body"><div class="eyebrow">${esc(v.label)}</div><h2>${esc(t)}</h2><p>${esc(d)}</p><div class="portal-card-foot">${statDe(r) ? `<span>${esc(statDe(r))}</span>` : '<span>Explorar</span>'}<b aria-hidden="true">→</b></div></div></a>`; }).join('')}</div>
     ${id === 'temas' ? `<aside class="learning-strip"><span>${icon('balanza')}</span><div><h2>Una economía. Distintas perspectivas.</h2><p>Relaciona los hechos con su contexto y evalúa los argumentos antes de sacar conclusiones.</p></div><a href="#miradas" class="btn">Contrastar miradas →</a></aside>` : id === 'datos' ? `<aside class="learning-strip"><span>${icon('linea')}</span><div><h2>Detrás de cada cifra, una explicación.</h2><p>Consulta el periodo de cada dato y conecta su evolución con las noticias.</p></div><a href="#indicadores" class="btn">Ver la evolución →</a></aside>` : id === 'estudiar' ? `<aside class="learning-strip"><span>${icon('ejes')}</span><div><h2>Una noticia. Un concepto. Un diagrama.</h2><p>Conecta lo que estudias con lo que pasa en Paraguay.</p></div><a href="#inicio" class="btn">Aprender con las noticias →</a></aside>` : `<aside class="learning-strip"><span>${icon('noticias')}</span><div><h2>De los sectores a las noticias</h2><p>Descubre cómo las decisiones económicas afectan a cada protagonista.</p></div><a href="#archivo" class="btn">Explorar noticias →</a></aside>`}
     <p class="portal-source note">Las ilustraciones son conceptuales y no representan datos ni hechos noticiosos. <a href="FUENTES-FOTOS.md" target="_blank" rel="noopener">Fuentes y créditos de imágenes ↗</a></p>
@@ -2685,7 +2691,6 @@ function bindHoy() {
 const PRIMERA = !store.get('enp-visto', false); store.set('enp-visto', true);
 let HOMEALL = false;
 function bienvenidaHTML() {
-  const cub = ALLTEMAS.filter(t => SORTED.some(n => n.tema === t)).length;
   const photo = [WM + '1/1a/Vista_del_r%C3%ADo_Paraguay_en_el_barrio_Ita_pyta_punta.jpg/960px-Vista_del_r%C3%ADo_Paraguay_en_el_barrio_Ita_pyta_punta.jpg', 'Río Paraguay en Asunción', 'Ybyja, CC BY-SA 4.0'];
   return `<section class="home-hero" aria-label="Presentación y resumen">
     <div class="hero-cover">
@@ -2694,13 +2699,13 @@ function bienvenidaHTML() {
       <h1>La economía de Paraguay, explicada en simple</h1>
       <p>Qué pasó, por qué pasó y a quién le afecta.</p>
       <p class="hero-autor"><img src="profe-hugo.jpg" alt="" width="42" height="42"><span>Por el <b>Profe Hugo Rivarola</b></span></p>
-      <div class="hello-btns"><a class="btn primary" href="#inicio" data-jump="top3">Ver las noticias de hoy →</a><a class="btn" href="#boletin">Recibir por correo</a></div></div>
+      <div class="hello-btns"><a class="btn primary" href="#inicio" data-jump="top3">Ver las noticias de hoy →</a></div></div>
       <span class="hero-credit">${esc(photo[2])} · Wikimedia Commons</span>
     </div>
-    <aside class="hero-summary"><h2>${icon('datos')} Qué encuentras aquí</h2>
-      <a href="#archivo"><span class="summary-icon">${icon('noticias')}</span><span><b>${NOTICIAS.length}</b><small>noticias explicadas paso a paso</small></span></a>
-      <a href="#programa"><span class="summary-icon">${icon('semana')}</span><span><b>${cub} de ${ALLTEMAS.length}</b><small>temas del programa de Economía con noticias, para alumnos</small></span></a>
-      <a href="#diagramas"><span class="summary-icon">${icon('rayo')}</span><span><b>${Object.keys(LIB).length}</b><small>diagramas para mover y entender</small></span></a>
+    <aside class="hero-summary hero-sus" aria-labelledby="sus-t"><div class="eyebrow">Boletín semanal · gratis</div>
+      <h2 id="sus-t">Lo más importante de la semana, en tu correo</h2>
+      <div class="bol-caja" data-bol><button type="button" class="btn primary">Suscribirme gratis</button><small>Un correo por semana. Te das de baja cuando quieras. <a href="#privacidad">Privacidad</a></small></div>
+      <p class="hero-nums"><a href="#archivo"><b>${NOTICIAS.length}</b> noticias</a><a href="#historias"><b>${HISTORIAS.length}</b> historias</a><a href="#diagramas"><b>${Object.keys(LIB).length}</b> diagramas</a></p>
     </aside></section>`;
 }
 /* ---------- Ilustraciones propias para las noticias destacadas ---------- */
