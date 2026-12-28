@@ -13436,7 +13436,8 @@
     [
      "2026-11-03",
      "El BCP interviene Ueno Bank; se suspenden sus bonos en la bolsa.",
-     "ueno-intervencion"
+     "ueno-intervencion",
+     true
     ],
     [
      "2026-11-04",
@@ -13451,7 +13452,8 @@
     [
      "2026-11-06",
      "El Congreso destituye a Santiago Peña; asume Pedro Alliana.",
-     "alliana-gobierno"
+     "alliana-gobierno",
+     true
     ],
     [
      "2026-11-06",
@@ -13530,12 +13532,14 @@
     [
      "2026-11-11",
      "Fitch pone la nota de Paraguay en revisión negativa.",
-     "fitch-revision"
+     "fitch-revision",
+     true
     ],
     [
      "2026-11-11",
      "El anticipo del FGD llega al 100 % de los clientes: 1.812.348 personas.",
-     "ueno-devolucion"
+     "ueno-devolucion",
+     true
     ],
     [
      "2026-11-11",
@@ -13798,7 +13802,8 @@
     [
      "2026-12-07",
      "El BCP adjudica la primera parte de los activos de Ueno a 10 bancos y financieras (G. 1,34 billones).",
-     "ueno-devolucion"
+     "ueno-devolucion",
+     true
     ],
     [
      "2026-12-08",
@@ -13823,12 +13828,14 @@
     [
      "2026-12-14",
      "Diputados sanciona la ley de liquidación de Ueno; el BCP traspasa US$ 213 millones en activos a 10 entidades.",
-     "ueno-devolucion"
+     "ueno-devolucion",
+     true
     ],
     [
      "2026-12-17",
      "El BCP informa un déficit de Ueno de G. 12,7 billones (≈ US$ 2.019 M) por créditos concentrados y sin garantías.",
-     "ueno-deficit-bcp-12-7"
+     "ueno-deficit-bcp-12-7",
+     true
     ],
     [
      "2026-12-18",
@@ -13878,7 +13885,8 @@
     [
      "2026-12-23",
      "El BCP informa que quedan 1.404 depositantes con saldo pendiente (G. 5,43 billones); la cuarta licitación está en curso.",
-     "ueno-devolucion"
+     "ueno-devolucion",
+     true
     ],
     [
      "2026-12-24",
@@ -19087,7 +19095,7 @@
    ],
    [
     "US$ 1.900 M",
-    "Déficit total de Ueno confirmado por el BCP (G. 12 billones)",
+    "Déficit que el BCP confirmó el 3 de diciembre (G. 12 billones); su informe posterior lo fija en G. 12,7 billones",
     "ueno-devolucion"
    ],
    [
@@ -19383,6 +19391,52 @@
    "¿Cómo afecta la crisis a la demanda agregada? Piensa en el consumo y la confianza.",
    "¿Qué es el riesgo moral y por qué existe un fondo de garantía de depósitos?",
    "¿Quién debería pagar el costo de la crisis: los ahorristas, los bancos o el Estado? Evalúa."
+  ],
+  "resumen": [
+   [
+    "Qué pasó",
+    "El 3 de noviembre de 2026 el Banco Central (BCP) intervino Ueno Bank, que tenía más de 2,9 millones de clientes, porque su solvencia había caído por debajo del 50 % del mínimo exigido."
+   ],
+   [
+    "Cómo está hoy",
+    "El BCP calcula un déficit de G. 12,7 billones (≈ US$ 2.019 millones). El anticipo del fondo de garantía llegó a 1.812.348 personas y parte de los depósitos ya pasó a otros bancos."
+   ],
+   [
+    "Qué falta",
+    "Al 23 de diciembre quedaban 1.404 depositantes con saldo pendiente. Tampoco se sabe todavía cuánto recuperarán quienes compraron bonos."
+   ]
+  ],
+  "clave": [
+   [
+    "G. 12,7 bill.",
+    "Déficit de Ueno según el informe técnico del BCP (≈ US$ 2.019 M)",
+    "ueno-deficit-bcp-12-7"
+   ],
+   [
+    "1.812.348",
+    "Personas que cobraron su anticipo (100 %, US$ 644 M)",
+    "ueno-devolucion"
+   ],
+   [
+    "1.404",
+    "Depositantes privados y previsionales con saldo pendiente, por G. 5,43 billones (BCP, 23 dic)",
+    "ueno-devolucion"
+   ],
+   [
+    "US$ 516 M+",
+    "Fondos del IPS que estaban en Ueno",
+    "ips-ueno"
+   ],
+   [
+    "US$ 365 M",
+    "Bonos emitidos por Ueno y sus empresas vinculadas (70 % de las empresas)",
+    "bonistas-ueno"
+   ],
+   [
+    "51,8 %",
+    "De la cartera de Ueno estaba clasificada con menos riesgo del real (informe del BCP)",
+    "ueno-cartera-mal-clasificada"
+   ]
   ]
  },
  "ia": {

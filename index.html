@@ -1054,6 +1054,12 @@ h1,h2,h3{letter-spacing:-.035em;font-weight:700;line-height:1.12}
 </style>
 <style>
 
+/* Ueno Bank: lo principal a la vista y el resto con «Ver todo». */
+@media screen{#ueno-cifras:not(.abierto)>.mas,#ueno-lista:not(.abierto)>.mas,#ueno-hitos:not(.abierto)>.mas,#ueno-gente:not(.abierto)>.mas{display:none}}
+#ueno-lista>.mas{display:grid}.ver-mas{margin:14px auto 0;display:flex;padding:11px 22px;font-weight:700;font-family:inherit;color:inherit;cursor:pointer}.ver-mas:hover{border-color:var(--navy-2);color:var(--navy-2)}
+.ueno-resumen{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px 26px;padding:22px 24px;margin-bottom:18px;background:var(--sheet);border:1px solid var(--rule);border-radius:16px}.ueno-resumen h2{font-size:1.02rem;margin:0 0 6px}.ueno-resumen p{margin:0;font-size:.92rem;line-height:1.6}
+.ueno-cifras{grid-template-columns:repeat(3,minmax(0,1fr));margin-bottom:0}.ueno-cifras .stat{align-content:start}.ueno-cifras+.ver-mas{margin-bottom:30px}
+@media(max-width:760px){.ueno-resumen{grid-template-columns:1fr;padding:18px}.ueno-cifras{grid-template-columns:repeat(2,minmax(0,1fr))}}
 /* Fotografías editoriales y sección permanente Ueno Bank. */
 @media screen {
 .mast nav.blocks .ueno-tab{color:#ffdc71;border:1px solid #ffca2545;background:#ffffff08}.mast nav.blocks .ueno-tab[aria-current="page"]{background:#ffca25;color:#09264c;border-color:#ffca25}
@@ -2863,15 +2869,21 @@ function especialMini() {
 function renderEspecial() {
   const H = espH(); if (!H) return emptyView();
   const hd = HIST.dolar && HIST.dolar.puntos.slice(-1)[0], he = HIST.embi && HIST.embi.puntos.slice(-1)[0];
-  const cif = [...ESP.cifras.map(([v, l, id]) => [v, l, id ? '#n-' + id : '']), ...(hd ? [['G. ' + num(hd[1], 0), 'Dólar (' + fshort(hd[0]) + ')', '#indicadores']] : []), ...(he ? [[num(he[1], 0) + ' pb', 'Riesgo país (' + fshort(he[0]) + ')', '#indicadores']] : [])];
+  const clave = ESP.clave && ESP.clave.length ? ESP.clave : ESP.cifras.slice(0, 6), enClave = new Set(clave.map(c => c[0] + c[2]));
+  const cif = [...ESP.cifras.filter(c => !enClave.has(c[0] + c[2])).map(([v, l, id]) => [v, l, id ? '#n-' + id : '']), ...(hd ? [['G. ' + num(hd[1], 0), 'Dólar (' + fshort(hd[0]) + ')', '#indicadores']] : []), ...(he ? [[num(he[1], 0) + ' pb', 'Riesgo país (' + fshort(he[0]) + ')', '#indicadores']] : [])];
   const hitos = (H.hitos || []).slice().sort((a, b) => a[0].localeCompare(b[0])), today = hoyISO();
+  const ns = historyNews(H).slice().reverse(), marcados = hitos.filter(h => h[3]), verHito = new Set(marcados.length ? marcados : hitos.slice(-8));
+  const stat = ([v, l, h], mas) => `<a class="stat${mas ? ' mas' : ''}" href="${h || '#especial'}"><b>${esc(v)}</b><span>${esc(l)}</span></a>`;
+  const verMas = (id, txt) => `<button type="button" class="btn ver-mas" data-ver-mas="${id}" data-txt="${esc(txt)}" aria-expanded="false" aria-controls="${id}">${esc(txt)}</button>`;
   $('#app').innerHTML = `<div class="wrap"><section class="ueno-cover"><div class="ueno-copy"><div class="eyebrow">Cobertura especial · ${esc(H.estado || '')}</div><h1>Ueno Bank</h1><h2>${esc(H.titulo)}</h2><p>${esc(H.dek)}</p><div class="ueno-meta">Actualizado el ${fdate(ACTUALIZADO)} · ${historyNews(H).length} noticias con análisis económico</div></div><figure><img src="ilustracion-banco.svg" alt="Ilustración de un banco de noche, con la ciudad iluminada detrás" fetchpriority="high"><figcaption>Ilustración propia, no representa un edificio real</figcaption></figure></section><nav class="ueno-sections" aria-label="Dentro de Ueno Bank"><a href="#especial" data-ueno-jump="ueno-noticias">Noticias del caso</a><a href="#especial" data-ueno-jump="ueno-cronologia">Cronología</a><a href="#especial" data-ueno-jump="ueno-actores">Quién es quién</a><a href="#especial" data-ueno-jump="ueno-analisis">Análisis</a></nav></div>
   <div class="wrap">
-    <div class="stats">${cif.map(([v, l, h]) => `<a class="stat" href="${h || '#especial'}"><b>${esc(v)}</b><span>${esc(l)}</span></a>`).join('')}</div>
-    <section class="block ueno-news" id="ueno-noticias"><div class="sec-head"><div><div class="eyebrow">Cobertura del caso</div><h2>Las noticias de Ueno Bank</h2></div><span class="note">De la más reciente a la más antigua</span></div><div class="ueno-news-grid">${historyNews(H).slice().reverse().map((n, i) => bigCard(n, i + 1)).join('')}</div></section>
+    ${(ESP.resumen || []).length ? `<section class="block ueno-resumen" aria-label="Resumen del caso">${ESP.resumen.map(([k, x]) => `<div><h2>${esc(k)}</h2><p>${esc(x)}</p></div>`).join('')}</section>` : ''}
+    <div class="stats ueno-cifras" id="ueno-cifras">${clave.map(([v, l, id]) => stat([v, l, id ? '#n-' + id : ''])).join('')}${cif.map(c => stat(c, true)).join('')}</div>
+    ${cif.length ? verMas('ueno-cifras', `Ver las ${clave.length + cif.length} cifras`) : ''}
+    <section class="block ueno-news" id="ueno-noticias"><div class="sec-head"><div><div class="eyebrow">Cobertura del caso</div><h2>Las noticias de Ueno Bank</h2></div><span class="note">De la más reciente a la más antigua</span></div><div class="ueno-news-grid" id="ueno-lista">${ns.map((n, i) => i < 6 ? bigCard(n, i + 1) : `<div class="mas">${bigCard(n, i + 1)}</div>`).join('')}</div>${ns.length > 6 ? verMas('ueno-lista', `Ver las ${ns.length} noticias`) : ''}</section>
     <div class="art" style="padding-top:0"><div class="col">
-      <section class="block" id="ueno-cronologia"><h2><small>Línea de tiempo</small>Cómo fue pasando</h2><ol class="tline">${hitos.map(([f, t, id]) => `<li${f > today ? ' style="opacity:.75"' : ''}><time>${esc(fflex(f))}</time><span>${esc(t)}${id && BYID[id] ? ` <a class="more" href="#n-${id}">Leer →</a>` : ''}</span></li>`).join('')}</ol></section>
-      <section class="block" id="ueno-actores"><h2><small>Los actores</small>Quién es quién en la crisis</h2><div class="people">${ESP.actores.map(([n, t, id]) => `<div class="person"><h3>${esc(n)}</h3><p>${esc(t)}</p>${id ? `<a class="more" href="#n-${id}">Leer la noticia →</a>` : ''}</div>`).join('')}</div></section>
+      <section class="block" id="ueno-cronologia"><h2><small>Línea de tiempo</small>Cómo fue pasando</h2><ol class="tline" id="ueno-hitos">${hitos.map(h => [...h.slice(0, 2), h[2], verHito.has(h)]).map(([f, t, id, ver]) => `<li${ver ? '' : ' class="mas"'}${f > today ? ' style="opacity:.75"' : ''}><time>${esc(fflex(f))}</time><span>${esc(t)}${id && BYID[id] ? ` <a class="more" href="#n-${id}">Leer →</a>` : ''}</span></li>`).join('')}</ol>${hitos.length > verHito.size ? verMas('ueno-hitos', `Ver los ${hitos.length} hechos`) : ''}</section>
+      <section class="block" id="ueno-actores"><h2><small>Los actores</small>Quién es quién en la crisis</h2><div class="people" id="ueno-gente">${ESP.actores.map(([n, t, id], i) => `<div class="person${i < 6 ? '' : ' mas'}"><h3>${esc(n)}</h3><p>${esc(t)}</p>${id ? `<a class="more" href="#n-${id}">Leer la noticia →</a>` : ''}</div>`).join('')}</div>${ESP.actores.length > 6 ? verMas('ueno-gente', 'Ver todos los actores') : ''}</section>
     </div><aside class="side">
       <div class="block" id="ueno-analisis"><h3>Léela con tres diagramas</h3><div class="rel">${['tipo-cambio', 'da-oa-da', 'politica-fiscal'].filter(k => LIB[k]).map(k => `<a href="#d-${k}">${esc(LIB[k].t)}<small>Tema ${esc(LIB[k].tema)}</small></a>`).join('')}</div></div>
       <div class="block"><h3>Preguntas para clase</h3><ol class="eval-q">${ESP.preguntas.map(q => `<li>${esc(q)}</li>`).join('')}</ol></div>
@@ -2879,6 +2891,7 @@ function renderEspecial() {
     </aside></div>
 
     <div style="height:30px"></div></div>`;
+  document.querySelectorAll('[data-ver-mas]').forEach(b => b.onclick = () => { const c = document.getElementById(b.dataset.verMas), ab = c.classList.toggle('abierto'); b.setAttribute('aria-expanded', ab); b.textContent = ab ? 'Ver menos' : b.dataset.txt; if (!ab) b.scrollIntoView({ behavior: 'instant', block: 'center' }); });
   document.querySelectorAll('[data-ueno-jump]').forEach(a => a.onclick = e => { e.preventDefault(); const t = document.getElementById(a.dataset.uenoJump); if (t) t.scrollIntoView({ behavior: QUIETO() ? 'instant' : 'smooth', block: 'start' }); });
 }
 /* Mapa por departamentos (mapa esquemático de mosaicos) */
