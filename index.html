@@ -1134,6 +1134,8 @@ h1,h2,h3{letter-spacing:-.035em;font-weight:700;line-height:1.12}
 .quien img{width:148px;height:148px;border-radius:50%;border:4px solid #FFCA25;object-fit:cover;display:block}.quien h2{font-size:1.45rem;line-height:1.2;margin-top:4px}.quien p{color:var(--ink-2);margin-top:8px;line-height:1.6;max-width:68ch}
 @media(max-width:760px){.cw.first{grid-column:1/-1}.dato{grid-template-columns:minmax(0,1fr);padding:18px 20px;gap:10px}.quien{grid-template-columns:minmax(0,1fr);justify-items:center;text-align:center;padding:22px 20px;gap:14px}.quien img{width:120px;height:120px}}
 @media print{.wa,.dato,.quien{display:none}}
+/* Vista dentro del Taller (?alumnos=1): solo las páginas de alumnos, sin cabecera ni pie. */
+body.emb .mast .bar,body.emb .mast .blocks,body.emb .mast .edition,body.emb .ticker,body.emb footer{display:none}
 /* Suscripción arriba de todo. */
 @media(max-width:760px){.hero-cover .hero-copy{padding-bottom:50px}}
 .hero-summary.hero-sus{display:flex;flex-direction:column;justify-content:center;gap:12px;padding:22px 24px}.hero-sus .eyebrow{color:#FFCA25}.hero-sus h2{display:block;font-size:1.35rem;line-height:1.2;margin:0}
@@ -1146,7 +1148,6 @@ h1,h2,h3{letter-spacing:-.035em;font-weight:700;line-height:1.12}
   <div class="wrap bar">
     <a class="brand" href="#inicio"><span class="logo" aria-hidden="true"><img src="iconos/icono-192.png" alt="" width="44" height="44"></span><span class="brand-tx"><b>Economía en las <i>Noticias</i></b><small>Análisis · Datos · Paraguay</small></span></a>
     <a class="header-search" href="#buscar" aria-label="Buscar en el sitio"><span aria-hidden="true">⌕</span> Buscar…</a>
-    <a class="header-study" href="#bloque-alumnos" data-block="alumnos">Para alumnos</a>
     <button type="button" class="install" id="install" hidden>Instalar app</button>
   </div>
   <div class="wrap">
@@ -1264,6 +1265,17 @@ const LIB = {
 const $ = s => document.querySelector(s);
 const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;' }[c]));
 const norm = s => String(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
+/* La sección de alumnos vive en el Taller, que muestra estas páginas en un marco (?alumnos=1). Fuera de ahí, los enlaces viejos llevan al Taller. */
+const EMB = window.parent !== window && new URLSearchParams(location.search).has('alumnos');
+if (EMB) {
+  document.body.classList.add('emb');
+  document.addEventListener('click', e => { const a = e.target.closest('a[href]'); if (a && a.href.startsWith(TALLER)) a.target = '_top'; }, true);
+}
+const irAlTaller = () => {
+  const d = EMB ? '' : { ia: 'ei-elegir', programa: 'noticias-unidad', 'bloque-alumnos': 'ei-elegir' }[location.hash.slice(1)];
+  if (d) location.replace(TALLER + '#' + d);
+  return !!d;
+};
 const store = {
   get(k, d) { try { const v = localStorage.getItem(k); return v ? JSON.parse(v) : d; } catch (e) { return d; } },
   set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) { } }
@@ -1646,7 +1658,7 @@ function renderPrivacidad() {
     <h2>Boletín por correo</h2>
     <p>Si te suscribes, tu correo se usa solo para enviarte el boletín. Lo guarda <a href="https://substack.com/privacy" target="_blank" rel="noopener">Substack</a>, el servicio que hace los envíos, según su propia política de privacidad. El formulario de Substack se carga cuando tocas «Suscribirme gratis». Cada correo trae un enlace para darte de baja.</p>
     <h2>Reserva de artículos para alumnos</h2>
-    <p>Si reservas un artículo en «Comentarios de clase», tu nombre y el artículo elegido se guardan en una hoja de Google que administra el profesor. El sitio no muestra los nombres a otros alumnos.</p>
+    <p>Si reservas un artículo en la sección para alumnos (ahora dentro del Taller de Economía), tu nombre y el artículo elegido se guardan en una hoja de Google que administra el profesor. El sitio no muestra los nombres a otros alumnos.</p>
     <h2>Lo que queda en tu navegador</h2>
     <p>Tus filtros, avances y artículos preseleccionados se guardan en tu propio dispositivo. Puedes borrarlos desde la configuración del navegador.</p>
     <h2>Servicios externos</h2>
@@ -1809,7 +1821,7 @@ function renderTema(t) {
   const i = ALLTEMAS.indexOf(t), unit = PROGRAMA.find(u => u[2].includes(t)), ns = newsOf(t), ds = diagsOf(t);
   const prev = ALLTEMAS[i - 1], next = ALLTEMAS[i + 1];
   $('#app').innerHTML = `<div class="wrap">
-    <a class="crumb" href="#programa">← Programa de Economía</a>
+    <a class="crumb" href="#${EMB ? 'programa' : 'bloque-temas'}">← ${EMB ? 'Noticias por unidad' : 'Temas'}</a>
     <header class="head"><div class="meta"><span>Unidad ${unit[0]} · ${esc(unit[1])}</span></div><h1>${t} · ${esc(TEMAS[t] || '')}</h1>
       <p class="dek">${ns.length ? `${ns.length === 1 ? 'Una noticia' : ns.length + ' noticias'} de Paraguay para trabajar este subtema.` : 'Todavía no hay noticias de este subtema. La actualización diaria las agregará cuando aparezcan.'}</p></header>
     ${ds.length ? `<div class="sec-head"><h2>Diagramas del tema</h2></div><div class="lib">${ds.map(([k, d]) => `<a class="dcard" href="#d-${k}"><div class="plate">${fig(d.fig)}</div><div class="body"><h3>${esc(d.t)}</h3><span class="note">Interactivo · ${usos(k).length} ${usos(k).length === 1 ? 'noticia' : 'noticias'}</span></div></a>`).join('')}</div>` : ''}
@@ -1967,7 +1979,7 @@ function renderCronologia() {
   const hs = C.hitos.slice().sort((x,y) => x.f.localeCompare(y.f)).filter(h => h.f >= a && h.f <= b && normal(h.t+' '+h.d+' '+h.ib).includes(normal(CRONO_BUSCA)));
   const all = C.hitos.slice().sort((x,y)=>x.f.localeCompare(y.f));
   const entry = h => `<li><div class="cr-dt"><b>${esc(h.f.slice(0,4))}</b>${h.f.length > 4 ? `<span>${esc(fflex(h.f).replace(/\s*\d{4}$/, '').replace(/ de$/, ''))}</span>` : ''}</div><article class="cr-bd"><div class="cr-heading"><span class="cr-topic">${icon(h.tema.startsWith('4') ? 'temas' : h.tema.startsWith('2') ? 'sectores' : 'banco')}</span><div><div class="eyebrow">${h.tema.startsWith('4') ? 'Economía global' : h.tema.startsWith('2') ? 'Microeconomía' : 'Macroeconomía'}</div><h2>${esc(h.t)}</h2></div></div><p>${esc(h.d)}</p><div class="cr-ib"><span>${icon('libro')}</span><div><b>Conecta con la teoría</b><p>${esc(h.ib)}</p>${temaLink(h.tema)}</div></div><div class="cr-ft"><span class="note">${h.url ? `Fuente: <a href="${esc(h.url)}" target="_blank" rel="noopener">${esc(h.fuente)} ↗</a>` : esc(h.fuente)}</span>${h.link ? `<a class="more" href="${esc(h.link[0])}">${esc(h.link[1])} →</a>` : ''}</div></article></li>`;
-  $('#app').innerHTML = `<div class="wrap history-page"><section class="portal-hero history-hero"><div class="portal-copy"><div class="eyebrow">Historia económica · Paraguay</div><h1>El pasado explica lo que viene.</h1><p>${esc(C.intro)}</p><div class="history-facts"><span><b>${all[0].f.slice(0,4)}—${all[all.length-1].f.slice(0,4)}</b>Un recorrido en el tiempo</span><span><b>${C.hitos.length} hitos</b>Con fuentes y conexión con la teoría</span></div></div><div class="portal-cover"><span class="hub-picture sprite-theme-history" role="img" aria-label="Ilustración conceptual de libros, reloj y una línea de tiempo" style="background-image:url('temas-ilustrados.jpg')"></span><small>Ilustración conceptual generada con IA</small></div></section><section class="history-explore" aria-labelledby="history-title"><div class="sec-head"><div><div class="eyebrow">Explora la cronología</div><h2 id="history-title">Cada cambio tiene una historia</h2></div><span class="note" id="history-count" role="status">${hs.length} de ${C.hitos.length} hitos</span></div><div class="history-tools"><div class="filters" role="group" aria-label="Época">${ERAS.map(([k,t])=>`<button type="button" class="chip" data-era="${k}" aria-pressed="${k===ERA}">${t}</button>`).join('')}</div><label class="history-search">${icon('reloj')}<input type="search" id="history-search" placeholder="Buscar un hecho, una institución…" aria-label="Buscar en la historia económica" value="${esc(CRONO_BUSCA)}"></label></div><ol class="crono" id="history-list">${hs.map(entry).join('')}</ol><p class="history-empty note" ${hs.length ? 'hidden' : ''}>No hay hitos con esa búsqueda en este periodo. Prueba otra palabra o elige Todas.</p></section><aside class="learning-strip"><span>${icon('libro')}</span><div><h2>Del hecho histórico al argumento económico</h2><p>Elige un hito, revisa su fuente y úsalo para explicar un concepto del programa.</p></div><a href="#programa" class="btn">Explorar el programa de Economía →</a></aside><p class="note history-note">${esc(C.nota)}</p></div>`;
+  $('#app').innerHTML = `<div class="wrap history-page"><section class="portal-hero history-hero"><div class="portal-copy"><div class="eyebrow">Historia económica · Paraguay</div><h1>El pasado explica lo que viene.</h1><p>${esc(C.intro)}</p><div class="history-facts"><span><b>${all[0].f.slice(0,4)}—${all[all.length-1].f.slice(0,4)}</b>Un recorrido en el tiempo</span><span><b>${C.hitos.length} hitos</b>Con fuentes y conexión con la teoría</span></div></div><div class="portal-cover"><span class="hub-picture sprite-theme-history" role="img" aria-label="Ilustración conceptual de libros, reloj y una línea de tiempo" style="background-image:url('temas-ilustrados.jpg')"></span><small>Ilustración conceptual generada con IA</small></div></section><section class="history-explore" aria-labelledby="history-title"><div class="sec-head"><div><div class="eyebrow">Explora la cronología</div><h2 id="history-title">Cada cambio tiene una historia</h2></div><span class="note" id="history-count" role="status">${hs.length} de ${C.hitos.length} hitos</span></div><div class="history-tools"><div class="filters" role="group" aria-label="Época">${ERAS.map(([k,t])=>`<button type="button" class="chip" data-era="${k}" aria-pressed="${k===ERA}">${t}</button>`).join('')}</div><label class="history-search">${icon('reloj')}<input type="search" id="history-search" placeholder="Buscar un hecho, una institución…" aria-label="Buscar en la historia económica" value="${esc(CRONO_BUSCA)}"></label></div><ol class="crono" id="history-list">${hs.map(entry).join('')}</ol><p class="history-empty note" ${hs.length ? 'hidden' : ''}>No hay hitos con esa búsqueda en este periodo. Prueba otra palabra o elige Todas.</p></section><aside class="learning-strip"><span>${icon('libro')}</span><div><h2>Del hecho histórico al argumento económico</h2><p>Elige un hito, revisa su fuente y úsalo para explicar un concepto del programa.</p></div><a href="#diagramas" class="btn">Ver los diagramas →</a></aside><p class="note history-note">${esc(C.nota)}</p></div>`;
   document.querySelectorAll('[data-era]').forEach(x => x.onclick=()=>{ERA=x.dataset.era;renderCronologia();});
   $('#history-search').oninput = e => {CRONO_BUSCA=e.target.value; const start=e.target.selectionStart;renderCronologia();const field=$('#history-search');field.focus();try{field.setSelectionRange(start,start);}catch{}};
 }
@@ -2337,11 +2349,11 @@ const BLOQUES = [
   { id: 'estudiar', t: 'Estudiar', ic: 'estudiar', home: 'bloque-estudiar', d: 'Mueve los diagramas, prueba decisiones y haz los cálculos.', items: [
     ['diagramas', 'Diagramas', 'Diagramas interactivos para mover las curvas.', 'ejes'], ['simulador', 'Simulador', 'Sé el ministro o el BCP y mira qué pasa.', 'sliders'], ['calculadoras', 'Calculadoras', 'Los cálculos que aparecen en las noticias.', 'calc']] },
   { id: 'alumnos', t: 'Para alumnos', ic: 'estudiar', home: 'bloque-alumnos', d: 'Materiales para los alumnos del Profe Hugo.', items: [
-    ['programa', 'Programa de Economía', 'Cada subtema con sus noticias y diagramas.', 'libro'], ['ia', 'Comentarios de clase', 'Artículos recomendados para tu portafolio de tres comentarios.', 'archivo']] },
-];
+    ['ia', 'Elegir artículos', 'Artículos recomendados para tu portafolio de tres comentarios.', 'archivo'], ['programa', 'Noticias por unidad', 'Cada subtema con sus noticias y diagramas.', 'libro']] },
+].filter(b => EMB === (b.id === 'alumnos'));
 const PADRE = { mapa: 'paraguay', bolsa: 'cotizaciones', quien: 'instituciones' };
 const bloqueDe = nav0 => { const nav = PADRE[nav0] || nav0; return bloqueDe0(nav); };
-const bloqueDe0 = nav => nav === 'buscar' ? null : BLOQUES.find(b => b.home === nav || b.items.some(i => i[0] === nav)) || BLOQUES[0];
+const bloqueDe0 = nav => EMB ? BLOQUES[0] : nav === 'buscar' ? null : BLOQUES.find(b => b.home === nav || b.items.some(i => i[0] === nav)) || BLOQUES[0];
 const CONTADOR = ''; /* código de GoatCounter, por ejemplo 'economianoticias'; vacío = desactivado */
 function contarVisita() { if (!CONTADOR) return; const go = () => window.goatcounter && window.goatcounter.count && window.goatcounter.count({ path: '/' + (location.hash.slice(1).split('/')[0] || 'inicio'), title: document.title }); if (window.goatcounter && window.goatcounter.count) go(); else if (!document.getElementById('gc-js')) { window.goatcounter = { no_onload: true }; const sc = document.createElement('script'); sc.id = 'gc-js'; sc.async = true; sc.src = 'https://gc.zgo.at/count.js'; sc.dataset.goatcounter = 'https://' + CONTADOR + '.goatcounter.com/count'; sc.onload = go; document.head.appendChild(sc); } }
 function updateNav(nav) {
@@ -2359,7 +2371,7 @@ function updateNav(nav) {
   if (sn) {
     sn.hidden = hh === 'especial';
     const navS = PADRE[nav] || nav;
-    sn.innerHTML = B ? (B.id === 'noticias' ? '' : `<a href="#${B.home}" class="${nav === B.home ? 'cur' : ''}">${B.id === 'datos' ? 'Todos los datos' : B.id === 'temas' ? 'Todos los temas' : B.id === 'alumnos' ? 'Inicio de alumnos' : 'Todo ' + esc(B.t.toLowerCase())}</a>`) + B.items.map(([r, t]) => `<a href="#${r}" class="${r === navS ? 'cur' : ''}"${r === navS ? ' aria-current="page"' : ''}>${esc(t)}</a>`).join('') : '';
+    sn.innerHTML = B ? (EMB || B.id === 'noticias' ? '' : `<a href="#${B.home}" class="${nav === B.home ? 'cur' : ''}">${B.id === 'datos' ? 'Todos los datos' : B.id === 'temas' ? 'Todos los temas' : 'Todo ' + esc(B.t.toLowerCase())}</a>`) + B.items.map(([r, t]) => `<a href="#${r}" class="${r === navS ? 'cur' : ''}"${r === navS ? ' aria-current="page"' : ''}>${esc(t)}</a>`).join('') : '';
     const cur = sn.querySelector('.cur'); if (cur && cur.scrollIntoView) cur.scrollIntoView({ block: 'nearest', inline: 'nearest' });
   }
 }
@@ -3339,7 +3351,8 @@ function renderCalcs() {
    ===================================================================== */
 function render() {
   stopSpeech();
-  const r = location.hash.slice(1) || 'inicio';
+  if (irAlTaller()) return;
+  const r0 = location.hash.slice(1) || 'inicio', r = EMB && (r0 === 'inicio' || r0 === 'bloque-alumnos') ? 'ia' : r0;
   window.scrollTo(0, 0);
   let nav = 'inicio';
   if (r.startsWith('n-') && !BYID[r.slice(2)] && !ARCH) { $('#app').innerHTML = '<div class="wrap"><p class="note" style="padding-block:40px">Buscando en el archivo…</p></div>'; loadArch().then(render); return; }
@@ -3385,7 +3398,7 @@ function render() {
   else if (r === 'sectores') { nav = 'sectores'; renderSectores(); }
   else if (r.startsWith('sector-') && SECT[r.slice(7)]) { nav = 'sectores'; renderSector(r.slice(7)); }
   else if (r.startsWith('inst-') && INST[r.slice(5)]) { nav = 'instituciones'; renderInst(r.slice(5)); }
-  else if (r.startsWith('tema-') && ALLTEMAS.includes(r.slice(5).replace('-', '.'))) { nav = 'programa'; renderTema(r.slice(5).replace('-', '.')); }
+  else if (r.startsWith('tema-') && ALLTEMAS.includes(r.slice(5).replace('-', '.'))) { nav = EMB ? 'programa' : 'bloque-temas'; renderTema(r.slice(5).replace('-', '.')); }
   else renderHome();
   updateNav(nav);
   animFigs();
