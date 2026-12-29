@@ -1,5 +1,579 @@
 [
  {
+  "id": "empleo-empresas-2027",
+  "fecha": "2026-12-26",
+  "medio": "Última Hora",
+  "url": "https://www.ultimahora.com/empresas-proyectan-mantener-y-reorganizar-sus-plantillas-ante-la-incertidumbre",
+  "mas": [
+   [
+    "Última Hora",
+    "https://www.ultimahora.com/entre-2-y-5-de-empleos-podrian-ser-automatizados-por-ia-generativa-segun-la-oit",
+    "2026-12-27"
+   ]
+  ],
+  "opinion": false,
+  "titulo": "Hay más postulantes, pero cuesta cubrir los puestos: qué planean las empresas para el empleo en 2027",
+  "unidad": "macro",
+  "tema": "3.3",
+  "kc": "cambio",
+  "resumen": "El 69 % de las empresas decidió mantener a su personal en 2027 y el 55 % considera sumar gente, según un estudio de la consultora Jobs con más de 71 firmas que publica Última Hora. El 48 % recibe más postulantes, pero solo el 31 % siente que es más fácil cubrir sus vacantes. Al 51 % le preocupa el tipo de cambio.",
+  "contexto": "Puede haber gente que busca trabajo y puestos sin cubrir al mismo tiempo. Pasa cuando las habilidades de los candidatos no son las que piden las empresas, y se llama desempleo estructural. No se arregla solo con más gasto o tasas más bajas, porque falta formación, no demanda. La incertidumbre por Ueno, El Niño y el dólar agrega un componente cíclico: el 46 % de las firmas actúa con más cautela y el 25 % posterga inversiones. La tecnología suma otra presión. La OIT estima que entre 2 % y 5 % de los empleos de América Latina están en ocupaciones con alto potencial de automatización por inteligencia artificial, mientras que entre 20 % y 22 % podrían volverse más productivos con ella.",
+  "datos": [
+   [
+    "69 %",
+    "Empresas que decidieron mantener su personal"
+   ],
+   [
+    "55 %",
+    "Consideran ampliar su personal en 2027"
+   ],
+   [
+    "48 % / 31 %",
+    "Reciben más postulantes / les resulta más fácil cubrir vacantes"
+   ],
+   [
+    "38 %",
+    "Aumentará su presupuesto de capacitación"
+   ],
+   [
+    "25 %",
+    "Posterga inversiones"
+   ],
+   [
+    "51 %",
+    "Menciona el tipo de cambio entre sus preocupaciones"
+   ],
+   [
+    "2 %-5 %",
+    "Empleo de la región con mayor potencial de automatización por IA (OIT)"
+   ]
+  ],
+  "clave": [
+   "31 %",
+   "de las empresas cubre sus vacantes con más facilidad"
+  ],
+  "fig": {
+   "k": "barras",
+   "u": "% de las empresas encuestadas",
+   "rows": [
+    [
+     "Mantiene su personal",
+     69
+    ],
+    [
+     "Considera ampliar",
+     55
+    ],
+    [
+     "Recibe más postulantes",
+     48
+    ],
+    [
+     "Halla el perfil buscado",
+     40
+    ],
+    [
+     "Cubre vacantes más fácil",
+     31,
+     1
+    ]
+   ]
+  },
+  "cap": "Encuesta de Jobs a más de 71 empresas. La distancia entre recibir más postulantes (48 %) y cubrir las vacantes con más facilidad (31 %) sugiere un desajuste de habilidades.",
+  "pasos": [
+   "Las empresas buscan perfiles más especializados",
+   "Llegan más postulantes, pero no todos tienen esas habilidades",
+   "Quedan vacantes sin cubrir y personas sin empleo",
+   "Una parte de las firmas aumenta la capacitación",
+   "Con más formación, baja el desempleo estructural"
+  ],
+  "conceptos": [
+   [
+    "Desempleo estructural",
+    "Se debe a que las habilidades o la ubicación de los trabajadores no coinciden con los puestos."
+   ],
+   [
+    "Desempleo cíclico",
+    "Aparece cuando cae la demanda agregada y las empresas necesitan menos gente."
+   ],
+   [
+    "Capital humano",
+    "Conocimientos y habilidades que hacen más productivo a un trabajador."
+   ],
+   [
+    "Automatización",
+    "Uso de tecnología para hacer tareas que antes hacían personas."
+   ]
+  ],
+  "diagramas": [
+   "politicas-oferta",
+   "da-oa-da"
+  ],
+  "rel": [
+   "ueno-empleo-credito-2027",
+   "productividad-laboral",
+   "suspension-laboral-inundacion"
+  ],
+  "pregunta": {
+   "q": "¿Qué política ataca mejor el desempleo estructural que sugiere la encuesta?",
+   "opts": [
+    "Capacitación laboral ligada a lo que piden las empresas",
+    "Bajar la tasa de interés para aumentar el consumo",
+    "Subir los aranceles a la importación",
+    "Depreciar el guaraní"
+   ],
+   "ok": 0,
+   "fb": "Si el problema es la falta de habilidades, más demanda no alcanza: hace falta formar a los trabajadores, una política del lado de la oferta."
+  },
+  "evaluacion": {
+   "ganan": [
+    [
+     "Trabajadores con formación técnica",
+     "Son los más buscados y tienen más poder para negociar su sueldo."
+    ],
+    [
+     "Rubros de tecnología, importación y comercio",
+     "Son los que más piensan ampliar su personal."
+    ]
+   ],
+   "pierden": [
+    [
+     "Personas con poca formación",
+     "Compiten con más postulantes por menos puestos a su alcance."
+    ],
+    [
+     "Trabajadores industriales",
+     "El 45 % de las industrias considera reducir personal."
+    ]
+   ],
+   "corto": "El empleo se sostiene con cautela: muchas empresas reorganizan tareas antes que contratar o despedir.",
+   "largo": "Con más capacitación, la economía puede producir más y adoptar mejor la inteligencia artificial; sin ella, las brechas entre trabajadores se agrandan.",
+   "supuestos": [
+    "Son planes de algo más de 71 empresas, en su mayoría medianas y grandes: no representan a las pequeñas ni al empleo informal",
+    "Que la crisis de Ueno y las inundaciones no empeoren"
+   ],
+   "conclusion": "Los planes son mejores de lo que se esperaría tras un trimestre de crisis, pero son intenciones y no contratos. La capacitación es la respuesta más duradera, aunque tarda más que cualquier estímulo."
+  },
+  "foto": "oficinas-1"
+ },
+ {
+  "id": "desindexar-salario-minimo",
+  "fecha": "2026-12-27",
+  "medio": "Última Hora",
+  "url": "https://www.ultimahora.com/salario-minimo-gremios-califican-el-ano-como-perdido-por-falta-de-avances-en-politica-salarial",
+  "mas": [],
+  "opinion": false,
+  "titulo": "Cuando sube el salario mínimo también suben las multas y las tasas: el plan para separarlos sigue sin llegar al Congreso",
+  "unidad": "macro",
+  "tema": "3.3",
+  "kc": "equidad",
+  "resumen": "Muchas multas, tasas y cargas judiciales se calculan en jornales mínimos, así que cada reajuste salarial también las encarece. Un borrador del Ministerio de Trabajo propone reemplazar esa referencia por una unidad nueva, la UVP, que arrancaría en G. 117.077 y subiría una vez al año con la inflación, según Última Hora. El dirigente sindical José Pineda, de la CUT-A, llama a 2026 un «año perdido» porque el proyecto todavía no se presentó.",
+  "contexto": "Indexar es atar un valor a otro para que se ajuste solo. Hoy el salario mínimo cumple dos trabajos: fijar el piso de los sueldos y servir de medida para cobrar tasas. El problema aparece cuando el salario sube más que los precios, como en 2026, con un reajuste de 5 %, por encima de la inflación: las tasas también suben en términos reales, y parte de la mejora se va en trámites. Con la UVP, las tasas seguirían a la inflación y el salario podría subir sin arrastrarlas. No todos ganan: las instituciones que cobran esas tasas recaudarían menos que con el sistema actual. Queda abierta otra discusión, la de cómo medir el costo de vida: los gremios pedían un aumento de 20 % y rechazan que el IPC sea la única referencia.",
+  "datos": [
+   [
+    "G. 117.077",
+    "Valor inicial de la UVP: igual al jornal mínimo vigente"
+   ],
+   [
+    "5 %",
+    "Reajuste del salario mínimo en 2026"
+   ],
+   [
+    "20 %",
+    "Aumento que pedían los gremios"
+   ],
+   [
+    "1 vez al año",
+    "Actualización de la UVP, según el IPC de diciembre a noviembre"
+   ],
+   [
+    "62",
+    "Artículos del borrador, que aún necesita revisión técnica"
+   ]
+  ],
+  "clave": [
+   "G. 117.077",
+   "valor inicial de la unidad que reemplazaría al jornal"
+  ],
+  "fig": {
+   "k": "barras",
+   "u": "miles de G. · multa de 10 jornales (ejemplo propio)",
+   "rows": [
+    [
+     "Hoy",
+     1170.8
+    ],
+    [
+     "Atada al salario (+5 %)",
+     1229.3,
+     1
+    ],
+    [
+     "Atada a la inflación (+2,2 %)",
+     1196.5
+    ]
+   ]
+  },
+  "cap": "Ejemplo propio: una multa de 10 jornales cuesta hoy G. 1.170.770. Si sigue a un salario que sube 5 %, llega a unos G. 1.229.300; si sigue a una inflación de 2,2 % (la de noviembre), a unos G. 1.196.500.",
+  "pasos": [
+   "El Gobierno sube el salario mínimo",
+   "Las multas y tasas medidas en jornales suben en la misma proporción",
+   "Parte del aumento del trabajador se va en esos pagos",
+   "Con la UVP, las tasas seguirían solo a la inflación",
+   "El salario puede subir en términos reales sin encarecerlas"
+  ],
+  "conceptos": [
+   [
+    "Indexación",
+    "Atar un valor a un índice o a otro precio para que se ajuste de forma automática."
+   ],
+   [
+    "Ingreso real",
+    "Lo que se puede comprar con el ingreso, una vez descontada la inflación."
+   ],
+   [
+    "IPC",
+    "Índice que mide cómo cambia el precio de una canasta de bienes de consumo."
+   ],
+   [
+    "Unidad de cuenta",
+    "Medida en la que se expresan precios y deudas."
+   ]
+  ],
+  "diagramas": [
+   "salario-minimo"
+  ],
+  "rel": [
+   "salario-minimo",
+   "salario-minimo-region",
+   "jubilados-ips-reajuste"
+  ],
+  "pregunta": {
+   "q": "Si el salario mínimo sube 5 % y la inflación es 2,2 %, ¿qué pasa con una multa fijada en jornales mínimos?",
+   "opts": [
+    "Sube 5 %, más que los precios: se encarece en términos reales",
+    "Sube 2,2 %, igual que los precios",
+    "No cambia, porque las multas son fijas",
+    "Baja en términos reales"
+   ],
+   "ok": 0,
+   "fb": "La multa sigue al jornal. Como el jornal sube más que los precios, la multa cuesta más en términos reales, unos 2,7 %."
+  },
+  "evaluacion": {
+   "ganan": [
+    [
+     "Trabajadores que ganan el mínimo",
+     "Conservarían una parte mayor de cada aumento."
+    ],
+    [
+     "Personas y empresas que pagan tasas",
+     "Sus costos subirían al ritmo de los precios."
+    ]
+   ],
+   "pierden": [
+    [
+     "Instituciones que cobran multas y tasas",
+     "Recaudarían menos que con el sistema actual cuando el salario suba más que la inflación."
+    ]
+   ],
+   "corto": "Nada cambia: el borrador no entró al Congreso y necesita revisión técnica.",
+   "largo": "Separar las dos cosas haría más fácil discutir el salario por sus propios efectos, sin temor a encarecer trámites, aunque habría que cambiar muchas leyes.",
+   "supuestos": [
+    "Que el salario mínimo siga subiendo más que la inflación",
+    "Que el proyecto conserve la forma del borrador"
+   ],
+   "conclusion": "Desindexar es un cambio técnico con apoyo de los dos lados, según el dirigente sindical: protege el aumento de los trabajadores a un costo fiscal acotado. No resuelve la discusión de fondo sobre cuánto debe subir el salario."
+  },
+  "foto": "ley-1"
+ },
+ {
+  "id": "deuda-45-borda",
+  "fecha": "2026-12-27",
+  "medio": "Última Hora",
+  "url": "https://www.ultimahora.com/borda-plantea-elevar-deuda-reforma-tributaria-y-otras-medidas-ante-crisis",
+  "opinion": false,
+  "inst": [
+   "mef"
+  ],
+  "titulo": "¿Más deuda, más impuestos o menos gasto? Dos economistas responden cómo pagar la crisis",
+  "unidad": "macro",
+  "tema": "3.6",
+  "kc": "eleccion",
+  "resumen": "El exministro de Hacienda Dionisio Borda propone subir de a poco la deuda pública hasta cerca de 45 % del PIB (hoy 35,3 %, a octubre) junto con impuestos más progresivos, según Última Hora. Advierte que un ajuste muy fuerte agravaría la crisis. El economista Humberto Colmán sugiere créditos de organismos multilaterales para atender las inundaciones y ve espacio para recortar unos US$ 300 millones de gasto superfluo, cerca de 0,5 % del PIB (ABC Color).",
+  "contexto": "Un Estado con déficit tiene tres salidas: endeudarse, recaudar más o gastar menos. En una economía débil, recortar mucho gasto o subir impuestos de golpe reduce la demanda agregada; por eso Borda pide que los cambios sean graduales. Endeudarse reparte el costo en el tiempo, pero suma intereses y quita margen para la próxima crisis. Paraguay recauda poco: 15,8 % del PIB con los aportes a la seguridad social, frente a 22,9 % en promedio en el Mercosur, según Borda. Colmán alerta que el déficit podría rondar o superar el 4 % del PIB en 2027 y que la deuda crecería a un ritmo difícil de sostener.",
+  "datos": [
+   [
+    "35,3 % → 45 %",
+    "Deuda pública sobre el PIB: nivel de octubre de 2026 y techo que propone Borda"
+   ],
+   [
+    "11,4 %",
+    "Presión tributaria de Paraguay, sin seguridad social"
+   ],
+   [
+    "15,8 % / 22,9 %",
+    "Presión tributaria con seguridad social: Paraguay / promedio del Mercosur"
+   ],
+   [
+    "US$ 300 M",
+    "Gasto superfluo que se podría recortar, según Colmán (0,5 % del PIB)"
+   ],
+   [
+    "≈ 4 %",
+    "Déficit de 2027 sobre el PIB que estima Colmán"
+   ],
+   [
+    "72,2 %",
+    "Superficie censada en fincas de más de 1.000 ha, que son el 1,6 % del total (Censo 2022)"
+   ]
+  ],
+  "clave": [
+   "45 %",
+   "del PIB: techo de deuda que propone Borda"
+  ],
+  "fig": {
+   "k": "barras",
+   "u": "% del PIB, impuestos y seguridad social",
+   "rows": [
+    [
+     "Paraguay",
+     15.8,
+     1
+    ],
+    [
+     "Promedio Mercosur",
+     22.9
+    ],
+    [
+     "Uruguay",
+     27.3
+    ],
+    [
+     "Argentina",
+     27.6
+    ],
+    [
+     "Brasil",
+     33.7
+    ]
+   ]
+  },
+  "cap": "Presión tributaria con aportes a la seguridad social, según las cifras que cita Borda. Paraguay recauda mucho menos que sus vecinos.",
+  "pasos": [
+   "Ueno y las inundaciones aumentan las necesidades de gasto",
+   "La recaudación casi no crece y el déficit sube",
+   "El Gobierno puede endeudarse, subir impuestos o recortar",
+   "Un ajuste brusco desplaza la DA a la izquierda y frena la economía",
+   "Un ajuste gradual reparte el costo, pero deja más deuda"
+  ],
+  "conceptos": [
+   [
+    "Deuda pública",
+    "Lo que el Estado debe por préstamos y bonos acumulados."
+   ],
+   [
+    "Presión tributaria",
+    "Impuestos recaudados como porcentaje del PIB."
+   ],
+   [
+    "Impuesto progresivo",
+    "Quien gana más paga una proporción mayor de su ingreso."
+   ],
+   [
+    "Política fiscal contractiva",
+    "Bajar el gasto o subir impuestos: reduce la demanda agregada."
+   ],
+   [
+    "Sostenibilidad fiscal",
+    "Capacidad de pagar la deuda sin ajustes extremos ni impagos."
+   ]
+  ],
+  "diagramas": [
+   "politica-fiscal",
+   "da-oa-da",
+   "lorenz"
+  ],
+  "rel": [
+   "reforma-impuestos-10-10-10",
+   "deficit-2026-mef",
+   "letras-tesoro-cierre-2026",
+   "bonos-globales-2027"
+  ],
+  "pregunta": {
+   "q": "¿Por qué un ajuste fiscal muy fuerte puede empeorar la recaudación?",
+   "opts": [
+    "Porque baja la demanda agregada, cae la actividad y se pagan menos impuestos",
+    "Porque aumenta el consumo de los hogares",
+    "Porque desplaza la DA a la derecha y sube la inflación",
+    "Porque reduce la deuda de golpe"
+   ],
+   "ok": 0,
+   "fb": "Con menos gasto público o más impuestos la DA cae; si las empresas venden menos y el empleo baja, también cae lo que se recauda."
+  },
+  "evaluacion": {
+   "ganan": [
+    [
+     "Hogares y mipymes",
+     "Un ajuste gradual evita un golpe mayor al empleo y a las ventas."
+    ],
+    [
+     "Hogares de menores ingresos",
+     "Un sistema más progresivo les cobraría una proporción menor que a los más ricos."
+    ]
+   ],
+   "pierden": [
+    [
+     "Contribuyentes de altos ingresos",
+     "Pagarían más con una reforma progresiva."
+    ],
+    [
+     "Generaciones futuras",
+     "Una deuda mayor implica más intereses que pagar."
+    ]
+   ],
+   "corto": "La deuda sostiene el gasto y la asistencia, a cambio de más intereses.",
+   "largo": "Si los fondos van a educación e infraestructura, puede crecer el producto potencial; si pagan gasto corriente, queda la deuda sin más capacidad de pago.",
+   "supuestos": [
+    "Que los mercados sigan prestando a tasas razonables",
+    "Que la recaudación suba de verdad después de la reforma",
+    "Que el gasto mejore su calidad"
+   ],
+   "conclusion": "Combinar deuda gradual con una reforma tributaria y recortes de gasto superfluo parece más equilibrado que elegir una sola vía, pero exige un plan creíble a mediano plazo."
+  },
+  "mas": [
+   [
+    "ABC Color",
+    "https://www.abc.com.py/economia/2026/12/26/inundaciones-en-paraguay-colman-propone-creditos-multilaterales-y-recortes-de-gastos-por-us-300-millones/",
+    "2026-12-26"
+   ]
+  ],
+  "foto": "economia-1"
+ },
+ {
+  "id": "ultragaz-energia-paraguaya",
+  "fecha": "2026-12-27",
+  "medio": "El Nacional",
+  "url": "https://elnacional.com.py/economia/ultragaz-suma-empresas-brasilenas-autorizadas-importar-energia-paraguaya-n117345",
+  "opinion": false,
+  "titulo": "Otra empresa brasileña podrá comprar energía paraguaya: qué cambia cuando hay más compradores",
+  "unidad": "global",
+  "tema": "4.1",
+  "kc": "interdependencia",
+  "sector": [
+   "energia",
+   "comercio"
+  ],
+  "mundo": [
+   "brasil"
+  ],
+  "resumen": "Brasil autorizó a la comercializadora Ultragaz a importar electricidad de Paraguay para venderla en su mercado libre, según El Nacional. La medida se firmó el 18 de diciembre. Al cierre de 2025 ya había 28 empresas brasileñas habilitadas. Es solo un permiso: todavía no hay contratos, volúmenes ni precios.",
+  "contexto": "En el mercado libre brasileño, compradores y vendedores negocian el precio directamente. Para Paraguay, más compradores potenciales significa más competencia por sus excedentes y mejores posibilidades de negociar. El acuerdo entre los dos países permite vender por esta vía hasta 120 megavatios medios de otras centrales paraguayas. Exportar conviene si el precio supera lo que esa energía vale dentro del país: el consumo paraguayo crece rápido y cada megavatio vendido afuera es uno que no usa una industria local.",
+  "datos": [
+   [
+    "28",
+    "Comercializadoras brasileñas autorizadas al cierre de 2025"
+   ],
+   [
+    "120 MW medios",
+    "Límite para vender energía de otras centrales paraguayas"
+   ],
+   [
+    "18 dic 2026",
+    "Fecha de la autorización a Ultragaz (Portaria 3.274)"
+   ],
+   [
+    "500 kV",
+    "Tensión de la conexión en la subestación Margen Derecha, en Itaipú"
+   ]
+  ],
+  "clave": [
+   "28",
+   "empresas brasileñas ya tenían permiso al cierre de 2025"
+  ],
+  "fig": {
+   "k": "mercado",
+   "mueve": "D",
+   "dir": 1
+  },
+  "cap": "Si los nuevos compradores firman contratos, la demanda de energía paraguaya para exportar se desplaza a la derecha: suben el precio y la cantidad. Con el permiso solo, la curva todavía no se mueve.",
+  "pasos": [
+   "Brasil habilita a otra empresa a importar energía",
+   "Aumenta la cantidad de compradores potenciales",
+   "Si firman contratos, la demanda se desplaza a la derecha",
+   "Mejora el precio que puede negociar Paraguay",
+   "Entran más divisas, pero queda menos energía para uso interno"
+  ],
+  "conceptos": [
+   [
+    "Ganancias del comercio",
+    "Beneficio de vender lo que se produce a menor costo y comprar lo demás."
+   ],
+   [
+    "Mercado libre de energía",
+    "Mercado donde los grandes compradores negocian precio y plazo con los vendedores."
+   ],
+   [
+    "Excedente exportable",
+    "Producción que supera el consumo interno."
+   ],
+   [
+    "Costo de oportunidad",
+    "Lo que se deja de ganar al no usar la energía dentro del país."
+   ]
+  ],
+  "diagramas": [
+   "exportaciones",
+   "oferta-demanda"
+  ],
+  "rel": [
+   "energia-cedida",
+   "itaipu-tarifa-2027",
+   "kuntur-contrato-ande"
+  ],
+  "pregunta": {
+   "q": "¿Qué efecto tiene sobre el mercado que más empresas compren energía paraguaya?",
+   "opts": [
+    "La demanda se desplaza a la derecha y sube el precio",
+    "La oferta se desplaza a la izquierda y baja el precio",
+    "Hay un movimiento a lo largo de la demanda, sin cambio de precio",
+    "La demanda se desplaza a la izquierda"
+   ],
+   "ok": 0,
+   "fb": "El número de compradores es un determinante de la demanda distinto del precio: si aumenta, la curva se desplaza a la derecha."
+  },
+  "evaluacion": {
+   "ganan": [
+    [
+     "Generadores paraguayos con excedentes",
+     "Tienen más compradores con quienes negociar."
+    ],
+    [
+     "Consumidores brasileños del mercado libre",
+     "Acceden a otra fuente de energía hidroeléctrica."
+    ]
+   ],
+   "pierden": [
+    [
+     "Industrias paraguayas que necesitan energía",
+     "Si se exporta más, puede quedar menos disponible para ellas."
+    ],
+    [
+     "Generadores brasileños",
+     "Enfrentan un competidor más."
+    ]
+   ],
+   "corto": "Casi ningún efecto: es una autorización sin contratos.",
+   "largo": "Si se firman contratos a buen precio, entran divisas; con el consumo interno en alza, el margen para exportar se va achicando.",
+   "supuestos": [
+    "Que se firmen contratos",
+    "Que haya excedentes después de cubrir la demanda interna"
+   ],
+   "conclusion": "Más compradores mejora la posición de Paraguay, pero la ganancia real depende del precio y del uso alternativo de esa energía en el país."
+  },
+  "mas": [],
+  "foto": "torres-3"
+ },
+ {
   "id": "exportacion-forestal-industria",
   "fecha": "2026-12-26",
   "medio": "ABC Color",
@@ -1781,129 +2355,6 @@
    "conclusion": "Subsidiar el transporte se justifica por equidad y por sus beneficios para la ciudad, pero pagarlo con deuda y con dinero de obras es difícil de sostener si no se exige un mejor servicio a cambio."
   },
   "foto": "ruta-1"
- },
- {
-  "id": "cemento-inundacion",
-  "fecha": "2026-12-24",
-  "medio": "La Tribuna",
-  "url": "https://www.latribuna.com.py/negocios/economia/2026/12/24/inundaciones-frenan-obras-y-provocan-escasez-de-cemento/",
-  "titulo": "Casi no se consigue cemento: la inundación golpea a la oferta y las constructoras compran por adelantado",
-  "unidad": "micro",
-  "tema": "2.2",
-  "kc": "escasez",
-  "sector": [
-   "industria"
-  ],
-  "resumen": "En el mercado prácticamente no se consigue cemento por problemas de transporte y porque el agua entró en fábricas, advirtió Gustavo Masi Díaz Benza, de la cámara de la construcción Capaco, según La Tribuna. También cae la producción de arena y ladrillos. Hay obras paradas en San Pedro, Itapúa y Concepción.",
-  "contexto": "La oferta de un bien depende de sus costos, de los insumos, de la tecnología y también del clima. Aquí fallan varios a la vez: plantas inundadas, rutas cortadas y cortes de luz que pararon las ladrilleras. Eso desplaza la curva de oferta a la izquierda. Al mismo tiempo, comerciantes y constructoras compran más arena por miedo a quedarse sin material, y esas expectativas empujan la demanda a la derecha. Los dos movimientos presionan el precio hacia arriba. El artículo habla de escasez y no da precios: si el precio no sube enseguida, el ajuste se ve en faltantes. A esto se suma un problema de caja: de US$ 300 millones prometidos por el Estado para noviembre y diciembre, se habían pagado US$ 46 millones.",
-  "datos": [
-   [
-    "3",
-    "Departamentos con obras suspendidas por el agua (San Pedro, Itapúa y Concepción)"
-   ],
-   [
-    "US$ 300 M",
-    "Pagos a contratistas prometidos por el Gobierno para noviembre y diciembre"
-   ],
-   [
-    "US$ 46 M",
-    "Lo pagado hasta el 23 de diciembre"
-   ],
-   [
-    "US$ 60 M",
-    "Otro desembolso que esperaba el sector"
-   ],
-   [
-    "US$ 194 M",
-    "Lo que quedaría pendiente incluso con ese pago"
-   ]
-  ],
-  "clave": [
-   "3",
-   "departamentos con obras paradas por el agua"
-  ],
-  "fig": {
-   "k": "mercado",
-   "mueve": "O",
-   "dir": -1
-  },
-  "cap": "Fábricas inundadas y rutas cortadas desplazan la oferta (O) de cemento a la izquierda: al precio inicial falta producto y el precio de equilibrio sube.",
-  "pasos": [
-   "El agua entra en fábricas y corta rutas",
-   "Se produce y se transporta menos cemento, arena y ladrillo",
-   "La oferta se desplaza a la izquierda",
-   "Las constructoras compran antes por temor a la escasez",
-   "Presión sobre los precios y obras paradas"
-  ],
-  "conceptos": [
-   [
-    "Determinantes de la oferta",
-    "Factores distintos del precio que mueven la curva: costos, clima, tecnología, impuestos."
-   ],
-   [
-    "Escasez en el mercado",
-    "Situación en la que, al precio actual, se demanda más de lo que se ofrece."
-   ],
-   [
-    "Expectativas",
-    "Lo que la gente cree que pasará; cambia sus compras de hoy."
-   ],
-   [
-    "Bienes complementarios",
-    "Bienes que se usan juntos, como el cemento y la arena."
-   ]
-  ],
-  "diagramas": [
-   "oferta-demanda",
-   "da-oa-oacp"
-  ],
-  "rel": [
-   "vialeras-300m",
-   "soja-inundacion-logistica",
-   "apagon-ande-temporal",
-   "desague-pluvial-asuncion"
-  ],
-  "pregunta": {
-   "q": "Si cae la oferta de cemento y a la vez las constructoras compran por adelantado, ¿qué pasa con el equilibrio?",
-   "opts": [
-    "El precio sube; la cantidad puede subir o bajar según qué curva se mueva más",
-    "El precio baja y la cantidad sube",
-    "El precio no cambia porque los efectos se anulan",
-    "La cantidad sube con seguridad y el precio baja"
-   ],
-   "ok": 0,
-   "fb": "Menos oferta y más demanda empujan el precio hacia arriba. La cantidad depende de cuál de los dos desplazamientos es más grande."
-  },
-  "evaluacion": {
-   "ganan": [
-    [
-     "Vendedores con stock",
-     "Pueden vender lo que ya tienen en un mercado con poco producto."
-    ]
-   ],
-   "pierden": [
-    [
-     "Constructoras",
-     "Tienen obras paradas, costos fijos y pagos del Estado pendientes."
-    ],
-    [
-     "Albañiles y trabajadores independientes",
-     "Sin obras no hay jornales, y muchos no tienen un ingreso alternativo."
-    ],
-    [
-     "Familias damnificadas",
-     "Reparar sus casas será más difícil sin materiales."
-    ]
-   ],
-   "corto": "La oferta es muy inelástica mientras duren el agua y los cortes: habrá faltantes, demoras y presión sobre los precios.",
-   "largo": "Cuando bajen los ríos la producción se recupera, y la reconstrucción aumentará la demanda de materiales; convendría que fábricas y depósitos estén en zonas menos expuestas.",
-   "supuestos": [
-    "Que no se pueda importar cemento rápido, porque también hay pasos de frontera cerrados",
-    "Que las plantas no tengan daños permanentes"
-   ],
-   "conclusion": "Es un choque de oferta temporal, pero cae sobre un sector que ya estaba débil por los atrasos del Estado: pagar lo adeudado ayudaría a retomar las obras cuando vuelva el cemento."
-  },
-  "foto": "ruta-2"
  },
  {
   "id": "inversiones-record-incentivos",
