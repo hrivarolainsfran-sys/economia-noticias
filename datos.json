@@ -512,8 +512,8 @@
   {
    "id": "cemento-inundacion",
    "fecha": "2026-12-29",
-   "medio": "La Tribuna",
-   "url": "https://www.latribuna.com.py/negocios/economia/2026/12/24/inundaciones-frenan-obras-y-provocan-escasez-de-cemento/",
+   "medio": "5Días",
+   "url": "https://5dias.com.py/article/cemento-se-encarece-hasta-39-en-el-mercado-y-fabricantes-denuncian-especulacin",
    "titulo": "El cemento sube hasta 39 % en los comercios, pero la fábrica dice que no cambió el precio: ¿especulación o escasez?",
    "unidad": "micro",
    "tema": "2.2",
@@ -522,7 +522,7 @@
     "industria"
    ],
    "resumen": "La cementera estatal INC paró su planta de Villeta hasta el 5 de enero porque entró agua: dejará de despachar unas 200.000 bolsas (Última Hora). En los comercios el cemento cuesta hasta 39 % más que la referencia de enero, según 5Días. La INC y Cecon aseguran que no subieron sus precios de fábrica y culpan a la especulación. La semana anterior, la cámara Capaco ya había advertido que casi no se conseguía cemento y que había obras paradas en San Pedro, Itapúa y Concepción (La Tribuna).",
-   "contexto": "Las inundaciones, las rutas cortadas y los puertos fuera de servicio desplazan la oferta a la izquierda. La demanda también cayó: según InfoNegocios, en diciembre se consumió entre 50 % y 60 % menos cemento que lo habitual. Con las dos curvas hacia la izquierda la cantidad baja seguro, y si el precio sube es porque la oferta cayó más. Las fábricas mantienen su precio de lista en G. 52.000, pero eso no fija el precio final: cuando falta producto, quien tiene stock puede cobrar más. Las fábricas lo llaman especulación; para la teoría también es una señal de escasez. Cecon tiene más de 800.000 bolsas, pero un solo puerto para descargarlas: el problema es sobre todo de logística.",
+   "contexto": "Las inundaciones, las rutas cortadas y los puertos fuera de servicio desplazan la oferta a la izquierda. La demanda también cayó: según InfoNegocios, en diciembre se consumió entre 50 % y 60 % menos cemento que lo habitual. Con las dos curvas hacia la izquierda la cantidad baja seguro, y si el precio sube es porque la oferta cayó más. La INC mantiene su precio de lista en G. 52.000, pero eso no fija el precio final: cuando falta producto, quien tiene stock puede cobrar más. Las fábricas lo llaman especulación; para la teoría también es una señal de escasez. Cecon tiene más de 800.000 bolsas, pero un solo puerto para descargarlas: el problema es sobre todo de logística.",
    "datos": [
     [
      "+39 %",
@@ -650,13 +650,8 @@
     ],
     "conclusion": "Es un choque de oferta temporal. Pedir que no se convaliden sobreprecios ayuda poco mientras falte producto: lo que baja el precio es recuperar la logística. Vigilar abusos tiene sentido si algún vendedor concentra el stock."
    },
-   "foto": "ruta-2",
+   "foto": "obra-2",
    "mas": [
-    [
-     "5Días",
-     "https://5dias.com.py/article/cemento-se-encarece-hasta-39-en-el-mercado-y-fabricantes-denuncian-especulacin",
-     "2026-12-29"
-    ],
     [
      "Última Hora",
      "https://www.ultimahora.com/planta-de-villeta-dejara-de-despachar-unas-200-000-bolsas-de-cemento-por-inundacion",
@@ -671,6 +666,11 @@
      "Diario Hoy",
      "https://www.hoy.com.py/negocios/2026/12/28/cecon-e-inc-niegan-suba-del-cemento-en-fabrica-y-apuntan-a-la-especulacion",
      "2026-12-28"
+    ],
+    [
+     "La Tribuna",
+     "https://www.latribuna.com.py/negocios/economia/2026/12/24/inundaciones-frenan-obras-y-provocan-escasez-de-cemento/",
+     "2026-12-24"
     ]
    ]
   },
@@ -1566,7 +1566,7 @@
     ],
     "conclusion": "La tarifa baja protege el bolsillo, pero no sirve de mucho si no sale agua. La salida más equilibrada combina una tarifa que cubra costos, ayuda dirigida a quienes menos tienen y controles que se cumplan."
    },
-   "foto": "casa-1"
+   "foto": "asuncion-1"
   },
   {
    "id": "derrame-rio-astillero",
