@@ -806,7 +806,7 @@
     ]
    ],
    "opinion": false,
-   "titulo": "Muelles bajo el agua y barcazas varadas: hay combustible, pero cuesta más reponerlo",
+   "titulo": "Muelles bajo el agua y barcazas demoradas: hay combustible, pero cuesta más reponerlo",
    "unidad": "micro",
    "tema": "2.5",
    "kc": "escasez",
@@ -1544,7 +1544,7 @@
    "unidad": "micro",
    "tema": "2.6",
    "kc": "escasez",
-   "resumen": "El 29 de diciembre los productores vendieron tomate a G. 12.000 el kilo en una feria de Asunción, mientras que en supermercados llegaba a G. 30.000, según el gremio frutihortícola (Diario Hoy). El gremio culpa a los intermediarios. El Ministerio de Agricultura (MAG) atribuye la suba a las lluvias, que atrasaron la maduración, y autorizó importar cerca de un millón de kilos.",
+   "resumen": "El 29 de diciembre los productores vendieron tomate a G. 12.000 el kilo en una feria de Asunción, mientras que en supermercados llegaba a G. 30.000, según el gremio frutihortícola (Diario Hoy). El gremio culpa a los intermediarios. El Ministerio de Agricultura (MAG) atribuye la suba a las lluvias, que atrasaron la maduración, y autorizó importar cerca de un millón de kilos. El gremio, en cambio, sostiene que la producción nacional ya se recuperó y que incluso hay sobreoferta.",
    "contexto": "Hay dos preguntas distintas. La primera es por qué subió el tomate: la lluvia redujo la cosecha y, a corto plazo, la oferta es inelástica, porque una planta no madura más rápido aunque el precio suba. La segunda es quién gana con la suba. En el Abasto la caja de 20 kilos costaba G. 200.000, unos G. 10.000 por kilo; de ahí a la góndola el precio puede triplicarse. Esa diferencia no es toda ganancia: paga flete, merma, alquiler y personal, y este mes trasladar mercadería fue más difícil. Pero si pocos vendedores concentran la distribución, también puede reflejar poder de mercado. Con los datos publicados no se puede saber cuánto es costo y cuánto es margen.",
    "datos": [
     [
@@ -8803,8 +8803,8 @@
   {
    "id": "dolar-6600",
    "fecha": "2026-12-30",
-   "medio": "La Tribuna",
-   "url": "https://www.latribuna.com.py/negocios/economia/2026/11/08/dolar-a-gs-6600-la-crisis-obliga-a-revisar-las-previsiones/",
+   "medio": "La Nación",
+   "url": "https://lanacion.com.py/negocios_edicion_impresa/2026/12/30/clientes-podran-saber-detalles-de-deudas-via-sitio-de-consultas",
    "titulo": "El dólar salta más de 140 guaraníes en un día, a horas de cerrar el año",
    "unidad": "global",
    "tema": "4.5",
@@ -9011,11 +9011,6 @@
    ],
    "mas": [
     [
-     "La Nación",
-     "https://lanacion.com.py/negocios_edicion_impresa/2026/12/30/clientes-podran-saber-detalles-de-deudas-via-sitio-de-consultas",
-     "2026-12-30"
-    ],
-    [
      "MarketData",
      "https://marketdata.com.py/noticias/dolar-interbancario-retrocede-hasta-g-6-183-pero-el-mercado-proyecta-una-cotizacion-de-g-6-500-para-2027-158077/",
      "2026-12-29"
@@ -9069,6 +9064,11 @@
      "Última Hora",
      "https://www.ultimahora.com/dolar-retoma-el-alza-y-cierra-la-semana-en-g-6-400",
      "2026-11-20"
+    ],
+    [
+     "La Tribuna",
+     "https://www.latribuna.com.py/negocios/economia/2026/11/08/dolar-a-gs-6600-la-crisis-obliga-a-revisar-las-previsiones/",
+     "2026-11-08"
     ]
    ],
    "foto": "dolar-1"
