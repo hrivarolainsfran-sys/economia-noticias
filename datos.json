@@ -1707,9 +1707,9 @@
   {
    "id": "cemento-inundacion",
    "fecha": "2026-12-30",
-   "medio": "5Días",
-   "url": "https://5dias.com.py/article/cemento-se-encarece-hasta-39-en-el-mercado-y-fabricantes-denuncian-especulacin",
-   "titulo": "El cemento sube hasta 39 % en los comercios, pero la fábrica dice que no cambió el precio: ¿especulación o escasez?",
+   "medio": "La Tribuna",
+   "url": "https://www.latribuna.com.py/negocios/economia/2026/12/24/inundaciones-frenan-obras-y-provocan-escasez-de-cemento/",
+   "titulo": "Casi no se consigue cemento: la inundación golpea a la oferta y las constructoras compran por adelantado",
    "unidad": "micro",
    "tema": "2.2",
    "kc": "escasez",
@@ -1765,8 +1765,8 @@
     ]
    ],
    "clave": [
-    "+39 %",
-    "cuesta el cemento en algunos comercios frente a enero"
+    "3",
+    "departamentos con obras paradas por el agua"
    ],
    "fig": {
     "k": "mercado",
@@ -1862,6 +1862,11 @@
      "2026-12-30"
     ],
     [
+     "5Días",
+     "https://5dias.com.py/article/cemento-se-encarece-hasta-39-en-el-mercado-y-fabricantes-denuncian-especulacin",
+     "2026-12-29"
+    ],
+    [
      "Última Hora",
      "https://www.ultimahora.com/capaco-alerta-por-sobrecostos-y-atrasos-en-obras-a-causa-de-la-emergencia-climatica",
      "2026-12-29"
@@ -1880,11 +1885,6 @@
      "Diario Hoy",
      "https://www.hoy.com.py/negocios/2026/12/28/cecon-e-inc-niegan-suba-del-cemento-en-fabrica-y-apuntan-a-la-especulacion",
      "2026-12-28"
-    ],
-    [
-     "La Tribuna",
-     "https://www.latribuna.com.py/negocios/economia/2026/12/24/inundaciones-frenan-obras-y-provocan-escasez-de-cemento/",
-     "2026-12-24"
     ]
    ]
   },
@@ -21695,11 +21695,11 @@
    },
    {
     "id": "cemento-inundacion",
-    "to": "Cemento se encarece hasta 39% en el mercado y fabricantes denuncian especulación",
-    "fo": "2026-12-29",
+    "to": "Inundaciones frenan obras y provocan escasez de cemento",
+    "fo": "2026-12-24",
     "e": 3,
     "niv": "Media",
-    "por": "Un mercado concreto con una cifra clara: la fábrica no cambió su precio, pero el comercio cobra hasta 39 % más. Hay que relacionar la escasez con la conducta de los vendedores.",
+    "por": "Un mercado concreto con un choque de oferta y, a la vez, compras por adelantado. Permite construir un diagrama con dos desplazamientos y discutir la elasticidad.",
     "kc": [
      [
       "escasez",
@@ -21707,18 +21707,18 @@
      ],
      [
       "intervencion",
-      "¿Debe el Estado controlar los precios o esperar a que vuelva la oferta?"
+      "El Estado debe pagos al sector: ¿qué puede hacer para aliviarlo?"
      ]
     ],
-    "dg": "Oferta y demanda: la oferta de cemento se desplaza a la izquierda y el precio final sube, aunque el precio de fábrica no cambie.",
-    "ev": "Controlar precios, facilitar la importación o recuperar la logística; elasticidad de la oferta en el corto y en el largo plazo.",
+    "dg": "Oferta y demanda: la oferta de cemento se desplaza a la izquierda y las expectativas empujan la demanda a la derecha.",
+    "ev": "Importar cemento, pagar la deuda a las constructoras o esperar a que baje el agua; elasticidad de la oferta en el corto y en el largo plazo.",
     "g": {
      "p": [
-      "¿Qué causas de la suba menciona el artículo?",
-      "¿Qué responden las fábricas sobre sus propios precios?",
-      "¿Cuánto más cuesta hoy comprar 1.000 bolsas que en enero?"
+      "¿Qué causas de la falta de cemento menciona el artículo?",
+      "¿Por qué comerciantes y constructoras compran más ahora?",
+      "¿Qué otro problema, además del agua, tienen las constructoras?"
      ],
-     "d": "1.000 bolsas costaban G. 62,7 millones en enero y ahora pueden costar hasta G. 87 millones.",
+     "d": "De US$ 300 millones prometidos para noviembre y diciembre, se habían pagado US$ 46 millones.",
      "a": [
       [
        "equilibrio-cambio",
