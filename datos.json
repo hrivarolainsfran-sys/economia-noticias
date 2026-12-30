@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29",
+ "actualizado": "2026-12-30",
  "indicadores": [
   {
    "n": "Tasa del BCP",
@@ -15,8 +15,8 @@
   },
   {
    "n": "Dólar",
-   "v": "G. 6.183",
-   "s": "BCP · 28 dic",
+   "v": "G. 6.294",
+   "s": "BCP · 29 dic",
    "k": "dolar"
   },
   {
@@ -144,8 +144,7 @@
    ],
    [
     "7 nov",
-    "Multitiendas reportan ventas hasta 70 % más bajas.",
-    "consumo-cae"
+    "Multitiendas reportan ventas hasta 70 % más bajas."
    ],
    [
     "8 nov",
@@ -164,8 +163,7 @@
    ],
    [
     "10 nov",
-    "La ANDE tiene US$ 21 millones atrapados en Ueno y posterga obras.",
-    "ande-ueno"
+    "La ANDE tiene US$ 21 millones atrapados en Ueno y posterga obras."
    ],
    [
     "9 nov",
@@ -245,8 +243,7 @@
    ],
    [
     "15 nov",
-    "Las mipymes piden un «Fogapy 2»; la tasa interbancaria sigue en 5,39 %.",
-    "mipymes-fogapy"
+    "Las mipymes piden un «Fogapy 2»; la tasa interbancaria sigue en 5,39 %."
    ],
    [
     "15 nov",
@@ -285,8 +282,7 @@
    ],
    [
     "20 nov",
-    "Proyecto para que el Estado administre por 8 meses las empresas del grupo Ueno.",
-    "ueno-vinculadas"
+    "Proyecto para que el Estado administre por 8 meses las empresas del grupo Ueno."
    ],
    [
     "20 nov",
@@ -300,18 +296,15 @@
    ],
    [
     "21 nov",
-    "Las buenas notas de las calificadoras ayudaron a que el Estado depositara en Ueno.",
-    "calificadoras-ueno"
+    "Las buenas notas de las calificadoras ayudaron a que el Estado depositara en Ueno."
    ],
    [
     "21 nov",
-    "Los supermercados vuelven a vender normal, pero se gasta menos en ocio.",
-    "consumo-cae"
+    "Los supermercados vuelven a vender normal, pero se gasta menos en ocio."
    ],
    [
     "22 nov",
-    "Capadei: los vaivenes del dólar tras Ueno frenan proyectos inmobiliarios.",
-    "capadei-dolar"
+    "Capadei: los vaivenes del dólar tras Ueno frenan proyectos inmobiliarios."
    ],
    [
     "23 nov",
@@ -320,8 +313,7 @@
    ],
    [
     "23 nov",
-    "Bancard: los pagos electrónicos caen 3,3 % frente a octubre tras el cierre de Ueno.",
-    "pagos-bancard"
+    "Bancard: los pagos electrónicos caen 3,3 % frente a octubre tras el cierre de Ueno."
    ],
    [
     "24 nov",
@@ -370,8 +362,7 @@
    ],
    [
     "1 dic",
-    "S&P ratifica la nota BBB−; los fondos mutuos de Ueno se rescatan con pérdidas de hasta 7,94 %.",
-    "fondos-mutuos-ueno"
+    "S&P ratifica la nota BBB−; los fondos mutuos de Ueno se rescatan con pérdidas de hasta 7,94 %."
    ],
    [
     "1 dic",
@@ -491,6 +482,21 @@
     "28 dic",
     "Los fondos de la segunda y la tercera licitación de Ueno siguen sin estar disponibles para los clientes.",
     "ueno-devolucion"
+   ],
+   [
+    "29 dic",
+    "El dólar interbancario salta de G. 6.185 a G. 6.328 en un día.",
+    "dolar-6600"
+   ],
+   [
+    "30 dic",
+    "En noviembre los bancos guardaron 69,1 % más dinero en el BCP que en octubre.",
+    "fpd-liquidez-noviembre"
+   ],
+   [
+    "30 dic",
+    "Casi el 90 % de los depósitos públicos no previsionales en Ueno sigue sin respaldo.",
+    "ueno-devolucion"
    ]
   ],
   "lentes": [
@@ -510,8 +516,1197 @@
  },
  "noticias": [
   {
-   "id": "cemento-inundacion",
+   "id": "fpd-liquidez-noviembre",
+   "fecha": "2026-12-30",
+   "medio": "MarketData",
+   "url": "https://marketdata.com.py/noticias/bancos-aumentaron-casi-70-sus-colocaciones-de-liquidez-en-el-bcp-durante-noviembre-158083/",
+   "opinion": false,
+   "titulo": "En el mes de Ueno, los bancos guardaron 69 % más dinero en el Banco Central: ¿prudencia o menos crédito?",
+   "unidad": "macro",
+   "tema": "3.5",
+   "kc": "eleccion",
+   "inst": [
+    "bcp"
+   ],
+   "resumen": "En noviembre los bancos dejaron en promedio G. 5,71 billones en la Facilidad Permanente de Depósitos del BCP, 69,1 % más que en octubre y el nivel más alto de 2026, según MarketData. La tasa que paga ese depósito no cambió: 5,25 %. El salto coincidió con la crisis de Ueno Bank.",
+   "contexto": "Esta facilidad es una cuenta donde los bancos dejan por muy poco tiempo el dinero que les sobra, y su tasa funciona como piso de las tasas de corto plazo. Si el depósito creció sin que pagara más, la causa hay que buscarla en otro lado. Una explicación es la cautela: en una crisis los bancos prefieren tener el dinero seguro y a mano. Otra es más simple: puede haber cambiado de banco el dinero de los clientes, o haber más liquidez en el sistema. El artículo advierte que con los datos de un solo mes no se puede saber cuál pesa más. La diferencia importa, porque un guaraní guardado en el BCP es un guaraní que por ahora no se presta.",
+   "datos": [
+    [
+     "G. 5,71 billones",
+     "Promedio depositado en noviembre en la facilidad del BCP"
+    ],
+    [
+     "G. 3,38 billones",
+     "Promedio de octubre"
+    ],
+    [
+     "+69,1 %",
+     "Aumento en un mes (G. 2,33 billones más)"
+    ],
+    [
+     "5,25 %",
+     "Tasa que paga la facilidad, sin cambios"
+    ],
+    [
+     "G. 3,82 billones",
+     "Promedio de septiembre, el más alto del segundo semestre hasta entonces"
+    ]
+   ],
+   "clave": [
+    "+69,1 %",
+    "depósitos de los bancos en el BCP en noviembre"
+   ],
+   "fig": {
+    "k": "barras",
+    "u": "billones de G.",
+    "rows": [
+     [
+      "Julio",
+      3.26
+     ],
+     [
+      "Agosto",
+      3.47
+     ],
+     [
+      "Septiembre",
+      3.82
+     ],
+     [
+      "Octubre",
+      3.38
+     ],
+     [
+      "Noviembre",
+      5.71,
+      1
+     ]
+    ]
+   },
+   "cap": "Promedio mensual del dinero que los bancos dejaron en la Facilidad Permanente de Depósitos del BCP en 2026: noviembre rompe la serie.",
+   "pasos": [
+    "La crisis de Ueno aumenta la incertidumbre",
+    "Los bancos quieren tener dinero disponible y sin riesgo",
+    "Depositan más en el BCP aunque la tasa no suba",
+    "Si eso reemplaza préstamos, el crédito crece menos",
+    "Con menos crédito, el consumo y la inversión (y la DA) pueden perder fuerza"
+   ],
+   "conceptos": [
+    [
+     "Facilidad Permanente de Depósitos",
+     "Cuenta del Banco Central donde los bancos dejan por muy corto plazo el dinero que les sobra."
+    ],
+    [
+     "Liquidez",
+     "Facilidad para disponer de dinero de inmediato."
+    ],
+    [
+     "Corredor de tasas",
+     "Banda de tasas de corto plazo que fija el Banco Central; el depósito marca el piso."
+    ],
+    [
+     "Reservas excedentes",
+     "Dinero que los bancos guardan por encima de lo que la ley les exige."
+    ]
+   ],
+   "diagramas": [
+    "politica-monetaria",
+    "da-oa-da"
+   ],
+   "rel": [
+    "encaje-ueno",
+    "tpm-diciembre",
+    "ueno-devolucion"
+   ],
+   "pregunta": {
+    "q": "Los bancos depositaron mucho más en el BCP sin que subiera la tasa. ¿Qué indica eso?",
+    "opts": [
+     "Que influyó algo distinto de la tasa, como la cautela o un cambio en la liquidez",
+     "Que el BCP subió la tasa de política monetaria",
+     "Que los bancos se quedaron sin dinero",
+     "Que bajó el encaje legal a cero"
+    ],
+    "ok": 0,
+    "fb": "Si el premio por depositar es el mismo y la cantidad salta, cambió otra cosa: el riesgo percibido o el dinero disponible."
+   },
+   "evaluacion": {
+    "ganan": [
+     [
+      "Bancos",
+      "Ganan una renta segura del 5,25 % y conservan dinero disponible para una emergencia."
+     ],
+     [
+      "Depositantes",
+      "Un banco con más liquidez puede responder mejor si muchos clientes retiran a la vez."
+     ]
+    ],
+    "pierden": [
+     [
+      "Empresas y familias que buscan crédito",
+      "Si los bancos prefieren guardar, hay menos préstamos o con más requisitos."
+     ],
+     [
+      "Banco Central",
+      "Paga intereses por un volumen mayor de depósitos."
+     ]
+    ],
+    "corto": "El sistema queda más protegido, aunque el crédito puede enfriarse justo cuando las empresas lo necesitan.",
+    "largo": "Si la confianza vuelve, ese dinero regresa a los préstamos; si la cautela se vuelve costumbre, la inversión crecería menos.",
+    "supuestos": [
+     "Que el aumento refleje sobre todo cautela, algo que los datos todavía no prueban",
+     "Que haya empresas solventes dispuestas a endeudarse"
+    ],
+    "conclusion": "Guardar liquidez en una crisis es razonable para cada banco, pero si todos lo hacen a la vez el crédito se resiente. Los datos de diciembre y enero dirán si fue pasajero."
+   },
+   "foto": "boveda-1"
+  },
+  {
+   "id": "eudr-soja-trazabilidad",
+   "fecha": "2026-12-30",
+   "medio": "ABC Color",
+   "url": "https://www.abc.com.py/economia/2026/12/30/reglamento-1115-entra-en-vigor-esta-preparada-la-soja-paraguaya-para-las-exigencias-de-la-ue",
+   "opinion": false,
+   "titulo": "Europa exige probar que la soja no viene de tierras deforestadas: ¿protección ambiental o barrera al comercio?",
+   "unidad": "global",
+   "tema": "4.2",
+   "kc": "sostenibilidad",
+   "sector": [
+    "agro",
+    "comercio"
+   ],
+   "mundo": [
+    "argentina"
+   ],
+   "resumen": "Entra en vigor el Reglamento 2023/1115 de la Unión Europea, que pide demostrar que productos como la soja, la carne y la madera no salen de tierras deforestadas después del 31 de diciembre de 2020. Paraguay casi no vende soja en grano directamente a Europa, pero sí 30 % de sus pellets, según Sonia Tomassone, de Capeco (ABC Color). Más de 3.000 productores ya están en una plataforma voluntaria de trazabilidad.",
+   "contexto": "No es un arancel: es un requisito, y por eso se llama barrera no arancelaria. Su efecto económico es parecido al de un costo nuevo, porque hay que ubicar cada parcela, reunir documentos y evaluar riesgos. La regla intenta corregir una externalidad: el precio de la soja no incluye el daño de perder un bosque. También llega por caminos indirectos. Cerca del 85 % del grano paraguayo va a Argentina, donde parte se procesa y termina en Europa. Capeco cree que probar el origen no será difícil; lo más duro es la «diligencia debida», es decir, los controles y papeles que exige la norma.",
+   "datos": [
+    [
+     "31 dic 2020",
+     "Fecha límite: la tierra no pudo ser deforestada después"
+    ],
+    [
+     "30 %",
+     "Parte de los pellets de soja que va a la Unión Europea, según Capeco"
+    ],
+    [
+     "85 %",
+     "Parte de los granos que va a Argentina"
+    ],
+    [
+     "3.000+",
+     "Productores en la plataforma SISE-UE, voluntaria y sin costo para ellos"
+    ],
+    [
+     "3 pasos",
+     "Diligencia debida: reunir información, evaluar riesgos y reducirlos"
+    ]
+   ],
+   "clave": [
+    "30 %",
+    "de los pellets de soja va a la Unión Europea"
+   ],
+   "fig": {
+    "k": "mercado",
+    "mueve": "O",
+    "dir": -1
+   },
+   "cap": "Soja que se vende a Europa: los controles suman un costo por tonelada y desplazan la oferta (O) a la izquierda. Sube el precio en ese mercado y baja la cantidad, hasta que cumplir sea más barato.",
+   "pasos": [
+    "La Unión Europea exige probar que no hubo deforestación",
+    "Exportar a Europa requiere geolocalización, controles y papeles",
+    "Sube el costo de vender en ese mercado",
+    "Al principio se exporta menos soja certificada",
+    "Quien ya tiene trazabilidad gana ventaja; el resto busca otros destinos"
+   ],
+   "conceptos": [
+    [
+     "Barrera no arancelaria",
+     "Requisito que limita el comercio sin ser un impuesto: normas, permisos o certificados."
+    ],
+    [
+     "Trazabilidad",
+     "Posibilidad de seguir un producto desde el campo hasta el comprador."
+    ],
+    [
+     "Externalidad negativa",
+     "Costo que una actividad impone a otros y que el precio no refleja, como la pérdida de bosque."
+    ],
+    [
+     "Desvío de comercio",
+     "Vender a otro destino porque el habitual se volvió más caro o exigente."
+    ]
+   ],
+   "diagramas": [
+    "externalidad",
+    "oferta-demanda",
+    "exportaciones"
+   ],
+   "rel": [
+    "soja-inundacion-logistica",
+    "mercosur-ue",
+    "deforestacion-chaco"
+   ],
+   "pregunta": {
+    "q": "¿Por qué la norma europea se considera una barrera no arancelaria?",
+    "opts": [
+     "Porque limita el comercio con requisitos y controles, no con un impuesto",
+     "Porque cobra un porcentaje del precio de la soja",
+     "Porque prohíbe toda importación de Paraguay",
+     "Porque es un subsidio a los productores paraguayos"
+    ],
+    "ok": 0,
+    "fb": "Un arancel es un impuesto a la importación. Aquí se puede vender, pero hay que demostrar el origen y cumplir controles, lo que también cuesta."
+   },
+   "evaluacion": {
+    "ganan": [
+     [
+      "Productores que ya cumplen",
+      "Conservan el acceso a un mercado exigente y pueden diferenciarse."
+     ],
+     [
+      "Sociedad y ambiente",
+      "Hay un incentivo para no convertir bosque en cultivo."
+     ]
+    ],
+    "pierden": [
+     [
+      "Productores chicos sin documentación",
+      "El costo fijo de papeles y mapas pesa más cuando se vende poco."
+     ],
+     [
+      "Consumidores europeos",
+      "Pueden pagar más por productos con más controles."
+     ]
+    ],
+    "corto": "El volumen inicial certificado no sería alto, según Capeco, y habrá ajustes en la plataforma.",
+    "largo": "Si más compradores piden lo mismo, la trazabilidad se vuelve el estándar; si solo la pide Europa, parte de la soja se irá a otros destinos y el bosque ganará menos.",
+    "supuestos": [
+     "Que los controles sean verificables y no se desvíe la soja no certificada",
+     "Que Argentina también exija el origen de lo que procesa"
+    ],
+    "conclusion": "La norma ataca un problema real, pero reparte mal el costo si los más chicos no reciben ayuda para cumplir. Su resultado ambiental depende de que no baste con cambiar de comprador."
+   },
+   "foto": "soja-2"
+  },
+  {
+   "id": "combustibles-inundacion-stock",
+   "fecha": "2026-12-30",
+   "medio": "ABC Color",
+   "url": "https://www.abc.com.py/economia/2026/12/29/combustibles-muelles-inundados-y-un-paso-cerrado-habra-desabastecimiento",
+   "mas": [
+    [
+     "El Nacional",
+     "https://elnacional.com.py/economia/crecidas-amenazan-provision-combustibles-n117499",
+     "2026-12-30"
+    ],
+    [
+     "Última Hora",
+     "https://www.ultimahora.com/unas-50-embarcaciones-paraguayas-estan-demoradas-por-el-cierre-del-puente-gral-belgrano",
+     "2026-12-29"
+    ]
+   ],
+   "opinion": false,
+   "titulo": "Muelles bajo el agua y barcazas varadas: hay combustible, pero cuesta más reponerlo",
+   "unidad": "micro",
+   "tema": "2.5",
+   "kc": "escasez",
+   "sector": [
+    "energia",
+    "comercio"
+   ],
+   "mundo": [
+    "argentina"
+   ],
+   "resumen": "La crecida dejó fuera de servicio dos de los tres muelles de Petropar en Villa Elisa y varias terminales privadas, y unas 50 embarcaciones esperan en Corrientes por un paso cerrado. Petropar dice tener reservas para dos o tres meses; algunas empresas privadas, para unos 15 días, según el empresario Miguel Velázquez (ABC Color). Por ahora no hay faltantes ni una suba de precios decidida.",
+   "contexto": "La demanda de combustible es inelástica: quien necesita ir a trabajar o mover un camión no puede dejar de cargar de un día para otro. Por eso una caída pequeña de la oferta puede traducirse en una suba grande del precio. Lo que hoy amortigua el golpe son los inventarios, que hacen la oferta más flexible por unas semanas. Pero tener stock no alcanza: hay tanques llenos que no se pueden usar porque las bombas están inundadas. Ya se ven empresas que compran a sus competidores. Las cifras de reserva no coinciden entre fuentes y, según El Nacional, no hay un balance único para todo el país.",
+   "datos": [
+    [
+     "2 de 3",
+     "Muelles de Petropar en Villa Elisa fuera de servicio"
+    ],
+    [
+     "2-3 meses",
+     "Reservas que dice tener Petropar"
+    ],
+    [
+     "≈ 15 días",
+     "Reservas de algunas plantas privadas, según Miguel Velázquez"
+    ],
+    [
+     "45 días",
+     "Inventario promedio del sector, según el Centro de Importadores (El Nacional)"
+    ],
+    [
+     "≈ 50",
+     "Embarcaciones demoradas en Corrientes, la mayoría paraguayas (Última Hora)"
+    ],
+    [
+     "24 dic",
+     "Desde cuándo está cerrado el paso bajo el puente General Belgrano"
+    ],
+    [
+     "9,29 m",
+     "Nivel del río Paraguay en Asunción el 29 de diciembre, récord (El Nacional)"
+    ]
+   ],
+   "clave": [
+    "2 de 3",
+    "muelles de Petropar están fuera de servicio"
+   ],
+   "fig": {
+    "k": "mercado",
+    "mueve": "O",
+    "dir": -1
+   },
+   "cap": "Si las reservas no se reponen, la oferta (O) de combustible se desplaza a la izquierda. Como la demanda es inelástica, el precio tendería a subir más de lo que cae la cantidad.",
+   "pasos": [
+    "El agua inutiliza muelles, bombas y filtros",
+    "El paso de Corrientes cerrado frena las barcazas cargadas",
+    "Las empresas venden lo que tienen guardado o compran a otras",
+    "Reponer cuesta más: fletes, demoras y convoyes divididos",
+    "Si dura, habrá presión para subir el precio, y el consumo casi no bajaría"
+   ],
+   "conceptos": [
+    [
+     "Demanda inelástica",
+     "Cuando la cantidad comprada cambia poco aunque el precio cambie mucho."
+    ],
+    [
+     "Inventarios",
+     "Producto guardado que permite seguir vendiendo cuando no llega más."
+    ],
+    [
+     "Elasticidad precio de la oferta",
+     "Cuánto puede responder la cantidad ofrecida a un cambio de precio; las reservas la aumentan."
+    ],
+    [
+     "Costo logístico",
+     "Lo que cuesta mover y descargar la mercadería hasta el punto de venta."
+    ]
+   ],
+   "diagramas": [
+    "oferta-demanda",
+    "da-oa-oacp"
+   ],
+   "rel": [
+    "fletes-inundacion-importaciones",
+    "isc-diesel",
+    "cemento-inundacion"
+   ],
+   "pregunta": {
+    "q": "¿Por qué una caída de la oferta de combustible tiende a subir mucho el precio?",
+    "opts": [
+     "Porque la demanda es inelástica: la gente reduce poco su consumo",
+     "Porque la demanda es perfectamente elástica",
+     "Porque el combustible es un bien inferior",
+     "Porque la demanda se desplaza a la izquierda"
+    ],
+    "ok": 0,
+    "fb": "Con pocos sustitutos inmediatos, los compradores casi no reducen la cantidad y el ajuste se hace por el precio."
+   },
+   "evaluacion": {
+    "ganan": [
+     [
+      "Empresas con stock y terminal operativa",
+      "Venden a competidores que no pueden recibir producto."
+     ],
+     [
+      "Petropar",
+      "Sus reservas le permiten seguir vendiendo mientras otros se complican."
+     ]
+    ],
+    "pierden": [
+     [
+      "Importadores con plantas inundadas",
+      "Pierden ventas, reparan equipos y pagan fletes más caros."
+     ],
+     [
+      "Transportistas y consumidores",
+      "Si el precio se ajusta, no tienen con qué reemplazar el combustible en el corto plazo."
+     ]
+    ],
+    "corto": "Las reservas evitan el faltante por ahora, pero cada semana sin reposición achica el margen.",
+    "largo": "Conviene tener terminales en zonas más altas y rutas alternativas; guardar más producto da seguridad, aunque también cuesta.",
+    "supuestos": [
+     "Que el paso de Corrientes se reabra en semanas y no en meses",
+     "Que las cifras de reservas declaradas sean correctas"
+    ],
+    "conclusion": "No hay una crisis de abastecimiento, pero sí un riesgo que depende del río y de una inspección en Argentina. Publicar un balance único de reservas ayudaría a evitar compras por pánico."
+   },
+   "foto": "barcaza-4"
+  },
+  {
+   "id": "inundacion-empleo-expuesto",
+   "fecha": "2026-12-30",
+   "medio": "La Tribuna",
+   "url": "https://www.latribuna.com.py/negocios/economia/2026/12/30/inundaciones-exponen-a-12182-trabajadores-en-todo-el-pais/",
+   "mas": [
+    [
+     "ABC Color",
+     "https://www.abc.com.py/economia/2026/12/29/inundaciones-ponen-en-alerta-al-mercado-laboral-cuantas-empresas-y-trabajadores-estan-expuestos",
+     "2026-12-29"
+    ],
+    [
+     "El Nacional",
+     "https://elnacional.com.py/economia/empresas-moderan-sus-planes-contratacion-2027-n117465",
+     "2026-12-30"
+    ]
+   ],
+   "opinion": false,
+   "titulo": "12.182 trabajadores en zona de inundación: estar expuesto no es lo mismo que estar desempleado",
+   "unidad": "macro",
+   "tema": "3.3",
+   "kc": "bienestar",
+   "sector": [
+    "industria",
+    "comercio"
+   ],
+   "resumen": "El Ministerio de Trabajo ubicó 665 empresas con 12.182 trabajadores en zonas expuestas a la crecida, y la cifra podría llegar a 15.240 (La Tribuna). La industria es el sector con más personas en riesgo: 3.302. Desde el 1 de diciembre hubo diez pedidos de suspensión de contratos, que alcanzan a 499 trabajadores.",
+   "contexto": "El ministerio aclara que exposición no significa despido: el dato cruza la ubicación de las empresas con el mapa del agua. La diferencia es clave para leer estadísticas. Una persona suspendida conserva su puesto y puede no figurar como desempleada, aunque no cobre. Los trabajadores informales quedan afuera, porque el registro es de empresas inscriptas. El golpe no cae parejo: fábricas de cemento, depósitos y transporte fluvial están junto al río porque lo usan. Mirando a 2027, el especialista Enrique López Arce estima entre 60.000 y 70.000 empleos nuevos, pero solo una de cada dos empresas que consultó piensa contratar (El Nacional).",
+   "datos": [
+    [
+     "12.182",
+     "Trabajadores en zonas de exposición estimada, al 29 de diciembre"
+    ],
+    [
+     "665",
+     "Empresas ubicadas en esas zonas"
+    ],
+    [
+     "15.240",
+     "Total posible si se suman empresas sin ubicación confirmada"
+    ],
+    [
+     "499",
+     "Trabajadores en pedidos de suspensión de contratos desde el 1 de diciembre"
+    ],
+    [
+     "+1.490",
+     "Trabajadores que se sumarían si el río sube 50 centímetros más"
+    ],
+    [
+     "67,5 %",
+     "De los expuestos trabaja en industria, otros servicios o transporte"
+    ],
+    [
+     "60.000-70.000",
+     "Empleos nuevos que estima Enrique López Arce para 2027 (El Nacional)"
+    ]
+   ],
+   "clave": [
+    "12.182",
+    "trabajadores en zonas expuestas a la crecida"
+   ],
+   "fig": {
+    "k": "barras",
+    "u": "trabajadores",
+    "rows": [
+     [
+      "Industria",
+      3302,
+      1
+     ],
+     [
+      "Otros servicios",
+      2764
+     ],
+     [
+      "Transporte y logística",
+      2156
+     ],
+     [
+      "Comercio",
+      1421
+     ],
+     [
+      "Construcción",
+      1084
+     ],
+     [
+      "Agropecuario",
+      1050
+     ]
+    ]
+   },
+   "cap": "Trabajadores de empresas ubicadas en zonas expuestas a la inundación, por sector (Ministerio de Trabajo, 29 de diciembre).",
+   "pasos": [
+    "El agua llega a fábricas, depósitos y accesos",
+    "Las empresas producen menos o paran",
+    "Piden suspender contratos en lugar de despedir",
+    "Los hogares cobran menos y reducen su consumo",
+    "Si la crecida dura, parte del empleo temporalmente parado puede perderse"
+   ],
+   "conceptos": [
+    [
+     "Desempleo",
+     "Personas sin trabajo que buscan uno y están disponibles para empezar."
+    ],
+    [
+     "Suspensión de contrato",
+     "Pausa del trabajo que conserva el puesto, aunque puede no haber salario."
+    ],
+    [
+     "Demanda derivada de trabajo",
+     "Las empresas contratan según lo que venden; si venden menos, necesitan menos personal."
+    ],
+    [
+     "Shock de oferta",
+     "Hecho inesperado que reduce la capacidad de producir."
+    ]
+   ],
+   "diagramas": [
+    "da-oa-oacp",
+    "da-oa-da"
+   ],
+   "rel": [
+    "suspension-laboral-inundacion",
+    "inundacion-hogares-pobreza",
+    "desempleo-41"
+   ],
+   "pregunta": {
+    "q": "Un trabajador tiene el contrato suspendido y no busca otro empleo. ¿Cómo suele aparecer en las estadísticas?",
+    "opts": [
+     "Puede no contarse como desempleado, porque no busca trabajo",
+     "Siempre como desempleado",
+     "Como inflación",
+     "Como nuevo empleo formal"
+    ],
+    "ok": 0,
+    "fb": "Para ser desempleado hay que no tener trabajo, buscarlo y estar disponible. Por eso la tasa puede no mostrar todo el problema."
+   },
+   "evaluacion": {
+    "ganan": [
+     [
+      "Trabajadores en zonas identificadas",
+      "El mapa permite anticipar medidas antes de que se pierda el empleo."
+     ],
+     [
+      "Empresas en tierra firme",
+      "Pueden recibir pedidos que otras no pueden cumplir."
+     ]
+    ],
+    "pierden": [
+     [
+      "Trabajadores suspendidos",
+      "Conservan el puesto, pero pueden quedarse sin ingreso."
+     ],
+     [
+      "Informales de la ribera",
+      "No están en el registro y es más difícil que les llegue la ayuda."
+     ]
+    ],
+    "corto": "Pueden subir las suspensiones si el río crece otro medio metro, con menos consumo en los barrios ribereños.",
+    "largo": "Mudar fábricas y depósitos reduce el riesgo, pero es caro; sin prevención, cada crecida repetirá el costo laboral.",
+    "supuestos": [
+     "Que el mapa de exposición sea preciso",
+     "Que las empresas vuelvan a operar cuando baje el agua"
+    ],
+    "conclusion": "El dato es una alerta, no un recuento de despidos. Sirve para actuar temprano, siempre que la ayuda incluya también a quienes trabajan sin registro."
+   },
+   "foto": "inundacion-1"
+  },
+  {
+   "id": "monitor-electrico-datos",
    "fecha": "2026-12-29",
+   "medio": "Última Hora",
+   "url": "https://www.ultimahora.com/se-puede-prever-un-corte-de-luz-presentan-un-monitor-para-divulgar-datos-de-sector-electrico-paraguayo",
+   "opinion": false,
+   "titulo": "Datos abiertos sobre la luz: ¿por qué casi nadie paga por informar y a todos les conviene?",
+   "unidad": "micro",
+   "tema": "2.9",
+   "kc": "eficiencia",
+   "sector": [
+    "energia"
+   ],
+   "resumen": "La consultora VBC Energía presentó una plataforma que reúne datos del sector eléctrico y prueba un sistema para avisar de posibles cortes con una o dos horas de anticipación, según Última Hora. El antecedente es el temporal del 8 de diciembre, que dejó sin luz a 550.000 clientes. La firma calcula que ese apagón costó entre US$ 400 millones y casi US$ 600 millones; no es un dato oficial.",
+   "contexto": "Un dato publicado en una web abierta se parece a un bien público. Que tú lo leas no impide que lo lea otra persona, y es difícil cobrar solo a quien se beneficia. Por eso el mercado suele producir menos información de la que convendría, y en muchos países la publica el Estado. Aquí la reúne una empresa privada, a partir de fuentes públicas dispersas. El valor es concreto: si un comercio sabe que en una hora puede cortarse la luz, protege su mercadería. También reduce una desventaja: hoy la ANDE sabe mucho más que sus clientes sobre el estado de la red.",
+   "datos": [
+    [
+     "550.000",
+     "Clientes sin luz tras el temporal del 8 de diciembre"
+    ],
+    [
+     "9 días",
+     "Lo que demoró el restablecimiento pleno"
+    ],
+    [
+     "98 GWh",
+     "Energía no suministrada, según VBC Energía"
+    ],
+    [
+     "US$ 400-600 M",
+     "Costo estimado del apagón (VBC Energía; no oficial)"
+    ],
+    [
+     "1-2 horas",
+     "Anticipación que busca la alerta de cortes, todavía experimental"
+    ],
+    [
+     "1.200.000",
+     "Personas afectadas si el río llega a 11 metros y para la planta de agua de Asunción, según la firma"
+    ]
+   ],
+   "clave": [
+    "550.000",
+    "clientes sin luz tras el temporal del 8 de diciembre"
+   ],
+   "fig": {
+    "k": "barras",
+    "u": "US$ millones",
+    "rows": [
+     [
+      "Estimación baja",
+      400
+     ],
+     [
+      "Estimación alta (casi)",
+      600,
+      1
+     ]
+    ]
+   },
+   "cap": "Costo del apagón de diciembre según VBC Energía: es un rango amplio y no un dato oficial de la ANDE.",
+   "pasos": [
+    "Los datos de energía están dispersos y son difíciles de conseguir",
+    "Nadie puede cobrar fácilmente a todos los que se benefician",
+    "El mercado ofrece menos información de la conveniente",
+    "Una plataforma abierta los reúne y suma alertas",
+    "Hogares y comercios se preparan mejor y pierden menos"
+   ],
+   "conceptos": [
+    [
+     "Bien público",
+     "Bien no rival (usarlo no lo agota) y no excluible (es difícil impedir su uso)."
+    ],
+    [
+     "Problema del polizón",
+     "Cuando alguien se beneficia sin pagar, y por eso falta quien financie el bien."
+    ],
+    [
+     "Información asimétrica",
+     "Una parte sabe más que la otra; aquí, la empresa eléctrica más que sus clientes."
+    ],
+    [
+     "Costo de oportunidad",
+     "Lo que se deja de ganar: ventas y producción perdidas por falta de luz."
+    ]
+   ],
+   "diagramas": [
+    "monopolio",
+    "externalidad"
+   ],
+   "rel": [
+    "apagon-ande-temporal",
+    "vinas-cue-generadores",
+    "bomberos-bien-publico"
+   ],
+   "pregunta": {
+    "q": "¿Qué característica hace que un dato publicado en una web abierta se parezca a un bien público?",
+    "opts": [
+     "Que lo use una persona no reduce lo que queda para las demás",
+     "Que solo lo puede usar quien paga",
+     "Que se agota cuando lo leen muchos",
+     "Que siempre lo produce el Estado"
+    ],
+    "ok": 0,
+    "fb": "Es no rival y, si el acceso es abierto, tampoco excluible. Quién lo produce no define si es un bien público."
+   },
+   "evaluacion": {
+    "ganan": [
+     [
+      "Hogares y comercios",
+      "Pueden prepararse antes de un corte y tomar mejores decisiones."
+     ],
+     [
+      "Periodistas, estudiantes e ingenieros",
+      "Acceden a datos que antes debían pedir a las autoridades."
+     ]
+    ],
+    "pierden": [
+     [
+      "Quien financia la plataforma",
+      "Asume el costo aunque muchos la usen gratis."
+     ],
+     [
+      "ANDE",
+      "Queda más expuesta a que se compare su servicio."
+     ]
+    ],
+    "corto": "Mejora el acceso a los datos; la alerta de cortes todavía es un experimento y puede fallar.",
+    "largo": "Si la ANDE publica sus datos en tiempo real, la información sería más completa y no dependería de una sola empresa.",
+    "supuestos": [
+     "Que la plataforma siga siendo gratuita",
+     "Que las fuentes públicas mantengan sus datos actualizados"
+    ],
+    "conclusion": "La iniciativa cubre un vacío y puede ahorrar pérdidas, pero informar no reemplaza invertir en la red: avisar de un corte no lo evita."
+   },
+   "foto": "torres-2"
+  },
+  {
+   "id": "fonamipymes-2027",
+   "fecha": "2026-12-30",
+   "medio": "InfoNegocios",
+   "url": "https://infonegocios.com.py/y-ademas/las-mipymes-encaran-el-2027-con-us-15-millones-en-fondos-y-el-desafio-de-acceder-al-credito",
+   "mas": [
+    [
+     "Última Hora",
+     "https://www.ultimahora.com/mipymes-recibieron-beneficios-por-g-2-166-millones-en-exoneraciones-durante-el-2026",
+     "2026-12-29"
+    ]
+   ],
+   "opinion": false,
+   "titulo": "US$ 15 millones para casi 500.000 pequeñas empresas: ¿alcanza para que crezcan y se formalicen?",
+   "unidad": "macro",
+   "tema": "3.7",
+   "kc": "intervencion",
+   "sector": [
+    "comercio"
+   ],
+   "resumen": "El Fondo Nacional de Mipymes, previsto por ley desde 2012, empezó a funcionar este año con US$ 15 millones de la cooperación de Taiwán y Emiratos Árabes Unidos, según InfoNegocios. Ya hay una línea de créditos de hasta G. 50 millones. Las mipymes registradas son 492.438 y dan trabajo a 2.460.186 personas, el 76,8 % de los ocupados.",
+   "contexto": "Dar crédito y capacitación a las pequeñas empresas es una política de oferta: busca que produzcan más y mejor, no solo que vendan más este mes. El problema de fondo es la información. A un banco le cuesta saber si un negocio sin registros va a pagar, así que presta poco o cobra caro. El fondo puede compartir ese riesgo, pero la escala es chica: con los G. 10.000 millones iniciales alcanzaría para unos 200 préstamos del monto máximo, según nuestro cálculo. El ministro Marco Riquelme advirtió además que, para una microempresa, el crédito es un «arma de doble filo» si no planifica cómo devolverlo.",
+   "datos": [
+    [
+     "US$ 15 M",
+     "Fondo Nacional de Mipymes: US$ 10 M de Taiwán y US$ 5 M de Emiratos Árabes Unidos"
+    ],
+    [
+     "G. 10.000 M",
+     "Primeros recursos: G. 5.000 M del fondo y G. 5.000 M del Crédito Agrícola"
+    ],
+    [
+     "G. 50 M",
+     "Monto máximo de cada préstamo"
+    ],
+    [
+     "492.438",
+     "Mipymes registradas; 88 % son microempresas"
+    ],
+    [
+     "76,8 %",
+     "De los ocupados trabaja en una mipyme (INE, 1.er trimestre de 2026)"
+    ],
+    [
+     "G. 2.166 M",
+     "Aranceles que no pagaron 637 microempresas ante la Dinavisa"
+    ]
+   ],
+   "clave": [
+    "US$ 15 M",
+    "tiene el nuevo fondo para mipymes"
+   ],
+   "fig": {
+    "k": "oalp",
+    "s": 18
+   },
+   "cap": "Si el crédito y la capacitación hacen más productivas a las mipymes, la OALP se desplaza a la derecha. Con un fondo chico, el desplazamiento también sería pequeño.",
+   "pasos": [
+    "Las mipymes consiguen poco crédito porque el banco no puede medir su riesgo",
+    "El fondo público presta con apoyo y capacitación",
+    "Algunas compran equipos y se formalizan",
+    "Aumenta su productividad",
+    "La capacidad de producir del país (OALP) crece, según la escala del programa"
+   ],
+   "conceptos": [
+    [
+     "Política de oferta",
+     "Medida que busca aumentar la capacidad productiva a largo plazo."
+    ],
+    [
+     "Mipyme",
+     "Micro, pequeña o mediana empresa."
+    ],
+    [
+     "Formalización",
+     "Registrar la empresa y a sus trabajadores, con impuestos y seguridad social."
+    ],
+    [
+     "Selección adversa",
+     "El que presta no distingue a los buenos deudores de los malos y termina prestando menos."
+    ]
+   ],
+   "diagramas": [
+    "politicas-oferta",
+    "da-oa-da"
+   ],
+   "rel": [
+    "mipymes-fogapy",
+    "informalidad-bid",
+    "mipymes-ventas-diciembre"
+   ],
+   "pregunta": {
+    "q": "¿Por qué el crédito con capacitación para mipymes es una política de oferta?",
+    "opts": [
+     "Porque busca que produzcan más y sean más productivas a largo plazo",
+     "Porque sube la tasa de interés",
+     "Porque aumenta los aranceles",
+     "Porque reduce la cantidad de dinero"
+    ],
+    "ok": 0,
+    "fb": "Las políticas de oferta actúan sobre la capacidad de producir. En el corto plazo también puede subir la inversión y, con ella, la DA."
+   },
+   "evaluacion": {
+    "ganan": [
+     [
+      "Mipymes que consigan el préstamo",
+      "Pueden comprar equipos o insumos que un banco no les financiaba."
+     ],
+     [
+      "Trabajadores",
+      "Una empresa que se formaliza puede inscribirlos en el IPS."
+     ]
+    ],
+    "pierden": [
+     [
+      "Mipymes que queden afuera",
+      "El fondo cubre a muy pocas de las casi 500.000."
+     ],
+     [
+      "Microempresas que se endeuden sin plan",
+      "Una mala temporada puede dejarlas con una deuda impagable."
+     ]
+    ],
+    "corto": "El alivio es pequeño frente a la caída de ventas por Ueno y por la inundación.",
+    "largo": "Si el fondo recupera los préstamos y crece, puede reducir la informalidad; si no los recupera, se agota.",
+    "supuestos": [
+     "Que el dinero llegue a proyectos productivos y no solo a cubrir deudas",
+     "Que haya más recursos en 2027"
+    ],
+    "conclusion": "La idea apunta al problema correcto, el acceso al crédito, pero la escala es muy chica. Importa más que atraiga a los bancos a prestar que lo que el fondo preste por sí solo."
+   },
+   "foto": "mercado-2"
+  },
+  {
+   "id": "deuda-fmi-310",
+   "fecha": "2026-12-30",
+   "medio": "ABC Color",
+   "url": "https://www.abc.com.py/economia/2026/12/30/paraguay-adeuda-al-fmi-us-310-millones-el-048-de-su-producto-interno-bruto-pib",
+   "opinion": false,
+   "titulo": "Paraguay le debe US$ 310 millones al FMI, pero no por una crisis: es un préstamo climático a 20 años",
+   "unidad": "global",
+   "tema": "4.10",
+   "kc": "sostenibilidad",
+   "inst": [
+    "mef"
+   ],
+   "mundo": [
+    "argentina"
+   ],
+   "resumen": "Paraguay debe al FMI unos US$ 310 millones, el 0,48 % de su PIB, una de las proporciones más bajas de la región, según un análisis de MF Economía publicado en ABC Color. Argentina debe US$ 56.169 millones, el 7,31 % de su PIB. El préstamo paraguayo se paga en 20 años y se destina a prepararse para problemas como el cambio climático.",
+   "contexto": "El FMI es conocido por prestar a países que se quedan sin dólares, a cambio de ajustes. El caso paraguayo es distinto: en 2023 fue el primero de Sudamérica en acceder a un fondo para resiliencia, con más de diez años de gracia antes de devolver el capital. Comparar deudas en dólares engaña; por eso se mide contra el tamaño de la economía. El saldo creció 58,6 % en un año, pero desde un nivel bajo. El verdadero desafío no es esta deuda sino la total, que suma 35,3 % del PIB, con un déficit anualizado de 3,1 % en noviembre, por encima del tope legal de 1,5 %. Las inundaciones muestran a la vez por qué hace falta gastar en prevención y por qué falta dinero para hacerlo.",
+   "datos": [
+    [
+     "US$ 310 M",
+     "Deuda de Paraguay con el FMI (231,6 millones de Derechos Especiales de Giro)"
+    ],
+    [
+     "0,48 %",
+     "Esa deuda en relación con el PIB"
+    ],
+    [
+     "+58,6 %",
+     "Aumento del saldo desde diciembre de 2025"
+    ],
+    [
+     "20 años",
+     "Plazo del préstamo, con 10,5 años de gracia para el capital"
+    ],
+    [
+     "7,31 %",
+     "Deuda de Argentina con el FMI en relación con su PIB"
+    ],
+    [
+     "35,3 %",
+     "Deuda pública total sobre el PIB, a octubre (MEF)"
+    ],
+    [
+     "3,1 %",
+     "Déficit fiscal anualizado a noviembre (% del PIB)"
+    ]
+   ],
+   "clave": [
+    "0,48 %",
+    "del PIB debe Paraguay al FMI"
+   ],
+   "fig": {
+    "k": "barras",
+    "u": "% del PIB",
+    "rows": [
+     [
+      "Surinam",
+      9.49
+     ],
+     [
+      "Argentina",
+      7.31
+     ],
+     [
+      "Ecuador",
+      6.97
+     ],
+     [
+      "Costa Rica",
+      2.02
+     ],
+     [
+      "Paraguay",
+      0.48,
+      1
+     ],
+     [
+      "Bolivia",
+      0.39
+     ]
+    ]
+   },
+   "cap": "Deuda con el FMI en relación con el PIB de cada país (Bloomberg Línea con datos del FMI, vía ABC Color).",
+   "pasos": [
+    "El FMI presta a largo plazo y con años de gracia",
+    "El Estado puede invertir en obras que resisten mejor el clima",
+    "Una inundación o una sequía causa menos daño",
+    "La economía pierde menos producción y recauda mejor",
+    "Si el dinero no se invierte bien, solo queda la deuda"
+   ],
+   "conceptos": [
+    [
+     "Fondo Monetario Internacional (FMI)",
+     "Organismo que presta a los países y asesora sobre su política económica."
+    ],
+    [
+     "Período de gracia",
+     "Tiempo en el que todavía no se devuelve el capital del préstamo."
+    ],
+    [
+     "Deuda sobre PIB",
+     "Deuda comparada con lo que produce el país en un año; muestra mejor su peso."
+    ],
+    [
+     "Derechos Especiales de Giro (DEG)",
+     "Unidad de cuenta del FMI, basada en varias monedas."
+    ]
+   ],
+   "diagramas": [
+    "politicas-oferta",
+    "politica-fiscal"
+   ],
+   "rel": [
+    "deficit-2026-mef",
+    "bonos-globales-2027",
+    "fmi-fiscal"
+   ],
+   "pregunta": {
+    "q": "¿Por qué conviene comparar la deuda con el PIB y no solo en dólares?",
+    "opts": [
+     "Porque muestra cuánto pesa la deuda según el tamaño de la economía que debe pagarla",
+     "Porque el PIB es siempre igual a la deuda",
+     "Porque así la deuda desaparece",
+     "Porque el FMI solo presta en guaraníes"
+    ],
+    "ok": 0,
+    "fb": "Una misma suma pesa mucho en una economía chica y poco en una grande. La proporción permite comparar países."
+   },
+   "evaluacion": {
+    "ganan": [
+     [
+      "Estado paraguayo",
+      "Consigue plazo largo y muchos años de gracia."
+     ],
+     [
+      "Comunidades expuestas al clima",
+      "Se benefician si el dinero termina en prevención."
+     ]
+    ],
+    "pierden": [
+     [
+      "Contribuyentes futuros",
+      "Devolverán el capital aunque las obras no hayan funcionado."
+     ],
+     [
+      "Otros gastos del Estado",
+      "Los intereses compiten con salud y educación."
+     ]
+    ],
+    "corto": "El peso es bajo y no obliga a un ajuste inmediato.",
+    "largo": "Es sostenible si financia inversiones que reducen pérdidas; se vuelve una carga si solo tapa el déficit.",
+    "supuestos": [
+     "Que la economía siga creciendo",
+     "Que el Gobierno vuelva al tope de déficit de 1,5 %, comprometido para 2028"
+    ],
+    "conclusion": "La deuda con el FMI es pequeña y barata en plazo. El riesgo está en el déficit general: bajar de 3,9 % en 2027 a 1,5 % en 2028 exigiría un ajuste muy grande en un solo año."
+   },
+   "foto": "economia-2"
+  },
+  {
+   "id": "tomate-precio-escasez",
+   "fecha": "2026-12-30",
+   "medio": "Diario Hoy",
+   "url": "https://www.hoy.com.py/nacionales/2026/12/29/productores-de-tomate-culpan-a-intermediarios-por-inflar-precios",
+   "titulo": "Tomate a G. 12.000 en la feria y hasta G. 30.000 en el súper: ¿quién se queda con la diferencia?",
+   "unidad": "micro",
+   "tema": "2.6",
+   "kc": "escasez",
+   "resumen": "El 29 de diciembre los productores vendieron tomate a G. 12.000 el kilo en una feria de Asunción, mientras que en supermercados llegaba a G. 30.000, según el gremio frutihortícola (Diario Hoy). El gremio culpa a los intermediarios. El Ministerio de Agricultura (MAG) atribuye la suba a las lluvias, que atrasaron la maduración, y autorizó importar cerca de un millón de kilos.",
+   "contexto": "Hay dos preguntas distintas. La primera es por qué subió el tomate: la lluvia redujo la cosecha y, a corto plazo, la oferta es inelástica, porque una planta no madura más rápido aunque el precio suba. La segunda es quién gana con la suba. En el Abasto la caja de 20 kilos costaba G. 200.000, unos G. 10.000 por kilo; de ahí a la góndola el precio puede triplicarse. Esa diferencia no es toda ganancia: paga flete, merma, alquiler y personal, y este mes trasladar mercadería fue más difícil. Pero si pocos vendedores concentran la distribución, también puede reflejar poder de mercado. Con los datos publicados no se puede saber cuánto es costo y cuánto es margen.",
+   "datos": [
+    [
+     "G. 12.000",
+     "Precio por kilo en la feria de productores (29 dic)"
+    ],
+    [
+     "G. 30.000",
+     "Precio máximo por kilo en supermercados, según el gremio; Última Hora cita G. 26.000"
+    ],
+    [
+     "G. 200.000",
+     "Caja de 20 kilos en el Mercado de Abasto (29 dic)"
+    ],
+    [
+     "200.000 kg",
+     "Demanda diaria de tomate en el país"
+    ],
+    [
+     "970.000 kg",
+     "Importación autorizada, según el gremio; el ministro habla de un millón"
+    ],
+    [
+     "G. 5.000-6.000",
+     "Precio en finca que prevé el MAG cuando vuelva el sol (Última Hora)"
+    ],
+    [
+     "G. 17.000-20.000",
+     "Precio del kilo en Coronel Oviedo a mediados de diciembre (ABC Color)"
+    ]
+   ],
+   "clave": [
+    "G. 30.000",
+    "por kilo en algunos supermercados"
+   ],
+   "fig": {
+    "k": "barras",
+    "u": "G. por kilo",
+    "rows": [
+     [
+      "Abasto (por caja)",
+      10000
+     ],
+     [
+      "Feria de productores",
+      12000
+     ],
+     [
+      "Súper (Última Hora)",
+      26000
+     ],
+     [
+      "Súper (gremio, máximo)",
+      30000,
+      1
+     ]
+    ]
+   },
+   "cap": "Precio del kilo de tomate a fines de diciembre según dónde se compra. La diferencia incluye costos y ganancia de la cadena.",
+   "pasos": [
+    "Una semana de lluvia frena la cosecha y corta caminos",
+    "La oferta baja y, a corto plazo, no puede reaccionar",
+    "El precio sube en toda la cadena",
+    "Cada intermediario suma flete, pérdidas y margen",
+    "Con sol e importación la oferta se recupera y el precio en finca baja"
+   ],
+   "conceptos": [
+    [
+     "Elasticidad precio de la oferta (EPO)",
+     "Cuánto responde la cantidad ofrecida a un cambio de precio."
+    ],
+    [
+     "Oferta inelástica a corto plazo",
+     "En la agricultura, la producción no puede aumentar rápido aunque suba el precio."
+    ],
+    [
+     "Margen de intermediación",
+     "Diferencia entre lo que recibe el productor y lo que paga el consumidor."
+    ],
+    [
+     "Poder de mercado",
+     "Capacidad de un vendedor para fijar un precio por encima del competitivo."
+    ]
+   ],
+   "diagramas": [
+    "oferta-demanda"
+   ],
+   "rel": [
+    "frutihorticolas-inundacion-importacion",
+    "fletes-inundacion-importaciones",
+    "inflacion-nov"
+   ],
+   "pregunta": {
+    "q": "El tomate cuesta G. 10.000 en el Abasto y G. 26.000 en el súper. ¿Qué se puede concluir solo con ese dato?",
+    "opts": [
+     "Que hay un margen bruto alto, pero falta conocer los costos para saber la ganancia",
+     "Que el supermercado gana G. 16.000 limpios por kilo",
+     "Que el productor cobra G. 26.000",
+     "Que la demanda de tomate es perfectamente elástica"
+    ],
+    "ok": 0,
+    "fb": "El margen bruto incluye flete, producto que se echa a perder, alquiler y salarios. Sin esos costos no se conoce la ganancia."
+   },
+   "evaluacion": {
+    "ganan": [
+     [
+      "Intermediarios y comercios con mercadería",
+      "Venden caro mientras falta producto."
+     ],
+     [
+      "Productores que venden directo",
+      "En la feria cobran más que en el Abasto y el cliente paga menos que en el súper."
+     ]
+    ],
+    "pierden": [
+     [
+      "Consumidores",
+      "Pagan hasta 2,5 veces el precio de la feria."
+     ],
+     [
+      "Productores que perdieron la cosecha",
+      "No aprovechan el precio alto y sus insumos están en dólares."
+     ]
+    ],
+    "corto": "Con días de sol y tomate importado, el precio en finca puede caer a G. 5.000-6.000, según el MAG.",
+    "largo": "Más ferias, mejores caminos y precios publicados a lo largo de la cadena reducirían la diferencia; los invernaderos harían más estable la oferta.",
+    "supuestos": [
+     "Que el clima mejore en enero",
+     "Que la baja en finca llegue al consumidor, algo que depende de la competencia entre comercios"
+    ],
+    "conclusion": "El clima explica por qué subió el tomate, pero no toda la distancia entre la finca y la góndola. Antes de culpar a los intermediarios hace falta conocer sus costos."
+   },
+   "sector": [
+    "agro"
+   ],
+   "foto": "tomate-1",
+   "mas": [
+    [
+     "ABC Color",
+     "https://www.abc.com.py/nacionales/2026/12/29/precio-del-tomate-mag-autorizo-importacion-de-un-millon-de-kilos-pero-prioriza-produccion-local/",
+     "2026-12-29"
+    ],
+    [
+     "Última Hora",
+     "https://www.ultimahora.com/ministro-del-mag-anuncia-lenta-recuperacion-del-campo-tras-efectos-de-el-nino",
+     "2026-12-30"
+    ],
+    [
+     "El Nacional",
+     "https://elnacional.com.py/economia/productora-defiende-tomate-nacional-atribuye-escasez-clima-n117467",
+     "2026-12-29"
+    ],
+    [
+     "ABC Color",
+     "https://www.abc.com.py/economia/2026/12/14/productores-aseguran-que-el-elevado-precio-del-tomate-se-debe-a-la-falta-de-apoyo-estatal/",
+     "2026-12-14"
+    ]
+   ]
+  },
+  {
+   "id": "cemento-inundacion",
+   "fecha": "2026-12-30",
    "medio": "5Días",
    "url": "https://5dias.com.py/article/cemento-se-encarece-hasta-39-en-el-mercado-y-fabricantes-denuncian-especulacin",
    "titulo": "El cemento sube hasta 39 % en los comercios, pero la fábrica dice que no cambió el precio: ¿especulación o escasez?",
@@ -521,9 +1716,13 @@
    "sector": [
     "industria"
    ],
-   "resumen": "La cementera estatal INC paró su planta de Villeta hasta el 5 de enero porque entró agua: dejará de despachar unas 200.000 bolsas (Última Hora). En los comercios el cemento cuesta hasta 39 % más que la referencia de enero, según 5Días. La INC y Cecon aseguran que no subieron sus precios de fábrica y culpan a la especulación. La semana anterior, la cámara Capaco ya había advertido que casi no se conseguía cemento y que había obras paradas en San Pedro, Itapúa y Concepción (La Tribuna).",
+   "resumen": "La cementera estatal INC paró su planta de Villeta hasta el 5 de enero porque entró agua: dejará de despachar unas 200.000 bolsas (Última Hora). En los comercios el cemento cuesta hasta 39 % más que la referencia de enero, según 5Días. La INC y Cecon aseguran que no subieron sus precios de fábrica y culpan a la especulación. La semana anterior, la cámara Capaco ya había advertido que casi no se conseguía cemento y que había obras paradas en San Pedro, Itapúa y Concepción (La Tribuna). También subió la arena lavada: la carga de un camión pasó de G. 150.000 a G. 350.000 en origen, porque solo trabajan dos areneras (La Nación). La Capaco informa que algunas plantas de hormigón pararon y pide revisar precios y plazos de los contratos (Última Hora), y los fabricantes de postes advierten que la falta de cemento frena la reparación de la red eléctrica.",
    "contexto": "Las inundaciones, las rutas cortadas y los puertos fuera de servicio desplazan la oferta a la izquierda. La demanda también cayó: según InfoNegocios, en diciembre se consumió entre 50 % y 60 % menos cemento que lo habitual. Con las dos curvas hacia la izquierda la cantidad baja seguro, y si el precio sube es porque la oferta cayó más. La INC mantiene su precio de lista en G. 52.000, pero eso no fija el precio final: cuando falta producto, quien tiene stock puede cobrar más. Las fábricas lo llaman especulación; para la teoría también es una señal de escasez. Cecon tiene más de 800.000 bolsas, pero un solo puerto para descargarlas: el problema es sobre todo de logística.",
    "datos": [
+    [
+     "G. 150.000 → 350.000",
+     "Carga de arena lavada en origen, por camión (La Nación, 30 dic)"
+    ],
     [
      "+39 %",
      "Suba máxima del cemento en el mercado frente a la referencia de enero (5Días, 29 dic)"
@@ -652,6 +1851,21 @@
    },
    "foto": "obra-2",
    "mas": [
+    [
+     "La Nación",
+     "https://www.lanacion.com.py/negocios_edicion_impresa/2026/12/30/precio-de-arena-lavada-pasa-de-g-150000-a-g-350000",
+     "2026-12-30"
+    ],
+    [
+     "La Nación",
+     "https://www.lanacion.com.py/negocios/2026/12/30/gremio-del-sector-electrico-pide-asegurar-la-provision-de-cemento-ante-demanda-de-postes",
+     "2026-12-30"
+    ],
+    [
+     "Última Hora",
+     "https://www.ultimahora.com/capaco-alerta-por-sobrecostos-y-atrasos-en-obras-a-causa-de-la-emergencia-climatica",
+     "2026-12-29"
+    ],
     [
      "Última Hora",
      "https://www.ultimahora.com/planta-de-villeta-dejara-de-despachar-unas-200-000-bolsas-de-cemento-por-inundacion",
@@ -1285,10 +2499,20 @@
   },
   {
    "id": "fletes-inundacion-importaciones",
-   "fecha": "2026-12-28",
+   "fecha": "2026-12-30",
    "medio": "ABC Color",
    "url": "https://www.abc.com.py/economia/2026/12/28/inundaciones-encarecen-hasta-20-los-fletes-y-complican-el-ingreso-de-importaciones/",
    "mas": [
+    [
+     "InfoNegocios",
+     "https://infonegocios.com.py/nota-principal/el-rio-pone-en-jaque-al-comercio-exterior-siete-puertos-inoperativos-y-riesgo-de-sobrecostos-de-hasta-20",
+     "2026-12-30"
+    ],
+    [
+     "ABC Color",
+     "https://www.abc.com.py/economia/2026/12/29/paraguay-y-argentina-acuerdan-medidas-para-aumentar-30-el-despacho-de-camiones-en-encarnacion",
+     "2026-12-29"
+    ],
     [
      "Revista Plus",
      "https://revistaplus.com.py/2026/12/28/inundaciones-encarecen-hasta-20-los-fletes-de-importacion/",
@@ -1319,9 +2543,21 @@
    "mundo": [
     "argentina"
    ],
-   "resumen": "El cierre del paso Falcón–Clorinda obliga a desviar las cargas a Encarnación–Posadas: el flete sube entre 15 % y 20 % y la mercadería tarda casi ocho días más, según Iván Dumot, presidente del Centro de Importadores (ABC Color). El gremio dice que no piensa pasar ese costo a los precios. Los importadores de frutas y verduras, en cambio, ya calculan pérdidas de más de G. 10.000 millones en la frontera y advierten posibles nuevos aumentos.",
+   "resumen": "El cierre del paso Falcón–Clorinda obliga a desviar las cargas a Encarnación–Posadas: el flete sube entre 15 % y 20 % y la mercadería tarda casi ocho días más, según Iván Dumot, presidente del Centro de Importadores (ABC Color). El gremio dice que no piensa pasar ese costo a los precios. Los importadores de frutas y verduras, en cambio, ya calculan pérdidas de más de G. 10.000 millones en la frontera y advierten posibles nuevos aumentos. El 29 de diciembre, Paraguay y Argentina acordaron medidas para despachar cerca de 30 % más de camiones por día en Encarnación, donde la demanda de cruce se quintuplicó (ABC Color). Además, siete puertos están fuera de servicio y Pilar podría quedar como el último en operar sobre el río Paraguay (InfoNegocios).",
    "contexto": "El flete es un costo de producción: si sube, la oferta se desplaza a la izquierda y el precio de equilibrio tiende a subir. Cuánto llega al consumidor depende del tiempo y del producto. Quien tiene depósitos llenos por las compras de fin de año puede esperar y achicar su ganancia. Quien vende tomate o pescado fresco no puede: la carga se pudre en la fila, que el domingo superaba los cinco kilómetros. Por eso el mismo desvío casi no se nota en unos productos y amenaza con faltantes en otros. Las promesas de no subir precios también tienen un límite: si el problema dura, cada empresa decide según sus costos y su competencia.",
    "datos": [
+    [
+     "7",
+     "Puertos fuera de servicio por la crecida (InfoNegocios, 30 dic)"
+    ],
+    [
+     "+30 %",
+     "Aumento buscado en los camiones despachados por día en Encarnación (ABC Color, 29 dic)"
+    ],
+    [
+     "450 y 40",
+     "Lugares para camiones en la aduana paraguaya y en la argentina"
+    ],
     [
      "15 %-20 %",
      "Aumento estimado del flete por el desvío (Centro de Importadores)"
@@ -1895,10 +3131,15 @@
   },
   {
    "id": "reforma-impuestos-10-10-10",
-   "fecha": "2026-12-28",
+   "fecha": "2026-12-30",
    "medio": "Última Hora",
    "url": "https://www.ultimahora.com/para-baruja-paraguay-es-casi-un-paraiso-fiscal-y-apunta-a-subir-impuestos",
    "mas": [
+    [
+     "La Nación",
+     "https://www.lanacion.com.py/negocios/2026/12/30/foro-multisectorial-exige-justicia-rechaza-nuevos-impuestos-y-ratifica-espiritu-solidario",
+     "2026-12-30"
+    ],
     [
      "Última Hora",
      "https://www.ultimahora.com/senador-retruca-a-baruja-y-propone-achicar-estado-y-mejorar-el-gasto-antes-que-subir-impuestos",
@@ -1938,7 +3179,7 @@
     "mef",
     "dnit"
    ],
-   "resumen": "El ministro de Obras Públicas, Juan Carlos Baruja, dijo que Paraguay es casi un «paraíso fiscal» y que el esquema 10-10-10 (10 % de IVA, de impuesto a las empresas y de impuesto personal) está agotado, según Última Hora. Propone un sistema más progresivo y llevar la presión tributaria de cerca de 11 % a 15 % del PIB, pero en el próximo gobierno. El senador Gustavo Leite respondió que hay que recaudar más sin subir impuestos: reducir instituciones, comprar mejor y eliminar la corrupción. El 25 de diciembre, Héctor Cristaldo, presidente de la UGP, rechazó cualquier suba mientras no se racionalice el gasto público y la llamó una «línea roja» (Última Hora). El 27, el economista Rodrigo Ibarrola, del Cadep, respondió que gastar mejor es necesario pero no alcanza: el Presupuesto 2026 preveía recaudar 9,2 % más y el aumento es de apenas 0,03 %. El 28, la Cámara Nacional de Comercio y Servicios rechazó cualquier suba y el endeudamiento para gastos corrientes, y pidió reformar antes la Caja Fiscal (Última Hora).",
+   "resumen": "El ministro de Obras Públicas, Juan Carlos Baruja, dijo que Paraguay es casi un «paraíso fiscal» y que el esquema 10-10-10 (10 % de IVA, de impuesto a las empresas y de impuesto personal) está agotado, según Última Hora. Propone un sistema más progresivo y llevar la presión tributaria de cerca de 11 % a 15 % del PIB, pero en el próximo gobierno. El senador Gustavo Leite respondió que hay que recaudar más sin subir impuestos: reducir instituciones, comprar mejor y eliminar la corrupción. El 25 de diciembre, Héctor Cristaldo, presidente de la UGP, rechazó cualquier suba mientras no se racionalice el gasto público y la llamó una «línea roja» (Última Hora). El 27, el economista Rodrigo Ibarrola, del Cadep, respondió que gastar mejor es necesario pero no alcanza: el Presupuesto 2026 preveía recaudar 9,2 % más y el aumento es de apenas 0,03 %. El 28, la Cámara Nacional de Comercio y Servicios rechazó cualquier suba y el endeudamiento para gastos corrientes, y pidió reformar antes la Caja Fiscal (Última Hora). El 30, el Foro Multisectorial, con más de 60 organizaciones empresariales y productivas, rechazó crear o aumentar impuestos y pidió concentrar el gasto en salud, educación, infraestructura y seguridad (La Nación).",
    "contexto": "Un impuesto es progresivo cuando quien gana más paga un porcentaje mayor de su ingreso. Una tasa única de 10 % sobre los ingresos es proporcional, y el IVA suele ser regresivo, porque los hogares pobres gastan casi todo lo que ganan. Por eso cambiar los impuestos puede modificar la curva de Lorenz, no solo la recaudación. Los que se oponen temen que Paraguay pierda atractivo para invertir; Baruja sostiene que con 15 % seguiría siendo competitivo. Los economistas Sergio Sapena y Hugo Royg señalan que las ventajas fiscales ya no bastan, por la calidad de los servicios públicos, la infraestructura y la seguridad jurídica. El presidente Pedro Alliana descartó subir impuestos.",
    "datos": [
     [
@@ -2211,16 +3452,20 @@
   },
   {
    "id": "letras-tesoro-cierre-2026",
-   "fecha": "2026-12-28",
+   "fecha": "2026-12-29",
    "medio": "Última Hora",
    "url": "https://www.ultimahora.com/senado-aprueba-emision-de-letras-del-tesoro-por-casi-usd-500-millones-para-bicicleteo",
    "titulo": "El Tesoro vende otros G. 788.500 millones en Letras al 8,75 %: ya usó casi dos tercios del plan",
    "unidad": "macro",
    "tema": "3.6",
    "kc": "eleccion",
-   "resumen": "El MEF colocó el 28 de diciembre G. 788.500 millones (≈ US$ 128 millones) en su segunda subasta de Letras del Tesoro, al 8,75 % anual, la misma tasa que en la primera; recibió ofertas por G. 1,10 billones (Última Hora). El 21 de diciembre había vendido G. 1,145 billones, con vencimiento el 23 de diciembre de 2027. Quedan G. 1,16 billones por emitir de los G. 3,1 billones que autoriza la Ley 7754, con subastas el 6 y el 13 de enero. El dinero va sobre todo a proveedores de 28 instituciones públicas, con el Ministerio de Salud a la cabeza (US$ 72 millones). El Gobierno lo necesita porque recauda menos de lo previsto.",
+   "resumen": "El MEF colocó el 28 de diciembre G. 788.500 millones (≈ US$ 128 millones) en su segunda subasta de Letras del Tesoro, al 8,75 % anual, la misma tasa que en la primera; recibió ofertas por G. 1,10 billones (Última Hora). El 21 de diciembre había vendido G. 1,145 billones, con vencimiento el 23 de diciembre de 2027. Quedan G. 1,16 billones por emitir de los G. 3,1 billones que autoriza la Ley 7754, con subastas el 6 y el 13 de enero. El dinero va sobre todo a proveedores de 28 instituciones públicas, con el Ministerio de Salud a la cabeza (US$ 72 millones). El Gobierno lo necesita porque recauda menos de lo previsto. Entre una subasta y otra las ofertas de los inversores cayeron 49,5 %, aunque siguieron superando en 40,6 % a lo adjudicado (MarketData).",
    "contexto": "Cuando el Estado recauda menos de lo previsto pero mantiene el gasto, cubre la brecha con deuda. Según Última Hora, la recaudación se frenó sobre todo por la apreciación del guaraní, que achica en guaraníes los impuestos ligados al dólar, y por menores ingresos de las binacionales. Las letras se venden con descuento: el inversor paga menos hoy y cobra el valor completo al vencimiento. La Tribuna calcula que el Tesoro recibiría unos G. 1,053 billones y devolvería G. 1,145 billones, con un costo cercano a G. 92.126 millones. El MEF destaca que la emisión crea una tasa de referencia a corto plazo en guaraníes; el economista Luis Rojas la llama «medida casi desesperada» en Última Hora.",
    "datos": [
+    [
+     "−49,5 %",
+     "Caída de la demanda entre la primera subasta y la segunda (MarketData, 29 dic)"
+    ],
     [
      "G. 788.500 M",
      "Letras vendidas el 28 de diciembre (≈ US$ 128 M)"
@@ -2397,6 +3642,11 @@
    ],
    "mas": [
     [
+     "MarketData",
+     "https://marketdata.com.py/noticias/tesoro-capta-usd-313-millones-en-sus-primeras-dos-subastas-de-letras-en-el-mercado-local-158068/",
+     "2026-12-29"
+    ],
+    [
      "Última Hora",
      "https://www.ultimahora.com/sancionan-nuevas-deudas-por-casi-usd-650-millones-para-pagar-a-proveedores",
      "2026-12-14"
@@ -2441,10 +3691,25 @@
   },
   {
    "id": "ueno-devolucion",
-   "fecha": "2026-12-28",
+   "fecha": "2026-12-30",
    "medio": "ABC Color",
    "url": "https://www.abc.com.py/economia/2026/11/04/bcp-designa-nuevo-presidente-interino-y-detalla-como-devolvera-la-plata-a-ahorristas-de-ueno/",
    "mas": [
+    [
+     "Última Hora",
+     "https://www.ultimahora.com/ahorristas-e-instituciones-publicas-cierran-el-ano-sin-recuperar-todo-su-dinero-de-ueno",
+     "2026-12-30"
+    ],
+    [
+     "Última Hora",
+     "https://www.ultimahora.com/clientes-de-ueno-ya-pueden-consultar-donde-estan-sus-depositos-y-deudas",
+     "2026-12-29"
+    ],
+    [
+     "La Tribuna",
+     "https://www.latribuna.com.py/negocios/economia/2026/12/30/clientes-de-ueno-denuncian-aumentos-en-sus-deudas/",
+     "2026-12-30"
+    ],
     [
      "France 24",
      "https://www.france24.com/es/am%C3%A9rica-latina/20261107-qui%C3%A9n-es-pedro-alliana-el-nuevo-presidente-de-paraguay-qu%C3%A9-medidas-tomar%C3%A1-ante-la-crisis-por-ueno-bank",
@@ -2565,9 +3830,17 @@
    "unidad": "micro",
    "tema": "2.10",
    "kc": "intervencion",
-   "resumen": "Con la Ley 7755/26, el fondo de garantía de depósitos (FGD) puede adelantar hasta G. 121.760.000 (40 salarios mínimos) por cliente de Ueno Bank. Según el BCP, citado por Última Hora, al vencer el plazo legal el 11 de noviembre el anticipo llegó al 100 % de los clientes: 1.812.348 personas, por G. 3,99 billones (unos US$ 644 millones). A 29.988 titulares de certificados de depósito (CDA) el dinero ya se transfirió, pero se libera después de validar sus datos en una plataforma del BCP; el resto, hasta 75 salarios mínimos, se pagará en las próximas semanas. Según ABC Color (16 nov), queda un remanente de poco más de G. 1 billón por cubrir y el lunes 16 vence el plazo del balance de exclusión; después se licitarán las carteras entre bancos y financieras, y lo obtenido servirá para pagar los 35 salarios mínimos que faltan hasta el tope de 75 (G. 228.300.000). El 20 de noviembre, tras reunirse con el presidente del BCP, Jorge Schreiner, el presidente Pedro Alliana aseguró que se devolverá el 100 % de los depósitos a la vista, a plazo y en CDA, según La Nación; el BCP detallaría el cronograma en los próximos días. El diario informó además que hay unos G. 9 billones (unos US$ 1.450 millones) en activos valuados para transferir a los bancos en lotes de US$ 60 a 80 millones, con 10 días para analizarlos. Según ABC Color (20 nov), la presidenta ejecutiva de Asoban, Liz Cramer, explicó que los depósitos de hasta 40 salarios mínimos ya fueron transferidos a los bancos, pero los ahorristas podrán usarlos cuando el BCP verifique a quién pertenecen y ordene el desbloqueo; los bancos ofrecen créditos para gastos diarios, que pueden incluir seis meses de gracia. El 26 de noviembre, el presidente del BCP, Jorge Schreiner, y los directores Pedro Acosta y Fernando Rivarola presentaron una nueva hoja de ruta, según La Nación y Última Hora: desde la semana siguiente, otros bancos asumirán los depósitos de unos 1.000 clientes (personas, mipymes y medianas empresas) con un tope inicial de G. 2.000 millones, ampliable a G. 5.000 millones, lo que alcanzaría a más del 99 % de los depositantes originales. Los bancos receptores reciben a cambio activos sanos de Ueno, sin un desembolso directo del FGD. Quedarían entre 100 y 160 grandes depositantes para una etapa posterior, y una ley de urgencia fijaría hasta 180 días para la liquidación, con metas cada 30 días. Según ABC Color (30 de noviembre), el balance de exclusión estaría listo el lunes 30 y, tras una licitación entre bancos, unos 1.100 clientes (incluidas mipymes) recibirían esta semana hasta G. 5.000 millones en otra entidad; los 160 mayores depositantes, sobre todo entidades públicas, quedan para después. El 30 de noviembre, el BCP extendió hasta el 18 de diciembre la exoneración de intereses moratorios y recargos para los deudores de Ueno, porque todavía no se definió el traspaso de las carteras de crédito; los canales para pagar esas deudas aún no están habilitados (ABC Color). El plazo para pagar el saldo del fondo de garantía vence el miércoles 2 de diciembre, y según Última Hora el BCP identificó G. 9,2 billones (unos US$ 1.500 millones) en activos para respaldar el traspaso de depósitos y créditos. El 2 de diciembre venció el plazo para que los bancos ofertaran por las carteras de Ueno, licitadas en lotes de US$ 60 a 80 millones. Según el director del BCP Pedro Acosta, citado por ABC Color, el directorio analiza las ofertas el jueves 3 y, si son satisfactorias, el traspaso de activos y pasivos empezaría el viernes 4; de las ofertas dependerá si el tope por depositante es de G. 1.000 o de G. 5.000 millones. Si un banco compra la cartera de tarjetas, los clientes conservarían su límite, saldo y tasa; si no hay venta, el BCP habilitaría bocas de cobranza. El 3 de diciembre, el BCP confirmó que los activos transferibles de Ueno suman G. 9,5 billones (unos US$ 1.500 millones), suficientes para cubrir G. 8,9 billones de depósitos del sector privado (G. 5,8 billones) y de las cajas previsionales (G. 3,1 billones), según ABC Color. Los bancos ofertaron US$ 279 millones en la primera licitación: desde el viernes 4 se transfieren depósitos de hasta G. 250 millones más por persona (unos G. 370 millones con el anticipo), y el miércoles 9 se llama a una segunda licitación por lotes para llegar a G. 5.000 millones. Sumando los depósitos públicos sin cubrir (G. 1,6 billones) y otros pasivos (G. 10,4 billones), el déficit total es de G. 12 billones, unos US$ 1.900 millones. El 4 de diciembre empezó la adjudicación y el traspaso de los primeros depósitos; el BCP lanzó ese día la segunda licitación, por el disponible del balance de exclusión (unos US$ 200 millones), que podría permitir transferir hasta US$ 400 millones, y su presidente Jorge Schreiner espera haber traspasado más del 98 % antes de la ley de etapa especial (Última Hora). Según La Nación (6 dic), desde el viernes 4 el FGD envía correos a depositantes con cuentas embargadas que cobraron el anticipo sin tener derecho (Ley 7745/26) para que lo devuelvan por un único canal oficial; el BCP no informó cuántas personas ni qué monto. El lunes 7 de diciembre, según ABC Color, el BCP hizo la primera adjudicación de activos y pasivos de Ueno a 10 bancos y financieras, por G. 1.343.022 millones en activos; los contratos se firman el 7 y 8 de diciembre y los receptores tendrán 3 días para contactar a los clientes. El 10 de diciembre se abren los sobres del segundo concurso para el resto de los activos, y la firma terminará el 15. Las cuotas de préstamos que vencían en noviembre y diciembre pasan al final del calendario, sin intereses moratorios. El 14 de diciembre el BCP inició la primera transferencia de activos y pasivos de Ueno a 10 bancos y financieras, por G. 1,3 billones (unos US$ 213 millones): los depósitos a la vista quedan disponibles de inmediato en la entidad receptora y los CDA se reemiten con sus vencimientos originales. Desde el 15 hay una plataforma para consultar a qué entidad pasó cada cuenta, y esta semana se prevén una segunda transferencia y un tercer llamado a ofertas (ABC Color). El 23 de diciembre, el BCP informó que quedan 1.404 depositantes privados y previsionales con un saldo pendiente de G. 5,43 billones; la segunda y la tercera licitación adjudicaron otros G. 1,50 billones de 5.413 personas y la cuarta está en proceso de adjudicación (La Nación y Diario Hoy). Al 28 de diciembre, el dinero de la segunda y la tercera licitación todavía no estaba disponible para los clientes: faltaban firmar los contratos y pasar los datos a las entidades (Última Hora).",
+   "resumen": "Con la Ley 7755/26, el fondo de garantía de depósitos (FGD) puede adelantar hasta G. 121.760.000 (40 salarios mínimos) por cliente de Ueno Bank. Según el BCP, citado por Última Hora, al vencer el plazo legal el 11 de noviembre el anticipo llegó al 100 % de los clientes: 1.812.348 personas, por G. 3,99 billones (unos US$ 644 millones). A 29.988 titulares de certificados de depósito (CDA) el dinero ya se transfirió, pero se libera después de validar sus datos en una plataforma del BCP; el resto, hasta 75 salarios mínimos, se pagará en las próximas semanas. Según ABC Color (16 nov), queda un remanente de poco más de G. 1 billón por cubrir y el lunes 16 vence el plazo del balance de exclusión; después se licitarán las carteras entre bancos y financieras, y lo obtenido servirá para pagar los 35 salarios mínimos que faltan hasta el tope de 75 (G. 228.300.000). El 20 de noviembre, tras reunirse con el presidente del BCP, Jorge Schreiner, el presidente Pedro Alliana aseguró que se devolverá el 100 % de los depósitos a la vista, a plazo y en CDA, según La Nación; el BCP detallaría el cronograma en los próximos días. El diario informó además que hay unos G. 9 billones (unos US$ 1.450 millones) en activos valuados para transferir a los bancos en lotes de US$ 60 a 80 millones, con 10 días para analizarlos. Según ABC Color (20 nov), la presidenta ejecutiva de Asoban, Liz Cramer, explicó que los depósitos de hasta 40 salarios mínimos ya fueron transferidos a los bancos, pero los ahorristas podrán usarlos cuando el BCP verifique a quién pertenecen y ordene el desbloqueo; los bancos ofrecen créditos para gastos diarios, que pueden incluir seis meses de gracia. El 26 de noviembre, el presidente del BCP, Jorge Schreiner, y los directores Pedro Acosta y Fernando Rivarola presentaron una nueva hoja de ruta, según La Nación y Última Hora: desde la semana siguiente, otros bancos asumirán los depósitos de unos 1.000 clientes (personas, mipymes y medianas empresas) con un tope inicial de G. 2.000 millones, ampliable a G. 5.000 millones, lo que alcanzaría a más del 99 % de los depositantes originales. Los bancos receptores reciben a cambio activos sanos de Ueno, sin un desembolso directo del FGD. Quedarían entre 100 y 160 grandes depositantes para una etapa posterior, y una ley de urgencia fijaría hasta 180 días para la liquidación, con metas cada 30 días. Según ABC Color (30 de noviembre), el balance de exclusión estaría listo el lunes 30 y, tras una licitación entre bancos, unos 1.100 clientes (incluidas mipymes) recibirían esta semana hasta G. 5.000 millones en otra entidad; los 160 mayores depositantes, sobre todo entidades públicas, quedan para después. El 30 de noviembre, el BCP extendió hasta el 18 de diciembre la exoneración de intereses moratorios y recargos para los deudores de Ueno, porque todavía no se definió el traspaso de las carteras de crédito; los canales para pagar esas deudas aún no están habilitados (ABC Color). El plazo para pagar el saldo del fondo de garantía vence el miércoles 2 de diciembre, y según Última Hora el BCP identificó G. 9,2 billones (unos US$ 1.500 millones) en activos para respaldar el traspaso de depósitos y créditos. El 2 de diciembre venció el plazo para que los bancos ofertaran por las carteras de Ueno, licitadas en lotes de US$ 60 a 80 millones. Según el director del BCP Pedro Acosta, citado por ABC Color, el directorio analiza las ofertas el jueves 3 y, si son satisfactorias, el traspaso de activos y pasivos empezaría el viernes 4; de las ofertas dependerá si el tope por depositante es de G. 1.000 o de G. 5.000 millones. Si un banco compra la cartera de tarjetas, los clientes conservarían su límite, saldo y tasa; si no hay venta, el BCP habilitaría bocas de cobranza. El 3 de diciembre, el BCP confirmó que los activos transferibles de Ueno suman G. 9,5 billones (unos US$ 1.500 millones), suficientes para cubrir G. 8,9 billones de depósitos del sector privado (G. 5,8 billones) y de las cajas previsionales (G. 3,1 billones), según ABC Color. Los bancos ofertaron US$ 279 millones en la primera licitación: desde el viernes 4 se transfieren depósitos de hasta G. 250 millones más por persona (unos G. 370 millones con el anticipo), y el miércoles 9 se llama a una segunda licitación por lotes para llegar a G. 5.000 millones. Sumando los depósitos públicos sin cubrir (G. 1,6 billones) y otros pasivos (G. 10,4 billones), el déficit total es de G. 12 billones, unos US$ 1.900 millones. El 4 de diciembre empezó la adjudicación y el traspaso de los primeros depósitos; el BCP lanzó ese día la segunda licitación, por el disponible del balance de exclusión (unos US$ 200 millones), que podría permitir transferir hasta US$ 400 millones, y su presidente Jorge Schreiner espera haber traspasado más del 98 % antes de la ley de etapa especial (Última Hora). Según La Nación (6 dic), desde el viernes 4 el FGD envía correos a depositantes con cuentas embargadas que cobraron el anticipo sin tener derecho (Ley 7745/26) para que lo devuelvan por un único canal oficial; el BCP no informó cuántas personas ni qué monto. El lunes 7 de diciembre, según ABC Color, el BCP hizo la primera adjudicación de activos y pasivos de Ueno a 10 bancos y financieras, por G. 1.343.022 millones en activos; los contratos se firman el 7 y 8 de diciembre y los receptores tendrán 3 días para contactar a los clientes. El 10 de diciembre se abren los sobres del segundo concurso para el resto de los activos, y la firma terminará el 15. Las cuotas de préstamos que vencían en noviembre y diciembre pasan al final del calendario, sin intereses moratorios. El 14 de diciembre el BCP inició la primera transferencia de activos y pasivos de Ueno a 10 bancos y financieras, por G. 1,3 billones (unos US$ 213 millones): los depósitos a la vista quedan disponibles de inmediato en la entidad receptora y los CDA se reemiten con sus vencimientos originales. Desde el 15 hay una plataforma para consultar a qué entidad pasó cada cuenta, y esta semana se prevén una segunda transferencia y un tercer llamado a ofertas (ABC Color). El 23 de diciembre, el BCP informó que quedan 1.404 depositantes privados y previsionales con un saldo pendiente de G. 5,43 billones; la segunda y la tercera licitación adjudicaron otros G. 1,50 billones de 5.413 personas y la cuarta está en proceso de adjudicación (La Nación y Diario Hoy). Al 28 de diciembre, el dinero de la segunda y la tercera licitación todavía no estaba disponible para los clientes: faltaban firmar los contratos y pasar los datos a las entidades (Última Hora). Al 30 de diciembre la cuarta licitación estaba en etapa de adjudicación y los clientes de la primera todavía esperaban la acreditación de su dinero. Las instituciones públicas, sin contar al IPS ni a las cajas, tienen casi el 90 % de sus depósitos sin respaldo: G. 2,243 billones (Última Hora). El BCP amplió la plataforma de consulta de depósitos y deudas, mientras algunos clientes denuncian que las entidades receptoras les cobran más de lo que reconocían (La Tribuna).",
    "contexto": "La garantía de depósitos protege a los ahorristas que no pueden saber cómo maneja un banco su dinero: el banco sabe mucho más que el cliente, un caso de información asimétrica. Pero también tiene un costo: si los bancos saben que el Estado cubrirá a sus clientes, pueden asumir más riesgos (riesgo moral). Por eso la garantía tiene un tope y viene acompañada de supervisión. Unos 280.000 clientes que solo tenían cuenta en Ueno recibirán cuentas temporales por 90 días en otros bancos. El BCP informó que Ueno tenía unos G. 14,5 billones en depósitos y que el FGD cubre hasta G. 4,5 billones, el 26 %; la próxima etapa es pasar activos y pasivos a otra entidad. El FGD ya desembolsó unos US$ 644 millones, dispone de unos US$ 900 millones y pasará a figurar entre los acreedores de Ueno (La Nación). Según Última Hora, Schreiner dijo que las tasas de los CDA traspasados podrían bajar de 12 % a 7 u 8 %: el ahorrista recupera su dinero, pero con un rendimiento menor. Los 30.000 cuotapartistas de los fondos mutuos de Ueno podrán rescatar hasta G. 30 millones por semana.",
    "datos": [
+    [
+     "≈ 90 %",
+     "De los depósitos públicos no previsionales está sin respaldo: G. 2,243 billones (Última Hora, 30 dic)"
+    ],
+    [
+     "G. 1,34 billones",
+     "Adjudicados en la 1.ª licitación, de 397.348 personas"
+    ],
     [
      "1.813.075",
      "Personas que cobraron el anticipo del fondo de garantía, según el último informe del BCP (Última Hora, 28 dic)"
@@ -2948,7 +4221,7 @@
   },
   {
    "id": "itaipu-tarifa-2027",
-   "fecha": "2026-12-28",
+   "fecha": "2026-12-29",
    "medio": "Última Hora",
    "url": "https://www.ultimahora.com/itaipu-inicia-la-cuenta-regresiva-para-negociar-la-tarifa",
    "titulo": "Itaipú: Paraguay propone mantener en 2027 la tarifa de US$ 19,28 y el acuerdo operativo; Brasil aún no responde",
@@ -2961,7 +4234,7 @@
    "mundo": [
     "brasil"
    ],
-   "resumen": "Félix Sosa, que volvió a presidir la ANDE el lunes 9, dijo a Última Hora que urge definir la tarifa de Itaipú y el acuerdo operativo antes de que venzan el 31 de diciembre de 2026. Según el entendimiento de mayo de 2024, desde 2027 la tarifa reflejaría solo el costo estricto de operación; con la fórmula del Cecuse quedaría entre US$ 8 y US$ 10 por kW al mes. El 16 de noviembre Última Hora informó que, tras la destitución de Santiago Peña, el Ejecutivo aún no dijo públicamente quién negociará por Paraguay. Según el ingeniero Guillermo López Flores, si no hay acuerdo antes del 31 de diciembre Brasil pagaría la tarifa técnica y Paraguay perdería unos US$ 650 millones anuales para obras; para la ANDE, en cambio, la tarifa de compra bajaría entre 38 % y 48 %. El 18 de noviembre, el presidente Alliana reemplazó a Justo Zacarías Irún por el ingeniero Hugo Zárate como director general paraguayo de Itaipú, tras conocerse que la binacional tenía US$ 163,8 millones y G. 115.200 millones depositados en Ueno, según Última Hora. El canciller Rubén Ramírez Lezcano dijo que la meta es definir la tarifa antes del 31 de diciembre y negociar el Anexo C durante 2027; el equipo técnico paraguayo lo encabeza el ministro de Industria y Comercio, Marco Riquelme, y Alliana aceptó reunirse con Lula en Brasilia. El 23 de noviembre asumieron en el Consejo de Administración de Itaipú, por el Decreto 7243/2026, el expresidente Nicanor Duarte Frutos y los ministros Marco Riquelme, Rolando de Barros Barreto y Rubén Ramírez Lezcano; cobrarán solo el sueldo de consejero, que según sus declaraciones juradas es de G. 124,6 millones, informó ABC Color. Ese mismo diario anunció que el canciller de Brasil, Mauro Vieira, llega a Asunción el martes 24 para tratar Itaipú con su par paraguayo. Hoy rige una tarifa de US$ 19,28 por kW-mes; del lado brasileño, el director Enio Verri apunta a US$ 10 a US$ 12 desde 2027. El 25 de noviembre, ABC Color publicó un comunicado de cinco organizaciones (entre ellas Itaipú Causa Nacional y el Movimiento Campesino Paraguayo) que sostiene que el costo del servicio de Itaipú no debería pasar de US$ 8,87 por kW-mes y que la tarifa de US$ 19,28 le cuesta a la ANDE US$ 389 millones solo en 2026. Piden bajar la tarifa al costo, ampliar la tarifa social y exportar a Brasil la energía sobrante a por lo menos US$ 100 por MWh; advierten que bajar la tarifa sin subir la compensación por cesión de energía reduciría el precio efectivo de exportación. Según el presidente de la ANDE, Félix Sosa, Alliana pretende viajar a Brasil este año para tratar el tema. Según 5Días (4 dic), Alliana y Lula acordaron en Montevideo que el 16 de diciembre, en Brasilia, se reunirán las Altas Partes Contratantes y los equipos técnicos para negociar la tarifa y la revisión del Anexo C. ABC Color (6 dic) informó que los gastos socioambientales de Itaipú, que forman parte del costo de la tarifa, subieron 44 % en el primer semestre, a US$ 684,4 millones. Según Última Hora (7 dic), el ingeniero Ricardo Canese pide que la tarifa sea al costo y critica la energía barata a industrias electrointensivas: la ANDE firmó en octubre un contrato a 15 años con Kuntur SA para un centro de datos en Yguazú, que pagará en promedio US$ 48,91 por MWh en 220 kV, frente a una tarifa técnica de la ANDE de US$ 44,33 por MWh. El 9 de diciembre el Senado dio acuerdo a Hugo Zárate como director general paraguayo de Itaipú (28 votos a favor, 4 en contra y 2 abstenciones) y a otros tres directores, con cuestionamientos por los fondos de la binacional en Ueno; según el senador Oscar Salomón, querían que el equipo paraguayo esté completo para la reunión bilateral del 16 de diciembre (ABC Color). El 13 de diciembre, Última Hora informó que el área técnica de la Aneel (regulador de Brasil) recomendó bajar 27,7 % la tarifa de transferencia (repasse) desde enero de 2027, de US$ 17,66 a US$ 12,76 por kW-mes, en forma provisional, por un menor costo unitario y porque Brasil ya no necesitaría comprar energía cedida por Paraguay. El ministro Marco Riquelme dijo que mientras duren las conversaciones «las condiciones quedarán iguales». El exconsejero Eduardo Viedma advirtió que un costo más bajo reduce los recursos de la binacional que financian royalties, compensaciones e inversión social (unos US$ 1.250 millones al año en el acuerdo 2024-2026). Tras la reunión del 16 de diciembre en Brasilia, Marco Riquelme, jefe del equipo negociador, informó que Paraguay propuso extender todo 2027 el entendimiento de 2024: tarifa (CUSE) de US$ 19,28 por kW-mes, contratación de potencia por la ANDE según sus necesidades y venta de energía en el mercado libre, según Última Hora (17 dic). Si se mantiene esa tarifa, Paraguay contaría con algo más de US$ 500 millones en fondos sociales; la ANEEL de Brasil, en cambio, estima que una tarifa al costo sería de US$ 12,76. Riquelme dijo que «no hay una tarifa aún» y espera un entendimiento antes de fin de año; la tarifa la aprueba el Consejo de Administración. El 18 de diciembre, el ministro Marco Riquelme, jefe del equipo negociador, dijo a Última Hora que la respuesta de Brasil llegaría «seguramente la semana que viene»; Paraguay pide mantener las condiciones de 2024 y comprar 5 % más de potencia, y advirtió que Itaipú podría empezar 2027 sin tarifa ni presupuesto. La ANEEL de Brasil estima que una tarifa al costo rondaría US$ 12. El 24 de diciembre, el ingeniero Nelson Cristaldo sostuvo en ABC Color que, si la tarifa baja a US$ 12,76, la ANDE podría cobrar 30 % menos a los hogares, porque el margen saldría sobre todo de los contratos con criptominería y centros de datos. El Gobierno mantiene su pedido de US$ 19,28 y la reunión de Brasilia terminó sin acuerdo. El 28 de diciembre, a tres días del vencimiento, no se conocía una respuesta formal de Brasil; el entendimiento de 2024 dice que desde 2027 la tarifa debe limitarse al costo de operación, y la ANEEL ya aprobó una tarifa provisional de US$ 12,76 para el mercado brasileño (Última Hora).",
+   "resumen": "Félix Sosa, que volvió a presidir la ANDE el lunes 9, dijo a Última Hora que urge definir la tarifa de Itaipú y el acuerdo operativo antes de que venzan el 31 de diciembre de 2026. Según el entendimiento de mayo de 2024, desde 2027 la tarifa reflejaría solo el costo estricto de operación; con la fórmula del Cecuse quedaría entre US$ 8 y US$ 10 por kW al mes. El 16 de noviembre Última Hora informó que, tras la destitución de Santiago Peña, el Ejecutivo aún no dijo públicamente quién negociará por Paraguay. Según el ingeniero Guillermo López Flores, si no hay acuerdo antes del 31 de diciembre Brasil pagaría la tarifa técnica y Paraguay perdería unos US$ 650 millones anuales para obras; para la ANDE, en cambio, la tarifa de compra bajaría entre 38 % y 48 %. El 18 de noviembre, el presidente Alliana reemplazó a Justo Zacarías Irún por el ingeniero Hugo Zárate como director general paraguayo de Itaipú, tras conocerse que la binacional tenía US$ 163,8 millones y G. 115.200 millones depositados en Ueno, según Última Hora. El canciller Rubén Ramírez Lezcano dijo que la meta es definir la tarifa antes del 31 de diciembre y negociar el Anexo C durante 2027; el equipo técnico paraguayo lo encabeza el ministro de Industria y Comercio, Marco Riquelme, y Alliana aceptó reunirse con Lula en Brasilia. El 23 de noviembre asumieron en el Consejo de Administración de Itaipú, por el Decreto 7243/2026, el expresidente Nicanor Duarte Frutos y los ministros Marco Riquelme, Rolando de Barros Barreto y Rubén Ramírez Lezcano; cobrarán solo el sueldo de consejero, que según sus declaraciones juradas es de G. 124,6 millones, informó ABC Color. Ese mismo diario anunció que el canciller de Brasil, Mauro Vieira, llega a Asunción el martes 24 para tratar Itaipú con su par paraguayo. Hoy rige una tarifa de US$ 19,28 por kW-mes; del lado brasileño, el director Enio Verri apunta a US$ 10 a US$ 12 desde 2027. El 25 de noviembre, ABC Color publicó un comunicado de cinco organizaciones (entre ellas Itaipú Causa Nacional y el Movimiento Campesino Paraguayo) que sostiene que el costo del servicio de Itaipú no debería pasar de US$ 8,87 por kW-mes y que la tarifa de US$ 19,28 le cuesta a la ANDE US$ 389 millones solo en 2026. Piden bajar la tarifa al costo, ampliar la tarifa social y exportar a Brasil la energía sobrante a por lo menos US$ 100 por MWh; advierten que bajar la tarifa sin subir la compensación por cesión de energía reduciría el precio efectivo de exportación. Según el presidente de la ANDE, Félix Sosa, Alliana pretende viajar a Brasil este año para tratar el tema. Según 5Días (4 dic), Alliana y Lula acordaron en Montevideo que el 16 de diciembre, en Brasilia, se reunirán las Altas Partes Contratantes y los equipos técnicos para negociar la tarifa y la revisión del Anexo C. ABC Color (6 dic) informó que los gastos socioambientales de Itaipú, que forman parte del costo de la tarifa, subieron 44 % en el primer semestre, a US$ 684,4 millones. Según Última Hora (7 dic), el ingeniero Ricardo Canese pide que la tarifa sea al costo y critica la energía barata a industrias electrointensivas: la ANDE firmó en octubre un contrato a 15 años con Kuntur SA para un centro de datos en Yguazú, que pagará en promedio US$ 48,91 por MWh en 220 kV, frente a una tarifa técnica de la ANDE de US$ 44,33 por MWh. El 9 de diciembre el Senado dio acuerdo a Hugo Zárate como director general paraguayo de Itaipú (28 votos a favor, 4 en contra y 2 abstenciones) y a otros tres directores, con cuestionamientos por los fondos de la binacional en Ueno; según el senador Oscar Salomón, querían que el equipo paraguayo esté completo para la reunión bilateral del 16 de diciembre (ABC Color). El 13 de diciembre, Última Hora informó que el área técnica de la Aneel (regulador de Brasil) recomendó bajar 27,7 % la tarifa de transferencia (repasse) desde enero de 2027, de US$ 17,66 a US$ 12,76 por kW-mes, en forma provisional, por un menor costo unitario y porque Brasil ya no necesitaría comprar energía cedida por Paraguay. El ministro Marco Riquelme dijo que mientras duren las conversaciones «las condiciones quedarán iguales». El exconsejero Eduardo Viedma advirtió que un costo más bajo reduce los recursos de la binacional que financian royalties, compensaciones e inversión social (unos US$ 1.250 millones al año en el acuerdo 2024-2026). Tras la reunión del 16 de diciembre en Brasilia, Marco Riquelme, jefe del equipo negociador, informó que Paraguay propuso extender todo 2027 el entendimiento de 2024: tarifa (CUSE) de US$ 19,28 por kW-mes, contratación de potencia por la ANDE según sus necesidades y venta de energía en el mercado libre, según Última Hora (17 dic). Si se mantiene esa tarifa, Paraguay contaría con algo más de US$ 500 millones en fondos sociales; la ANEEL de Brasil, en cambio, estima que una tarifa al costo sería de US$ 12,76. Riquelme dijo que «no hay una tarifa aún» y espera un entendimiento antes de fin de año; la tarifa la aprueba el Consejo de Administración. El 18 de diciembre, el ministro Marco Riquelme, jefe del equipo negociador, dijo a Última Hora que la respuesta de Brasil llegaría «seguramente la semana que viene»; Paraguay pide mantener las condiciones de 2024 y comprar 5 % más de potencia, y advirtió que Itaipú podría empezar 2027 sin tarifa ni presupuesto. La ANEEL de Brasil estima que una tarifa al costo rondaría US$ 12. El 24 de diciembre, el ingeniero Nelson Cristaldo sostuvo en ABC Color que, si la tarifa baja a US$ 12,76, la ANDE podría cobrar 30 % menos a los hogares, porque el margen saldría sobre todo de los contratos con criptominería y centros de datos. El Gobierno mantiene su pedido de US$ 19,28 y la reunión de Brasilia terminó sin acuerdo. El 28 de diciembre, a tres días del vencimiento, no se conocía una respuesta formal de Brasil; el entendimiento de 2024 dice que desde 2027 la tarifa debe limitarse al costo de operación, y la ANEEL ya aprobó una tarifa provisional de US$ 12,76 para el mercado brasileño (Última Hora). El 29 de diciembre, a dos días del vencimiento, el ministro Marco Riquelme dijo que Paraguay seguía sin respuesta y que, si no llega, Itaipú empezará 2027 sin tarifa: cada país pagaría la que considera correcta y las diferencias se compensarían al llegar a un acuerdo. Espera las primeras reuniones en enero (Última Hora).",
    "contexto": "Itaipú vende electricidad sin competencia: la tarifa no la fija el mercado sino un acuerdo entre Paraguay y Brasil, como en un monopolio regulado. Como la deuda de construcción se terminó de pagar en 2023, una tarifa basada solo en el costo sería mucho más baja y abarataría la energía para la ANDE, pero también reduciría los fondos que Itaipú dedica a gastos sociales. Según el artículo, la negociación la conduce el ministro Javier Giménez, y Sosa adelantó que la ANDE volverá a vender energía al mercado libre de Brasil.",
    "datos": [
     [
@@ -3137,6 +4410,11 @@
     "conclusion": "Bajar la tarifa beneficia a la ANDE y a la industria, pero obliga a decidir cómo se financian los gastos sociales; la urgencia es cerrar el acuerdo antes del 31 de diciembre."
    },
    "mas": [
+    [
+     "Última Hora",
+     "https://www.ultimahora.com/itaipu-paraguay-sigue-esperando-respuesta",
+     "2026-12-29"
+    ],
     [
      "Última Hora",
      "https://www.ultimahora.com/itaipu-inicia-la-cuenta-regresiva-para-negociar-la-tarifa",
@@ -7198,141 +8476,6 @@
    "foto": "mercado-2"
   },
   {
-   "id": "fondos-mutuos-ueno",
-   "fecha": "2026-12-01",
-   "medio": "ABC Color",
-   "url": "https://www.abc.com.py/economia/2026/12/01/rescate-de-fondos-mutuos-ueno-cuanto-valor-perdieron-las-inversiones-en-guaranies-y-en-dolares/",
-   "opinion": false,
-   "titulo": "Fondos mutuos de Ueno: quien rescate perderá 4,8 % en guaraníes y 7,9 % en dólares",
-   "unidad": "micro",
-   "tema": "2.10",
-   "kc": "eleccion",
-   "inst": [
-    "bolsa"
-   ],
-   "resumen": "Ueno AFPISA informó el valor de sus fondos mutuos para los rescates: la cuota del fondo Cash Dólares cayó 7,94 % desde el 2 de noviembre y la del Cash Guaraníes, 4,76 %. Quien tenía G. 10 millones recibiría G. 9.524.000 y quien tenía US$ 1.000, US$ 920, según ABC Color. Investor Casa de Bolsa venderá los títulos y pagará los rescates.",
-   "contexto": "Un fondo mutuo junta el ahorro de muchas personas y lo invierte en títulos (bonos, certificados de depósito). Muchos inversores lo veían casi como una cuenta de ahorro, pero no tiene la cobertura del Fondo de Garantía de Depósitos: si los títulos pierden valor, pierde el inversor. Es un caso de información asimétrica: la administradora sabía mejor que el ahorrista dónde estaba invertido el dinero y cuánto riesgo había. Los certificados de depósito y bonos se valuaron al 100 % gracias a la baja del encaje que dispuso el BCP para dar liquidez al mercado de valores.",
-   "datos": [
-    [
-     "−7,94 %",
-     "Variación de la cuota del fondo Cash Dólares desde el 2 de noviembre"
-    ],
-    [
-     "−4,76 %",
-     "Variación de la cuota del fondo Cash Guaraníes"
-    ],
-    [
-     "G. 9.524.000",
-     "Lo que recibe quien tenía G. 10 millones en Cash Guaraníes"
-    ],
-    [
-     "US$ 920",
-     "Lo que recibe quien tenía US$ 1.000 en Cash Dólares"
-    ],
-    [
-     "100 %",
-     "Valor nominal al que se valuaron CDA y bonos financieros"
-    ]
-   ],
-   "clave": [
-    "−7,94 %",
-    "fondo Cash Dólares de Ueno"
-   ],
-   "fig": {
-    "k": "barras",
-    "u": "%",
-    "rows": [
-     [
-      "Cash Dólares",
-      -7.94,
-      1
-     ],
-     [
-      "Cash Guaraníes",
-      -4.76,
-      0
-     ]
-    ]
-   },
-   "cap": "Variación del valor de la cuota de los dos fondos mutuos de Ueno AFPISA entre el 2 de noviembre y el rescate.",
-   "pasos": [
-    "Ueno Bank entra en resolución el 3 de noviembre",
-    "Los títulos de empresas ligadas al grupo pierden valor",
-    "Baja el valor de la cuota de los fondos mutuos",
-    "Los inversores que rescaten reciben menos de lo que pusieron",
-    "Investor Casa de Bolsa vende los títulos para pagar"
-   ],
-   "conceptos": [
-    [
-     "Fondo mutuo",
-     "Fondo que reúne el dinero de muchos inversores y lo invierte en títulos."
-    ],
-    [
-     "Información asimétrica",
-     "Una parte sabe más que la otra sobre la calidad o el riesgo de lo que se compra."
-    ],
-    [
-     "Riesgo de crédito",
-     "Posibilidad de que el emisor de un título no pague."
-    ],
-    [
-     "Liquidez",
-     "Facilidad para convertir un activo en dinero sin perder valor."
-    ]
-   ],
-   "diagramas": [
-    "bonos"
-   ],
-   "rel": [
-    "bonistas-ueno",
-    "encaje-ueno",
-    "ueno-devolucion",
-    "calificadoras-ueno"
-   ],
-   "pregunta": {
-    "q": "¿Por qué perdieron dinero los inversores de los fondos mutuos de Ueno, aunque existía un Fondo de Garantía?",
-    "opts": [
-     "Porque los fondos mutuos no son depósitos y no tienen esa garantía",
-     "Porque el BCP subió la tasa de interés",
-     "Porque el guaraní se apreció",
-     "Porque el Fondo de Garantía se quedó sin dinero"
-    ],
-    "ok": 0,
-    "fb": "El Fondo de Garantía cubre depósitos bancarios; un fondo mutuo es una inversión en títulos y su valor cae si los títulos pierden valor."
-   },
-   "evaluacion": {
-    "ganan": [
-     [
-      "Inversores que necesitan liquidez",
-      "Pueden rescatar su dinero ya, aunque con una pérdida acotada."
-     ],
-     [
-      "Casa de bolsa intermediaria",
-      "Cobra por vender los títulos y pagar los rescates."
-     ]
-    ],
-    "pierden": [
-     [
-      "Inversores de los fondos",
-      "Pierden entre 4,8 % y 7,9 % de su ahorro."
-     ],
-     [
-      "Mercado de valores",
-      "Cae la confianza en los fondos mutuos y en los títulos de empresas vinculadas."
-     ]
-    ],
-    "corto": "Los inversores eligen entre rescatar con pérdida o esperar a que los títulos recuperen valor; los intereses siguen corriendo.",
-    "largo": "El caso puede llevar a reglas más estrictas sobre en qué invierten los fondos y cómo informan el riesgo, y a una educación financiera que distinga depósitos de inversiones.",
-    "supuestos": [
-     "Que los CDA y bonos sigan valuados al 100 %.",
-     "Que la venta de títulos alcance para pagar los rescates.",
-     "Que no haya nuevas pérdidas en emisores vinculados al grupo."
-    ],
-    "conclusion": "La pérdida es menor que la de un colapso total gracias a la liquidez del BCP, pero deja una lección: más rendimiento implica más riesgo, y el ahorrista necesita información clara para elegir."
-   },
-   "foto": "bolsa-3"
-  },
-  {
    "id": "sp-calificacion",
    "fecha": "2026-12-01",
    "medio": "La Nación",
@@ -7500,828 +8643,6 @@
    "foto": "bolsa-4"
   },
   {
-   "id": "consumo-cae",
-   "fecha": "2026-11-30",
-   "medio": "La Nación",
-   "url": "https://www.lanacion.com.py/negocios/2026/11/09/crisis-de-ueno-bank-pone-en-riesgo-el-repunte-de-ventas-en-diciembre-advierte-capasu/",
-   "mas": [
-    [
-     "La Nación",
-     "https://www.lanacion.com.py/negocios_edicion_impresa/2026/11/07/multitiendas-con-caida-del-70-en-ventas-y-perdidas-de-capital-operativo/",
-     "2026-11-07"
-    ],
-    [
-     "ABC Color",
-     "https://www.abc.com.py/economia/2026/11/09/ueno-bank-gobierno-analiza-opciones-financieras-para-empresas-afectadas-segun-mef/",
-     "2026-11-09"
-    ],
-    [
-     "5Días (editorial)",
-     "https://5dias.com.py/article/la-confianza-rota",
-     "2026-11-10"
-    ],
-    [
-     "Última Hora",
-     "https://www.ultimahora.com/multitiendas-reportan-aumento-del-uso-de-efectivo-al-70-de-las-operaciones",
-     "2026-11-13"
-    ],
-    [
-     "La Nación",
-     "https://www.lanacion.com.py/negocios/2026/11/18/efecto-ueno-mantiene-bajo-presion-las-ventas-y-el-abastecimiento-comercial-advierten-desde-asimcopar/",
-     "2026-11-18"
-    ],
-    [
-     "ABC Color",
-     "https://www.abc.com.py/economia/2026/11/20/ueno-bank-caida-de-ventas-golpea-al-mercadito-de-asuncion/",
-     "2026-11-20"
-    ],
-    [
-     "Última Hora",
-     "https://www.ultimahora.com/sector-gastronomico-sufre-caida-del-30-en-ventas-en-octubre",
-     "2026-11-20"
-    ],
-    [
-     "ABC Color",
-     "https://www.abc.com.py/economia/2026/11/21/ventas-en-supermercados-se-normalizan-tras-crisis-con-ueno-bank-afirma-capasu/",
-     "2026-11-21"
-    ],
-    [
-     "ABC Color",
-     "https://www.abc.com.py/economia/2026/11/21/gremio-advierte-que-clientes-siguen-yendo-a-restaurantes-pero-gastan-menos-tras-caso-ueno-bank/",
-     "2026-11-21"
-    ],
-    [
-     "La Nación",
-     "https://www.lanacion.com.py/negocios_edicion_impresa/2026/11/26/el-cierre-del-ente-bancario-genera-reduccion-de-30-en-los-eventos/",
-     "2026-11-26"
-    ],
-    [
-     "ABC Color",
-     "https://www.abc.com.py/economia/2026/11/26/ahorro-py-comercios-preparan-descuentos-con-campana-de-fin-de-ano-ante-incertidumbre-en-el-consumo/",
-     "2026-11-26"
-    ],
-    [
-     "Última Hora",
-     "https://www.ultimahora.com/comercios-y-proveedores-lanzan-descuentos-para-abaratar-canasta-basica",
-     "2026-11-30"
-    ]
-   ],
-   "titulo": "La crisis de Ueno frena el consumo: multitiendas venden hasta 70 % menos",
-   "unidad": "macro",
-   "tema": "3.2",
-   "kc": "cambio",
-   "sector": [
-    "comercio"
-   ],
-   "resumen": "Según La Nación, los socios de Asimcopar (importadores y comerciantes) reportan caídas de ventas de hasta 70 % en las multitiendas tras la caída de Ueno Bank. La Cámara de Supermercados (Capasu) dice que sus ventas cayeron cerca de 10 % en las primeras 72 horas y que unas 9.000 personas podrían quedar sin empleo entre trabajadores directos e indirectos del grupo. El 13 de noviembre, Asimcopar informó que sus ventas siguen 30 % abajo y que el efectivo pasó a ser el 70 % de los pagos; antes de la crisis cerca del 80 % de las compras se hacían con medios digitales (Última Hora). El 18 de noviembre, el presidente de Asimcopar, Eugenio Caje, dijo a La Nación que las ventas siguen entre 30 % y 40 % abajo, que 8 de cada 10 pagos se hacen en efectivo y que solo llega el 10 % de los unos 100 contenedores semanales habituales; el gremio pidió al MIC un préstamo puente. El 20 de noviembre, ABC Color describió el Mercadito de Asunción casi vacío: muchos clientes pagaban con tarjetas o transferencias de Ueno, ahora pagan en efectivo y el efectivo escasea; los vendedores dicen que no pueden bajar precios y tratan de no subirlos. Según Última Hora, el presidente de la Asociación de Restaurantes (Arpy), Oliver Gayet, estima que la gastronomía facturó 30 % menos en octubre que un año antes (20 % menos en septiembre) y que los primeros días de noviembre fueron peores, sobre todo en delivery. El 21 de noviembre, el presidente de Capasu, Gustavo Lezcano, dijo a ABC Color que las ventas de los supermercados volvieron a niveles normales, aunque rubros de ocio como las bebidas alcohólicas siguen rezagados; Gayet (Arpy) contó a ABC que la gente sigue saliendo a comer, pero gasta menos, y que las empresas reducen a la mitad lo que pagan por persona en eventos de fin de año. El 26 de noviembre, La Nación informó que la Asociación de Organizadores de Eventos (Aseppe) estima 30 % menos actividades en el corto plazo, con efectos hasta el primer trimestre de 2027, y que las agencias de viajes también venden menos. Ese día, el MIC y la Comampar lanzaron la campaña de descuentos «Ahorra PY», del 27 de noviembre al 11 de diciembre, con 21 comercios y más de 70 marcas, ante la incertidumbre en el consumo (ABC Color). El 30 de noviembre, el MIC y los gremios anunciaron descuentos en la canasta básica durante diciembre: por primera vez se suman los almaceneros (más de 50.000 despensas, más del 60 % del consumo masivo), del 14 al 27 de diciembre; los supermercados de Capasu harán «Oferta Porã» del 18 al 31, con descuentos de 15 % a 40 % en más de 200 productos, y la carne vacuna todavía no está incluida (Última Hora y ABC Color). El presidente de la UIP, Enrique Duarte, dijo que el consumo está «prácticamente recuperado».",
-   "contexto": "El consumo es el componente más grande de la demanda agregada. Cuando miles de familias no pueden usar sus ahorros por unos días y crece la incertidumbre, gastan menos y la DA se mueve a la izquierda. Según Capasu, las ventas empezaron a normalizarse a medida que el Fondo de Garantía de Depósitos devolvió el dinero a los pequeños ahorristas, pero el riesgo ahora es el desempleo: hasta octubre los supermercados crecían entre 8 % y 10 %, y en diciembre suelen vender entre 15 % y 20 % más que otros meses por el aguinaldo. Asimcopar advierte además que muchos comercios perdieron capital para reponer mercadería, y que la mitad de lo que venden las multitiendas lo producen mipymes nacionales.",
-   "datos": [
-    [
-     "Normal",
-     "Ventas de supermercados al 21 de noviembre, según Capasu (algunos rubros de ocio siguen bajos)"
-    ],
-    [
-     "−50 %",
-     "Gasto por persona en eventos empresariales de fin de año frente a 2025 (G. 250.000-400.000 el año pasado), según Arpy"
-    ],
-    [
-     "−30 %",
-     "Caída de la facturación de la gastronomía en octubre (Arpy)"
-    ],
-    [
-     "−30 a −40 %",
-     "Caída de ventas de los socios de Asimcopar (18 nov)"
-    ],
-    [
-     "10 %",
-     "Contenedores que llegan, de unos 100 por semana"
-    ],
-    [
-     "−30 %",
-     "Caída de ventas de los socios de Asimcopar (13 nov)"
-    ],
-    [
-     "70 %",
-     "Pagos en efectivo en las multitiendas; antes, 80 % eran digitales"
-    ],
-    [
-     "hasta 70 %",
-     "Caída de ventas que reportan socios de Asimcopar (multitiendas)"
-    ],
-    [
-     "≈10 %",
-     "Caída de ventas de supermercados en las primeras 72 horas (Capasu)"
-    ],
-    [
-     "8-10 %",
-     "Caída del volumen de ventas de supermercados, según Capasu (citado por 5Días, 10 nov)"
-    ],
-    [
-     "9.000",
-     "Personas que podrían quedar sin empleo, directos e indirectos (Capasu)"
-    ],
-    [
-     "15-20 %",
-     "Suba habitual de ventas de supermercados en diciembre"
-    ],
-    [
-     "50 %",
-     "Parte de los productos de las multitiendas hechos por mipymes nacionales"
-    ],
-    [
-     "−30 %",
-     "Caída prevista de los eventos en el corto plazo, según la Aseppe"
-    ],
-    [
-     "50.000+",
-     "Despensas que se suman por primera vez a la campaña de descuentos de diciembre"
-    ]
-   ],
-   "clave": [
-    "hasta 70 %",
-    "menos ventas en multitiendas"
-   ],
-   "fig": {
-    "k": "macro",
-    "mueve": "D",
-    "dir": -1
-   },
-   "cap": "Menos consumo por la incertidumbre y los ahorros retenidos: la DA se desplaza a la izquierda, baja el PIB real y presiona a la baja el nivel de precios.",
-   "pasos": [
-    "Ueno Bank es intervenido y sus clientes no pueden usar sus ahorros por unos días",
-    "La incertidumbre hace que las familias posterguen compras",
-    "Cae el consumo (C), el componente más grande de la DA",
-    "La DA se mueve a la izquierda: menos ventas y menos producción",
-    "Si se pierden empleos, cae el ingreso y el consumo baja otra vez (multiplicador)"
-   ],
-   "conceptos": [
-    [
-     "Demanda agregada (DA)",
-     "Gasto total en bienes y servicios: C + I + G + (X − M)."
-    ],
-    [
-     "Confianza del consumidor",
-     "Cuánto confían las familias en su futuro económico; si baja, gastan menos."
-    ],
-    [
-     "Efecto multiplicador",
-     "Una caída inicial del gasto reduce ingresos y provoca nuevas caídas del gasto."
-    ],
-    [
-     "Capital de trabajo",
-     "Dinero que una empresa usa para comprar mercadería y pagar gastos corrientes."
-    ]
-   ],
-   "diagramas": [
-    "da-oa-da",
-    "da-oa-oacp"
-   ],
-   "rel": [
-    "ueno-intervencion",
-    "ueno-devolucion",
-    "ventas-setiembre"
-   ],
-   "inst": [
-    "bcp"
-   ],
-   "pregunta": {
-    "q": "Tras la crisis bancaria, las familias gastan menos por la incertidumbre. ¿Qué pasa en el diagrama DA-OA a corto plazo?",
-    "opts": [
-     "La DA se mueve a la izquierda: baja el PIB real",
-     "La OACP se mueve a la izquierda: suben los precios",
-     "La DA se mueve a la derecha: sube el PIB real",
-     "No cambia nada porque el dinero se devuelve"
-    ],
-    "ok": 0,
-    "fb": "Menos consumo reduce la demanda agregada. La curva DA se desplaza a la izquierda y bajan la producción y el empleo a corto plazo."
-   },
-   "evaluacion": {
-    "ganan": [
-     [
-      "Comercios con buena liquidez",
-      "Pueden ganar clientes con promociones mientras sus competidores no reponen mercadería."
-     ],
-     [
-      "Medios de pago en efectivo",
-      "Según Capasu, parte de los consumidores podría volver al efectivo por desconfianza."
-     ]
-    ],
-    "pierden": [
-     [
-      "Multitiendas y mipymes proveedoras",
-      "Venden menos y perdieron capital para reponer mercadería."
-     ],
-     [
-      "Trabajadores del grupo vinculado a Ueno",
-      "Unas 9.000 personas podrían quedar sin empleo, según Capasu."
-     ],
-     [
-      "Comercio de fin de año",
-      "El repunte habitual de diciembre está en riesgo."
-     ]
-    ],
-    "corto": "Menos ventas en noviembre; parte se recupera a medida que se devuelven los depósitos.",
-    "largo": "Si la confianza vuelve y los despedidos se reubican, el consumo puede recuperar su ritmo; si no, el crecimiento de 2027 sería menor.",
-    "supuestos": [
-     "Que la devolución de depósitos siga sin problemas",
-     "Las cifras son de gremios y de los primeros días: falta una medición oficial"
-    ],
-    "conclusion": "La crisis golpeó primero la confianza y el consumo; el daño duradero depende del empleo y de cuán rápido vuelva la normalidad financiera."
-   },
-   "foto": "billetera-1"
-  },
-  {
-   "id": "ande-ueno",
-   "fecha": "2026-11-25",
-   "medio": "ABC Color",
-   "url": "https://www.abc.com.py/economia/2026/11/10/sosa-admite-que-la-ande-no-sabe-como-recuperar-sus-fondos-de-ueno-bank-y-que-habra-obras-postergadas/",
-   "mas": [
-    [
-     "La Nación",
-     "https://www.lanacion.com.py/negocios/2026/11/09/atome-afirma-que-cumple-contrato-y-que-apuesta-por-el-dialogo/",
-     "2026-11-09"
-    ],
-    [
-     "ABC Color",
-     "https://www.abc.com.py/economia/2026/11/10/ande-no-subira-la-tarifa-por-un-ano-y-alivia-a-afectados-por-ueno-bank/",
-     "2026-11-10"
-    ],
-    [
-     "ABC Color",
-     "https://www.abc.com.py/economia/2026/11/14/constructoras-electricas-temen-que-los-fondos-de-la-ande-atrapados-en-ueno-bank-frenen-las-obras/",
-     "2026-11-14"
-    ],
-    [
-     "Última Hora",
-     "https://www.ultimahora.com/usd-46-millones-de-capital-operativo-de-petropar-atrapados-en-ueno",
-     "2026-11-13"
-    ],
-    [
-     "La Nación",
-     "https://www.lanacion.com.py/negocios/2026/11/14/gremio-del-sector-electrico-plantea-que-ande-amplie-sus-fuentes-de-financiamiento/",
-     "2026-11-14"
-    ],
-    [
-     "Última Hora",
-     "https://www.ultimahora.com/ande-usd-68-millones-atrapados-en-ueno-amenazan-el-ritmo-de-obras-electricas-segun-cecoel",
-     "2026-11-22"
-    ],
-    [
-     "Última Hora",
-     "https://www.ultimahora.com/alarma-por-ueno-advierten-de-impacto-de-mas-de-usd-300-millones-en-el-sector-energetico",
-     "2026-11-24"
-    ]
-   ],
-   "titulo": "La ANDE tiene US$ 21 millones atrapados en Ueno y posterga obras",
-   "unidad": "macro",
-   "tema": "3.7",
-   "kc": "intervencion",
-   "sector": [
-    "energia"
-   ],
-   "resumen": "Félix Sosa volvió a la presidencia de la ANDE y, según ABC Color, admitió que no sabe cómo recuperará unos US$ 21 millones de un préstamo del BID que quedaron en Ueno Bank. Ese dinero financia la línea de 500 kV entre Itaipú y Villa Hayes y obras de 220 kV en el área metropolitana; algunas obras se postergarán y los pagos de G. 115.000 millones a proveedores se revisarán «caso por caso». El 22 de noviembre, Última Hora sumó que la ANDE busca con el BID alternativas para seguir financiando sus obras y que, según Cecoel, sus contratistas cobran entre seis y diez meses después de terminar los trabajos. El 24 de noviembre, según Última Hora, el exgerente técnico de la ANDE Fabián Cáceres estimó que la estatal perdió más de US$ 94 millones por operaciones con Ueno, cerca del 93 % provenientes de Itaipú y de organismos multilaterales; el experto en energía Victorio Oxilia sostuvo que el perjuicio para todo el sector energético puede superar los US$ 300 millones.",
-   "contexto": "Las líneas de transmisión son infraestructura: permiten usar más energía de Itaipú en el país y amplían la capacidad productiva a largo plazo, por eso son una política de oferta. Si se retrasan, la OALP crece más lento. Además, ABC Color recuerda que el contrato de potencia y la tarifa de Itaipú vencen el 31 de diciembre de 2026, y que la emisión de bonos de la ANDE quedó en pausa. En paralelo, según La Nación, la empresa Atome (proyecto de fertilizantes de US$ 665 millones en Villeta) notificó que da por terminado su contrato de energía con la ANDE a fines de 2026, aunque dice estar dispuesta a firmar uno nuevo. Según ABC Color (14 nov), la cámara de constructoras electromecánicas (Cecoel) teme que se frenen las obras: además de los US$ 21 millones del préstamo, hay una carta de crédito por casi US$ 47 millones para proveedores. La ANDE proyecta invertir US$ 614 millones en obras en 2027, 20 % más que en 2026. Otra empresa pública, Petropar, tiene US$ 46 millones de capital operativo atrapados en Ueno, según su presidente (Última Hora, 13 nov). Según La Nación (14 nov), Cecoel pide que la ANDE amplíe sus fuentes de financiamiento, incluidas alianzas público-privadas, y se queja de que los contratistas cobran entre 6 y 10 meses después de terminar las obras.",
-   "datos": [
-    [
-     "US$ 94 M+",
-     "Pérdida de la ANDE por Ueno, según el exgerente Fabián Cáceres"
-    ],
-    [
-     "US$ 300 M+",
-     "Perjuicio posible para el sector energético, según Victorio Oxilia"
-    ],
-    [
-     "US$ 21 M",
-     "Fondos de la ANDE que quedaron en Ueno Bank"
-    ],
-    [
-     "US$ 90 M+",
-     "Total de fondos de la ANDE retenidos en Ueno, según Sosa (10 nov)"
-    ],
-    [
-     "G. 115.000 M",
-     "Pagos a proveedores y contratistas que se revisarán"
-    ],
-    [
-     "500 kV",
-     "Línea Itaipú–Villa Hayes, aún en adjudicación"
-    ],
-    [
-     "140 MW",
-     "Primera licitación solar a gran escala anunciada para el Chaco"
-    ],
-    [
-     "31 dic 2026",
-     "Vencen el contrato de potencia y la tarifa de Itaipú"
-    ],
-    [
-     "US$ 47 M",
-     "Carta de crédito de la ANDE para proveedores internacionales comprometida en Ueno (Cecoel)"
-    ],
-    [
-     "US$ 614 M",
-     "Inversión en obras que proyecta la ANDE para 2027"
-    ],
-    [
-     "US$ 46 M",
-     "Capital operativo de Petropar atrapado en Ueno"
-    ],
-    [
-     "US$ 313 M",
-     "Parte de la inversión de 2027 que saldría de recursos propios de la ANDE (Cecoel, La Nación)"
-    ]
-   ],
-   "clave": [
-    "US$ 21 M",
-    "atrapados en Ueno Bank"
-   ],
-   "fig": {
-    "k": "oalp",
-    "s": 20
-   },
-   "cap": "La inversión en transmisión eléctrica desplaza la OALP a la derecha; si las obras se postergan, el desplazamiento es menor y llega más tarde.",
-   "pasos": [
-    "La ANDE depositó parte de un préstamo del BID en Ueno Bank",
-    "El banco es intervenido y el dinero queda retenido",
-    "La ANDE posterga obras y revisa pagos a contratistas",
-    "Se retrasa la línea de 500 kV que trae más energía de Itaipú",
-    "La capacidad productiva (OALP) crece más lento"
-   ],
-   "conceptos": [
-    [
-     "Políticas de oferta",
-     "Medidas que aumentan la capacidad productiva, como la inversión en infraestructura."
-    ],
-    [
-     "Infraestructura",
-     "Bienes de capital públicos (rutas, líneas eléctricas) que usan todas las empresas."
-    ],
-    [
-     "Empresa pública",
-     "Empresa del Estado; la ANDE es además un monopolio natural en distribución."
-    ],
-    [
-     "Contrato de compraventa de energía (PPA)",
-     "Acuerdo de largo plazo para comprar electricidad a un precio y plazo pactados."
-    ]
-   ],
-   "diagramas": [
-    "politicas-oferta",
-    "monopolio"
-   ],
-   "rel": [
-    "ande-tarifa",
-    "ueno-intervencion"
-   ],
-   "pregunta": {
-    "q": "¿Por qué el retraso de una línea de transmisión eléctrica afecta a la economía a largo plazo?",
-    "opts": [
-     "Porque frena el crecimiento de la capacidad productiva (OALP)",
-     "Porque baja la demanda agregada de inmediato",
-     "Porque sube la tasa de interés del BCP",
-     "Porque aprecia el guaraní"
-    ],
-    "ok": 0,
-    "fb": "La infraestructura eléctrica es una política de oferta: amplía la capacidad de producir. Si se retrasa, la OALP se mueve a la derecha más tarde y menos."
-   },
-   "evaluacion": {
-    "ganan": [
-     [
-      "Obras que se reorientan",
-      "Según Sosa, algunos recursos podrían ir a obras más urgentes."
-     ]
-    ],
-    "pierden": [
-     [
-      "Usuarios de electricidad",
-      "Las mejoras de transmisión llegan más tarde y puede haber cortes por falta de capacidad."
-     ],
-     [
-      "Proveedores y contratistas de la ANDE",
-      "Sus pagos quedan en revisión."
-     ],
-     [
-      "Empresas que necesitan energía",
-      "Inversiones intensivas en electricidad dependen de redes y contratos estables."
-     ]
-    ],
-    "corto": "Pagos en revisión, obras postergadas y emisión de bonos en pausa.",
-    "largo": "Si no se recuperan los fondos o se consigue otro financiamiento, la red crecerá más lento y será más difícil usar toda la energía de Itaipú.",
-    "supuestos": [
-     "Que no se consiga financiamiento alternativo pronto",
-     "El artículo no precisa qué obras se postergan"
-    ],
-    "conclusion": "El monto es chico frente al tamaño de la ANDE, pero muestra cómo una crisis bancaria puede frenar la inversión pública; la clave es recuperar los fondos y no detener la línea de 500 kV."
-   },
-   "foto": "torres-1"
-  },
-  {
-   "id": "pagos-bancard",
-   "fecha": "2026-11-23",
-   "medio": "ABC Color",
-   "url": "https://www.abc.com.py/economia/2026/11/23/pagos-electronicos-asi-impacto-el-cierre-de-ueno-bank-en-los-comercios/",
-   "opinion": false,
-   "mas": [
-    [
-     "Última Hora",
-     "https://www.ultimahora.com/estas-son-las-seis-ciudades-mas-afectadas-en-pagos-electronicos-tras-caida-de-ueno",
-     "2026-11-23"
-    ]
-   ],
-   "titulo": "Tras el cierre de Ueno, los pagos con tarjeta y QR caen 3,3 % frente a octubre",
-   "unidad": "macro",
-   "tema": "3.2",
-   "kc": "cambio",
-   "sector": [
-    "comercio"
-   ],
-   "resumen": "Según un informe de la procesadora Bancard citado por ABC Color, entre el 3 y el 20 de noviembre el monto de pagos electrónicos procesados cayó 3,30 % y la cantidad de operaciones 7,41 % frente a los mismos 18 días de octubre. Frente a noviembre de 2025, todavía crecieron 1,92 % en monto y 5,24 % en operaciones. Los supermercados y el consumo masivo, que pesan 24,6 % del total, bajaron 6 %; Pedro Juan Caballero fue la ciudad más golpeada (−8,7 %).",
-   "contexto": "El consumo de los hogares es el componente más grande de la demanda agregada, y los pagos electrónicos son un termómetro rápido de cómo se comporta. Según Última Hora, la caída se concentró en los primeros días tras el cierre de Ueno y luego se fue moderando: parte de las compras pasó de la tarjeta al efectivo, como explicó el viceministro de Comercio, Alberto Sborovsky. Las estaciones de servicio se mantuvieron estables (+0,1 %), lo que muestra que la demanda de bienes necesarios cae menos. El dato confirma un golpe al consumo, pero también que no hubo un derrumbe: los niveles siguen por encima de 2025.",
-   "datos": [
-    [
-     "−3,30 %",
-     "Monto de pagos electrónicos procesados, 3-20 nov frente a octubre"
-    ],
-    [
-     "−7,41 %",
-     "Cantidad de operaciones frente a octubre"
-    ],
-    [
-     "+1,92 %",
-     "Monto frente a noviembre de 2025"
-    ],
-    [
-     "+5,24 %",
-     "Operaciones frente a noviembre de 2025"
-    ],
-    [
-     "−6 %",
-     "Supermercados y consumo masivo (24,6 % del total)"
-    ],
-    [
-     "−8,7 %",
-     "Pedro Juan Caballero, la ciudad con mayor caída"
-    ],
-    [
-     "+0,1 %",
-     "Estaciones de servicio frente a octubre (+13 % interanual)"
-    ]
-   ],
-   "clave": [
-    "−3,3 %",
-    "pagos electrónicos frente a octubre"
-   ],
-   "fig": {
-    "k": "macro",
-    "mueve": "D",
-    "dir": -1
-   },
-   "cap": "Menos consumo con tarjeta y QR tras el cierre de Ueno: el consumo, parte de la DA, cae y la curva se mueve de DA₁ a DA₂; el producto baja levemente en el corto plazo.",
-   "pasos": [
-    "El BCP cierra Ueno Bank y sus clientes pierden acceso a sus cuentas por unos días",
-    "Muchos pasan a pagar en efectivo o postergan compras",
-    "Los pagos electrónicos caen 3,3 % en monto y 7,4 % en operaciones frente a octubre",
-    "Baja el consumo, sobre todo en supermercados y tiendas",
-    "La DA se desplaza un poco a la izquierda, aunque la caída se modera con los días"
-   ],
-   "conceptos": [
-    [
-     "Consumo (C)",
-     "Gasto de los hogares en bienes y servicios; el mayor componente de la DA."
-    ],
-    [
-     "Demanda agregada",
-     "DA = C + I + G + (X − M)."
-    ],
-    [
-     "Confianza del consumidor",
-     "Cuando cae, los hogares gastan menos y ahorran más por precaución."
-    ],
-    [
-     "Bienes necesarios",
-     "Su demanda cambia poco ante shocks, como el combustible."
-    ]
-   ],
-   "diagramas": [
-    "da-oa-da"
-   ],
-   "rel": [
-    "consumo-cae",
-    "ueno-intervencion",
-    "mipymes-fogapy",
-    "ventas-setiembre"
-   ],
-   "pregunta": {
-    "q": "Si los pagos electrónicos caen 3,3 % frente a octubre por la crisis de Ueno, ¿qué curva se desplaza y hacia dónde?",
-    "opts": [
-     "La DA, hacia la izquierda, porque baja el consumo",
-     "La OACP, hacia la derecha",
-     "La DA, hacia la derecha, porque se usa más efectivo",
-     "La OALP, hacia la izquierda"
-    ],
-    "ok": 0,
-    "fb": "Una caída del consumo reduce la DA. Usar efectivo en lugar de tarjeta no cambia la DA; lo que la reduce son las compras que no se hicieron."
-   },
-   "evaluacion": {
-    "ganan": [
-     [
-      "Estaciones de servicio",
-      "Su demanda casi no cambió (+0,1 %) y crece 13 % frente a 2025."
-     ],
-     [
-      "Comercios del interior",
-      "Ciudades como Nueva Esperanza o Ciudad del Este siguieron creciendo."
-     ]
-    ],
-    "pierden": [
-     [
-      "Supermercados y tiendas",
-      "Venden 6 % y 3,2 % menos por medios electrónicos que en octubre."
-     ],
-     [
-      "Comercios del área metropolitana y de Pedro Juan Caballero",
-      "Allí se concentraron las caídas."
-     ]
-    ],
-    "corto": "El consumo cae en noviembre, pero la baja se fue moderando y los supermercados ya mostraban +3,1 % el 16 de noviembre, según Última Hora.",
-    "largo": "Si la confianza se recupera, el uso de pagos electrónicos seguirá creciendo; si la crisis se prolonga, puede frenar la bancarización.",
-    "supuestos": [
-     "Que parte de la caída sea solo un paso al efectivo y no menos compras",
-     "Que los datos de Bancard representen al total del comercio"
-    ],
-    "conclusion": "El shock de Ueno golpeó el consumo de forma clara pero acotada; el dato sirve como señal temprana, aunque no mide las compras en efectivo y puede exagerar la caída real del gasto."
-   },
-   "foto": "tarjeta-2"
-  },
-  {
-   "id": "capadei-dolar",
-   "fecha": "2026-11-22",
-   "medio": "ABC Color",
-   "url": "https://www.abc.com.py/economia/2026/11/22/dolar-e-inversiones-inmobiliarias-que-preocupa-al-sector-y-que-espera-para-2027-segun-capadei/",
-   "titulo": "Los vaivenes del dólar frenan nuevos edificios, según los desarrolladores",
-   "unidad": "global",
-   "tema": "4.5",
-   "kc": "cambio",
-   "sector": [
-    "comercio"
-   ],
-   "resumen": "El presidente de Capadei, Raúl Constantino, dijo a ABC Color que la magnitud y la velocidad de los cambios del dólar llevan a postergar inversiones y a revisar proyectos inmobiliarios. Según el BCP, el dólar de referencia pasó de G. 5.694,47 el 9 de octubre a G. 6.310,30 el 19 de noviembre. Entre 75 % y 80 % de los costos del sector están en guaraníes, mientras que buena parte de las ventas se hace en dólares.",
-   "contexto": "Los proyectos inmobiliarios tardan años, así que necesitan prever el tipo de cambio. Cuando el guaraní se aprecia, los costos medidos en dólares suben y el margen se achica; cuando el dólar salta de golpe, como tras la crisis de Ueno, la incertidumbre hace que muchos esperen antes de invertir. La inversión es un componente de la demanda agregada, así que menos edificios nuevos significa menos empleo en la construcción y en sus proveedores. Capadei pide previsibilidad cambiaria, más crédito hipotecario y seguridad jurídica para 2027.",
-   "datos": [
-    [
-     "G. 5.694,47",
-     "Dólar de referencia del BCP el 9 de octubre"
-    ],
-    [
-     "G. 6.310,30",
-     "Dólar de referencia del BCP el 19 de noviembre"
-    ],
-    [
-     "75–80 %",
-     "Parte de los costos de los proyectos que se paga en guaraníes"
-    ],
-    [
-     "5",
-     "Condiciones que Capadei pide para 2027 (estabilidad, crédito hipotecario, seguridad jurídica, infraestructura y confianza)"
-    ]
-   ],
-   "clave": [
-    "75–80 %",
-    "de los costos de un edificio se pagan en guaraníes"
-   ],
-   "fig": {
-    "k": "macro",
-    "mueve": "D",
-    "dir": -1
-   },
-   "cap": "Si la incertidumbre cambiaria hace postergar proyectos, cae la inversión (I), un componente de la demanda agregada: DA se desplaza a la izquierda y bajan el producto real y el empleo.",
-   "pasos": [
-    "El dólar cae durante meses y luego salta tras la crisis de Ueno",
-    "Los desarrolladores venden en dólares pero pagan casi todo en guaraníes",
-    "No pueden prever su margen: postergan o revisan proyectos",
-    "Baja la inversión en construcción",
-    "Menos demanda agregada: menos empleo en obras y proveedores"
-   ],
-   "conceptos": [
-    [
-     "Tipo de cambio flotante",
-     "El precio del dólar lo fijan la oferta y la demanda, así que puede moverse mucho."
-    ],
-    [
-     "Inversión (I)",
-     "Gasto de las empresas en bienes de capital, como edificios; es parte de la DA."
-    ],
-    [
-     "Riesgo cambiario",
-     "Posibilidad de perder dinero porque cambia el tipo de cambio entre la venta y el pago de costos."
-    ]
-   ],
-   "diagramas": [
-    "tipo-cambio",
-    "da-oa-da"
-   ],
-   "rel": [
-    "dolar-6600",
-    "brasilenos-vivienda",
-    "che-roga-pora"
-   ],
-   "pregunta": {
-    "q": "Un desarrollador vende departamentos en dólares y paga 80 % de sus costos en guaraníes. ¿Qué le pasa si el guaraní se aprecia?",
-    "opts": [
-     "Sus costos medidos en dólares suben y su margen baja",
-     "Su margen sube porque cobra en dólares",
-     "No le afecta porque vende en dólares",
-     "Sus costos en guaraníes bajan"
-    ],
-    "ok": 0,
-    "fb": "Con un guaraní más fuerte, cada dólar de ventas compra menos guaraníes, pero los costos en guaraníes siguen iguales: medidos en dólares, son más altos y el margen se achica."
-   },
-   "evaluacion": {
-    "ganan": [
-     [
-      "Compradores con ahorros en dólares",
-      "Cuando el dólar sube, sus dólares alcanzan para más guaraníes de costo de vivienda."
-     ],
-     [
-      "Proyectos bien financiados",
-      "En un mercado más selectivo, los proyectos sólidos enfrentan menos competencia."
-     ]
-    ],
-    "pierden": [
-     [
-      "Desarrolladores inmobiliarios",
-      "No pueden prever su margen y postergan proyectos."
-     ],
-     [
-      "Trabajadores de la construcción y proveedores",
-      "Menos obras nuevas significa menos empleo y ventas."
-     ],
-     [
-      "Familias sin vivienda propia",
-      "Menos proyectos y menos crédito retrasan el acceso a una casa."
-     ]
-    ],
-    "corto": "Más proyectos en pausa y más cautela mientras el dólar siga volátil tras la crisis de Ueno.",
-    "largo": "Si el tipo de cambio se estabiliza y crece el crédito hipotecario, la demanda insatisfecha de vivienda puede reactivar la inversión.",
-    "supuestos": [
-     "Que la volatilidad del dólar siga alta",
-     "Que los compradores sigan siendo sobre todo inversores",
-     "Capadei aún no tiene un relevamiento de cuántos proyectos se frenaron"
-    ],
-    "conclusion": "El problema no es que el dólar suba o baje, sino lo rápido que cambia: la incertidumbre frena la inversión, aunque el efecto exacto todavía no está medido."
-   },
-   "foto": "obra-1"
-  },
-  {
-   "id": "calificadoras-ueno",
-   "fecha": "2026-11-21",
-   "medio": "Última Hora",
-   "url": "https://www.ultimahora.com/el-papel-clave-que-jugaron-las-calificadoras-en-el-deposito-de-fondos-publicos-en-ueno",
-   "titulo": "Las buenas notas de las calificadoras ayudaron a que el Estado depositara en Ueno",
-   "unidad": "micro",
-   "tema": "2.10",
-   "kc": "intervencion",
-   "inst": [
-    "mef",
-    "bolsa"
-   ],
-   "resumen": "Según datos del Informe de Bancos del MEF analizados por Última Hora, la parte de Ueno en los depósitos de las entidades públicas pasó de cerca de 2,7 % a 18,2 % en guaraníes y de cerca de 4 % a 22,9 % en dólares, entre enero de 2024 y septiembre de 2026. Tras las mejoras de nota de las calificadoras locales, la participación de Ueno en los certificados de depósito (CDA) subió unos 4,8 puntos en seis meses, y unos 8 puntos cuando pasó de A+py a AA-py. Tras la resolución, su nota bajó a Dpy.",
-   "contexto": "Las calificadoras de riesgo resuelven en parte un problema de información asimétrica: el depositante no sabe cuán sano está un banco y usa la nota como guía. Pero el análisis señala un conflicto de interés, porque el banco contrata y paga a quien lo califica. El abogado Óscar Tuma y el economista Sergio Sapena, citados por Última Hora, piden investigar esas evaluaciones y fiscalizar a las calificadoras. El diario aclara que los datos muestran la relación en el tiempo, pero no prueban por sí solos qué decidió cada institución pública.",
-   "datos": [
-    [
-     "18,2 %",
-     "Parte de Ueno en los depósitos públicos en guaraníes (sep. 2026; 2,7 % en ene. 2024)"
-    ],
-    [
-     "22,9 %",
-     "Parte de Ueno en los depósitos públicos en dólares (sep. 2026; 4 % en ene. 2024)"
-    ],
-    [
-     "+4,8 pp",
-     "Suba de su parte en los CDA públicos seis meses después de una mejora de nota"
-    ],
-    [
-     "+8 pp",
-     "Suba tras pasar de A+py a AA-py"
-    ],
-    [
-     "AApy",
-     "Nota local de Ueno desde marzo de 2026 (Solventa & Riskmétrica)"
-    ],
-    [
-     "Dpy",
-     "Nota tras el inicio de la resolución"
-    ]
-   ],
-   "clave": [
-    "22,9 %",
-    "de los depósitos públicos en dólares estaban en Ueno"
-   ],
-   "fig": {
-    "k": "barras",
-    "u": "%",
-    "rows": [
-     [
-      "Guaraníes, ene. 2024",
-      2.7
-     ],
-     [
-      "Guaraníes, sep. 2026",
-      18.2,
-      1
-     ],
-     [
-      "Dólares, ene. 2024",
-      4
-     ],
-     [
-      "Dólares, sep. 2026",
-      22.9,
-      1
-     ]
-    ]
-   },
-   "cap": "Parte de Ueno en los depósitos de las entidades públicas (Informe de Bancos del MEF, según Última Hora): creció muchas veces en menos de tres años.",
-   "pasos": [
-    "Los depositantes no pueden ver por dentro la salud de un banco (información asimétrica)",
-    "Usan la nota de las calificadoras como señal",
-    "El banco paga a la calificadora: puede haber conflicto de interés",
-    "Con mejores notas, más fondos públicos fueron a Ueno",
-    "Cuando apareció la insolvencia, la nota cayó a Dpy y los fondos quedaron atrapados"
-   ],
-   "conceptos": [
-    [
-     "Información asimétrica",
-     "Una parte sabe más que la otra; aquí, el banco sabe más que quien deposita."
-    ],
-    [
-     "Calificadora de riesgo",
-     "Empresa que evalúa la capacidad de pago de un banco o emisor y le pone una nota."
-    ],
-    [
-     "Conflicto de interés",
-     "Cuando quien debe evaluar a alguien depende de que ese alguien le pague."
-    ],
-    [
-     "Fallo de mercado",
-     "Situación en que el mercado libre no asigna bien los recursos; la falta de información es uno de ellos."
-    ]
-   ],
-   "diagramas": [
-    "bonos"
-   ],
-   "rel": [
-    "ips-ueno",
-    "ande-ueno",
-    "itaipu-tarifa-2027",
-    "bancos-felaban"
-   ],
-   "pregunta": {
-    "q": "¿Por qué que el banco pague a su calificadora puede ser un problema?",
-    "opts": [
-     "Porque puede crear un conflicto de interés y notas demasiado buenas",
-     "Porque las calificadoras no saben economía",
-     "Porque baja la tasa de interés del BCP",
-     "Porque obliga al Estado a depositar en ese banco"
-    ],
-    "ok": 0,
-    "fb": "Si la calificadora depende del pago del banco, puede tener incentivos para ser menos exigente. Por eso se pide supervisarlas."
-   },
-   "evaluacion": {
-    "ganan": [
-     [
-      "Supervisores y reguladores",
-      "El caso da argumentos para fiscalizar a las calificadoras y exigir más información."
-     ],
-     [
-      "Bancos con buena gestión",
-      "Notas más exigentes los distinguirían mejor de los riesgosos."
-     ]
-    ],
-    "pierden": [
-     [
-      "Entidades públicas que depositaron en Ueno",
-      "Confiaron en notas altas y ahora tienen fondos atrapados."
-     ],
-     [
-      "Calificadoras locales",
-      "Su credibilidad queda en duda."
-     ],
-     [
-      "Contribuyentes",
-      "Las pérdidas de entes públicos terminan afectando al presupuesto."
-     ]
-    ],
-    "corto": "Probables investigaciones a las calificadoras y revisión de dónde depositan sus fondos las entidades públicas.",
-    "largo": "Reglas más claras (límites por banco, más supervisión de calificadoras) pueden reducir el riesgo, aunque tienen costos de control.",
-    "supuestos": [
-     "Que las notas hayan influido en las decisiones de las entidades, algo que los datos no prueban por sí solos"
-    ],
-    "conclusion": "Las calificadoras reducen la falta de información, pero si dependen del pago del calificado pueden fallar; el caso Ueno muestra que hacen falta supervisión y límites para concentrar fondos públicos en un solo banco."
-   },
-   "foto": "bolsa-1"
-  },
-  {
    "id": "tpm-noviembre",
    "fecha": "2026-11-20",
    "medio": "La Nación",
@@ -8480,151 +8801,37 @@
    "foto": "oficinas-3"
   },
   {
-   "id": "ueno-vinculadas",
-   "fecha": "2026-11-20",
-   "medio": "ABC Color",
-   "url": "https://www.abc.com.py/economia/2026/11/20/administracion-estatal-de-firmas-vinculadas-a-ueno-el-alcance-del-proyecto-que-impulsa-el-ejecutivo/",
-   "titulo": "El Gobierno quiere administrar por 8 meses las empresas ligadas a Ueno",
-   "unidad": "micro",
-   "tema": "2.7",
-   "kc": "intervencion",
-   "inst": [
-    "mef"
-   ],
-   "resumen": "El Poder Ejecutivo mandó al Senado un proyecto de ley para poner bajo administración temporal del Estado a las empresas del mismo grupo que Ueno Bank, por un máximo de ocho meses. Según ABC Color, el Estado podría nombrar administradores, desplazar a los directivos actuales, controlar las operaciones y autorizar la venta de activos, con tasación independiente y convocatoria pública. El proyecto ingresó el 13 de noviembre (Mensaje N° 432), lo firman el presidente Pedro Alliana y los ministros Óscar Lovera (Economía) y Marco Riquelme (Industria y Comercio), y fue enviado a cuatro comisiones del Senado; según el diario, empresarios y economistas ya lo cuestionan.",
-   "contexto": "El Ejecutivo argumenta que la ley de resolución bancaria (Ley 2334/03) solo trata al banco y no dice nada de las otras empresas de su grupo económico. Cuando un banco cae, sus empresas vinculadas pueden seguir funcionando, vender activos o mover dinero antes de que se sepa cuánto deben, y eso perjudica a los acreedores y a los trabajadores. La intervención busca proteger el valor de esas empresas para que se puedan vender o seguir operando. Pero también es una intervención fuerte en la propiedad privada: si el Estado administra mal o la regla parece arbitraria, puede bajar la confianza de los inversores. Es un buen caso para evaluar cuándo conviene que el Gobierno intervenga en un mercado.",
-   "datos": [
-    [
-     "8 meses",
-     "Plazo máximo de la administración estatal temporal"
-    ],
-    [
-     "48 horas",
-     "Plazo para que los antiguos directivos entreguen libros y claves"
-    ],
-    [
-     "10 días hábiles",
-     "Plazo mínimo para presentar ofertas por los activos"
-    ],
-    [
-     "4",
-     "Comisiones del Senado que estudian el proyecto"
-    ]
-   ],
-   "clave": [
-    "8 meses",
-    "de administración estatal de las empresas del grupo Ueno"
-   ],
-   "fig": {
-    "k": "barras",
-    "u": "días",
-    "rows": [
-     [
-      "Entregar libros y claves",
-      2
-     ],
-     [
-      "Publicar la convocatoria",
-      3
-     ],
-     [
-      "Mínimo para ofertas (hábiles)",
-      10,
-      1
-     ],
-     [
-      "Respuesta de BCP, MEF y Registros (hábiles)",
-      5
-     ]
-    ]
-   },
-   "cap": "Plazos que fija el proyecto de administración temporal de las empresas vinculadas a Ueno, según ABC Color (20 nov).",
-   "pasos": [
-    "Ueno Bank cae y el BCP lo pone en resolución",
-    "Sus empresas vinculadas siguen operando sin una regla clara",
-    "El Ejecutivo propone que el Estado las administre hasta 8 meses",
-    "Los activos se venden con tasación independiente y concurso público",
-    "Objetivo: proteger el valor para acreedores y trabajadores, con el riesgo de una intervención mal diseñada"
-   ],
-   "conceptos": [
-    [
-     "Intervención del gobierno",
-     "Acción del Estado para cambiar el resultado de un mercado."
-    ],
-    [
-     "Fallo del gobierno",
-     "Cuando la intervención del Estado empeora la asignación de recursos."
-    ],
-    [
-     "Derechos de propiedad",
-     "Reglas que dicen quién decide sobre un bien y quién recibe sus beneficios."
-    ],
-    [
-     "Grupo económico",
-     "Conjunto de empresas con los mismos dueños o controladores."
-    ]
-   ],
-   "diagramas": [],
-   "rel": [
-    "ueno-deficit",
-    "mtess-ueno",
-    "ueno-devolucion"
-   ],
-   "pregunta": {
-    "q": "¿Qué riesgo tiene que el Estado administre empresas privadas ligadas a un banco quebrado?",
-    "opts": [
-     "Un fallo del gobierno: puede administrar mal o asustar a los inversores",
-     "Que suba la tasa del BCP automáticamente",
-     "Que desaparezca la garantía de depósitos",
-     "Ninguno: el Estado siempre administra mejor"
-    ],
-    "ok": 0,
-    "fb": "La intervención puede proteger el valor de las empresas, pero si el Estado decide mal o la regla parece arbitraria, se produce un fallo del gobierno y cae la confianza."
-   },
-   "evaluacion": {
-    "ganan": [
-     [
-      "Acreedores de Ueno",
-      "Se evita que el valor de las empresas del grupo se pierda o se saque antes de la venta."
-     ],
-     [
-      "Trabajadores de las empresas vinculadas",
-      "La administración temporal puede mantenerlas funcionando."
-     ]
-    ],
-    "pierden": [
-     [
-      "Dueños y directivos actuales",
-      "Pierden el control de sus empresas durante hasta ocho meses."
-     ],
-     [
-      "Clima de inversión",
-      "Empresarios y economistas cuestionan la medida, según ABC Color; una regla percibida como arbitraria sube el riesgo de invertir."
-     ]
-    ],
-    "corto": "Si el Congreso lo aprueba, el Estado toma el control de las empresas y empieza a vender activos por concurso.",
-    "largo": "Puede dejar un procedimiento claro para futuras quiebras bancarias, o un precedente de intervención que asuste a los inversores si se aplica mal.",
-    "supuestos": [
-     "Que los administradores sean idóneos e independientes.",
-     "Que las ventas sean transparentes y al mejor precio.",
-     "Que la ley se aplique solo a empresas realmente vinculadas."
-    ],
-    "conclusion": "La ley llena un vacío real de la regulación bancaria, pero su éxito depende de la calidad de la administración estatal: sin controles, el remedio puede convertirse en un fallo del gobierno."
-   },
-   "foto": "ley-2"
-  },
-  {
    "id": "dolar-6600",
-   "fecha": "2026-11-20",
+   "fecha": "2026-12-30",
    "medio": "La Tribuna",
    "url": "https://www.latribuna.com.py/negocios/economia/2026/11/08/dolar-a-gs-6600-la-crisis-obliga-a-revisar-las-previsiones/",
-   "titulo": "El dólar saltó a G. 6.600, bajó a G. 6.150 y vuelve a G. 6.400",
+   "titulo": "El dólar salta más de 140 guaraníes en un día, a horas de cerrar el año",
    "unidad": "global",
    "tema": "4.5",
    "kc": "cambio",
-   "resumen": "El viernes 6 de noviembre la tabla de la DNIT registró el dólar a G. 6.507,73 y Bloomberg midió una suba semanal de 9,03 %. El lunes 9, según ABC Color, el promedio de las casas de cambio bajó de G. 6.600 a G. 6.300 y el interbancario del BCP cerró en G. 6.226; en lo que va de noviembre el dólar sube 5,8 %. En octubre, los analistas encuestados por el BCP esperaban G. 5.850 para noviembre. El martes 10, según RDN, la venta bajó a G. 6.200 en algunas casas de cambio; el sector lo atribuye al pago de depósitos de Ueno, aunque los importadores siguen comprando dólares para las ventas de fin de año. El viernes 13, según Última Hora, la mayoría de las casas de cambio de Asunción vendía a G. 6.150 y compraba a G. 5.900; en el mercado bancario el dólar oscilaba entre G. 6.200 y G. 6.250. Según Última Hora, el dólar cerró la semana en G. 6.150 en el mercado minorista, 450 puntos menos que el pico; antes de la crisis, el 2 de noviembre, estaba en G. 5.950. El presidente de la Asociación de Casas de Cambio, Emil Mendoza, prevé una leve suba hasta fin de año. El lunes 16, según ABC Color, el dólar repuntó levemente: G. 6.241 en el interbancario y por debajo de G. 6.200 en el mercado minorista; frente a hace un año (unos G. 7.060), el guaraní sigue 12 % más fuerte. El riesgo país se mantiene entre 131 y 134 puntos básicos. El viernes 20, según Última Hora, el dólar retomó la suba y cerró la semana entre G. 6.350 y G. 6.400 en algunas casas de cambio; antes de la crisis estaba por debajo de G. 5.800.",
-   "contexto": "Las expectativas se forman con la información disponible; una crisis inesperada las deja atrás en días. El economista Aníbal Insfrán explicó a ABC Color que no faltan dólares: lo que subió fue la demanda, porque personas y empresas buscaron una moneda más segura. Según ABC, la calma del lunes llegó con el pago a los ahorristas y la resolución de la crisis política, aunque los importadores siguen comprando dólares para las ventas de fin de año. Un dólar más caro encarece las deudas en dólares y los productos importados; Insfrán sugiere además revisar el dólar de G. 6.458 que usa el Presupuesto 2027. Según La Nación (10 nov), la Cámara de Supermercados descartó subas inmediatas de precios porque gran parte de la mercadería para las fiestas se compró con un dólar más bajo. Emil Mendoza, presidente de la Asociación de Casas de Cambio, dijo a Última Hora que el ingreso de dólares del exterior a cada casa de cambio bajó de US$ 200.000-500.000 por día a US$ 20.000-30.000, porque inversores extranjeros retiran fondos de la bolsa: menos oferta de dólares sostiene su precio, y él prevé una leve suba hasta fin de año salvo que vuelva la confianza. Gustavo Cohener, gerente de Estadísticas Económicas del BCP, explicó a Última Hora que ante un choque la gente se refugia en el dólar; el BCP no busca fijar la cotización, pero sí evitar movimientos bruscos.",
+   "resumen": "El martes 29 de diciembre el dólar interbancario abrió en G. 6.185 y cerró en G. 6.328, una suba de unos 143 guaraníes (2,3 %) tras varios días de calma; en las casas de cambio se vendía a G. 6.280, contra G. 6.150 el lunes (La Nación). Un día antes acumulaba una baja de 4,59 % desde el pico de noviembre (MarketData). Así llegó hasta aquí: el viernes 6 de noviembre la tabla de la DNIT registró el dólar a G. 6.507,73 y Bloomberg midió una suba semanal de 9,03 %. El lunes 9, según ABC Color, el promedio de las casas de cambio bajó de G. 6.600 a G. 6.300 y el interbancario del BCP cerró en G. 6.226; en lo que va de noviembre el dólar sube 5,8 %. En octubre, los analistas encuestados por el BCP esperaban G. 5.850 para noviembre. El martes 10, según RDN, la venta bajó a G. 6.200 en algunas casas de cambio; el sector lo atribuye al pago de depósitos de Ueno, aunque los importadores siguen comprando dólares para las ventas de fin de año. El viernes 13, según Última Hora, la mayoría de las casas de cambio de Asunción vendía a G. 6.150 y compraba a G. 5.900; en el mercado bancario el dólar oscilaba entre G. 6.200 y G. 6.250. Según Última Hora, el dólar cerró la semana en G. 6.150 en el mercado minorista, 450 puntos menos que el pico; antes de la crisis, el 2 de noviembre, estaba en G. 5.950. El presidente de la Asociación de Casas de Cambio, Emil Mendoza, prevé una leve suba hasta fin de año. El lunes 16, según ABC Color, el dólar repuntó levemente: G. 6.241 en el interbancario y por debajo de G. 6.200 en el mercado minorista; frente a hace un año (unos G. 7.060), el guaraní sigue 12 % más fuerte. El riesgo país se mantiene entre 131 y 134 puntos básicos. El viernes 20, según Última Hora, el dólar retomó la suba y cerró la semana entre G. 6.350 y G. 6.400 en algunas casas de cambio; antes de la crisis estaba por debajo de G. 5.800.",
+   "contexto": "La Nación no explica la causa del salto del 29 de diciembre, así que conviene ser prudente: en los últimos días del año hay menos operaciones y unas pocas compras grandes pueden mover mucho el precio, pero eso es una hipótesis. Lo que sí muestra es que el tipo de cambio flota y puede moverse rápido sin una crisis bancaria nueva. Sobre lo ocurrido en noviembre: las expectativas se forman con la información disponible; una crisis inesperada las deja atrás en días. El economista Aníbal Insfrán explicó a ABC Color que no faltan dólares: lo que subió fue la demanda, porque personas y empresas buscaron una moneda más segura. Según ABC, la calma del lunes llegó con el pago a los ahorristas y la resolución de la crisis política, aunque los importadores siguen comprando dólares para las ventas de fin de año. Un dólar más caro encarece las deudas en dólares y los productos importados; Insfrán sugiere además revisar el dólar de G. 6.458 que usa el Presupuesto 2027. Según La Nación (10 nov), la Cámara de Supermercados descartó subas inmediatas de precios porque gran parte de la mercadería para las fiestas se compró con un dólar más bajo. Emil Mendoza, presidente de la Asociación de Casas de Cambio, dijo a Última Hora que el ingreso de dólares del exterior a cada casa de cambio bajó de US$ 200.000-500.000 por día a US$ 20.000-30.000, porque inversores extranjeros retiran fondos de la bolsa: menos oferta de dólares sostiene su precio, y él prevé una leve suba hasta fin de año salvo que vuelva la confianza. Gustavo Cohener, gerente de Estadísticas Económicas del BCP, explicó a Última Hora que ante un choque la gente se refugia en el dólar; el BCP no busca fijar la cotización, pero sí evitar movimientos bruscos.",
    "datos": [
+    [
+     "G. 6.185 → 6.328",
+     "Apertura y cierre del dólar interbancario el 29 de diciembre (La Nación)"
+    ],
+    [
+     "G. 6.293,65",
+     "Cotización acumulada de esa jornada"
+    ],
+    [
+     "G. 6.280",
+     "Venta en casas de cambio el 29 de diciembre; el lunes, G. 6.150"
+    ],
+    [
+     "G. 5.694",
+     "Mínimo del interbancario en 2026 citado por MarketData (9 oct)"
+    ],
+    [
+     "US$ 27,4 M",
+     "Dólares que vendió el BCP el 5 y 6 de noviembre (MarketData)"
+    ],
     [
      "G. 6.350–6.400",
      "Venta en algunas casas de cambio (20 nov)"
@@ -8695,39 +8902,39 @@
     ]
    ],
    "clave": [
-    "G. 6.400",
-    "tras bajar a G. 6.150"
+    "+143",
+    "guaraníes subió el dólar en la jornada del 29 de diciembre"
    ],
    "fig": {
     "k": "barras",
     "u": "G. por US$",
     "rows": [
      [
-      "Esperado nov",
-      5850
+      "9 oct (mínimo)",
+      5694
      ],
      [
-      "Casas de cambio 6 nov",
-      6600,
+      "6 nov (Ueno)",
+      6480
+     ],
+     [
+      "28 dic",
+      6183
+     ],
+     [
+      "29 dic (cierre)",
+      6328,
       1
-     ],
-     [
-      "Casas de cambio 9 nov",
-      6300
-     ],
-     [
-      "Interbancario BCP 9 nov",
-      6226
      ]
     ]
    },
-   "cap": "Lo que esperaban los analistas en la encuesta del BCP de octubre frente a las cotizaciones del 6 y 9 de noviembre (ABC Color).",
+   "cap": "Dólar en el mercado interbancario: del mínimo de octubre al pico de la crisis de Ueno y al salto del 29 de diciembre (MarketData y La Nación).",
    "pasos": [
-    "La crisis aumenta la demanda de dólares como refugio",
-    "Más oferta de guaraníes: el guaraní se deprecia",
-    "Se devuelven depósitos y baja la incertidumbre: la demanda de dólares se modera",
-    "El dólar retrocede de G. 6.600 a G. 6.300",
-    "Lo que quedó de la suba encarece deudas y productos en dólares"
+    "En un mercado con pocas operaciones, alguien necesita muchos dólares",
+    "Se ofrecen más guaraníes para comprarlos",
+    "El guaraní se deprecia en pocas horas",
+    "Suben el costo de las importaciones y las cuotas en dólares",
+    "Si el movimiento es pasajero, la cotización vuelve; si no, llega a los precios"
    ],
    "conceptos": [
     [
@@ -8791,18 +8998,28 @@
       "Los productos importados se encarecen."
      ]
     ],
-    "corto": "El dólar se calma, pero sigue por encima de lo esperado: cuotas en dólares más caras y presión sobre los precios.",
-    "largo": "Si la confianza en el BCP se recupera, parte del salto puede revertirse; si no, podría verse afectada la calificación del país, según Insfrán.",
+    "corto": "Quien tiene que pagar importaciones o cuotas en dólares en estos días gasta más; un solo día no alcanza para hablar de una nueva tendencia.",
+    "largo": "El mercado espera un dólar de G. 6.500 para fines de 2027 (MarketData). Si la suba es gradual, las empresas pueden adaptarse; si es brusca, encarece deudas y precios.",
     "supuestos": [
-     "Que la cotización siga bajando: las previsiones son muy inciertas",
-     "Que las nuevas autoridades del BCP actúen rápido, como pide Insfrán"
+     "Que el salto no se deba a un hecho nuevo y todavía desconocido",
+     "Que el BCP siga interviniendo solo para suavizar movimientos bruscos"
     ],
-    "conclusion": "En una crisis las expectativas cambian rápido; endeudarse en una moneda distinta de la que se gana es un riesgo."
+    "conclusion": "Un salto así beneficia a exportadores y perjudica a quien debe en dólares. Antes de hablar de tendencia hay que ver qué pasa en enero, cuando el mercado vuelva a su ritmo normal."
    },
    "inst": [
     "bcp"
    ],
    "mas": [
+    [
+     "La Nación",
+     "https://lanacion.com.py/negocios_edicion_impresa/2026/12/30/clientes-podran-saber-detalles-de-deudas-via-sitio-de-consultas",
+     "2026-12-30"
+    ],
+    [
+     "MarketData",
+     "https://marketdata.com.py/noticias/dolar-interbancario-retrocede-hasta-g-6-183-pero-el-mercado-proyecta-una-cotizacion-de-g-6-500-para-2027-158077/",
+     "2026-12-29"
+    ],
     [
      "ABC Color",
      "https://www.abc.com.py/negocios/2026/11/09/tras-turbulenta-semana-mercado-vuelve-a-estabilizarse-y-dolar-baja-a-g-6300/",
@@ -8855,168 +9072,6 @@
     ]
    ],
    "foto": "dolar-1"
-  },
-  {
-   "id": "mipymes-fogapy",
-   "fecha": "2026-11-20",
-   "medio": "ABC Color",
-   "url": "https://www.abc.com.py/edicion-impresa/suplementos/economico/2026/11/15/mipymes-tendal-de-heridos-por-crisis/",
-   "titulo": "Las mipymes venden hasta 35 % menos y la AFD lanza créditos de apoyo",
-   "unidad": "macro",
-   "tema": "3.6",
-   "kc": "intervencion",
-   "inst": [
-    "mef"
-   ],
-   "sector": [
-    "comercio"
-   ],
-   "resumen": "La Federación de Mipymes (Fedemipymes) pidió crear una mesa de trabajo con el Gobierno y los bancos y lanzar un «Fogapy 2»: créditos garantizados para capital de trabajo con 6 meses de gracia, como en la pandemia. Según el gremio, la crisis de Ueno dejó congelados más de US$ 1.200 millones del sector privado y ya se perdieron más de 5.000 empleos. El 17 de noviembre, Eugenio Caje, de la Asociación de Importadores y Comerciantes (Asimcopar), dijo a ABC Color que hoy entra apenas el 10 % de los contenedores de antes porque las pymes perdieron su capital de trabajo, y advirtió sobre una posible recesión. El gremio pidió un préstamo puente y un sistema de garantías similar al Fogapy; el viceministro de Comercio, Alberto Sborovsky, se comprometió a elevar el pedido. El 20 de noviembre, la AFD anunció un programa de hasta G. 50.000 millones para mipymes con ventas de hasta G. 10.000 millones al año: hasta G. 350 millones por empresa, en guaraníes, con plazos de hasta 36 meses (capital operativo) o 60 meses (refinanciación), hasta seis meses de gracia y posible garantía del Fogapy. Según Luis Tavella, presidente de Fedemipymes, en las dos primeras semanas de la crisis la facturación de las mipymes cayó en promedio entre 30 % y 35 % (Última Hora).",
-   "contexto": "Muchas pequeñas empresas usaban Ueno para su capital operativo y sus líneas de crédito; el Fondo de Garantía devuelve hasta G. 228 millones por titular, así que montos mayores siguen sin liquidez. Sin ese dinero no pueden comprar mercadería para fin de año, y en diciembre tienen que pagar salarios y aguinaldos. Según Fedemipymes, el sector genera el 75 % del empleo, así que si frena puede caer la demanda agregada. El Fogapy es un fondo público que garantiza préstamos: el Estado asume parte del riesgo para que los bancos presten a quienes no tienen suficientes garantías. La propuesta involucra al MIC, al MEF, a la AFD y a Asoban. Tavella advirtió que en unos 40 días las empresas deben pagar salarios, aguinaldos y vacaciones; según él, los gremios grandes (supermercados, importadores, mayoristas) reportan caídas menores, de 3 % a 5 %, y los rubros de primera necesidad no bajaron. La tasa de los créditos de la AFD la fija cada banco, y los bancos pueden refinanciar hasta el 31 de marzo de 2027 a quienes tenían depósitos en Ueno al 2 de noviembre.",
-   "datos": [
-    [
-     "30-35 %",
-     "Caída de la facturación de las mipymes en las dos primeras semanas (Fedemipymes)"
-    ],
-    [
-     "G. 50.000 M",
-     "Programa de la AFD para mipymes"
-    ],
-    [
-     "G. 350 M",
-     "Máximo por empresa en el programa de la AFD"
-    ],
-    [
-     "6 meses",
-     "Periodo de gracia de los créditos de la AFD"
-    ],
-    [
-     "US$ 1.200 M+",
-     "Fondos del sector privado congelados en Ueno, según Fedemipymes"
-    ],
-    [
-     "5.000+",
-     "Empleos perdidos por la crisis, según el gremio"
-    ],
-    [
-     "G. 228 M",
-     "Máximo que devuelve el Fondo de Garantía por titular"
-    ],
-    [
-     "75 %",
-     "Parte del empleo que generan las mipymes, según Fedemipymes"
-    ],
-    [
-     "10 %",
-     "Contenedores que entran hoy frente a antes, según Asimcopar"
-    ],
-    [
-     "30 %+",
-     "Parte de las ventas anuales del comercio entre noviembre y mediados de enero"
-    ]
-   ],
-   "clave": [
-    "30-35 %",
-    "menos facturación de las mipymes"
-   ],
-   "fig": {
-    "k": "macro",
-    "mueve": "D",
-    "dir": -1
-   },
-   "cap": "Sin liquidez, las mipymes compran y contratan menos: la DA pasa de DA₁ a DA₂ y bajan la producción y el empleo. Un crédito garantizado busca evitar ese desplazamiento.",
-   "pasos": [
-    "Los fondos de las mipymes quedan congelados en Ueno",
-    "No pueden comprar mercadería ni pagar proveedores",
-    "Se cortan la cadena de pagos y el empleo",
-    "Caen el consumo y la inversión: la DA se desplaza a la izquierda",
-    "Un Fogapy 2 daría crédito para sostener la actividad"
-   ],
-   "conceptos": [
-    [
-     "Capital de trabajo",
-     "Dinero que una empresa necesita para operar día a día: mercadería, sueldos, proveedores."
-    ],
-    [
-     "Fondo de garantía (Fogapy)",
-     "Fondo público que respalda préstamos a pequeñas empresas para que los bancos les presten."
-    ],
-    [
-     "Cadena de pagos",
-     "Red de cobros y pagos entre empresas: si un eslabón no paga, afecta a los demás."
-    ],
-    [
-     "Multiplicador",
-     "Una caída inicial del gasto reduce el ingreso de otros y termina bajando más el PIB."
-    ]
-   ],
-   "diagramas": [
-    "da-oa-da",
-    "politica-fiscal"
-   ],
-   "rel": [
-    "consumo-cae",
-    "mtess-ueno",
-    "liquidez-tasas"
-   ],
-   "pregunta": {
-    "q": "¿Por qué un fondo público de garantía puede ayudar a que las mipymes consigan crédito?",
-    "opts": [
-     "Porque el Estado asume parte del riesgo de que el préstamo no se pague",
-     "Porque obliga al BCP a bajar la tasa",
-     "Porque elimina los impuestos de las mipymes",
-     "Porque devuelve todos los depósitos de Ueno"
-    ],
-    "ok": 0,
-    "fb": "Con la garantía pública, el banco pierde menos si la empresa no paga, así que está dispuesto a prestarle aunque tenga pocas garantías propias."
-   },
-   "evaluacion": {
-    "ganan": [
-     [
-      "Mipymes afectadas",
-      "Tendrían liquidez para operar en el fin de año."
-     ],
-     [
-      "Trabajadores de esas empresas",
-      "Se sostienen empleos, salarios y aguinaldos."
-     ]
-    ],
-    "pierden": [
-     [
-      "Estado y contribuyentes",
-      "Asumen el riesgo de los créditos que no se paguen."
-     ],
-     [
-      "Disciplina financiera",
-      "Si se rescata siempre, las empresas cuidan menos dónde ponen su dinero (riesgo moral)."
-     ]
-    ],
-    "corto": "Sin ayuda, menos ventas y empleos en diciembre; con el Fogapy 2, la DA caería menos.",
-    "largo": "Si las mipymes recuperan sus fondos, los créditos se pagan; si no, el Estado carga con pérdidas y aumenta el gasto público.",
-    "supuestos": [
-     "Las cifras de empleo y de fondos congelados son del gremio, no oficiales",
-     "Que el Gobierno tenga margen fiscal: el Presupuesto 2027 ya tiene un déficit alto"
-    ],
-    "conclusion": "Una garantía temporal puede evitar que un problema de liquidez se convierta en cierres y desempleo, pero debe estar bien focalizada para no agravar el déficit ni premiar el riesgo."
-   },
-   "mas": [
-    [
-     "ABC Color",
-     "https://www.abc.com.py/economia/2026/11/17/crisis-de-ueno-bank-asimcopar-pide-prestamo-puente-para-pymes-y-alerta-por-recesion/",
-     "2026-11-17"
-    ],
-    [
-     "Última Hora",
-     "https://www.ultimahora.com/afd-anuncia-creditos-de-hasta-g-350-millones-para-mipymes",
-     "2026-11-20"
-    ],
-    [
-     "Última Hora",
-     "https://www.ultimahora.com/mipymes-tuvieron-caida-de-hasta-35-en-facturacion-ante-crisis-y-preocupan-pagos-de-fin-de-ano",
-     "2026-11-20"
-    ]
-   ],
-   "foto": "ropa-1"
   },
   {
    "id": "gremios-pgn-recorte",
@@ -10851,6 +10906,10 @@
     [
      "2026-12-28",
      6183.16
+    ],
+    [
+     "2026-12-29",
+     6293.65
     ]
    ],
    "lee": "El guaraní se apreció casi todo el año, se depreció con fuerza en la primera semana de noviembre por la crisis de Ueno Bank y empezó a recuperarse el 9 de noviembre.",
@@ -10870,6 +10929,11 @@
      "2026-11-10",
      "El nuevo presidente del BCP anuncia que podría comprar dólares",
      "bcp-cambiaria"
+    ],
+    [
+     "2026-12-29",
+     "El dólar salta más de 140 guaraníes en el día, tras una semana de calma",
+     "dolar-6600"
     ]
    ]
   },
@@ -11198,14 +11262,14 @@
    ]
   },
   "2026-12-28": {
-   "titulo": "El agua llega a los costos: cemento, fletes y electricidad",
-   "texto": "La semana empieza con el río Paraguay en niveles récord y con la inundación metida en los costos de las empresas. La planta de cemento de Villeta para hasta el 5 de enero y en los comercios la bolsa cuesta hasta 39 % más que la referencia de enero, mientras el desvío de cargas encarece los fletes entre 15 % y 20 %. En Asunción se discute cuánto vale prevenir: un informe pide generadores para que la planta de agua no se quede sin luz. En las cuentas públicas, el Tesoro vendió otros G. 788.500 millones en Letras al 8,75 % y el gremio del comercio rechazó más deuda y más impuestos.",
+   "titulo": "El agua llega a los costos: combustible, cemento, fletes y empleo",
+   "texto": "La semana empezó con el río Paraguay en niveles récord y la inundación metida en los costos de las empresas. Hay siete puertos fuera de servicio, dos de los tres muelles de Petropar están bajo el agua, el cemento cuesta hasta 39 % más en los comercios y los fletes desviados suben entre 15 % y 20 %. El Ministerio de Trabajo ubicó a 12.182 trabajadores en zonas expuestas. En lo financiero, el dólar saltó más de 140 guaraníes el martes 29, el Tesoro vendió otros G. 788.500 millones en Letras e Itaipú está por quedar sin tarifa acordada para 2027.",
    "claves": [
     "cemento-inundacion",
-    "vinas-cue-generadores",
+    "combustibles-inundacion-stock",
+    "dolar-6600",
     "fletes-inundacion-importaciones",
-    "letras-tesoro-cierre-2026",
-    "reforma-impuestos-10-10-10"
+    "inundacion-empleo-expuesto"
    ]
   }
  },
@@ -11326,6 +11390,10 @@
     [
      "G. 943.950 M",
      "Costo de la política monetaria, enero-noviembre de 2026 (ABC Color, 25 dic)"
+    ],
+    [
+     "G. 5,71 billones",
+     "Promedio que los bancos dejaron en su Facilidad de Depósitos en noviembre (MarketData, 30 dic)"
     ]
    ],
    "agenda": [
@@ -11530,6 +11598,10 @@
     [
      "2026-12-23",
      "Informa que quedan 1.404 depositantes de Ueno con saldo pendiente (G. 5,43 billones) y una cuarta licitación en curso."
+    ],
+    [
+     "2026-12-29",
+     "Amplía la plataforma de consulta para clientes de Ueno: anticipos, depósitos transferidos, saldo pendiente y entidad que recibió cada deuda."
     ]
    ],
    "enlaces": [
@@ -11814,6 +11886,10 @@
     [
      "2026-12-28",
      "Coloca G. 788.500 millones (≈ US$ 128 M) en la segunda subasta de Letras del Tesoro, al 8,75 %."
+    ],
+    [
+     "2026-12-29",
+     "Paga la gratificación anual a 87.874 jubilados y pensionados de la Caja Fiscal; los pagos de diciembre suman unos US$ 828 millones (Última Hora)."
     ]
    ],
    "enlaces": [
@@ -11961,6 +12037,10 @@
     [
      "2026-12-28",
      "Prepara con el Registro Unificado Nacional los valores fiscales de los inmuebles para el impuesto inmobiliario de 2027 (ABC Color)."
+    ],
+    [
+     "2026-12-29",
+     "Con autoridades argentinas, acuerda medidas para despachar cerca de 30 % más de camiones por día en Encarnación (ABC Color)."
     ]
    ],
    "enlaces": [
@@ -12174,6 +12254,10 @@
     [
      "2026-12-22",
      "La Fiscalía imputa al extitular del IPS y a exconsejeros por colocar fondos en Ueno por encima de los límites legales; estima el perjuicio en unos US$ 516,4 millones (ABC Color)."
+    ],
+    [
+     "2026-12-29",
+     "Se conoce que aprobó contratos con cinco bancos (Itaú, GNB, Sudameris, Atlas y Continental) para pagar sus préstamos, que antes concentraba en Ueno (Última Hora)."
     ]
    ],
    "enlaces": [
@@ -12818,6 +12902,15 @@
     "fuente": "Última Hora"
    },
    {
+    "f": "2026-12-30",
+    "t": "Entra en vigor la norma europea contra la deforestación",
+    "d": "La Unión Europea exige probar que la soja, la carne y la madera no vienen de tierras deforestadas después de 2020.",
+    "tipo": "Región",
+    "tema": "4.2",
+    "url": "https://www.abc.com.py/economia/2026/12/30/reglamento-1115-entra-en-vigor-esta-preparada-la-soja-paraguaya-para-las-exigencias-de-la-ue",
+    "fuente": "ABC Color (30 dic 2026)"
+   },
+   {
     "f": "2026-12-31",
     "t": "Termina el periodo de la tarifa acordada de Itaipú",
     "d": "La tarifa de US$ 19,28 por kW-mes se acordó para 2024-2026; lo que siga depende de la revisión del Anexo C con Brasil.",
@@ -13236,12 +13329,16 @@
      "Litro de diésel común en Petropar (+48,6 % desde febrero)"
     ],
     [
-     "+21,7 %",
-     "Biodiésel comercializado ene-oct 2026 (110,49 M litros), según Biocap (Última Hora, 5 dic)"
+     "+18,3 %",
+     "Biodiésel vendido en el país y afuera, ene-nov 2026 (118,33 M litros; Biocap, MarketData, 30 dic)"
     ],
     [
      "US$ 263 M",
      "Préstamo de la CAF a la ANDE para la línea Emboscada–Horqueta (Última Hora, 25 dic)"
+    ],
+    [
+     "+85,8 %",
+     "Etanol exportado, ene-nov 2026 (220 M litros; Biocap, MarketData, 30 dic)"
     ]
    ],
    "graficos": [
@@ -13280,7 +13377,7 @@
      ]
     }
    ],
-   "fuente": "ABC Color (1 nov y 28 oct 2026); informe del IPPSE citado por ABC Color (19 oct 2026).",
+   "fuente": "ABC Color (1 nov y 28 oct 2026); informe del IPPSE citado por ABC Color (19 oct 2026). Biocap y MarketData (30 dic 2026).",
    "actores": [
     [
      "ANDE",
@@ -13659,7 +13756,8 @@
     "bonos-globales-2027",
     "dcr-crecimiento-2027",
     "reservas-diciembre-2026",
-    "extracciones-cajeros-nov"
+    "extracciones-cajeros-nov",
+    "fpd-liquidez-noviembre"
    ],
    "hitos": [
     [
@@ -14154,6 +14252,21 @@
      "2026-12-28",
      "Los fondos de la segunda y la tercera licitación siguen sin estar disponibles para los clientes.",
      "ueno-devolucion"
+    ],
+    [
+     "2026-12-29",
+     "El BCP amplía la plataforma para consultar depósitos y deudas; algunos clientes reclaman montos más altos.",
+     "ueno-devolucion"
+    ],
+    [
+     "2026-12-30",
+     "Las instituciones públicas cierran el año con casi el 90 % de sus depósitos no previsionales sin respaldo.",
+     "ueno-devolucion"
+    ],
+    [
+     "2026-12-30",
+     "Se conoce que en noviembre los bancos guardaron 69,1 % más dinero en el BCP que en octubre.",
+     "fpd-liquidez-noviembre"
     ]
    ]
   },
@@ -14435,6 +14548,11 @@
      "2026-12-28",
      "La Cámara de Comercio rechaza subir impuestos y endeudarse para gastos corrientes; pide reformar la Caja Fiscal.",
      "reforma-impuestos-10-10-10"
+    ],
+    [
+     "2026-12-30",
+     "El Foro Multisectorial rechaza nuevos impuestos y pide revisar las prioridades del gasto.",
+     "reforma-impuestos-10-10-10"
     ]
    ]
   },
@@ -14585,6 +14703,11 @@
      "2026-12-27",
      "DCR proyecta un dólar de entre G. 6.300 y G. 6.550 para diciembre de 2027.",
      "dcr-crecimiento-2027"
+    ],
+    [
+     "2026-12-29",
+     "El dólar interbancario sube de G. 6.185 a G. 6.328 en una jornada, tras varios días de calma.",
+     "dolar-6600"
     ]
    ]
   },
@@ -14625,7 +14748,8 @@
     "soja-inundacion-logistica",
     "ganado-inundacion-chaco",
     "exportacion-forestal-industria",
-    "alimentos-bebidas-valor-agregado"
+    "alimentos-bebidas-valor-agregado",
+    "eudr-soja-trazabilidad"
    ],
    "hitos": [
     [
@@ -14771,6 +14895,11 @@
      "2026-12-29",
      "Rediex informa US$ 518 millones en alimentos y bebidas exportados a noviembre, 12,1 % más.",
      "alimentos-bebidas-valor-agregado"
+    ],
+    [
+     "2026-12-30",
+     "Entra en vigor la norma europea que exige probar que la soja no viene de tierras deforestadas.",
+     "eudr-soja-trazabilidad"
     ]
    ]
   },
@@ -14802,7 +14931,11 @@
     "inundacion-hogares-pobreza",
     "fletes-inundacion-importaciones",
     "derrame-rio-astillero",
-    "vinas-cue-generadores"
+    "vinas-cue-generadores",
+    "combustibles-inundacion-stock",
+    "inundacion-empleo-expuesto",
+    "monitor-electrico-datos",
+    "tomate-precio-escasez"
    ],
    "hitos": [
     [
@@ -14932,6 +15065,31 @@
      "2026-12-29",
      "El exministro César Barreto cuestiona la falta de preparación ante El Niño.",
      "inundacion-hogares-pobreza"
+    ],
+    [
+     "2026-12-29",
+     "Dos de los tres muelles de Petropar quedan fuera de servicio y unas 50 embarcaciones esperan en Corrientes.",
+     "combustibles-inundacion-stock"
+    ],
+    [
+     "2026-12-29",
+     "Paraguay y Argentina acuerdan agilizar el cruce de camiones en Encarnación.",
+     "fletes-inundacion-importaciones"
+    ],
+    [
+     "2026-12-29",
+     "El Ministerio de Trabajo ubica a 12.182 trabajadores en zonas expuestas a la crecida.",
+     "inundacion-empleo-expuesto"
+    ],
+    [
+     "2026-12-29",
+     "VBC Energía estima que el apagón de diciembre costó entre US$ 400 y casi US$ 600 millones; no es un dato oficial.",
+     "monitor-electrico-datos"
+    ],
+    [
+     "2026-12-30",
+     "La carga de arena lavada pasa de G. 150.000 a G. 350.000 en origen.",
+     "cemento-inundacion"
     ]
    ]
   }
@@ -17142,7 +17300,7 @@
      3.0
     ],
     "oficial": true,
-    "extra": "El ministro Lovera confirmó 3,6 % el 22 de diciembre (Última Hora). Proyección del MEF para el cierre de 2026: entre 3,5 % y 3,6 % (en agosto era 3,2 %). Ingresos +1,4 % y gasto +9,7 %; déficit anualizado de G. 12,3 billones (≈ US$ 1.960 M). Para 2027 se proyecta 3,9 %.",
+    "extra": "El ministro Lovera confirmó 3,6 % el 22 de diciembre (Última Hora). Proyección del MEF para el cierre de 2026: entre 3,5 % y 3,6 % (en agosto era 3,2 %). Ingresos +1,4 % y gasto +9,7 %; déficit anualizado de G. 12,3 billones (≈ US$ 1.960 M). Para 2027 se proyecta 3,9 %. A noviembre, el déficit acumulado era 2,4 % del PIB y el anualizado, 3,1 % (ABC Color, 30 dic).",
     "fuente": "MEF, vía ABC Color (17 dic 2026)",
     "tema": "3.6",
     "link": "#miradas",
@@ -18559,8 +18717,8 @@
   }
  },
  "cambios": {
-  "fecha": "2026-12-29",
-  "hora": "08:56",
+  "fecha": "2026-12-30",
+  "hora": "07:08",
   "fuente": "Maxicambios (Asunción)",
   "url": "https://www.maxicambios.com.py/",
   "nota": "Precios de referencia de Maxicambios en Asunción, en guaraníes por cada unidad de moneda extranjera. Pueden variar entre casas de cambio, sucursales y a lo largo del día.",
@@ -18568,8 +18726,8 @@
    [
     "USD",
     "Dólar estadounidense",
-    5800,
-    6170
+    6000,
+    6300
    ],
    [
     "ARS",
@@ -18581,12 +18739,12 @@
     "BRL",
     "Real brasileño",
     1080,
-    1130
+    1150
    ],
    [
     "EUR",
     "Euro",
-    5800,
+    5900,
     6600
    ]
   ],
@@ -18801,6 +18959,11 @@
      "2026-12-29",
      5800,
      6170
+    ],
+    [
+     "2026-12-30",
+     6000,
+     6300
     ]
    ],
    "ARS": [
@@ -19011,6 +19174,11 @@
     ],
     [
      "2026-12-29",
+     3.0,
+     3.7
+    ],
+    [
+     "2026-12-30",
      3.0,
      3.7
     ]
@@ -19225,6 +19393,11 @@
      "2026-12-29",
      1080,
      1130
+    ],
+    [
+     "2026-12-30",
+     1080,
+     1150
     ]
    ],
    "EUR": [
@@ -19437,6 +19610,11 @@
      "2026-12-29",
      5800,
      6600
+    ],
+    [
+     "2026-12-30",
+     5900,
+     6600
     ]
    ]
   }
@@ -19446,6 +19624,11 @@
   "historia": "crisis-ueno",
   "etiqueta": "Especial Ueno",
   "cifras": [
+   [
+    "G. 2,243 bill.",
+    "Depósitos públicos no previsionales sin respaldo en Ueno, casi el 90 % (Última Hora, 30 dic)",
+    "ueno-devolucion"
+   ],
    [
     "G. 12,7 bill.",
     "Déficit de Ueno según el informe técnico del BCP (≈ US$ 2.019 M)",
@@ -19767,6 +19950,11 @@
     "Fiscalía (caso Conatel)",
     "Imputó al expresidente de la Conatel y a otras cinco personas por colocar G. 50.000 millones en Ueno; la Justicia aún debe resolver (5Días).",
     "ueno-devolucion"
+   ],
+   [
+    "Nicolás Pose (vocero de ahorristas)",
+    "Reclama información clara y un protocolo de atención entre el BCP y los bancos que recibieron las cuentas.",
+    "ueno-devolucion"
    ]
   ],
   "preguntas": [
@@ -19786,7 +19974,7 @@
    ],
    [
     "Qué falta",
-    "Quedan 1.404 depositantes con saldo pendiente, y el dinero de la segunda y la tercera licitación todavía no está disponible (28 de diciembre). Tampoco se sabe cuánto recuperarán quienes compraron bonos."
+    "Quedan 1.404 depositantes con saldo pendiente y la cuarta licitación está en adjudicación; el dinero de las anteriores todavía no está disponible para todos (30 de diciembre). Casi el 90 % de los depósitos públicos no previsionales sigue sin respaldo."
    ]
   ],
   "clave": [
@@ -19823,7 +20011,7 @@
   ]
  },
  "ia": {
-  "actualizado": "2026-12-29",
+  "actualizado": "2026-12-30",
   "recomendados": [
    {
     "id": "isc-diesel",
@@ -21507,11 +21695,11 @@
    },
    {
     "id": "cemento-inundacion",
-    "to": "Inundaciones frenan obras y provocan escasez de cemento",
-    "fo": "2026-12-24",
+    "to": "Cemento se encarece hasta 39% en el mercado y fabricantes denuncian especulación",
+    "fo": "2026-12-29",
     "e": 3,
     "niv": "Media",
-    "por": "Un mercado concreto con un choque de oferta y, a la vez, compras por adelantado. Permite construir un diagrama con dos desplazamientos y discutir la elasticidad.",
+    "por": "Un mercado concreto con una cifra clara: la fábrica no cambió su precio, pero el comercio cobra hasta 39 % más. Hay que relacionar la escasez con la conducta de los vendedores.",
     "kc": [
      [
       "escasez",
@@ -21519,18 +21707,18 @@
      ],
      [
       "intervencion",
-      "El Estado debe pagos al sector: ¿qué puede hacer para aliviarlo?"
+      "¿Debe el Estado controlar los precios o esperar a que vuelva la oferta?"
      ]
     ],
-    "dg": "Oferta y demanda: la oferta de cemento se desplaza a la izquierda y las expectativas empujan la demanda a la derecha.",
-    "ev": "Importar cemento, pagar la deuda a las constructoras o esperar a que baje el agua; elasticidad de la oferta en el corto y en el largo plazo.",
+    "dg": "Oferta y demanda: la oferta de cemento se desplaza a la izquierda y el precio final sube, aunque el precio de fábrica no cambie.",
+    "ev": "Controlar precios, facilitar la importación o recuperar la logística; elasticidad de la oferta en el corto y en el largo plazo.",
     "g": {
      "p": [
-      "¿Qué causas de la falta de cemento menciona el artículo?",
-      "¿Por qué comerciantes y constructoras compran más ahora?",
-      "¿Qué otro problema, además del agua, tienen las constructoras?"
+      "¿Qué causas de la suba menciona el artículo?",
+      "¿Qué responden las fábricas sobre sus propios precios?",
+      "¿Cuánto más cuesta hoy comprar 1.000 bolsas que en enero?"
      ],
-     "d": "De US$ 300 millones prometidos para noviembre y diciembre, se habían pagado US$ 46 millones.",
+     "d": "1.000 bolsas costaban G. 62,7 millones en enero y ahora pueden costar hasta G. 87 millones.",
      "a": [
       [
        "equilibrio-cambio",
@@ -21690,9 +21878,85 @@
       ]
      ]
     }
+   },
+   {
+    "id": "fonamipymes-2027",
+    "to": "Las mipymes encaran el 2027 con US$ 15 millones en fondos y el desafío de acceder al crédito",
+    "fo": "2026-12-30",
+    "e": 3,
+    "niv": "Media",
+    "por": "Una política concreta con cifras y un límite evidente: el fondo es muy chico para casi 500.000 empresas. Hay que relacionar crédito, informalidad y productividad.",
+    "kc": [
+     [
+      "intervencion",
+      "El Estado crea un fondo donde los bancos prestan poco: ¿corrige el problema?"
+     ],
+     [
+      "equidad",
+      "El crédito suele llegar menos a los negocios más pequeños."
+     ]
+    ],
+    "dg": "Políticas de oferta: si las mipymes producen más, la OALP se desplaza a la derecha.",
+    "ev": "Escala del fondo frente a la necesidad; crédito público o garantías para que presten los bancos; riesgo de sobreendeudar a microempresas.",
+    "g": {
+     "p": [
+      "¿De dónde viene el dinero del fondo y desde cuándo estaba previsto en la ley?",
+      "¿Qué obstáculos para conseguir crédito señalan el ministro y el gremio?",
+      "¿Qué peso tienen las mipymes en el empleo?"
+     ],
+     "d": "Las mipymes emplean a 2.460.186 personas, el 76,8 % de la población ocupada.",
+     "a": [
+      [
+       "politicas-oferta",
+       "Políticas de oferta"
+      ],
+      [
+       "oalp-aumento",
+       "Aumento de la OALP"
+      ]
+     ]
+    }
+   },
+   {
+    "id": "inundacion-empleo-expuesto",
+    "to": "Inundaciones exponen a 12.182 trabajadores en todo el país",
+    "fo": "2026-12-30",
+    "e": 2,
+    "niv": "Media",
+    "por": "Datos por sector y una distinción importante: estar expuesto no es perder el empleo. Hay que interpretar las cifras antes de sacar conclusiones.",
+    "kc": [
+     [
+      "bienestar",
+      "Conservar el puesto sin cobrar también afecta a los hogares."
+     ],
+     [
+      "cambio",
+      "Un hecho inesperado cambia la producción y el empleo en semanas."
+     ]
+    ],
+    "dg": "DA-OA de corto plazo: la OACP se desplaza a la izquierda, baja el PIB real y se necesita menos trabajo.",
+    "ev": "Subsidiar salarios, permitir suspensiones o ayudar a las empresas a mudarse; qué pasa con los trabajadores informales, que no están en el registro.",
+    "g": {
+     "p": [
+      "¿Qué sectores concentran más trabajadores expuestos?",
+      "¿Qué aclara el ministerio sobre el significado de estas cifras?",
+      "¿Qué pasaría si el río sube 50 centímetros más?"
+     ],
+     "d": "Desde el 1 de diciembre hubo diez solicitudes de suspensión de contratos, que comprenden a 499 trabajadores.",
+     "a": [
+      [
+       "oacp-desplaz",
+       "Desplazamientos de la OACP"
+      ],
+      [
+       "da-desplaz",
+       "Desplazamientos de la DA"
+      ]
+     ]
+    }
    }
   ],
-  "enlaces": "2026-12-29",
+  "enlaces": "2026-12-30",
   "reservas": "https://script.google.com/macros/s/AKfycbzXOrEyQdhJYrYTNBw5-G-DvkYBoUF6obGpfHGQMsS06-GmLXMW5z4EjEbcPj_3LqSouw/exec"
  }
 }

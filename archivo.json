@@ -1,5 +1,1258 @@
 [
  {
+  "id": "fondos-mutuos-ueno",
+  "fecha": "2026-12-01",
+  "medio": "ABC Color",
+  "url": "https://www.abc.com.py/economia/2026/12/01/rescate-de-fondos-mutuos-ueno-cuanto-valor-perdieron-las-inversiones-en-guaranies-y-en-dolares/",
+  "opinion": false,
+  "titulo": "Fondos mutuos de Ueno: quien rescate perderá 4,8 % en guaraníes y 7,9 % en dólares",
+  "unidad": "micro",
+  "tema": "2.10",
+  "kc": "eleccion",
+  "inst": [
+   "bolsa"
+  ],
+  "resumen": "Ueno AFPISA informó el valor de sus fondos mutuos para los rescates: la cuota del fondo Cash Dólares cayó 7,94 % desde el 2 de noviembre y la del Cash Guaraníes, 4,76 %. Quien tenía G. 10 millones recibiría G. 9.524.000 y quien tenía US$ 1.000, US$ 920, según ABC Color. Investor Casa de Bolsa venderá los títulos y pagará los rescates.",
+  "contexto": "Un fondo mutuo junta el ahorro de muchas personas y lo invierte en títulos (bonos, certificados de depósito). Muchos inversores lo veían casi como una cuenta de ahorro, pero no tiene la cobertura del Fondo de Garantía de Depósitos: si los títulos pierden valor, pierde el inversor. Es un caso de información asimétrica: la administradora sabía mejor que el ahorrista dónde estaba invertido el dinero y cuánto riesgo había. Los certificados de depósito y bonos se valuaron al 100 % gracias a la baja del encaje que dispuso el BCP para dar liquidez al mercado de valores.",
+  "datos": [
+   [
+    "−7,94 %",
+    "Variación de la cuota del fondo Cash Dólares desde el 2 de noviembre"
+   ],
+   [
+    "−4,76 %",
+    "Variación de la cuota del fondo Cash Guaraníes"
+   ],
+   [
+    "G. 9.524.000",
+    "Lo que recibe quien tenía G. 10 millones en Cash Guaraníes"
+   ],
+   [
+    "US$ 920",
+    "Lo que recibe quien tenía US$ 1.000 en Cash Dólares"
+   ],
+   [
+    "100 %",
+    "Valor nominal al que se valuaron CDA y bonos financieros"
+   ]
+  ],
+  "clave": [
+   "−7,94 %",
+   "fondo Cash Dólares de Ueno"
+  ],
+  "fig": {
+   "k": "barras",
+   "u": "%",
+   "rows": [
+    [
+     "Cash Dólares",
+     -7.94,
+     1
+    ],
+    [
+     "Cash Guaraníes",
+     -4.76,
+     0
+    ]
+   ]
+  },
+  "cap": "Variación del valor de la cuota de los dos fondos mutuos de Ueno AFPISA entre el 2 de noviembre y el rescate.",
+  "pasos": [
+   "Ueno Bank entra en resolución el 3 de noviembre",
+   "Los títulos de empresas ligadas al grupo pierden valor",
+   "Baja el valor de la cuota de los fondos mutuos",
+   "Los inversores que rescaten reciben menos de lo que pusieron",
+   "Investor Casa de Bolsa vende los títulos para pagar"
+  ],
+  "conceptos": [
+   [
+    "Fondo mutuo",
+    "Fondo que reúne el dinero de muchos inversores y lo invierte en títulos."
+   ],
+   [
+    "Información asimétrica",
+    "Una parte sabe más que la otra sobre la calidad o el riesgo de lo que se compra."
+   ],
+   [
+    "Riesgo de crédito",
+    "Posibilidad de que el emisor de un título no pague."
+   ],
+   [
+    "Liquidez",
+    "Facilidad para convertir un activo en dinero sin perder valor."
+   ]
+  ],
+  "diagramas": [
+   "bonos"
+  ],
+  "rel": [
+   "bonistas-ueno",
+   "encaje-ueno",
+   "ueno-devolucion",
+   "calificadoras-ueno"
+  ],
+  "pregunta": {
+   "q": "¿Por qué perdieron dinero los inversores de los fondos mutuos de Ueno, aunque existía un Fondo de Garantía?",
+   "opts": [
+    "Porque los fondos mutuos no son depósitos y no tienen esa garantía",
+    "Porque el BCP subió la tasa de interés",
+    "Porque el guaraní se apreció",
+    "Porque el Fondo de Garantía se quedó sin dinero"
+   ],
+   "ok": 0,
+   "fb": "El Fondo de Garantía cubre depósitos bancarios; un fondo mutuo es una inversión en títulos y su valor cae si los títulos pierden valor."
+  },
+  "evaluacion": {
+   "ganan": [
+    [
+     "Inversores que necesitan liquidez",
+     "Pueden rescatar su dinero ya, aunque con una pérdida acotada."
+    ],
+    [
+     "Casa de bolsa intermediaria",
+     "Cobra por vender los títulos y pagar los rescates."
+    ]
+   ],
+   "pierden": [
+    [
+     "Inversores de los fondos",
+     "Pierden entre 4,8 % y 7,9 % de su ahorro."
+    ],
+    [
+     "Mercado de valores",
+     "Cae la confianza en los fondos mutuos y en los títulos de empresas vinculadas."
+    ]
+   ],
+   "corto": "Los inversores eligen entre rescatar con pérdida o esperar a que los títulos recuperen valor; los intereses siguen corriendo.",
+   "largo": "El caso puede llevar a reglas más estrictas sobre en qué invierten los fondos y cómo informan el riesgo, y a una educación financiera que distinga depósitos de inversiones.",
+   "supuestos": [
+    "Que los CDA y bonos sigan valuados al 100 %.",
+    "Que la venta de títulos alcance para pagar los rescates.",
+    "Que no haya nuevas pérdidas en emisores vinculados al grupo."
+   ],
+   "conclusion": "La pérdida es menor que la de un colapso total gracias a la liquidez del BCP, pero deja una lección: más rendimiento implica más riesgo, y el ahorrista necesita información clara para elegir."
+  },
+  "foto": "bolsa-3"
+ },
+ {
+  "id": "consumo-cae",
+  "fecha": "2026-11-30",
+  "medio": "La Nación",
+  "url": "https://www.lanacion.com.py/negocios/2026/11/09/crisis-de-ueno-bank-pone-en-riesgo-el-repunte-de-ventas-en-diciembre-advierte-capasu/",
+  "mas": [
+   [
+    "La Nación",
+    "https://www.lanacion.com.py/negocios_edicion_impresa/2026/11/07/multitiendas-con-caida-del-70-en-ventas-y-perdidas-de-capital-operativo/",
+    "2026-11-07"
+   ],
+   [
+    "ABC Color",
+    "https://www.abc.com.py/economia/2026/11/09/ueno-bank-gobierno-analiza-opciones-financieras-para-empresas-afectadas-segun-mef/",
+    "2026-11-09"
+   ],
+   [
+    "5Días (editorial)",
+    "https://5dias.com.py/article/la-confianza-rota",
+    "2026-11-10"
+   ],
+   [
+    "Última Hora",
+    "https://www.ultimahora.com/multitiendas-reportan-aumento-del-uso-de-efectivo-al-70-de-las-operaciones",
+    "2026-11-13"
+   ],
+   [
+    "La Nación",
+    "https://www.lanacion.com.py/negocios/2026/11/18/efecto-ueno-mantiene-bajo-presion-las-ventas-y-el-abastecimiento-comercial-advierten-desde-asimcopar/",
+    "2026-11-18"
+   ],
+   [
+    "ABC Color",
+    "https://www.abc.com.py/economia/2026/11/20/ueno-bank-caida-de-ventas-golpea-al-mercadito-de-asuncion/",
+    "2026-11-20"
+   ],
+   [
+    "Última Hora",
+    "https://www.ultimahora.com/sector-gastronomico-sufre-caida-del-30-en-ventas-en-octubre",
+    "2026-11-20"
+   ],
+   [
+    "ABC Color",
+    "https://www.abc.com.py/economia/2026/11/21/ventas-en-supermercados-se-normalizan-tras-crisis-con-ueno-bank-afirma-capasu/",
+    "2026-11-21"
+   ],
+   [
+    "ABC Color",
+    "https://www.abc.com.py/economia/2026/11/21/gremio-advierte-que-clientes-siguen-yendo-a-restaurantes-pero-gastan-menos-tras-caso-ueno-bank/",
+    "2026-11-21"
+   ],
+   [
+    "La Nación",
+    "https://www.lanacion.com.py/negocios_edicion_impresa/2026/11/26/el-cierre-del-ente-bancario-genera-reduccion-de-30-en-los-eventos/",
+    "2026-11-26"
+   ],
+   [
+    "ABC Color",
+    "https://www.abc.com.py/economia/2026/11/26/ahorro-py-comercios-preparan-descuentos-con-campana-de-fin-de-ano-ante-incertidumbre-en-el-consumo/",
+    "2026-11-26"
+   ],
+   [
+    "Última Hora",
+    "https://www.ultimahora.com/comercios-y-proveedores-lanzan-descuentos-para-abaratar-canasta-basica",
+    "2026-11-30"
+   ]
+  ],
+  "titulo": "La crisis de Ueno frena el consumo: multitiendas venden hasta 70 % menos",
+  "unidad": "macro",
+  "tema": "3.2",
+  "kc": "cambio",
+  "sector": [
+   "comercio"
+  ],
+  "resumen": "Según La Nación, los socios de Asimcopar (importadores y comerciantes) reportan caídas de ventas de hasta 70 % en las multitiendas tras la caída de Ueno Bank. La Cámara de Supermercados (Capasu) dice que sus ventas cayeron cerca de 10 % en las primeras 72 horas y que unas 9.000 personas podrían quedar sin empleo entre trabajadores directos e indirectos del grupo. El 13 de noviembre, Asimcopar informó que sus ventas siguen 30 % abajo y que el efectivo pasó a ser el 70 % de los pagos; antes de la crisis cerca del 80 % de las compras se hacían con medios digitales (Última Hora). El 18 de noviembre, el presidente de Asimcopar, Eugenio Caje, dijo a La Nación que las ventas siguen entre 30 % y 40 % abajo, que 8 de cada 10 pagos se hacen en efectivo y que solo llega el 10 % de los unos 100 contenedores semanales habituales; el gremio pidió al MIC un préstamo puente. El 20 de noviembre, ABC Color describió el Mercadito de Asunción casi vacío: muchos clientes pagaban con tarjetas o transferencias de Ueno, ahora pagan en efectivo y el efectivo escasea; los vendedores dicen que no pueden bajar precios y tratan de no subirlos. Según Última Hora, el presidente de la Asociación de Restaurantes (Arpy), Oliver Gayet, estima que la gastronomía facturó 30 % menos en octubre que un año antes (20 % menos en septiembre) y que los primeros días de noviembre fueron peores, sobre todo en delivery. El 21 de noviembre, el presidente de Capasu, Gustavo Lezcano, dijo a ABC Color que las ventas de los supermercados volvieron a niveles normales, aunque rubros de ocio como las bebidas alcohólicas siguen rezagados; Gayet (Arpy) contó a ABC que la gente sigue saliendo a comer, pero gasta menos, y que las empresas reducen a la mitad lo que pagan por persona en eventos de fin de año. El 26 de noviembre, La Nación informó que la Asociación de Organizadores de Eventos (Aseppe) estima 30 % menos actividades en el corto plazo, con efectos hasta el primer trimestre de 2027, y que las agencias de viajes también venden menos. Ese día, el MIC y la Comampar lanzaron la campaña de descuentos «Ahorra PY», del 27 de noviembre al 11 de diciembre, con 21 comercios y más de 70 marcas, ante la incertidumbre en el consumo (ABC Color). El 30 de noviembre, el MIC y los gremios anunciaron descuentos en la canasta básica durante diciembre: por primera vez se suman los almaceneros (más de 50.000 despensas, más del 60 % del consumo masivo), del 14 al 27 de diciembre; los supermercados de Capasu harán «Oferta Porã» del 18 al 31, con descuentos de 15 % a 40 % en más de 200 productos, y la carne vacuna todavía no está incluida (Última Hora y ABC Color). El presidente de la UIP, Enrique Duarte, dijo que el consumo está «prácticamente recuperado».",
+  "contexto": "El consumo es el componente más grande de la demanda agregada. Cuando miles de familias no pueden usar sus ahorros por unos días y crece la incertidumbre, gastan menos y la DA se mueve a la izquierda. Según Capasu, las ventas empezaron a normalizarse a medida que el Fondo de Garantía de Depósitos devolvió el dinero a los pequeños ahorristas, pero el riesgo ahora es el desempleo: hasta octubre los supermercados crecían entre 8 % y 10 %, y en diciembre suelen vender entre 15 % y 20 % más que otros meses por el aguinaldo. Asimcopar advierte además que muchos comercios perdieron capital para reponer mercadería, y que la mitad de lo que venden las multitiendas lo producen mipymes nacionales.",
+  "datos": [
+   [
+    "Normal",
+    "Ventas de supermercados al 21 de noviembre, según Capasu (algunos rubros de ocio siguen bajos)"
+   ],
+   [
+    "−50 %",
+    "Gasto por persona en eventos empresariales de fin de año frente a 2025 (G. 250.000-400.000 el año pasado), según Arpy"
+   ],
+   [
+    "−30 %",
+    "Caída de la facturación de la gastronomía en octubre (Arpy)"
+   ],
+   [
+    "−30 a −40 %",
+    "Caída de ventas de los socios de Asimcopar (18 nov)"
+   ],
+   [
+    "10 %",
+    "Contenedores que llegan, de unos 100 por semana"
+   ],
+   [
+    "−30 %",
+    "Caída de ventas de los socios de Asimcopar (13 nov)"
+   ],
+   [
+    "70 %",
+    "Pagos en efectivo en las multitiendas; antes, 80 % eran digitales"
+   ],
+   [
+    "hasta 70 %",
+    "Caída de ventas que reportan socios de Asimcopar (multitiendas)"
+   ],
+   [
+    "≈10 %",
+    "Caída de ventas de supermercados en las primeras 72 horas (Capasu)"
+   ],
+   [
+    "8-10 %",
+    "Caída del volumen de ventas de supermercados, según Capasu (citado por 5Días, 10 nov)"
+   ],
+   [
+    "9.000",
+    "Personas que podrían quedar sin empleo, directos e indirectos (Capasu)"
+   ],
+   [
+    "15-20 %",
+    "Suba habitual de ventas de supermercados en diciembre"
+   ],
+   [
+    "50 %",
+    "Parte de los productos de las multitiendas hechos por mipymes nacionales"
+   ],
+   [
+    "−30 %",
+    "Caída prevista de los eventos en el corto plazo, según la Aseppe"
+   ],
+   [
+    "50.000+",
+    "Despensas que se suman por primera vez a la campaña de descuentos de diciembre"
+   ]
+  ],
+  "clave": [
+   "hasta 70 %",
+   "menos ventas en multitiendas"
+  ],
+  "fig": {
+   "k": "macro",
+   "mueve": "D",
+   "dir": -1
+  },
+  "cap": "Menos consumo por la incertidumbre y los ahorros retenidos: la DA se desplaza a la izquierda, baja el PIB real y presiona a la baja el nivel de precios.",
+  "pasos": [
+   "Ueno Bank es intervenido y sus clientes no pueden usar sus ahorros por unos días",
+   "La incertidumbre hace que las familias posterguen compras",
+   "Cae el consumo (C), el componente más grande de la DA",
+   "La DA se mueve a la izquierda: menos ventas y menos producción",
+   "Si se pierden empleos, cae el ingreso y el consumo baja otra vez (multiplicador)"
+  ],
+  "conceptos": [
+   [
+    "Demanda agregada (DA)",
+    "Gasto total en bienes y servicios: C + I + G + (X − M)."
+   ],
+   [
+    "Confianza del consumidor",
+    "Cuánto confían las familias en su futuro económico; si baja, gastan menos."
+   ],
+   [
+    "Efecto multiplicador",
+    "Una caída inicial del gasto reduce ingresos y provoca nuevas caídas del gasto."
+   ],
+   [
+    "Capital de trabajo",
+    "Dinero que una empresa usa para comprar mercadería y pagar gastos corrientes."
+   ]
+  ],
+  "diagramas": [
+   "da-oa-da",
+   "da-oa-oacp"
+  ],
+  "rel": [
+   "ueno-intervencion",
+   "ueno-devolucion",
+   "ventas-setiembre"
+  ],
+  "inst": [
+   "bcp"
+  ],
+  "pregunta": {
+   "q": "Tras la crisis bancaria, las familias gastan menos por la incertidumbre. ¿Qué pasa en el diagrama DA-OA a corto plazo?",
+   "opts": [
+    "La DA se mueve a la izquierda: baja el PIB real",
+    "La OACP se mueve a la izquierda: suben los precios",
+    "La DA se mueve a la derecha: sube el PIB real",
+    "No cambia nada porque el dinero se devuelve"
+   ],
+   "ok": 0,
+   "fb": "Menos consumo reduce la demanda agregada. La curva DA se desplaza a la izquierda y bajan la producción y el empleo a corto plazo."
+  },
+  "evaluacion": {
+   "ganan": [
+    [
+     "Comercios con buena liquidez",
+     "Pueden ganar clientes con promociones mientras sus competidores no reponen mercadería."
+    ],
+    [
+     "Medios de pago en efectivo",
+     "Según Capasu, parte de los consumidores podría volver al efectivo por desconfianza."
+    ]
+   ],
+   "pierden": [
+    [
+     "Multitiendas y mipymes proveedoras",
+     "Venden menos y perdieron capital para reponer mercadería."
+    ],
+    [
+     "Trabajadores del grupo vinculado a Ueno",
+     "Unas 9.000 personas podrían quedar sin empleo, según Capasu."
+    ],
+    [
+     "Comercio de fin de año",
+     "El repunte habitual de diciembre está en riesgo."
+    ]
+   ],
+   "corto": "Menos ventas en noviembre; parte se recupera a medida que se devuelven los depósitos.",
+   "largo": "Si la confianza vuelve y los despedidos se reubican, el consumo puede recuperar su ritmo; si no, el crecimiento de 2027 sería menor.",
+   "supuestos": [
+    "Que la devolución de depósitos siga sin problemas",
+    "Las cifras son de gremios y de los primeros días: falta una medición oficial"
+   ],
+   "conclusion": "La crisis golpeó primero la confianza y el consumo; el daño duradero depende del empleo y de cuán rápido vuelva la normalidad financiera."
+  },
+  "foto": "billetera-1"
+ },
+ {
+  "id": "ande-ueno",
+  "fecha": "2026-11-25",
+  "medio": "ABC Color",
+  "url": "https://www.abc.com.py/economia/2026/11/10/sosa-admite-que-la-ande-no-sabe-como-recuperar-sus-fondos-de-ueno-bank-y-que-habra-obras-postergadas/",
+  "mas": [
+   [
+    "La Nación",
+    "https://www.lanacion.com.py/negocios/2026/11/09/atome-afirma-que-cumple-contrato-y-que-apuesta-por-el-dialogo/",
+    "2026-11-09"
+   ],
+   [
+    "ABC Color",
+    "https://www.abc.com.py/economia/2026/11/10/ande-no-subira-la-tarifa-por-un-ano-y-alivia-a-afectados-por-ueno-bank/",
+    "2026-11-10"
+   ],
+   [
+    "ABC Color",
+    "https://www.abc.com.py/economia/2026/11/14/constructoras-electricas-temen-que-los-fondos-de-la-ande-atrapados-en-ueno-bank-frenen-las-obras/",
+    "2026-11-14"
+   ],
+   [
+    "Última Hora",
+    "https://www.ultimahora.com/usd-46-millones-de-capital-operativo-de-petropar-atrapados-en-ueno",
+    "2026-11-13"
+   ],
+   [
+    "La Nación",
+    "https://www.lanacion.com.py/negocios/2026/11/14/gremio-del-sector-electrico-plantea-que-ande-amplie-sus-fuentes-de-financiamiento/",
+    "2026-11-14"
+   ],
+   [
+    "Última Hora",
+    "https://www.ultimahora.com/ande-usd-68-millones-atrapados-en-ueno-amenazan-el-ritmo-de-obras-electricas-segun-cecoel",
+    "2026-11-22"
+   ],
+   [
+    "Última Hora",
+    "https://www.ultimahora.com/alarma-por-ueno-advierten-de-impacto-de-mas-de-usd-300-millones-en-el-sector-energetico",
+    "2026-11-24"
+   ]
+  ],
+  "titulo": "La ANDE tiene US$ 21 millones atrapados en Ueno y posterga obras",
+  "unidad": "macro",
+  "tema": "3.7",
+  "kc": "intervencion",
+  "sector": [
+   "energia"
+  ],
+  "resumen": "Félix Sosa volvió a la presidencia de la ANDE y, según ABC Color, admitió que no sabe cómo recuperará unos US$ 21 millones de un préstamo del BID que quedaron en Ueno Bank. Ese dinero financia la línea de 500 kV entre Itaipú y Villa Hayes y obras de 220 kV en el área metropolitana; algunas obras se postergarán y los pagos de G. 115.000 millones a proveedores se revisarán «caso por caso». El 22 de noviembre, Última Hora sumó que la ANDE busca con el BID alternativas para seguir financiando sus obras y que, según Cecoel, sus contratistas cobran entre seis y diez meses después de terminar los trabajos. El 24 de noviembre, según Última Hora, el exgerente técnico de la ANDE Fabián Cáceres estimó que la estatal perdió más de US$ 94 millones por operaciones con Ueno, cerca del 93 % provenientes de Itaipú y de organismos multilaterales; el experto en energía Victorio Oxilia sostuvo que el perjuicio para todo el sector energético puede superar los US$ 300 millones.",
+  "contexto": "Las líneas de transmisión son infraestructura: permiten usar más energía de Itaipú en el país y amplían la capacidad productiva a largo plazo, por eso son una política de oferta. Si se retrasan, la OALP crece más lento. Además, ABC Color recuerda que el contrato de potencia y la tarifa de Itaipú vencen el 31 de diciembre de 2026, y que la emisión de bonos de la ANDE quedó en pausa. En paralelo, según La Nación, la empresa Atome (proyecto de fertilizantes de US$ 665 millones en Villeta) notificó que da por terminado su contrato de energía con la ANDE a fines de 2026, aunque dice estar dispuesta a firmar uno nuevo. Según ABC Color (14 nov), la cámara de constructoras electromecánicas (Cecoel) teme que se frenen las obras: además de los US$ 21 millones del préstamo, hay una carta de crédito por casi US$ 47 millones para proveedores. La ANDE proyecta invertir US$ 614 millones en obras en 2027, 20 % más que en 2026. Otra empresa pública, Petropar, tiene US$ 46 millones de capital operativo atrapados en Ueno, según su presidente (Última Hora, 13 nov). Según La Nación (14 nov), Cecoel pide que la ANDE amplíe sus fuentes de financiamiento, incluidas alianzas público-privadas, y se queja de que los contratistas cobran entre 6 y 10 meses después de terminar las obras.",
+  "datos": [
+   [
+    "US$ 94 M+",
+    "Pérdida de la ANDE por Ueno, según el exgerente Fabián Cáceres"
+   ],
+   [
+    "US$ 300 M+",
+    "Perjuicio posible para el sector energético, según Victorio Oxilia"
+   ],
+   [
+    "US$ 21 M",
+    "Fondos de la ANDE que quedaron en Ueno Bank"
+   ],
+   [
+    "US$ 90 M+",
+    "Total de fondos de la ANDE retenidos en Ueno, según Sosa (10 nov)"
+   ],
+   [
+    "G. 115.000 M",
+    "Pagos a proveedores y contratistas que se revisarán"
+   ],
+   [
+    "500 kV",
+    "Línea Itaipú–Villa Hayes, aún en adjudicación"
+   ],
+   [
+    "140 MW",
+    "Primera licitación solar a gran escala anunciada para el Chaco"
+   ],
+   [
+    "31 dic 2026",
+    "Vencen el contrato de potencia y la tarifa de Itaipú"
+   ],
+   [
+    "US$ 47 M",
+    "Carta de crédito de la ANDE para proveedores internacionales comprometida en Ueno (Cecoel)"
+   ],
+   [
+    "US$ 614 M",
+    "Inversión en obras que proyecta la ANDE para 2027"
+   ],
+   [
+    "US$ 46 M",
+    "Capital operativo de Petropar atrapado en Ueno"
+   ],
+   [
+    "US$ 313 M",
+    "Parte de la inversión de 2027 que saldría de recursos propios de la ANDE (Cecoel, La Nación)"
+   ]
+  ],
+  "clave": [
+   "US$ 21 M",
+   "atrapados en Ueno Bank"
+  ],
+  "fig": {
+   "k": "oalp",
+   "s": 20
+  },
+  "cap": "La inversión en transmisión eléctrica desplaza la OALP a la derecha; si las obras se postergan, el desplazamiento es menor y llega más tarde.",
+  "pasos": [
+   "La ANDE depositó parte de un préstamo del BID en Ueno Bank",
+   "El banco es intervenido y el dinero queda retenido",
+   "La ANDE posterga obras y revisa pagos a contratistas",
+   "Se retrasa la línea de 500 kV que trae más energía de Itaipú",
+   "La capacidad productiva (OALP) crece más lento"
+  ],
+  "conceptos": [
+   [
+    "Políticas de oferta",
+    "Medidas que aumentan la capacidad productiva, como la inversión en infraestructura."
+   ],
+   [
+    "Infraestructura",
+    "Bienes de capital públicos (rutas, líneas eléctricas) que usan todas las empresas."
+   ],
+   [
+    "Empresa pública",
+    "Empresa del Estado; la ANDE es además un monopolio natural en distribución."
+   ],
+   [
+    "Contrato de compraventa de energía (PPA)",
+    "Acuerdo de largo plazo para comprar electricidad a un precio y plazo pactados."
+   ]
+  ],
+  "diagramas": [
+   "politicas-oferta",
+   "monopolio"
+  ],
+  "rel": [
+   "ande-tarifa",
+   "ueno-intervencion"
+  ],
+  "pregunta": {
+   "q": "¿Por qué el retraso de una línea de transmisión eléctrica afecta a la economía a largo plazo?",
+   "opts": [
+    "Porque frena el crecimiento de la capacidad productiva (OALP)",
+    "Porque baja la demanda agregada de inmediato",
+    "Porque sube la tasa de interés del BCP",
+    "Porque aprecia el guaraní"
+   ],
+   "ok": 0,
+   "fb": "La infraestructura eléctrica es una política de oferta: amplía la capacidad de producir. Si se retrasa, la OALP se mueve a la derecha más tarde y menos."
+  },
+  "evaluacion": {
+   "ganan": [
+    [
+     "Obras que se reorientan",
+     "Según Sosa, algunos recursos podrían ir a obras más urgentes."
+    ]
+   ],
+   "pierden": [
+    [
+     "Usuarios de electricidad",
+     "Las mejoras de transmisión llegan más tarde y puede haber cortes por falta de capacidad."
+    ],
+    [
+     "Proveedores y contratistas de la ANDE",
+     "Sus pagos quedan en revisión."
+    ],
+    [
+     "Empresas que necesitan energía",
+     "Inversiones intensivas en electricidad dependen de redes y contratos estables."
+    ]
+   ],
+   "corto": "Pagos en revisión, obras postergadas y emisión de bonos en pausa.",
+   "largo": "Si no se recuperan los fondos o se consigue otro financiamiento, la red crecerá más lento y será más difícil usar toda la energía de Itaipú.",
+   "supuestos": [
+    "Que no se consiga financiamiento alternativo pronto",
+    "El artículo no precisa qué obras se postergan"
+   ],
+   "conclusion": "El monto es chico frente al tamaño de la ANDE, pero muestra cómo una crisis bancaria puede frenar la inversión pública; la clave es recuperar los fondos y no detener la línea de 500 kV."
+  },
+  "foto": "torres-1"
+ },
+ {
+  "id": "calificadoras-ueno",
+  "fecha": "2026-11-21",
+  "medio": "Última Hora",
+  "url": "https://www.ultimahora.com/el-papel-clave-que-jugaron-las-calificadoras-en-el-deposito-de-fondos-publicos-en-ueno",
+  "titulo": "Las buenas notas de las calificadoras ayudaron a que el Estado depositara en Ueno",
+  "unidad": "micro",
+  "tema": "2.10",
+  "kc": "intervencion",
+  "inst": [
+   "mef",
+   "bolsa"
+  ],
+  "resumen": "Según datos del Informe de Bancos del MEF analizados por Última Hora, la parte de Ueno en los depósitos de las entidades públicas pasó de cerca de 2,7 % a 18,2 % en guaraníes y de cerca de 4 % a 22,9 % en dólares, entre enero de 2024 y septiembre de 2026. Tras las mejoras de nota de las calificadoras locales, la participación de Ueno en los certificados de depósito (CDA) subió unos 4,8 puntos en seis meses, y unos 8 puntos cuando pasó de A+py a AA-py. Tras la resolución, su nota bajó a Dpy.",
+  "contexto": "Las calificadoras de riesgo resuelven en parte un problema de información asimétrica: el depositante no sabe cuán sano está un banco y usa la nota como guía. Pero el análisis señala un conflicto de interés, porque el banco contrata y paga a quien lo califica. El abogado Óscar Tuma y el economista Sergio Sapena, citados por Última Hora, piden investigar esas evaluaciones y fiscalizar a las calificadoras. El diario aclara que los datos muestran la relación en el tiempo, pero no prueban por sí solos qué decidió cada institución pública.",
+  "datos": [
+   [
+    "18,2 %",
+    "Parte de Ueno en los depósitos públicos en guaraníes (sep. 2026; 2,7 % en ene. 2024)"
+   ],
+   [
+    "22,9 %",
+    "Parte de Ueno en los depósitos públicos en dólares (sep. 2026; 4 % en ene. 2024)"
+   ],
+   [
+    "+4,8 pp",
+    "Suba de su parte en los CDA públicos seis meses después de una mejora de nota"
+   ],
+   [
+    "+8 pp",
+    "Suba tras pasar de A+py a AA-py"
+   ],
+   [
+    "AApy",
+    "Nota local de Ueno desde marzo de 2026 (Solventa & Riskmétrica)"
+   ],
+   [
+    "Dpy",
+    "Nota tras el inicio de la resolución"
+   ]
+  ],
+  "clave": [
+   "22,9 %",
+   "de los depósitos públicos en dólares estaban en Ueno"
+  ],
+  "fig": {
+   "k": "barras",
+   "u": "%",
+   "rows": [
+    [
+     "Guaraníes, ene. 2024",
+     2.7
+    ],
+    [
+     "Guaraníes, sep. 2026",
+     18.2,
+     1
+    ],
+    [
+     "Dólares, ene. 2024",
+     4
+    ],
+    [
+     "Dólares, sep. 2026",
+     22.9,
+     1
+    ]
+   ]
+  },
+  "cap": "Parte de Ueno en los depósitos de las entidades públicas (Informe de Bancos del MEF, según Última Hora): creció muchas veces en menos de tres años.",
+  "pasos": [
+   "Los depositantes no pueden ver por dentro la salud de un banco (información asimétrica)",
+   "Usan la nota de las calificadoras como señal",
+   "El banco paga a la calificadora: puede haber conflicto de interés",
+   "Con mejores notas, más fondos públicos fueron a Ueno",
+   "Cuando apareció la insolvencia, la nota cayó a Dpy y los fondos quedaron atrapados"
+  ],
+  "conceptos": [
+   [
+    "Información asimétrica",
+    "Una parte sabe más que la otra; aquí, el banco sabe más que quien deposita."
+   ],
+   [
+    "Calificadora de riesgo",
+    "Empresa que evalúa la capacidad de pago de un banco o emisor y le pone una nota."
+   ],
+   [
+    "Conflicto de interés",
+    "Cuando quien debe evaluar a alguien depende de que ese alguien le pague."
+   ],
+   [
+    "Fallo de mercado",
+    "Situación en que el mercado libre no asigna bien los recursos; la falta de información es uno de ellos."
+   ]
+  ],
+  "diagramas": [
+   "bonos"
+  ],
+  "rel": [
+   "ips-ueno",
+   "ande-ueno",
+   "itaipu-tarifa-2027",
+   "bancos-felaban"
+  ],
+  "pregunta": {
+   "q": "¿Por qué que el banco pague a su calificadora puede ser un problema?",
+   "opts": [
+    "Porque puede crear un conflicto de interés y notas demasiado buenas",
+    "Porque las calificadoras no saben economía",
+    "Porque baja la tasa de interés del BCP",
+    "Porque obliga al Estado a depositar en ese banco"
+   ],
+   "ok": 0,
+   "fb": "Si la calificadora depende del pago del banco, puede tener incentivos para ser menos exigente. Por eso se pide supervisarlas."
+  },
+  "evaluacion": {
+   "ganan": [
+    [
+     "Supervisores y reguladores",
+     "El caso da argumentos para fiscalizar a las calificadoras y exigir más información."
+    ],
+    [
+     "Bancos con buena gestión",
+     "Notas más exigentes los distinguirían mejor de los riesgosos."
+    ]
+   ],
+   "pierden": [
+    [
+     "Entidades públicas que depositaron en Ueno",
+     "Confiaron en notas altas y ahora tienen fondos atrapados."
+    ],
+    [
+     "Calificadoras locales",
+     "Su credibilidad queda en duda."
+    ],
+    [
+     "Contribuyentes",
+     "Las pérdidas de entes públicos terminan afectando al presupuesto."
+    ]
+   ],
+   "corto": "Probables investigaciones a las calificadoras y revisión de dónde depositan sus fondos las entidades públicas.",
+   "largo": "Reglas más claras (límites por banco, más supervisión de calificadoras) pueden reducir el riesgo, aunque tienen costos de control.",
+   "supuestos": [
+    "Que las notas hayan influido en las decisiones de las entidades, algo que los datos no prueban por sí solos"
+   ],
+   "conclusion": "Las calificadoras reducen la falta de información, pero si dependen del pago del calificado pueden fallar; el caso Ueno muestra que hacen falta supervisión y límites para concentrar fondos públicos en un solo banco."
+  },
+  "foto": "bolsa-1"
+ },
+ {
+  "id": "mipymes-fogapy",
+  "fecha": "2026-11-20",
+  "medio": "ABC Color",
+  "url": "https://www.abc.com.py/edicion-impresa/suplementos/economico/2026/11/15/mipymes-tendal-de-heridos-por-crisis/",
+  "titulo": "Las mipymes venden hasta 35 % menos y la AFD lanza créditos de apoyo",
+  "unidad": "macro",
+  "tema": "3.6",
+  "kc": "intervencion",
+  "inst": [
+   "mef"
+  ],
+  "sector": [
+   "comercio"
+  ],
+  "resumen": "La Federación de Mipymes (Fedemipymes) pidió crear una mesa de trabajo con el Gobierno y los bancos y lanzar un «Fogapy 2»: créditos garantizados para capital de trabajo con 6 meses de gracia, como en la pandemia. Según el gremio, la crisis de Ueno dejó congelados más de US$ 1.200 millones del sector privado y ya se perdieron más de 5.000 empleos. El 17 de noviembre, Eugenio Caje, de la Asociación de Importadores y Comerciantes (Asimcopar), dijo a ABC Color que hoy entra apenas el 10 % de los contenedores de antes porque las pymes perdieron su capital de trabajo, y advirtió sobre una posible recesión. El gremio pidió un préstamo puente y un sistema de garantías similar al Fogapy; el viceministro de Comercio, Alberto Sborovsky, se comprometió a elevar el pedido. El 20 de noviembre, la AFD anunció un programa de hasta G. 50.000 millones para mipymes con ventas de hasta G. 10.000 millones al año: hasta G. 350 millones por empresa, en guaraníes, con plazos de hasta 36 meses (capital operativo) o 60 meses (refinanciación), hasta seis meses de gracia y posible garantía del Fogapy. Según Luis Tavella, presidente de Fedemipymes, en las dos primeras semanas de la crisis la facturación de las mipymes cayó en promedio entre 30 % y 35 % (Última Hora).",
+  "contexto": "Muchas pequeñas empresas usaban Ueno para su capital operativo y sus líneas de crédito; el Fondo de Garantía devuelve hasta G. 228 millones por titular, así que montos mayores siguen sin liquidez. Sin ese dinero no pueden comprar mercadería para fin de año, y en diciembre tienen que pagar salarios y aguinaldos. Según Fedemipymes, el sector genera el 75 % del empleo, así que si frena puede caer la demanda agregada. El Fogapy es un fondo público que garantiza préstamos: el Estado asume parte del riesgo para que los bancos presten a quienes no tienen suficientes garantías. La propuesta involucra al MIC, al MEF, a la AFD y a Asoban. Tavella advirtió que en unos 40 días las empresas deben pagar salarios, aguinaldos y vacaciones; según él, los gremios grandes (supermercados, importadores, mayoristas) reportan caídas menores, de 3 % a 5 %, y los rubros de primera necesidad no bajaron. La tasa de los créditos de la AFD la fija cada banco, y los bancos pueden refinanciar hasta el 31 de marzo de 2027 a quienes tenían depósitos en Ueno al 2 de noviembre.",
+  "datos": [
+   [
+    "30-35 %",
+    "Caída de la facturación de las mipymes en las dos primeras semanas (Fedemipymes)"
+   ],
+   [
+    "G. 50.000 M",
+    "Programa de la AFD para mipymes"
+   ],
+   [
+    "G. 350 M",
+    "Máximo por empresa en el programa de la AFD"
+   ],
+   [
+    "6 meses",
+    "Periodo de gracia de los créditos de la AFD"
+   ],
+   [
+    "US$ 1.200 M+",
+    "Fondos del sector privado congelados en Ueno, según Fedemipymes"
+   ],
+   [
+    "5.000+",
+    "Empleos perdidos por la crisis, según el gremio"
+   ],
+   [
+    "G. 228 M",
+    "Máximo que devuelve el Fondo de Garantía por titular"
+   ],
+   [
+    "75 %",
+    "Parte del empleo que generan las mipymes, según Fedemipymes"
+   ],
+   [
+    "10 %",
+    "Contenedores que entran hoy frente a antes, según Asimcopar"
+   ],
+   [
+    "30 %+",
+    "Parte de las ventas anuales del comercio entre noviembre y mediados de enero"
+   ]
+  ],
+  "clave": [
+   "30-35 %",
+   "menos facturación de las mipymes"
+  ],
+  "fig": {
+   "k": "macro",
+   "mueve": "D",
+   "dir": -1
+  },
+  "cap": "Sin liquidez, las mipymes compran y contratan menos: la DA pasa de DA₁ a DA₂ y bajan la producción y el empleo. Un crédito garantizado busca evitar ese desplazamiento.",
+  "pasos": [
+   "Los fondos de las mipymes quedan congelados en Ueno",
+   "No pueden comprar mercadería ni pagar proveedores",
+   "Se cortan la cadena de pagos y el empleo",
+   "Caen el consumo y la inversión: la DA se desplaza a la izquierda",
+   "Un Fogapy 2 daría crédito para sostener la actividad"
+  ],
+  "conceptos": [
+   [
+    "Capital de trabajo",
+    "Dinero que una empresa necesita para operar día a día: mercadería, sueldos, proveedores."
+   ],
+   [
+    "Fondo de garantía (Fogapy)",
+    "Fondo público que respalda préstamos a pequeñas empresas para que los bancos les presten."
+   ],
+   [
+    "Cadena de pagos",
+    "Red de cobros y pagos entre empresas: si un eslabón no paga, afecta a los demás."
+   ],
+   [
+    "Multiplicador",
+    "Una caída inicial del gasto reduce el ingreso de otros y termina bajando más el PIB."
+   ]
+  ],
+  "diagramas": [
+   "da-oa-da",
+   "politica-fiscal"
+  ],
+  "rel": [
+   "consumo-cae",
+   "mtess-ueno",
+   "liquidez-tasas"
+  ],
+  "pregunta": {
+   "q": "¿Por qué un fondo público de garantía puede ayudar a que las mipymes consigan crédito?",
+   "opts": [
+    "Porque el Estado asume parte del riesgo de que el préstamo no se pague",
+    "Porque obliga al BCP a bajar la tasa",
+    "Porque elimina los impuestos de las mipymes",
+    "Porque devuelve todos los depósitos de Ueno"
+   ],
+   "ok": 0,
+   "fb": "Con la garantía pública, el banco pierde menos si la empresa no paga, así que está dispuesto a prestarle aunque tenga pocas garantías propias."
+  },
+  "evaluacion": {
+   "ganan": [
+    [
+     "Mipymes afectadas",
+     "Tendrían liquidez para operar en el fin de año."
+    ],
+    [
+     "Trabajadores de esas empresas",
+     "Se sostienen empleos, salarios y aguinaldos."
+    ]
+   ],
+   "pierden": [
+    [
+     "Estado y contribuyentes",
+     "Asumen el riesgo de los créditos que no se paguen."
+    ],
+    [
+     "Disciplina financiera",
+     "Si se rescata siempre, las empresas cuidan menos dónde ponen su dinero (riesgo moral)."
+    ]
+   ],
+   "corto": "Sin ayuda, menos ventas y empleos en diciembre; con el Fogapy 2, la DA caería menos.",
+   "largo": "Si las mipymes recuperan sus fondos, los créditos se pagan; si no, el Estado carga con pérdidas y aumenta el gasto público.",
+   "supuestos": [
+    "Las cifras de empleo y de fondos congelados son del gremio, no oficiales",
+    "Que el Gobierno tenga margen fiscal: el Presupuesto 2027 ya tiene un déficit alto"
+   ],
+   "conclusion": "Una garantía temporal puede evitar que un problema de liquidez se convierta en cierres y desempleo, pero debe estar bien focalizada para no agravar el déficit ni premiar el riesgo."
+  },
+  "mas": [
+   [
+    "ABC Color",
+    "https://www.abc.com.py/economia/2026/11/17/crisis-de-ueno-bank-asimcopar-pide-prestamo-puente-para-pymes-y-alerta-por-recesion/",
+    "2026-11-17"
+   ],
+   [
+    "Última Hora",
+    "https://www.ultimahora.com/afd-anuncia-creditos-de-hasta-g-350-millones-para-mipymes",
+    "2026-11-20"
+   ],
+   [
+    "Última Hora",
+    "https://www.ultimahora.com/mipymes-tuvieron-caida-de-hasta-35-en-facturacion-ante-crisis-y-preocupan-pagos-de-fin-de-ano",
+    "2026-11-20"
+   ]
+  ],
+  "foto": "ropa-1"
+ },
+ {
+  "id": "ueno-vinculadas",
+  "fecha": "2026-11-20",
+  "medio": "ABC Color",
+  "url": "https://www.abc.com.py/economia/2026/11/20/administracion-estatal-de-firmas-vinculadas-a-ueno-el-alcance-del-proyecto-que-impulsa-el-ejecutivo/",
+  "titulo": "El Gobierno quiere administrar por 8 meses las empresas ligadas a Ueno",
+  "unidad": "micro",
+  "tema": "2.7",
+  "kc": "intervencion",
+  "inst": [
+   "mef"
+  ],
+  "resumen": "El Poder Ejecutivo mandó al Senado un proyecto de ley para poner bajo administración temporal del Estado a las empresas del mismo grupo que Ueno Bank, por un máximo de ocho meses. Según ABC Color, el Estado podría nombrar administradores, desplazar a los directivos actuales, controlar las operaciones y autorizar la venta de activos, con tasación independiente y convocatoria pública. El proyecto ingresó el 13 de noviembre (Mensaje N° 432), lo firman el presidente Pedro Alliana y los ministros Óscar Lovera (Economía) y Marco Riquelme (Industria y Comercio), y fue enviado a cuatro comisiones del Senado; según el diario, empresarios y economistas ya lo cuestionan.",
+  "contexto": "El Ejecutivo argumenta que la ley de resolución bancaria (Ley 2334/03) solo trata al banco y no dice nada de las otras empresas de su grupo económico. Cuando un banco cae, sus empresas vinculadas pueden seguir funcionando, vender activos o mover dinero antes de que se sepa cuánto deben, y eso perjudica a los acreedores y a los trabajadores. La intervención busca proteger el valor de esas empresas para que se puedan vender o seguir operando. Pero también es una intervención fuerte en la propiedad privada: si el Estado administra mal o la regla parece arbitraria, puede bajar la confianza de los inversores. Es un buen caso para evaluar cuándo conviene que el Gobierno intervenga en un mercado.",
+  "datos": [
+   [
+    "8 meses",
+    "Plazo máximo de la administración estatal temporal"
+   ],
+   [
+    "48 horas",
+    "Plazo para que los antiguos directivos entreguen libros y claves"
+   ],
+   [
+    "10 días hábiles",
+    "Plazo mínimo para presentar ofertas por los activos"
+   ],
+   [
+    "4",
+    "Comisiones del Senado que estudian el proyecto"
+   ]
+  ],
+  "clave": [
+   "8 meses",
+   "de administración estatal de las empresas del grupo Ueno"
+  ],
+  "fig": {
+   "k": "barras",
+   "u": "días",
+   "rows": [
+    [
+     "Entregar libros y claves",
+     2
+    ],
+    [
+     "Publicar la convocatoria",
+     3
+    ],
+    [
+     "Mínimo para ofertas (hábiles)",
+     10,
+     1
+    ],
+    [
+     "Respuesta de BCP, MEF y Registros (hábiles)",
+     5
+    ]
+   ]
+  },
+  "cap": "Plazos que fija el proyecto de administración temporal de las empresas vinculadas a Ueno, según ABC Color (20 nov).",
+  "pasos": [
+   "Ueno Bank cae y el BCP lo pone en resolución",
+   "Sus empresas vinculadas siguen operando sin una regla clara",
+   "El Ejecutivo propone que el Estado las administre hasta 8 meses",
+   "Los activos se venden con tasación independiente y concurso público",
+   "Objetivo: proteger el valor para acreedores y trabajadores, con el riesgo de una intervención mal diseñada"
+  ],
+  "conceptos": [
+   [
+    "Intervención del gobierno",
+    "Acción del Estado para cambiar el resultado de un mercado."
+   ],
+   [
+    "Fallo del gobierno",
+    "Cuando la intervención del Estado empeora la asignación de recursos."
+   ],
+   [
+    "Derechos de propiedad",
+    "Reglas que dicen quién decide sobre un bien y quién recibe sus beneficios."
+   ],
+   [
+    "Grupo económico",
+    "Conjunto de empresas con los mismos dueños o controladores."
+   ]
+  ],
+  "diagramas": [],
+  "rel": [
+   "ueno-deficit",
+   "mtess-ueno",
+   "ueno-devolucion"
+  ],
+  "pregunta": {
+   "q": "¿Qué riesgo tiene que el Estado administre empresas privadas ligadas a un banco quebrado?",
+   "opts": [
+    "Un fallo del gobierno: puede administrar mal o asustar a los inversores",
+    "Que suba la tasa del BCP automáticamente",
+    "Que desaparezca la garantía de depósitos",
+    "Ninguno: el Estado siempre administra mejor"
+   ],
+   "ok": 0,
+   "fb": "La intervención puede proteger el valor de las empresas, pero si el Estado decide mal o la regla parece arbitraria, se produce un fallo del gobierno y cae la confianza."
+  },
+  "evaluacion": {
+   "ganan": [
+    [
+     "Acreedores de Ueno",
+     "Se evita que el valor de las empresas del grupo se pierda o se saque antes de la venta."
+    ],
+    [
+     "Trabajadores de las empresas vinculadas",
+     "La administración temporal puede mantenerlas funcionando."
+    ]
+   ],
+   "pierden": [
+    [
+     "Dueños y directivos actuales",
+     "Pierden el control de sus empresas durante hasta ocho meses."
+    ],
+    [
+     "Clima de inversión",
+     "Empresarios y economistas cuestionan la medida, según ABC Color; una regla percibida como arbitraria sube el riesgo de invertir."
+    ]
+   ],
+   "corto": "Si el Congreso lo aprueba, el Estado toma el control de las empresas y empieza a vender activos por concurso.",
+   "largo": "Puede dejar un procedimiento claro para futuras quiebras bancarias, o un precedente de intervención que asuste a los inversores si se aplica mal.",
+   "supuestos": [
+    "Que los administradores sean idóneos e independientes.",
+    "Que las ventas sean transparentes y al mejor precio.",
+    "Que la ley se aplique solo a empresas realmente vinculadas."
+   ],
+   "conclusion": "La ley llena un vacío real de la regulación bancaria, pero su éxito depende de la calidad de la administración estatal: sin controles, el remedio puede convertirse en un fallo del gobierno."
+  },
+  "foto": "ley-2"
+ },
+ {
+  "id": "pagos-bancard",
+  "fecha": "2026-11-23",
+  "medio": "ABC Color",
+  "url": "https://www.abc.com.py/economia/2026/11/23/pagos-electronicos-asi-impacto-el-cierre-de-ueno-bank-en-los-comercios/",
+  "opinion": false,
+  "mas": [
+   [
+    "Última Hora",
+    "https://www.ultimahora.com/estas-son-las-seis-ciudades-mas-afectadas-en-pagos-electronicos-tras-caida-de-ueno",
+    "2026-11-23"
+   ]
+  ],
+  "titulo": "Tras el cierre de Ueno, los pagos con tarjeta y QR caen 3,3 % frente a octubre",
+  "unidad": "macro",
+  "tema": "3.2",
+  "kc": "cambio",
+  "sector": [
+   "comercio"
+  ],
+  "resumen": "Según un informe de la procesadora Bancard citado por ABC Color, entre el 3 y el 20 de noviembre el monto de pagos electrónicos procesados cayó 3,30 % y la cantidad de operaciones 7,41 % frente a los mismos 18 días de octubre. Frente a noviembre de 2025, todavía crecieron 1,92 % en monto y 5,24 % en operaciones. Los supermercados y el consumo masivo, que pesan 24,6 % del total, bajaron 6 %; Pedro Juan Caballero fue la ciudad más golpeada (−8,7 %).",
+  "contexto": "El consumo de los hogares es el componente más grande de la demanda agregada, y los pagos electrónicos son un termómetro rápido de cómo se comporta. Según Última Hora, la caída se concentró en los primeros días tras el cierre de Ueno y luego se fue moderando: parte de las compras pasó de la tarjeta al efectivo, como explicó el viceministro de Comercio, Alberto Sborovsky. Las estaciones de servicio se mantuvieron estables (+0,1 %), lo que muestra que la demanda de bienes necesarios cae menos. El dato confirma un golpe al consumo, pero también que no hubo un derrumbe: los niveles siguen por encima de 2025.",
+  "datos": [
+   [
+    "−3,30 %",
+    "Monto de pagos electrónicos procesados, 3-20 nov frente a octubre"
+   ],
+   [
+    "−7,41 %",
+    "Cantidad de operaciones frente a octubre"
+   ],
+   [
+    "+1,92 %",
+    "Monto frente a noviembre de 2025"
+   ],
+   [
+    "+5,24 %",
+    "Operaciones frente a noviembre de 2025"
+   ],
+   [
+    "−6 %",
+    "Supermercados y consumo masivo (24,6 % del total)"
+   ],
+   [
+    "−8,7 %",
+    "Pedro Juan Caballero, la ciudad con mayor caída"
+   ],
+   [
+    "+0,1 %",
+    "Estaciones de servicio frente a octubre (+13 % interanual)"
+   ]
+  ],
+  "clave": [
+   "−3,3 %",
+   "pagos electrónicos frente a octubre"
+  ],
+  "fig": {
+   "k": "macro",
+   "mueve": "D",
+   "dir": -1
+  },
+  "cap": "Menos consumo con tarjeta y QR tras el cierre de Ueno: el consumo, parte de la DA, cae y la curva se mueve de DA₁ a DA₂; el producto baja levemente en el corto plazo.",
+  "pasos": [
+   "El BCP cierra Ueno Bank y sus clientes pierden acceso a sus cuentas por unos días",
+   "Muchos pasan a pagar en efectivo o postergan compras",
+   "Los pagos electrónicos caen 3,3 % en monto y 7,4 % en operaciones frente a octubre",
+   "Baja el consumo, sobre todo en supermercados y tiendas",
+   "La DA se desplaza un poco a la izquierda, aunque la caída se modera con los días"
+  ],
+  "conceptos": [
+   [
+    "Consumo (C)",
+    "Gasto de los hogares en bienes y servicios; el mayor componente de la DA."
+   ],
+   [
+    "Demanda agregada",
+    "DA = C + I + G + (X − M)."
+   ],
+   [
+    "Confianza del consumidor",
+    "Cuando cae, los hogares gastan menos y ahorran más por precaución."
+   ],
+   [
+    "Bienes necesarios",
+    "Su demanda cambia poco ante shocks, como el combustible."
+   ]
+  ],
+  "diagramas": [
+   "da-oa-da"
+  ],
+  "rel": [
+   "consumo-cae",
+   "ueno-intervencion",
+   "mipymes-fogapy",
+   "ventas-setiembre"
+  ],
+  "pregunta": {
+   "q": "Si los pagos electrónicos caen 3,3 % frente a octubre por la crisis de Ueno, ¿qué curva se desplaza y hacia dónde?",
+   "opts": [
+    "La DA, hacia la izquierda, porque baja el consumo",
+    "La OACP, hacia la derecha",
+    "La DA, hacia la derecha, porque se usa más efectivo",
+    "La OALP, hacia la izquierda"
+   ],
+   "ok": 0,
+   "fb": "Una caída del consumo reduce la DA. Usar efectivo en lugar de tarjeta no cambia la DA; lo que la reduce son las compras que no se hicieron."
+  },
+  "evaluacion": {
+   "ganan": [
+    [
+     "Estaciones de servicio",
+     "Su demanda casi no cambió (+0,1 %) y crece 13 % frente a 2025."
+    ],
+    [
+     "Comercios del interior",
+     "Ciudades como Nueva Esperanza o Ciudad del Este siguieron creciendo."
+    ]
+   ],
+   "pierden": [
+    [
+     "Supermercados y tiendas",
+     "Venden 6 % y 3,2 % menos por medios electrónicos que en octubre."
+    ],
+    [
+     "Comercios del área metropolitana y de Pedro Juan Caballero",
+     "Allí se concentraron las caídas."
+    ]
+   ],
+   "corto": "El consumo cae en noviembre, pero la baja se fue moderando y los supermercados ya mostraban +3,1 % el 16 de noviembre, según Última Hora.",
+   "largo": "Si la confianza se recupera, el uso de pagos electrónicos seguirá creciendo; si la crisis se prolonga, puede frenar la bancarización.",
+   "supuestos": [
+    "Que parte de la caída sea solo un paso al efectivo y no menos compras",
+    "Que los datos de Bancard representen al total del comercio"
+   ],
+   "conclusion": "El shock de Ueno golpeó el consumo de forma clara pero acotada; el dato sirve como señal temprana, aunque no mide las compras en efectivo y puede exagerar la caída real del gasto."
+  },
+  "foto": "tarjeta-2"
+ },
+ {
+  "id": "capadei-dolar",
+  "fecha": "2026-11-22",
+  "medio": "ABC Color",
+  "url": "https://www.abc.com.py/economia/2026/11/22/dolar-e-inversiones-inmobiliarias-que-preocupa-al-sector-y-que-espera-para-2027-segun-capadei/",
+  "titulo": "Los vaivenes del dólar frenan nuevos edificios, según los desarrolladores",
+  "unidad": "global",
+  "tema": "4.5",
+  "kc": "cambio",
+  "sector": [
+   "comercio"
+  ],
+  "resumen": "El presidente de Capadei, Raúl Constantino, dijo a ABC Color que la magnitud y la velocidad de los cambios del dólar llevan a postergar inversiones y a revisar proyectos inmobiliarios. Según el BCP, el dólar de referencia pasó de G. 5.694,47 el 9 de octubre a G. 6.310,30 el 19 de noviembre. Entre 75 % y 80 % de los costos del sector están en guaraníes, mientras que buena parte de las ventas se hace en dólares.",
+  "contexto": "Los proyectos inmobiliarios tardan años, así que necesitan prever el tipo de cambio. Cuando el guaraní se aprecia, los costos medidos en dólares suben y el margen se achica; cuando el dólar salta de golpe, como tras la crisis de Ueno, la incertidumbre hace que muchos esperen antes de invertir. La inversión es un componente de la demanda agregada, así que menos edificios nuevos significa menos empleo en la construcción y en sus proveedores. Capadei pide previsibilidad cambiaria, más crédito hipotecario y seguridad jurídica para 2027.",
+  "datos": [
+   [
+    "G. 5.694,47",
+    "Dólar de referencia del BCP el 9 de octubre"
+   ],
+   [
+    "G. 6.310,30",
+    "Dólar de referencia del BCP el 19 de noviembre"
+   ],
+   [
+    "75–80 %",
+    "Parte de los costos de los proyectos que se paga en guaraníes"
+   ],
+   [
+    "5",
+    "Condiciones que Capadei pide para 2027 (estabilidad, crédito hipotecario, seguridad jurídica, infraestructura y confianza)"
+   ]
+  ],
+  "clave": [
+   "75–80 %",
+   "de los costos de un edificio se pagan en guaraníes"
+  ],
+  "fig": {
+   "k": "macro",
+   "mueve": "D",
+   "dir": -1
+  },
+  "cap": "Si la incertidumbre cambiaria hace postergar proyectos, cae la inversión (I), un componente de la demanda agregada: DA se desplaza a la izquierda y bajan el producto real y el empleo.",
+  "pasos": [
+   "El dólar cae durante meses y luego salta tras la crisis de Ueno",
+   "Los desarrolladores venden en dólares pero pagan casi todo en guaraníes",
+   "No pueden prever su margen: postergan o revisan proyectos",
+   "Baja la inversión en construcción",
+   "Menos demanda agregada: menos empleo en obras y proveedores"
+  ],
+  "conceptos": [
+   [
+    "Tipo de cambio flotante",
+    "El precio del dólar lo fijan la oferta y la demanda, así que puede moverse mucho."
+   ],
+   [
+    "Inversión (I)",
+    "Gasto de las empresas en bienes de capital, como edificios; es parte de la DA."
+   ],
+   [
+    "Riesgo cambiario",
+    "Posibilidad de perder dinero porque cambia el tipo de cambio entre la venta y el pago de costos."
+   ]
+  ],
+  "diagramas": [
+   "tipo-cambio",
+   "da-oa-da"
+  ],
+  "rel": [
+   "dolar-6600",
+   "brasilenos-vivienda",
+   "che-roga-pora"
+  ],
+  "pregunta": {
+   "q": "Un desarrollador vende departamentos en dólares y paga 80 % de sus costos en guaraníes. ¿Qué le pasa si el guaraní se aprecia?",
+   "opts": [
+    "Sus costos medidos en dólares suben y su margen baja",
+    "Su margen sube porque cobra en dólares",
+    "No le afecta porque vende en dólares",
+    "Sus costos en guaraníes bajan"
+   ],
+   "ok": 0,
+   "fb": "Con un guaraní más fuerte, cada dólar de ventas compra menos guaraníes, pero los costos en guaraníes siguen iguales: medidos en dólares, son más altos y el margen se achica."
+  },
+  "evaluacion": {
+   "ganan": [
+    [
+     "Compradores con ahorros en dólares",
+     "Cuando el dólar sube, sus dólares alcanzan para más guaraníes de costo de vivienda."
+    ],
+    [
+     "Proyectos bien financiados",
+     "En un mercado más selectivo, los proyectos sólidos enfrentan menos competencia."
+    ]
+   ],
+   "pierden": [
+    [
+     "Desarrolladores inmobiliarios",
+     "No pueden prever su margen y postergan proyectos."
+    ],
+    [
+     "Trabajadores de la construcción y proveedores",
+     "Menos obras nuevas significa menos empleo y ventas."
+    ],
+    [
+     "Familias sin vivienda propia",
+     "Menos proyectos y menos crédito retrasan el acceso a una casa."
+    ]
+   ],
+   "corto": "Más proyectos en pausa y más cautela mientras el dólar siga volátil tras la crisis de Ueno.",
+   "largo": "Si el tipo de cambio se estabiliza y crece el crédito hipotecario, la demanda insatisfecha de vivienda puede reactivar la inversión.",
+   "supuestos": [
+    "Que la volatilidad del dólar siga alta",
+    "Que los compradores sigan siendo sobre todo inversores",
+    "Capadei aún no tiene un relevamiento de cuántos proyectos se frenaron"
+   ],
+   "conclusion": "El problema no es que el dólar suba o baje, sino lo rápido que cambia: la incertidumbre frena la inversión, aunque el efecto exacto todavía no está medido."
+  },
+  "foto": "obra-1"
+ },
+ {
   "id": "empleo-empresas-2027",
   "fecha": "2026-12-26",
   "medio": "Última Hora",
@@ -1131,6 +2384,11 @@
   "url": "https://www.lanacion.com.py/negocios/2026/12/26/mipymes-reportan-caidas-de-hasta-50-en-las-ventas/",
   "mas": [
    [
+    "ABC Color",
+    "https://www.abc.com.py/economia/2026/12/29/emprendedores-cierran-2026-golpeados-por-la-caida-del-consumo-y-la-crisis-financiera",
+    "2026-12-29"
+   ],
+   [
     "La Nación",
     "https://www.lanacion.com.py/negocios/2026/12/24/bares-y-restaurantes-cerrarian-el-2026-con-una-caida-de-hasta-35-en-su-facturacion/",
     "2026-12-25"
@@ -1143,7 +2401,7 @@
   "sector": [
    "comercio"
   ],
-  "resumen": "Las ventas de algunas mipymes, como las textiles, cayeron hasta 50 % en diciembre, mientras que en productos de primera necesidad la baja en el comercio minorista sería de 8 % a 10 %, estimó Luis Tavella, de Fedemipymes, en La Nación. Los bares facturan cerca de 20 % menos que en diciembre de 2025, según su gremio. Tavella culpa a la crisis de Ueno, la tormenta y la inundación.",
+  "resumen": "Las ventas de algunas mipymes, como las textiles, cayeron hasta 50 % en diciembre, mientras que en productos de primera necesidad la baja en el comercio minorista sería de 8 % a 10 %, estimó Luis Tavella, de Fedemipymes, en La Nación. Los bares facturan cerca de 20 % menos que en diciembre de 2025, según su gremio. Tavella culpa a la crisis de Ueno, la tormenta y la inundación. La Asociación de Emprendedores (Asepy) también reporta caídas de hasta 50 % y dice que casi tres de cada cuatro de sus socios consultados en noviembre fueron afectados por Ueno (ABC Color, 29 dic).",
   "contexto": "Cuando un hogar tiene menos ingreso o teme perderlo, no recorta todo por igual. Los alimentos básicos son bienes necesarios: su demanda responde poco al ingreso (elasticidad ingreso entre 0 y 1). La ropa nueva y las salidas se pueden postergar, y su demanda responde más. Los datos encajan con esa idea, pero no alcanzan para calcular la elasticidad: falta saber cuánto cayó el ingreso, y parte de la baja se debe a locales sin luz o inundados. A las mipymes se les suma un problema de crédito: cerca de la mitad está fuera del sistema financiero, según Tavella.",
   "datos": [
    [
@@ -5829,119 +7087,6 @@
    "mef"
   ],
   "foto": "impuestos-3"
- },
- {
-  "id": "tomate-precio-escasez",
-  "fecha": "2026-12-14",
-  "medio": "ABC Color",
-  "url": "https://www.abc.com.py/economia/2026/12/14/productores-aseguran-que-el-elevado-precio-del-tomate-se-debe-a-la-falta-de-apoyo-estatal/",
-  "titulo": "El tomate llega a G. 20.000 el kilo: las lluvias y pocos productores reducen la oferta",
-  "unidad": "micro",
-  "tema": "2.6",
-  "kc": "escasez",
-  "resumen": "En el mercado municipal de Coronel Oviedo el kilo de tomate se vende entre G. 17.000 y G. 20.000, y otros productos de la huerta entre G. 10.000 y G. 11.000, según ABC Color. Un productor atribuye la escasez a que pocos agricultores cultivan tomate por falta de apoyo del MAG (semillas, invernaderos, asistencia técnica) y a las lluvias, que dañaron invernaderos. El MAG atribuye la suba al clima, que retrasa la cosecha, y asegura que hay tomate suficiente y que no se está importando.",
-  "contexto": "El tomate es un caso típico de oferta inelástica a corto plazo: una vez plantado, no se puede cosechar más de un día para otro, así que cuando la lluvia reduce la cosecha el precio sube mucho. A más largo plazo la oferta es más elástica, porque los productores pueden sembrar más o invertir en invernaderos, y por eso piden apoyo estatal para producir todo el año. La demanda también es bastante inelástica (es un producto de consumo diario), lo que amplifica la suba. El productor reconoce que el precio alto beneficia a quienes tienen cosecha, pero perjudica a los consumidores.",
-  "datos": [
-   [
-    "G. 17.000-20.000",
-    "Precio del kilo de tomate en el mercado municipal de Coronel Oviedo"
-   ],
-   [
-    "G. 10.000-11.000",
-    "Precio del kilo de otros productos hortícolas"
-   ],
-   [
-    "≈3 años",
-    "Tiempo desde que los productores pidieron semillas e infraestructura al MAG, según uno de ellos"
-   ]
-  ],
-  "clave": [
-   "G. 20.000",
-   "por kilo de tomate en Coronel Oviedo"
-  ],
-  "fig": {
-   "k": "mercado",
-   "mueve": "O",
-   "dir": -1
-  },
-  "cap": "Las lluvias y la menor cantidad de productores desplazan la oferta de O₁ a O₂ (a la izquierda): con una oferta y una demanda poco elásticas, el precio del tomate sube mucho y la cantidad vendida baja poco.",
-  "pasos": [
-   "Lluvias constantes dañan invernaderos y retrasan la cosecha",
-   "Pocos productores cultivan tomate por falta de apoyo",
-   "La oferta se desplaza a la izquierda",
-   "Como la oferta es inelástica a corto plazo y la demanda también, el precio sube mucho",
-   "Los productores con cosecha ganan; los consumidores pagan más"
-  ],
-  "conceptos": [
-   [
-    "Elasticidad precio de la oferta (EPO)",
-    "Cuánto responde la cantidad ofrecida a un cambio de precio."
-   ],
-   [
-    "Oferta inelástica a corto plazo",
-    "En la agricultura, la producción no puede aumentar rápido aunque suba el precio."
-   ],
-   [
-    "Desplazamiento de la oferta",
-    "Un cambio en costos o en el clima mueve toda la curva."
-   ],
-   [
-    "Subsidio a la producción",
-    "Ayuda estatal (semillas, infraestructura) que baja costos y desplaza la oferta a la derecha."
-   ]
-  ],
-  "diagramas": [
-   "oferta-demanda"
-  ],
-  "rel": [
-   "inflacion-nov",
-   "temporal-comercio-seguros"
-  ],
-  "pregunta": {
-   "q": "¿Por qué una pequeña caída en la cosecha de tomate puede hacer subir mucho su precio?",
-   "opts": [
-    "Porque la oferta y la demanda de tomate son inelásticas a corto plazo",
-    "Porque la demanda es perfectamente elástica",
-    "Porque el tomate es un bien inferior",
-    "Porque el Estado fija un precio mínimo"
-   ],
-   "ok": 0,
-   "fb": "Si ni los productores pueden aumentar rápido la cosecha ni los consumidores dejan fácilmente de comprar, el ajuste se hace casi todo por el precio."
-  },
-  "evaluacion": {
-   "ganan": [
-    [
-     "Productores con cosecha disponible",
-     "Venden a precios mucho más altos, como reconoce el propio productor."
-    ],
-    [
-     "Importadores (si se habilitara importar)",
-     "Tendrían un mercado con precios altos; hoy el MAG dice que no se importa."
-    ]
-   ],
-   "pierden": [
-    [
-     "Consumidores",
-     "Pagan hasta G. 20.000 por kilo de un producto de consumo diario."
-    ],
-    [
-     "Productores afectados por las lluvias",
-     "Perdieron cosecha e invernaderos, así que no aprovechan el precio alto."
-    ]
-   ],
-   "corto": "El precio seguirá alto hasta que haya varios días de sol y se normalice la cosecha, según el MAG.",
-   "largo": "Si el Estado apoyara con semillas e invernaderos, la oferta sería más estable y elástica durante todo el año; sin apoyo, las subas se repetirán en cada temporada de lluvias.",
-   "supuestos": [
-    "Que la escasez sea temporal, como dice el MAG",
-    "Que no se habiliten importaciones",
-    "Los precios son de un mercado (Coronel Oviedo), no un promedio nacional"
-   ],
-   "conclusion": "La suba se explica sobre todo por una oferta poco elástica golpeada por el clima. Un apoyo a la producción podría reducir la volatilidad, pero tiene un costo fiscal y su eficacia depende de cómo se diseñe."
-  },
-  "sector": [
-   "agro"
-  ],
-  "foto": "tomate-1"
  },
  {
   "id": "capeco-dolar-1500m",
