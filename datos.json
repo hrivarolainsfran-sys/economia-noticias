@@ -7312,10 +7312,15 @@
   },
   {
    "id": "imaep-octubre",
-   "fecha": "2026-12-10",
-   "medio": "Última Hora",
-   "url": "https://www.ultimahora.com/actividad-economica-crece-5-1-a-octubre-aunque-presenta-desaceleracion",
+   "fecha": "2026-12-11",
+   "medio": "InfoNegocios",
+   "url": "https://infonegocios.com.py/infofinanzas/la-actividad-economica-se-desacelero-en-octubre-y-crecio-apenas-1-5-segun-el-bcp",
    "mas": [
+    [
+     "Última Hora",
+     "https://www.ultimahora.com/actividad-economica-crece-5-1-a-octubre-aunque-presenta-desaceleracion",
+     "2026-12-10"
+    ],
     [
      "ABC Color",
      "https://www.abc.com.py/economia/2026/12/11/actividad-economica-crece-pero-a-menor-ritmo-al-mes-de-octubre/",
@@ -7359,7 +7364,7 @@
     ],
     [
      "+5,7 %",
-     "Manufacturas en el año a octubre"
+     "Manufacturas, en octubre frente a un año antes"
     ],
     [
      "−3,5 %",
@@ -20302,39 +20307,35 @@
     }
    },
    {
-    "id": "imaep-setiembre",
-    "to": "Economía acumula crecimiento de 5,5% al cierre del mes de setiembre",
-    "fo": "2026-11-11",
-    "e": 2,
+    "id": "imaep-octubre",
+    "to": "La actividad económica se desaceleró en octubre y creció apenas 1,5%, según el BCP",
+    "fo": "2026-12-11",
+    "e": 3,
     "niv": "Media",
-    "por": "Un dato oficial de crecimiento con sectores que ganan y sectores que pierden. Sirve para explicar qué mide el crecimiento económico y cuáles son sus límites.",
+    "por": "Un dato oficial que parece contradictorio: la economía crece 5,1 % en el año, pero solo 1,5 % en octubre. Hay que comparar sectores y explicar de qué depende ese crecimiento.",
     "kc": [
      [
       "cambio",
-      "La economía crece 5,5 % en el año, pero no todos los sectores avanzan."
+      "El crecimiento se frena en un mes y solo un sector sigue avanzando."
      ],
      [
       "bienestar",
-      "¿Más producción significa que los hogares viven mejor?"
+      "¿Un buen número acumulado significa que los hogares viven mejor?"
      ]
     ],
-    "dg": "Ciclo económico y aumento de la demanda agregada con más producción real.",
-    "ev": "Qué sectores impulsan el crecimiento y cuáles se quedan atrás; crecimiento frente a bienestar; el dato es anterior a la crisis de Ueno.",
+    "dg": "Ciclo económico: la economía sigue creciendo, pero a menor ritmo.",
+    "ev": "Qué sectores sostienen el crecimiento y cuáles se quedan atrás; crecimiento frente a bienestar; riesgo de depender de la soja y de la energía; el dato es anterior a la crisis de Ueno.",
     "g": {
      "p": [
-      "¿Cuánto creció la economía en septiembre y en lo que va del año?",
-      "¿Qué sectores crecieron y cuáles tuvieron un mal desempeño?",
-      "¿Por qué se calcula también el indicador sin agricultura ni binacionales?"
+      "¿Cuánto creció la economía en octubre y cuánto acumula en el año?",
+      "¿Qué sector creció y cuáles retrocedieron, y por qué?",
+      "¿Qué muestra el indicador sin agricultura ni binacionales?"
      ],
-     "d": "La actividad económica crece 3,9 % en septiembre y acumula 5,5 % en el año.",
+     "d": "Sin agricultura ni binacionales, la economía creció 1,0 % en octubre y acumula 4,5 % en el año.",
      "a": [
       [
        "ciclo-economico",
        "Ciclo económico"
-      ],
-      [
-       "da-aumento-y",
-       "Aumento de la DA y de la producción"
       ]
      ]
     }
