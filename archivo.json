@@ -1,5 +1,133 @@
 [
  {
+  "id": "eudr-soja-trazabilidad",
+  "fecha": "2026-12-30",
+  "medio": "ABC Color",
+  "url": "https://www.abc.com.py/economia/2026/12/30/reglamento-1115-entra-en-vigor-esta-preparada-la-soja-paraguaya-para-las-exigencias-de-la-ue",
+  "opinion": false,
+  "titulo": "Europa exige probar que la soja no viene de tierras deforestadas: ¿protección ambiental o barrera al comercio?",
+  "unidad": "global",
+  "tema": "4.2",
+  "kc": "sostenibilidad",
+  "sector": [
+   "agro",
+   "comercio"
+  ],
+  "mundo": [
+   "argentina"
+  ],
+  "resumen": "Entra en vigor el Reglamento 2023/1115 de la Unión Europea, que pide demostrar que productos como la soja, la carne y la madera no salen de tierras deforestadas después del 31 de diciembre de 2020. Paraguay casi no vende soja en grano directamente a Europa, pero sí 30 % de sus pellets, según Sonia Tomassone, de Capeco (ABC Color). Más de 3.000 productores ya están en una plataforma voluntaria de trazabilidad.",
+  "contexto": "No es un arancel: es un requisito, y por eso se llama barrera no arancelaria. Su efecto económico es parecido al de un costo nuevo, porque hay que ubicar cada parcela, reunir documentos y evaluar riesgos. La regla intenta corregir una externalidad: el precio de la soja no incluye el daño de perder un bosque. También llega por caminos indirectos. Cerca del 85 % del grano paraguayo va a Argentina, donde parte se procesa y termina en Europa. Capeco cree que probar el origen no será difícil; lo más duro es la «diligencia debida», es decir, los controles y papeles que exige la norma.",
+  "datos": [
+   [
+    "31 dic 2020",
+    "Fecha límite: la tierra no pudo ser deforestada después"
+   ],
+   [
+    "30 %",
+    "Parte de los pellets de soja que va a la Unión Europea, según Capeco"
+   ],
+   [
+    "85 %",
+    "Parte de los granos que va a Argentina"
+   ],
+   [
+    "3.000+",
+    "Productores en la plataforma SISE-UE, voluntaria y sin costo para ellos"
+   ],
+   [
+    "3 pasos",
+    "Diligencia debida: reunir información, evaluar riesgos y reducirlos"
+   ]
+  ],
+  "clave": [
+   "30 %",
+   "de los pellets de soja va a la Unión Europea"
+  ],
+  "fig": {
+   "k": "mercado",
+   "mueve": "O",
+   "dir": -1
+  },
+  "cap": "Soja que se vende a Europa: los controles suman un costo por tonelada y desplazan la oferta (O) a la izquierda. Sube el precio en ese mercado y baja la cantidad, hasta que cumplir sea más barato.",
+  "pasos": [
+   "La Unión Europea exige probar que no hubo deforestación",
+   "Exportar a Europa requiere geolocalización, controles y papeles",
+   "Sube el costo de vender en ese mercado",
+   "Al principio se exporta menos soja certificada",
+   "Quien ya tiene trazabilidad gana ventaja; el resto busca otros destinos"
+  ],
+  "conceptos": [
+   [
+    "Barrera no arancelaria",
+    "Requisito que limita el comercio sin ser un impuesto: normas, permisos o certificados."
+   ],
+   [
+    "Trazabilidad",
+    "Posibilidad de seguir un producto desde el campo hasta el comprador."
+   ],
+   [
+    "Externalidad negativa",
+    "Costo que una actividad impone a otros y que el precio no refleja, como la pérdida de bosque."
+   ],
+   [
+    "Desvío de comercio",
+    "Vender a otro destino porque el habitual se volvió más caro o exigente."
+   ]
+  ],
+  "diagramas": [
+   "externalidad",
+   "oferta-demanda",
+   "exportaciones"
+  ],
+  "rel": [
+   "soja-inundacion-logistica",
+   "mercosur-ue",
+   "deforestacion-chaco"
+  ],
+  "pregunta": {
+   "q": "¿Por qué la norma europea se considera una barrera no arancelaria?",
+   "opts": [
+    "Porque limita el comercio con requisitos y controles, no con un impuesto",
+    "Porque cobra un porcentaje del precio de la soja",
+    "Porque prohíbe toda importación de Paraguay",
+    "Porque es un subsidio a los productores paraguayos"
+   ],
+   "ok": 0,
+   "fb": "Un arancel es un impuesto a la importación. Aquí se puede vender, pero hay que demostrar el origen y cumplir controles, lo que también cuesta."
+  },
+  "evaluacion": {
+   "ganan": [
+    [
+     "Productores que ya cumplen",
+     "Conservan el acceso a un mercado exigente y pueden diferenciarse."
+    ],
+    [
+     "Sociedad y ambiente",
+     "Hay un incentivo para no convertir bosque en cultivo."
+    ]
+   ],
+   "pierden": [
+    [
+     "Productores chicos sin documentación",
+     "El costo fijo de papeles y mapas pesa más cuando se vende poco."
+    ],
+    [
+     "Consumidores europeos",
+     "Pueden pagar más por productos con más controles."
+    ]
+   ],
+   "corto": "El volumen inicial certificado no sería alto, según Capeco, y habrá ajustes en la plataforma.",
+   "largo": "Si más compradores piden lo mismo, la trazabilidad se vuelve el estándar; si solo la pide Europa, parte de la soja se irá a otros destinos y el bosque ganará menos.",
+   "supuestos": [
+    "Que los controles sean verificables y no se desvíe la soja no certificada",
+    "Que Argentina también exija el origen de lo que procesa"
+   ],
+   "conclusion": "La norma ataca un problema real, pero reparte mal el costo si los más chicos no reciben ayuda para cumplir. Su resultado ambiental depende de que no baste con cambiar de comprador."
+  },
+  "foto": "soja-2"
+ },
+ {
   "id": "vinas-cue-generadores",
   "fecha": "2026-12-28",
   "medio": "ABC Color",
