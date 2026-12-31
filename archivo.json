@@ -1,5 +1,1006 @@
 [
  {
+  "id": "vinas-cue-generadores",
+  "fecha": "2026-12-28",
+  "medio": "ABC Color",
+  "url": "https://www.abc.com.py/economia/2026/12/28/evitar-que-la-planta-de-vinas-cue-se-quede-sin-luz-costaria-hasta-us-7-millones-segun-informe/",
+  "mas": [
+   [
+    "ABC Color",
+    "https://www.abc.com.py/economia/2026/12/29/inundaciones-el-gobierno-no-se-preparo-lo-suficiente-pese-a-anuncio-de-el-nino-segun-economista/",
+    "2026-12-29"
+   ]
+  ],
+  "opinion": false,
+  "titulo": "¿Pagar hasta US$ 7 millones por algo que quizá no haga falta? El dilema de los generadores de Viñas Cue",
+  "unidad": "micro",
+  "tema": "1.1",
+  "kc": "eleccion",
+  "sector": [
+   "energia"
+  ],
+  "resumen": "La planta de agua de Viñas Cue, de la Essap, depende de una subestación de la ANDE que podría inundarse si el río llega a 11,02 metros en Asunción; el lunes 28 marcó un récord de 9,23. Un informe preliminar de Monitor VBC calcula que alquilar generadores solo para la planta costaría entre US$ 2,5 y 7 millones, y que quedarse 14 días sin agua causaría daños de US$ 105 a 486 millones, según ABC Color. El informe recomienda pagar ya ese respaldo.",
+  "contexto": "Decidir es comparar lo que se gana con lo que se deja de lado. El costo de oportunidad de alquilar generadores es todo lo que el Estado podría hacer con ese dinero, por ejemplo atender a las 49.895 familias afectadas. Lo difícil es que el alquiler se paga aunque el agua no llegue. Por eso el informe compara el costo con la probabilidad del daño: la estimó en 7 % antes de fin de enero, con el río más bajo que ahora. Para la planta de agua el gasto se justifica; para toda la zona, donde costaría entre US$ 49 y 147 millones, todavía no. El exministro César Barreto agrega otra mirada: El Niño estaba anunciado y el país no se preparó con recursos suficientes.",
+  "datos": [
+   [
+    "US$ 2,5-7 M",
+    "Costo de asegurar generadores para la planta de agua durante 14 días"
+   ],
+   [
+    "US$ 105-486 M",
+    "Daño estimado por 14 días sin agua (con parámetros de EE.UU., no medidos en Paraguay)"
+   ],
+   [
+    "7 %",
+    "Probabilidad de que el agua llegue a la subestación antes de fin de enero (cálculo del 25 de diciembre)"
+   ],
+   [
+    "US$ 49-147 M",
+    "Costo de respaldar con generadores a toda la zona"
+   ],
+   [
+    "9,23 m",
+    "Altura del río en Asunción el 28 de diciembre; la cota de riesgo es 11,02 m"
+   ],
+   [
+    "50-60 días",
+    "Plazos de instalación ofrecidos en contratos de Ecuador, usados como referencia"
+   ],
+   [
+    "49.895",
+    "Familias afectadas por la crecida, según el presidente Alliana"
+   ]
+  ],
+  "clave": [
+   "US$ 7 M",
+   "como máximo, para que la planta de agua no se quede sin luz"
+  ],
+  "fig": {
+   "k": "barras",
+   "u": "US$ M",
+   "rows": [
+    [
+     "Generadores (máximo)",
+     7,
+     1
+    ],
+    [
+     "Daño sin agua (mínimo)",
+     105
+    ],
+    [
+     "Daño sin agua (máximo)",
+     486
+    ]
+   ]
+  },
+  "cap": "Aun con el costo más alto y el daño más bajo, prevenir cuesta mucho menos que sufrir el corte. Pero el daño es solo probable y el alquiler se paga seguro.",
+  "pasos": [
+   "El río sube y amenaza la subestación que da luz a la planta de agua",
+   "El Estado puede pagar un respaldo o esperar",
+   "Pagar tiene un costo seguro: ese dinero no va a otras necesidades",
+   "Esperar tiene un costo probable, pero mucho más grande",
+   "Conviene pagar si el daño multiplicado por su probabilidad supera al costo"
+  ],
+  "conceptos": [
+   [
+    "Costo de oportunidad",
+    "Lo mejor a lo que renuncias cuando eliges una opción."
+   ],
+   [
+    "Costo esperado",
+    "El daño posible multiplicado por la probabilidad de que ocurra."
+   ],
+   [
+    "Escasez",
+    "Los recursos no alcanzan para todo, así que hay que elegir."
+   ],
+   [
+    "Prevención",
+    "Gastar hoy para evitar o reducir un daño futuro."
+   ]
+  ],
+  "diagramas": [
+   "politicas-oferta"
+  ],
+  "rel": [
+   "inundacion-hogares-pobreza",
+   "desague-pluvial-asuncion",
+   "apagon-ande-temporal",
+   "aguateras-tarifa-inversion"
+  ],
+  "pregunta": {
+   "q": "Si el daño fuera de US$ 105 millones y la probabilidad de 7 %, ¿cuál es el costo esperado de no hacer nada?",
+   "opts": [
+    "Unos US$ 7,35 millones",
+    "US$ 105 millones",
+    "US$ 7 millones por día",
+    "Cero, porque lo más probable es que no pase nada"
+   ],
+   "ok": 0,
+   "fb": "105 × 0,07 = 7,35. Ya supera el costo máximo del respaldo (US$ 7 millones), y eso con el daño más bajo del rango."
+  },
+  "evaluacion": {
+   "ganan": [
+    [
+     "Hogares que reciben agua de Viñas Cue",
+     "Tendrían agua aunque se corte la luz de la subestación."
+    ],
+    [
+     "Empresas que alquilan generadores",
+     "Cobran el alquiler aunque el río no llegue a la cota."
+    ]
+   ],
+   "pierden": [
+    [
+     "Otros programas públicos",
+     "Compiten por el mismo dinero en plena emergencia."
+    ],
+    [
+     "Contribuyentes",
+     "Pagan un respaldo que quizá no se use."
+    ]
+   ],
+   "corto": "El problema es el tiempo: con el río en 10,50 metros quedarían unos siete días, y los equipos dependen de lo que haya disponible en el país.",
+   "largo": "Alquilar resuelve esta crecida. Si El Niño vuelve cada tantos años, puede convenir más una inversión permanente, como mover o proteger la subestación.",
+   "supuestos": [
+    "Que la probabilidad de 7 % sea razonable: el informe es preliminar y no fue validado con la ANDE",
+    "Que el daño por falta de agua se parezca al calculado con datos de Estados Unidos",
+    "Que haya equipos disponibles a tiempo"
+   ],
+   "conclusion": "Para la planta de agua, prevenir parece la mejor opción incluso con probabilidades bajas, porque el daño posible es muchas veces mayor. Para toda la zona la respuesta puede cambiar si el río sigue subiendo: una buena decisión depende de actualizar los datos."
+  },
+  "foto": "torres-2"
+ },
+ {
+  "id": "aguateras-tarifa-inversion",
+  "fecha": "2026-12-28",
+  "medio": "La Nación",
+  "url": "https://www.lanacion.com.py/politica_edicion_impresa/2026/12/28/segun-erssan-70-mil-familias-sufren-deficiencias-de-aguateras-privadas/",
+  "mas": [],
+  "opinion": false,
+  "titulo": "Agua barata, pero no alcanza: 70.204 familias dependen de aguateras que producen menos de lo que se necesita",
+  "unidad": "micro",
+  "tema": "2.7",
+  "kc": "intervencion",
+  "resumen": "En Paraguay hay 436 aguateras privadas y 68 no producen el agua que piden sus conexiones, según datos del ente regulador (Erssan) que publica La Nación. Eso afecta a 70.204 familias, sobre todo en el departamento Central. La presidenta del ente, Cristina Muñoz, explica que con tarifas entre las más bajas de la región es difícil recuperar una inversión.",
+  "contexto": "Llevar agua por cañerías es casi un monopolio natural: no conviene tender dos redes en la misma calle, así que cada barrio depende de una sola empresa. Por eso el Estado regula la tarifa, para que no se cobre de más. Pero una tarifa muy baja también tiene un costo. Si no cubre la inversión, la empresa no perfora pozos nuevos ni compra generadores, y la cantidad ofrecida queda por debajo de la demandada. Muñoz da un ejemplo: sistemas pensados para 300 familias hoy atienden a 1.000. El dilema es de equidad: los usuarios son familias humildes y una suba les pesa mucho, pero quedarse sin agua también. Clausurar a las que fallan tampoco ayuda, porque dejaría a más gente sin servicio.",
+  "datos": [
+   [
+    "436",
+    "Aguateras privadas en el país"
+   ],
+   [
+    "68",
+    "No producen el agua que necesitan sus conexiones"
+   ],
+   [
+    "70.204",
+    "Familias afectadas"
+   ],
+   [
+    "Hasta 4 veces menos",
+    "Lo que producen algunas frente a lo requerido"
+   ],
+   [
+    "4.800",
+    "Usuarios de una sola aguatera con problemas en San Lorenzo"
+   ],
+   [
+    "300 → 1.000",
+    "Familias previstas y familias atendidas hoy, en el ejemplo de la Erssan"
+   ]
+  ],
+  "clave": [
+   "70.204",
+   "familias con un servicio de agua insuficiente"
+  ],
+  "fig": {
+   "k": "barras",
+   "u": "aguateras privadas",
+   "rows": [
+    [
+     "Total del país",
+     436
+    ],
+    [
+     "No cubren la demanda",
+     68,
+     1
+    ]
+   ]
+  },
+  "cap": "De 436 aguateras privadas, 68 no producen lo que piden sus usuarios. Una tarifa regulada por debajo de lo que cuesta ampliar el servicio funciona como un precio máximo: se demanda más de lo que se ofrece.",
+  "pasos": [
+   "El Estado regula una tarifa baja para que el agua sea accesible",
+   "La población de Central crece y pide más conexiones",
+   "Con esa tarifa cuesta recuperar la inversión en pozos y redes",
+   "La producción no crece al ritmo de la demanda",
+   "Aparecen cortes y baja presión: hay exceso de demanda"
+  ],
+  "conceptos": [
+   [
+    "Precio máximo",
+    "Precio tope fijado por el Estado; si está por debajo del de equilibrio, genera escasez."
+   ],
+   [
+    "Monopolio natural",
+    "Mercado en el que una sola empresa abastece a menor costo que varias."
+   ],
+   [
+    "Exceso de demanda",
+    "Se quiere comprar más de lo que se ofrece a ese precio."
+   ],
+   [
+    "Ente regulador",
+    "Organismo que controla tarifas y calidad de un servicio."
+   ]
+  ],
+  "diagramas": [
+   "monopolio",
+   "oferta-demanda"
+  ],
+  "rel": [
+   "ande-tarifa",
+   "desague-pluvial-asuncion"
+  ],
+  "pregunta": {
+   "q": "¿Qué efecto puede tener una tarifa de agua fijada por debajo del costo de ampliar el servicio?",
+   "opts": [
+    "Menos inversión y, con el tiempo, menos agua de la que se demanda",
+    "Más competencia entre aguateras en la misma calle",
+    "Un exceso de oferta de agua",
+    "Ninguno, porque la demanda de agua es inelástica"
+   ],
+   "ok": 0,
+   "fb": "Si la tarifa no cubre lo que cuesta crecer, la empresa no invierte. La demanda sigue subiendo con la población y aparece la escasez."
+  },
+  "evaluacion": {
+   "ganan": [
+    [
+     "Familias con servicio normal",
+     "Pagan una de las tarifas más bajas de la región, según el regulador."
+    ]
+   ],
+   "pierden": [
+    [
+     "Las 70.204 familias afectadas",
+     "Tienen conexión, pero no siempre agua."
+    ],
+    [
+     "Aguateras privadas",
+     "Les cuesta recuperar lo que invierten y se exponen a sumarios y multas."
+    ]
+   ],
+   "corto": "La demanda de agua es muy inelástica: sin alternativas, las familias soportan los cortes o buscan agua por otras vías.",
+   "largo": "Sin inversión, el faltante crece con la población. Una tarifa algo mayor con subsidio directo a los hogares pobres daría incentivos para invertir sin dejar a nadie afuera.",
+   "supuestos": [
+    "Que la tarifa sea la causa principal y no la mala gestión, que la Erssan también menciona",
+    "Que una tarifa mayor se invierta de verdad en pozos y redes"
+   ],
+   "conclusion": "La tarifa baja protege el bolsillo, pero no sirve de mucho si no sale agua. La salida más equilibrada combina una tarifa que cubra costos, ayuda dirigida a quienes menos tienen y controles que se cumplan."
+  },
+  "foto": "asuncion-1"
+ },
+ {
+  "id": "derrame-rio-astillero",
+  "fecha": "2026-12-28",
+  "medio": "RDN",
+  "url": "https://www.rdn.com.py/2026/12/28/detectan-dos-fugas-de-combustible-en-un-astillero-de-asuncion/",
+  "mas": [
+   [
+    "Diario Hoy",
+    "https://www.hoy.com.py/nacionales/2026/12/27/desastre-ecologico-en-plena-crecida-reportan-derrame-de-combustible-en-el-rio-paraguay",
+    "2026-12-27"
+   ],
+   [
+    "El Nacional",
+    "https://elnacional.com.py/politica/confirman-contaminacion-derrame-combustible-bahia-asuncion-n117396",
+    "2026-12-27"
+   ]
+  ],
+  "opinion": false,
+  "titulo": "Combustible en el río en plena crecida: ¿quién paga la limpieza de un derrame?",
+  "unidad": "micro",
+  "tema": "2.8",
+  "kc": "sostenibilidad",
+  "resumen": "El Ministerio del Ambiente (Mades) confirmó que un derrame de combustible contaminó el río Paraguay en la Reserva Ecológica Banco San Miguel, en Asunción. Los técnicos controlaron dos fugas en un astillero que quedó inundado por la crecida, según RDN. El ministro Víctor González dijo que exigirá a la empresa responsable que limpie la zona y presente un plan de contingencia.",
+  "contexto": "El combustible en el agua es un costo que no paga quien lo causa, sino los vecinos, la reserva y todos los que usan el río: una externalidad negativa. Si la empresa no carga con ese costo, tiene pocos motivos para gastar en prevención, por ejemplo en retirar motores antes de que llegue el agua. Obligarla a limpiar aplica el principio de que quien contamina paga y convierte el costo externo en un costo propio. La dificultad está en medirlo: el laboratorio del Mades todavía analiza hasta dónde llegó la mancha. Además, una de las fugas salió de un tinglado abandonado, y ahí es más difícil encontrar a quién cobrarle.",
+  "datos": [
+   [
+    "2",
+    "Fugas detectadas y controladas en el astillero"
+   ],
+   [
+    "3",
+    "Posibles focos que identificó el Mades al inicio"
+   ],
+   [
+    "9,17 m",
+    "Nivel del río en el puerto de Asunción durante el operativo"
+   ],
+   [
+    "Sin dato",
+    "Superficie contaminada: el laboratorio del Mades aún la mide"
+   ]
+  ],
+  "clave": [
+   "2",
+   "fugas de combustible en un astillero inundado"
+  ],
+  "fig": {
+   "k": "externalidad",
+   "t": 0
+  },
+  "cap": "El costo social (CMS) está por encima del costo privado (CMP) porque el derrame daña a terceros. Sin sanciones ni prevención obligatoria, la actividad contamina más de lo que conviene a la sociedad.",
+  "pasos": [
+   "La crecida inunda un astillero con motores y combustible",
+   "Hay fugas y el combustible llega al río",
+   "El daño recae en los vecinos y en la reserva, no en la empresa",
+   "El Estado instala barreras y mide la contaminación",
+   "Exigir la limpieza al responsable le traslada el costo externo"
+  ],
+  "conceptos": [
+   [
+    "Externalidad negativa",
+    "Costo que una actividad impone a terceros que no participan en ella."
+   ],
+   [
+    "Quien contamina paga",
+    "Principio por el que el responsable cubre la prevención y la reparación del daño."
+   ],
+   [
+    "Costo marginal social",
+    "Costo privado más el costo que soportan los demás."
+   ],
+   [
+    "Recurso de acceso común",
+    "Bien como un río: es difícil excluir a alguien, pero su uso o su daño perjudica al resto."
+   ]
+  ],
+  "diagramas": [
+   "externalidad"
+  ],
+  "rel": [
+   "biocombustibles-mezcla",
+   "deforestacion-chaco",
+   "inundacion-hogares-pobreza"
+  ],
+  "pregunta": {
+   "q": "¿Cómo ayuda a reducir la externalidad obligar a la empresa a pagar la limpieza?",
+   "opts": [
+    "Hace que el costo del daño entre en sus decisiones y le da motivos para prevenir",
+    "Elimina toda la contaminación del río",
+    "Reduce el costo marginal social a cero",
+    "Aumenta la cantidad de combustible que conviene usar"
+   ],
+   "ok": 0,
+   "fb": "Cuando el responsable paga el daño, el costo externo pasa a ser privado. Prevenir le resulta más barato que limpiar."
+  },
+  "evaluacion": {
+   "ganan": [
+    [
+     "Vecinos y usuarios del río",
+     "Si la empresa limpia, recuperan una zona sin combustible y no la pagan con sus impuestos."
+    ]
+   ],
+   "pierden": [
+    [
+     "Familias inundadas de la zona",
+     "Además del agua en sus casas, soportan combustible."
+    ],
+    [
+     "Astillero responsable",
+     "Debe pagar la recuperación y preparar un plan de contingencia."
+    ],
+    [
+     "Estado",
+     "Usa personal y equipos en plena emergencia."
+    ]
+   ],
+   "corto": "Las barreras flotantes frenan la mancha, pero la corriente y la crecida dificultan recuperar todo el combustible.",
+   "largo": "Si la sanción se cumple, otras empresas de la ribera tendrán motivos para prevenir; si queda en un anuncio, el incentivo sigue siendo no gastar.",
+   "supuestos": [
+    "Que se pueda probar quién causó cada fuga",
+    "Que el Mades logre medir el daño y hacer cumplir la limpieza",
+    "Los resultados del laboratorio todavía no se conocen"
+   ],
+   "conclusion": "Hacer pagar al responsable es justo y eficiente, pero llega después del daño. En una ribera que se inunda, exigir la prevención antes de la crecida costaría menos que limpiar."
+  },
+  "foto": "barcaza-4"
+ },
+ {
+  "id": "monitor-electrico-datos",
+  "fecha": "2026-12-29",
+  "medio": "Última Hora",
+  "url": "https://www.ultimahora.com/se-puede-prever-un-corte-de-luz-presentan-un-monitor-para-divulgar-datos-de-sector-electrico-paraguayo",
+  "opinion": false,
+  "titulo": "Datos abiertos sobre la luz: ¿por qué casi nadie paga por informar y a todos les conviene?",
+  "unidad": "micro",
+  "tema": "2.9",
+  "kc": "eficiencia",
+  "sector": [
+   "energia"
+  ],
+  "resumen": "La consultora VBC Energía presentó una plataforma que reúne datos del sector eléctrico y prueba un sistema para avisar de posibles cortes con una o dos horas de anticipación, según Última Hora. El antecedente es el temporal del 8 de diciembre, que dejó sin luz a 550.000 clientes. La firma calcula que ese apagón costó entre US$ 400 millones y casi US$ 600 millones; no es un dato oficial.",
+  "contexto": "Un dato publicado en una web abierta se parece a un bien público. Que tú lo leas no impide que lo lea otra persona, y es difícil cobrar solo a quien se beneficia. Por eso el mercado suele producir menos información de la que convendría, y en muchos países la publica el Estado. Aquí la reúne una empresa privada, a partir de fuentes públicas dispersas. El valor es concreto: si un comercio sabe que en una hora puede cortarse la luz, protege su mercadería. También reduce una desventaja: hoy la ANDE sabe mucho más que sus clientes sobre el estado de la red.",
+  "datos": [
+   [
+    "550.000",
+    "Clientes sin luz tras el temporal del 8 de diciembre"
+   ],
+   [
+    "9 días",
+    "Lo que demoró el restablecimiento pleno"
+   ],
+   [
+    "98 GWh",
+    "Energía no suministrada, según VBC Energía"
+   ],
+   [
+    "US$ 400-600 M",
+    "Costo estimado del apagón (VBC Energía; no oficial)"
+   ],
+   [
+    "1-2 horas",
+    "Anticipación que busca la alerta de cortes, todavía experimental"
+   ],
+   [
+    "1.200.000",
+    "Personas afectadas si el río llega a 11 metros y para la planta de agua de Asunción, según la firma"
+   ]
+  ],
+  "clave": [
+   "550.000",
+   "clientes sin luz tras el temporal del 8 de diciembre"
+  ],
+  "fig": {
+   "k": "barras",
+   "u": "US$ millones",
+   "rows": [
+    [
+     "Estimación baja",
+     400
+    ],
+    [
+     "Estimación alta (casi)",
+     600,
+     1
+    ]
+   ]
+  },
+  "cap": "Costo del apagón de diciembre según VBC Energía: es un rango amplio y no un dato oficial de la ANDE.",
+  "pasos": [
+   "Los datos de energía están dispersos y son difíciles de conseguir",
+   "Nadie puede cobrar fácilmente a todos los que se benefician",
+   "El mercado ofrece menos información de la conveniente",
+   "Una plataforma abierta los reúne y suma alertas",
+   "Hogares y comercios se preparan mejor y pierden menos"
+  ],
+  "conceptos": [
+   [
+    "Bien público",
+    "Bien no rival (usarlo no lo agota) y no excluible (es difícil impedir su uso)."
+   ],
+   [
+    "Problema del polizón",
+    "Cuando alguien se beneficia sin pagar, y por eso falta quien financie el bien."
+   ],
+   [
+    "Información asimétrica",
+    "Una parte sabe más que la otra; aquí, la empresa eléctrica más que sus clientes."
+   ],
+   [
+    "Costo de oportunidad",
+    "Lo que se deja de ganar: ventas y producción perdidas por falta de luz."
+   ]
+  ],
+  "diagramas": [
+   "monopolio",
+   "externalidad"
+  ],
+  "rel": [
+   "apagon-ande-temporal",
+   "vinas-cue-generadores",
+   "bomberos-bien-publico"
+  ],
+  "pregunta": {
+   "q": "¿Qué característica hace que un dato publicado en una web abierta se parezca a un bien público?",
+   "opts": [
+    "Que lo use una persona no reduce lo que queda para las demás",
+    "Que solo lo puede usar quien paga",
+    "Que se agota cuando lo leen muchos",
+    "Que siempre lo produce el Estado"
+   ],
+   "ok": 0,
+   "fb": "Es no rival y, si el acceso es abierto, tampoco excluible. Quién lo produce no define si es un bien público."
+  },
+  "evaluacion": {
+   "ganan": [
+    [
+     "Hogares y comercios",
+     "Pueden prepararse antes de un corte y tomar mejores decisiones."
+    ],
+    [
+     "Periodistas, estudiantes e ingenieros",
+     "Acceden a datos que antes debían pedir a las autoridades."
+    ]
+   ],
+   "pierden": [
+    [
+     "Quien financia la plataforma",
+     "Asume el costo aunque muchos la usen gratis."
+    ],
+    [
+     "ANDE",
+     "Queda más expuesta a que se compare su servicio."
+    ]
+   ],
+   "corto": "Mejora el acceso a los datos; la alerta de cortes todavía es un experimento y puede fallar.",
+   "largo": "Si la ANDE publica sus datos en tiempo real, la información sería más completa y no dependería de una sola empresa.",
+   "supuestos": [
+    "Que la plataforma siga siendo gratuita",
+    "Que las fuentes públicas mantengan sus datos actualizados"
+   ],
+   "conclusion": "La iniciativa cubre un vacío y puede ahorrar pérdidas, pero informar no reemplaza invertir en la red: avisar de un corte no lo evita."
+  },
+  "foto": "torres-2"
+ },
+ {
+  "id": "alimentos-bebidas-valor-agregado",
+  "fecha": "2026-12-29",
+  "medio": "InfoNegocios",
+  "url": "https://infonegocios.com.py/nota-principal/paraguay-gana-espacio-en-la-mesa-del-mundo-con-us-518-millones-en-exportaciones-de-alimentos-y-bebidas",
+  "opinion": false,
+  "titulo": "Chía, leche en polvo y helados: los otros alimentos que exporta Paraguay ya suman US$ 518 millones",
+  "unidad": "global",
+  "tema": "4.10",
+  "kc": "cambio",
+  "sector": [
+   "agro",
+   "industria",
+   "comercio"
+  ],
+  "resumen": "Las exportaciones de alimentos y bebidas de la cartera de Rediex llegaron a US$ 518 millones entre enero y noviembre, 12,1 % más que un año antes, según InfoNegocios. La chía, el sésamo y otros «superalimentos» aportan US$ 250 millones, casi la mitad; los lácteos, US$ 90 millones. La leche en polvo entró por primera vez a Colombia gracias a una cuota con beneficio arancelario.",
+  "contexto": "Paraguay vende sobre todo soja y carne, así que una mala cosecha o una caída de precios golpea a toda la economía. Diversificar reparte ese riesgo entre más productos y más países. Agregar valor es el paso siguiente: un helado exportado lleva adentro leche y azúcar paraguayas, y deja en el país más empleo que la materia prima sola. Pero la diversificación todavía es parcial, porque cerca de la mitad de esta cartera depende de unos pocos cultivos. El caso de Colombia muestra además cuánto pesan los acuerdos comerciales: sin la cuota, la leche paraguaya llegaría más cara.",
+  "datos": [
+   [
+    "US$ 518 M",
+    "Exportaciones de alimentos y bebidas de la cartera de Rediex, ene-nov 2026"
+   ],
+   [
+    "+12,1 %",
+    "Crecimiento frente al mismo periodo de 2025"
+   ],
+   [
+    "US$ 250 M",
+    "Superalimentos, sobre todo chía y sésamo (cerca del 48 %)"
+   ],
+   [
+    "US$ 90 M",
+    "Lácteos, sobre todo leche en polvo y manteca"
+   ],
+   [
+    "US$ 37 M",
+    "Azúcar y derivados"
+   ],
+   [
+    "US$ 33,8 M",
+    "Otros alimentos elaborados, como premezclas para panadería"
+   ],
+   [
+    "12 %-20 %",
+    "Crecimiento en valor que Rediex espera para 2027, según el clima y otros factores"
+   ]
+  ],
+  "clave": [
+   "US$ 518 M",
+   "en alimentos y bebidas exportados hasta noviembre"
+  ],
+  "fig": {
+   "k": "barras",
+   "u": "US$ M",
+   "rows": [
+    [
+     "Superalimentos",
+     250,
+     1
+    ],
+    [
+     "Lácteos",
+     90
+    ],
+    [
+     "Azúcar",
+     37
+    ],
+    [
+     "Otros elaborados",
+     33.8
+    ],
+    [
+     "Almidones",
+     29
+    ]
+   ]
+  },
+  "cap": "La chía y el sésamo concentran casi la mitad de esta cartera: hay más variedad que antes, pero todavía depende de pocos productos.",
+  "pasos": [
+   "Las empresas consiguen compradores nuevos en ferias y con acuerdos comerciales",
+   "Se exportan más productos a más países",
+   "El ingreso depende menos de la soja y la carne",
+   "Si además se procesan, dejan más valor y empleo en el país",
+   "El crecimiento se vuelve más estable"
+  ],
+  "conceptos": [
+   [
+    "Diversificación de exportaciones",
+    "Vender más tipos de productos a más países para depender menos de uno solo."
+   ],
+   [
+    "Valor agregado",
+    "Lo que se suma al valor de un producto en cada etapa de su elaboración."
+   ],
+   [
+    "Cuota arancelaria",
+    "Cantidad que puede entrar a un país pagando un arancel menor."
+   ],
+   [
+    "Ventaja comparativa",
+    "Capacidad de producir algo con un costo de oportunidad menor que otros países."
+   ]
+  ],
+  "diagramas": [
+   "exportaciones",
+   "politicas-oferta"
+  ],
+  "rel": [
+   "nuevos-destinos-rediex",
+   "chia-superficie",
+   "exportacion-forestal-industria",
+   "soja-molienda-record"
+  ],
+  "pregunta": {
+   "q": "¿Por qué diversificar las exportaciones puede hacer más estable el crecimiento?",
+   "opts": [
+    "Porque la caída de un producto pesa menos en el ingreso total",
+    "Porque elimina los aranceles de todos los países",
+    "Porque fija el precio mundial de la soja",
+    "Porque reduce la cantidad exportada"
+   ],
+   "ok": 0,
+   "fb": "Si vendes un solo producto, su precio decide tu ingreso. Con muchos productos y destinos, un mal año en uno se compensa en parte con los otros."
+  },
+  "evaluacion": {
+   "ganan": [
+    [
+     "Productores de chía, sésamo, leche y azúcar",
+     "Tienen más compradores y pueden vender a mejor precio."
+    ],
+    [
+     "Trabajadores de la industria de alimentos",
+     "Procesar en el país crea más empleo que exportar la materia prima."
+    ],
+    [
+     "Consumidores de los países compradores",
+     "Acceden a más variedad."
+    ]
+   ],
+   "pierden": [
+    [
+     "Industrias de alimentos de los países importadores",
+     "Compiten con producto paraguayo, a veces con arancel reducido."
+    ],
+    [
+     "Pequeños productores que no cumplen las normas de exportación",
+     "Pueden quedar fuera de los mercados que mejor pagan."
+    ]
+   ],
+   "corto": "El impulso ayuda, pero la inundación puede frenar cosechas y encarecer el transporte en los próximos meses.",
+   "largo": "Más productos con valor agregado permiten crecer sin depender tanto del clima y del precio de la soja, si mejoran la logística, la tecnología y el crédito.",
+   "supuestos": [
+    "Que los mercados nuevos sigan comprando y no sean ventas de una sola vez",
+    "Que el clima permita buenas cosechas",
+    "Que los acuerdos comerciales se mantengan"
+   ],
+   "conclusion": "Es un avance real hacia una economía menos dependiente de la soja y la carne, pero todavía chico y concentrado en pocos cultivos: el desafío es que crezca la parte elaborada, no solo la lista de destinos."
+  },
+  "foto": "chia-1"
+ },
+ {
+  "id": "deuda-fmi-310",
+  "fecha": "2026-12-30",
+  "medio": "ABC Color",
+  "url": "https://www.abc.com.py/economia/2026/12/30/paraguay-adeuda-al-fmi-us-310-millones-el-048-de-su-producto-interno-bruto-pib",
+  "opinion": false,
+  "titulo": "Paraguay le debe US$ 310 millones al FMI, pero no por una crisis: es un préstamo climático a 20 años",
+  "unidad": "global",
+  "tema": "4.10",
+  "kc": "sostenibilidad",
+  "inst": [
+   "mef"
+  ],
+  "mundo": [
+   "argentina"
+  ],
+  "resumen": "Paraguay debe al FMI unos US$ 310 millones, el 0,48 % de su PIB, una de las proporciones más bajas de la región, según un análisis de MF Economía publicado en ABC Color. Argentina debe US$ 56.169 millones, el 7,31 % de su PIB. El préstamo paraguayo se paga en 20 años y se destina a prepararse para problemas como el cambio climático.",
+  "contexto": "El FMI es conocido por prestar a países que se quedan sin dólares, a cambio de ajustes. El caso paraguayo es distinto: en 2023 fue el primero de Sudamérica en acceder a un fondo para resiliencia, con más de diez años de gracia antes de devolver el capital. Comparar deudas en dólares engaña; por eso se mide contra el tamaño de la economía. El saldo creció 58,6 % en un año, pero desde un nivel bajo. El verdadero desafío no es esta deuda sino la total, que suma 35,3 % del PIB, con un déficit anualizado de 3,1 % en noviembre, por encima del tope legal de 1,5 %. Las inundaciones muestran a la vez por qué hace falta gastar en prevención y por qué falta dinero para hacerlo.",
+  "datos": [
+   [
+    "US$ 310 M",
+    "Deuda de Paraguay con el FMI (231,6 millones de Derechos Especiales de Giro)"
+   ],
+   [
+    "0,48 %",
+    "Esa deuda en relación con el PIB"
+   ],
+   [
+    "+58,6 %",
+    "Aumento del saldo desde diciembre de 2025"
+   ],
+   [
+    "20 años",
+    "Plazo del préstamo, con 10,5 años de gracia para el capital"
+   ],
+   [
+    "7,31 %",
+    "Deuda de Argentina con el FMI en relación con su PIB"
+   ],
+   [
+    "35,3 %",
+    "Deuda pública total sobre el PIB, a octubre (MEF)"
+   ],
+   [
+    "3,1 %",
+    "Déficit fiscal anualizado a noviembre (% del PIB)"
+   ]
+  ],
+  "clave": [
+   "0,48 %",
+   "del PIB debe Paraguay al FMI"
+  ],
+  "fig": {
+   "k": "barras",
+   "u": "% del PIB",
+   "rows": [
+    [
+     "Surinam",
+     9.49
+    ],
+    [
+     "Argentina",
+     7.31
+    ],
+    [
+     "Ecuador",
+     6.97
+    ],
+    [
+     "Costa Rica",
+     2.02
+    ],
+    [
+     "Paraguay",
+     0.48,
+     1
+    ],
+    [
+     "Bolivia",
+     0.39
+    ]
+   ]
+  },
+  "cap": "Deuda con el FMI en relación con el PIB de cada país (Bloomberg Línea con datos del FMI, vía ABC Color).",
+  "pasos": [
+   "El FMI presta a largo plazo y con años de gracia",
+   "El Estado puede invertir en obras que resisten mejor el clima",
+   "Una inundación o una sequía causa menos daño",
+   "La economía pierde menos producción y recauda mejor",
+   "Si el dinero no se invierte bien, solo queda la deuda"
+  ],
+  "conceptos": [
+   [
+    "Fondo Monetario Internacional (FMI)",
+    "Organismo que presta a los países y asesora sobre su política económica."
+   ],
+   [
+    "Período de gracia",
+    "Tiempo en el que todavía no se devuelve el capital del préstamo."
+   ],
+   [
+    "Deuda sobre PIB",
+    "Deuda comparada con lo que produce el país en un año; muestra mejor su peso."
+   ],
+   [
+    "Derechos Especiales de Giro (DEG)",
+    "Unidad de cuenta del FMI, basada en varias monedas."
+   ]
+  ],
+  "diagramas": [
+   "politicas-oferta",
+   "politica-fiscal"
+  ],
+  "rel": [
+   "deficit-2026-mef",
+   "bonos-globales-2027",
+   "fmi-fiscal"
+  ],
+  "pregunta": {
+   "q": "¿Por qué conviene comparar la deuda con el PIB y no solo en dólares?",
+   "opts": [
+    "Porque muestra cuánto pesa la deuda según el tamaño de la economía que debe pagarla",
+    "Porque el PIB es siempre igual a la deuda",
+    "Porque así la deuda desaparece",
+    "Porque el FMI solo presta en guaraníes"
+   ],
+   "ok": 0,
+   "fb": "Una misma suma pesa mucho en una economía chica y poco en una grande. La proporción permite comparar países."
+  },
+  "evaluacion": {
+   "ganan": [
+    [
+     "Estado paraguayo",
+     "Consigue plazo largo y muchos años de gracia."
+    ],
+    [
+     "Comunidades expuestas al clima",
+     "Se benefician si el dinero termina en prevención."
+    ]
+   ],
+   "pierden": [
+    [
+     "Contribuyentes futuros",
+     "Devolverán el capital aunque las obras no hayan funcionado."
+    ],
+    [
+     "Otros gastos del Estado",
+     "Los intereses compiten con salud y educación."
+    ]
+   ],
+   "corto": "El peso es bajo y no obliga a un ajuste inmediato.",
+   "largo": "Es sostenible si financia inversiones que reducen pérdidas; se vuelve una carga si solo tapa el déficit.",
+   "supuestos": [
+    "Que la economía siga creciendo",
+    "Que el Gobierno vuelva al tope de déficit de 1,5 %, comprometido para 2028"
+   ],
+   "conclusion": "La deuda con el FMI es pequeña y barata en plazo. El riesgo está en el déficit general: bajar de 3,9 % en 2027 a 1,5 % en 2028 exigiría un ajuste muy grande en un solo año."
+  },
+  "foto": "economia-2"
+ },
+ {
+  "id": "fonamipymes-2027",
+  "fecha": "2026-12-30",
+  "medio": "InfoNegocios",
+  "url": "https://infonegocios.com.py/y-ademas/las-mipymes-encaran-el-2027-con-us-15-millones-en-fondos-y-el-desafio-de-acceder-al-credito",
+  "mas": [
+   [
+    "Última Hora",
+    "https://www.ultimahora.com/mipymes-recibieron-beneficios-por-g-2-166-millones-en-exoneraciones-durante-el-2026",
+    "2026-12-29"
+   ]
+  ],
+  "opinion": false,
+  "titulo": "US$ 15 millones para casi 500.000 pequeñas empresas: ¿alcanza para que crezcan y se formalicen?",
+  "unidad": "macro",
+  "tema": "3.7",
+  "kc": "intervencion",
+  "sector": [
+   "comercio"
+  ],
+  "resumen": "El Fondo Nacional de Mipymes, previsto por ley desde 2012, empezó a funcionar este año con US$ 15 millones de la cooperación de Taiwán y Emiratos Árabes Unidos, según InfoNegocios. Ya hay una línea de créditos de hasta G. 50 millones. Las mipymes registradas son 492.438 y dan trabajo a 2.460.186 personas, el 76,8 % de los ocupados.",
+  "contexto": "Dar crédito y capacitación a las pequeñas empresas es una política de oferta: busca que produzcan más y mejor, no solo que vendan más este mes. El problema de fondo es la información. A un banco le cuesta saber si un negocio sin registros va a pagar, así que presta poco o cobra caro. El fondo puede compartir ese riesgo, pero la escala es chica: con los G. 10.000 millones iniciales alcanzaría para unos 200 préstamos del monto máximo, según nuestro cálculo. El ministro Marco Riquelme advirtió además que, para una microempresa, el crédito es un «arma de doble filo» si no planifica cómo devolverlo.",
+  "datos": [
+   [
+    "US$ 15 M",
+    "Fondo Nacional de Mipymes: US$ 10 M de Taiwán y US$ 5 M de Emiratos Árabes Unidos"
+   ],
+   [
+    "G. 10.000 M",
+    "Primeros recursos: G. 5.000 M del fondo y G. 5.000 M del Crédito Agrícola"
+   ],
+   [
+    "G. 50 M",
+    "Monto máximo de cada préstamo"
+   ],
+   [
+    "492.438",
+    "Mipymes registradas; 88 % son microempresas"
+   ],
+   [
+    "76,8 %",
+    "De los ocupados trabaja en una mipyme (INE, 1.er trimestre de 2026)"
+   ],
+   [
+    "G. 2.166 M",
+    "Aranceles que no pagaron 637 microempresas ante la Dinavisa"
+   ]
+  ],
+  "clave": [
+   "US$ 15 M",
+   "tiene el nuevo fondo para mipymes"
+  ],
+  "fig": {
+   "k": "oalp",
+   "s": 18
+  },
+  "cap": "Si el crédito y la capacitación hacen más productivas a las mipymes, la OALP se desplaza a la derecha. Con un fondo chico, el desplazamiento también sería pequeño.",
+  "pasos": [
+   "Las mipymes consiguen poco crédito porque el banco no puede medir su riesgo",
+   "El fondo público presta con apoyo y capacitación",
+   "Algunas compran equipos y se formalizan",
+   "Aumenta su productividad",
+   "La capacidad de producir del país (OALP) crece, según la escala del programa"
+  ],
+  "conceptos": [
+   [
+    "Política de oferta",
+    "Medida que busca aumentar la capacidad productiva a largo plazo."
+   ],
+   [
+    "Mipyme",
+    "Micro, pequeña o mediana empresa."
+   ],
+   [
+    "Formalización",
+    "Registrar la empresa y a sus trabajadores, con impuestos y seguridad social."
+   ],
+   [
+    "Selección adversa",
+    "El que presta no distingue a los buenos deudores de los malos y termina prestando menos."
+   ]
+  ],
+  "diagramas": [
+   "politicas-oferta",
+   "da-oa-da"
+  ],
+  "rel": [
+   "mipymes-fogapy",
+   "informalidad-bid",
+   "mipymes-ventas-diciembre"
+  ],
+  "pregunta": {
+   "q": "¿Por qué el crédito con capacitación para mipymes es una política de oferta?",
+   "opts": [
+    "Porque busca que produzcan más y sean más productivas a largo plazo",
+    "Porque sube la tasa de interés",
+    "Porque aumenta los aranceles",
+    "Porque reduce la cantidad de dinero"
+   ],
+   "ok": 0,
+   "fb": "Las políticas de oferta actúan sobre la capacidad de producir. En el corto plazo también puede subir la inversión y, con ella, la DA."
+  },
+  "evaluacion": {
+   "ganan": [
+    [
+     "Mipymes que consigan el préstamo",
+     "Pueden comprar equipos o insumos que un banco no les financiaba."
+    ],
+    [
+     "Trabajadores",
+     "Una empresa que se formaliza puede inscribirlos en el IPS."
+    ]
+   ],
+   "pierden": [
+    [
+     "Mipymes que queden afuera",
+     "El fondo cubre a muy pocas de las casi 500.000."
+    ],
+    [
+     "Microempresas que se endeuden sin plan",
+     "Una mala temporada puede dejarlas con una deuda impagable."
+    ]
+   ],
+   "corto": "El alivio es pequeño frente a la caída de ventas por Ueno y por la inundación.",
+   "largo": "Si el fondo recupera los préstamos y crece, puede reducir la informalidad; si no los recupera, se agota.",
+   "supuestos": [
+    "Que el dinero llegue a proyectos productivos y no solo a cubrir deudas",
+    "Que haya más recursos en 2027"
+   ],
+   "conclusion": "La idea apunta al problema correcto, el acceso al crédito, pero la escala es muy chica. Importa más que atraiga a los bancos a prestar que lo que el fondo preste por sí solo."
+  },
+  "foto": "mercado-2"
+ },
+ {
   "id": "fondos-mutuos-ueno",
   "fecha": "2026-12-01",
   "medio": "ABC Color",
@@ -2925,145 +3926,6 @@
   "foto": "inundacion-1"
  },
  {
-  "id": "ganado-inundacion-chaco",
-  "fecha": "2026-12-25",
-  "medio": "Última Hora",
-  "url": "https://www.ultimahora.com/inundaciones-causan-mortandad-de-terneros-y-afectan-la-produccion-ganadera-en-el-chaco",
-  "mas": [
-   [
-    "La Nación",
-    "https://www.lanacion.com.py/negocios/2026/12/24/industria-carnica-enfrenta-un-cierre-de-ano-desafiante-por-el-fenomeno-climatico-el-nino/",
-    "2026-12-24"
-   ],
-   [
-    "La Tribuna",
-    "https://www.latribuna.com.py/negocios/economia/2026/12/26/mueren-terneros-y-las-lluvias-complican-los-cultivos-de-soja/",
-    "2026-12-26"
-   ]
-  ],
-  "titulo": "Mueren terneros en el Chaco inundado: por qué la oferta de carne no se recupera de un mes para otro",
-  "unidad": "micro",
-  "tema": "2.6",
-  "kc": "escasez",
-  "sector": [
-   "agro"
-  ],
-  "resumen": "Las inundaciones afectan a 1.173.276 animales y ponen en riesgo a casi 4,4 millones, según el informe del Senacsa citado por Última Hora. En el Chaco mueren terneros recién nacidos y el ganado casi no se puede mover. Los frigoríficos ya hablan de cierta escasez, aunque el gremio exportador Appec dijo a La Nación que por ahora el golpe está en las entregas y no en los precios.",
-  "contexto": "La elasticidad precio de la oferta (PES) mide cuánto pueden responder los productores cuando sube el precio. En la ganadería es baja: un ternero tarda años en llegar al frigorífico, así que perder crías hoy reduce la oferta futura aunque el precio suba. Además, los caminos y puentes cortados impiden vender hoy animales que sí existen. Las cifras del Senacsa cuentan animales afectados o en riesgo, no muertos: las muertes registradas eran 76 bovinos y 10 búfalos al 22 de diciembre. Los supermercados esperan alguna suba del precio de la carne en enero, según Última Hora.",
-  "datos": [
-   [
-    "1.173.276",
-    "Animales de varias especies afectados (Senacsa, 22 dic)"
-   ],
-   [
-    "4.385.985",
-    "Animales en situación de riesgo"
-   ],
-   [
-    "76",
-    "Bovinos muertos registrados en el país; 38 en Presidente Hayes"
-   ],
-   [
-    "≈ 600 mm",
-    "Lluvia en cuatro días en una zona del Chaco, según un productor"
-   ],
-   [
-    "≈ 400.000",
-    "Cabezas menos que se faenarían en 2026 frente a 2025 (Appec, vía La Nación)"
-   ]
-  ],
-  "clave": [
-   "1,17 M",
-   "de animales afectados por el agua"
-  ],
-  "fig": {
-   "k": "mercado",
-   "mueve": "O",
-   "dir": -1
-  },
-  "cap": "Menos ganado disponible y caminos cortados desplazan la oferta (O) a la izquierda. Con una oferta poco elástica, el ajuste se nota sobre todo en el precio.",
-  "pasos": [
-   "Llueve mucho y se inundan los campos en época de parición",
-   "Mueren terneros y no se puede trasladar el ganado",
-   "Llegan menos animales a los frigoríficos",
-   "La oferta se desplaza a la izquierda y el precio tiende a subir",
-   "Los productores no pueden responder rápido: criar ganado lleva años"
-  ],
-  "conceptos": [
-   [
-    "Elasticidad precio de la oferta (PES)",
-    "Cuánto cambia la cantidad ofrecida cuando cambia el precio."
-   ],
-   [
-    "Oferta inelástica",
-    "La cantidad ofrecida responde poco al precio (PES menor que 1)."
-   ],
-   [
-    "Tiempo y oferta",
-    "Con más tiempo, los productores pueden ajustarse mejor y la PES sube."
-   ],
-   [
-    "Shock climático",
-    "Hecho del clima que cambia la producción sin que cambie el precio."
-   ]
-  ],
-  "diagramas": [
-   "oferta-demanda",
-   "da-oa-oacp"
-  ],
-  "rel": [
-   "ganado-oferta",
-   "carne-exporta-menos",
-   "carne-usda-2027",
-   "suspension-laboral-inundacion"
-  ],
-  "pregunta": {
-   "q": "¿Por qué la oferta de ganado es inelástica en el corto plazo?",
-   "opts": [
-    "Porque criar un animal hasta la faena lleva años",
-    "Porque la carne no tiene sustitutos",
-    "Porque el Estado fija el precio",
-    "Porque los consumidores no miran el precio"
-   ],
-   "ok": 0,
-   "fb": "La PES depende del tiempo que se necesita para producir. Aunque el precio suba, no se pueden criar más animales en pocos meses."
-  },
-  "evaluacion": {
-   "ganan": [
-    [
-     "Productores en zonas altas",
-     "Venden su ganado con menos competencia y quizás a mejor precio."
-    ],
-    [
-     "Vendedores de pollo y cerdo",
-     "Pueden ganar clientes si la carne vacuna sube."
-    ]
-   ],
-   "pierden": [
-    [
-     "Ganaderos del Chaco inundado",
-     "Pierden terneros, pasturas y ventas."
-    ],
-    [
-     "Frigoríficos y sus trabajadores",
-     "Reciben menos animales y gastan más en transporte."
-    ],
-    [
-     "Consumidores",
-     "Podrían pagar más por la carne desde enero."
-    ]
-   ],
-   "corto": "Dependen de los caminos: si se reabren, parte del ganado retenido llegará al mercado.",
-   "largo": "Menos terneros y menos preñez en 2026-2027 significan menos carne en los años siguientes.",
-   "supuestos": [
-    "Que los animales en riesgo no terminen muriendo en gran número",
-    "Que la demanda de carne no caiga tanto como la oferta"
-   ],
-   "conclusion": "El dato de animales en riesgo asusta más que las muertes registradas, pero el daño que importa es el que tarda: las crías perdidas reducen la oferta de los próximos años."
-  },
-  "foto": "ganado-2"
- },
- {
   "id": "recaudacion-cierre-2026",
   "fecha": "2026-12-25",
   "medio": "Última Hora",
@@ -5786,6 +6648,10 @@
   "contexto": "La Caja Fiscal paga las jubilaciones de funcionarios públicos, docentes, militares y policías; como los aportes no alcanzan, la diferencia se cubre con impuestos generales del Presupuesto. Los sectores más deficitarios son militares (72 %), policías (59 %) y magisterio (45 %). La reforma aplicada este año redujo un poco la brecha (del 43 % en mayo al 38 % acumulado), pero el déficit diario sigue en US$ 1,1 millones. En dólares el agujero creció 8 % frente a 2025 porque el guaraní se apreció, aunque en guaraníes es algo menor (G. 2,33 billones un año antes). Para la política fiscal es un gasto difícil de recortar que presiona el déficit y la deuda.",
   "datos": [
    [
+    "> US$ 400 M",
+    "Déficit que el MEF estima para todo 2026 (US$ 380 M en 2025; Revista Plus, 29 dic)"
+   ],
+   [
     "G. 2,26 billones",
     "Déficit de la Caja Fiscal de enero a noviembre (≈ US$ 361 M)"
    ],
@@ -5942,6 +6808,11 @@
   },
   "foto": "mayores-2",
   "mas": [
+   [
+    "Revista Plus",
+    "https://revistaplus.com.py/2026/12/29/mef-estima-que-el-deficit-de-la-caja-fiscal-superara-los-us-400-millones-en-2026/",
+    "2026-12-29"
+   ],
    [
     "Última Hora",
     "https://www.ultimahora.com/los-gastos-de-la-caja-fiscal-crecieron-casi-el-doble-que-sus-ingresos-en-la-ultima-decada",
@@ -8006,156 +8877,6 @@
    "conclusion": "Un bloque más flexible beneficia a quien tiene mercados propios para negociar, pero a una economía pequeña y sin litoral como Paraguay le conviene la negociación conjunta, que le da escala; por eso defiende el bloque y un reparto igualitario de las cuotas."
   },
   "foto": "contenedores-4"
- },
- {
-  "id": "biocombustibles-mezcla",
-  "fecha": "2026-12-05",
-  "medio": "Última Hora",
-  "url": "https://www.ultimahora.com/biocombustibles-apuntan-a-la-ue-y-al-transporte-fluvial-para-crecer-en-2027",
-  "titulo": "La mezcla obligatoria de biodiésel sube a 8 % en 2027 y la UE abre un cupo sin arancel",
-  "unidad": "micro",
-  "tema": "2.8",
-  "kc": "sostenibilidad",
-  "resumen": "Según la cámara Biocap, entre enero y octubre de 2026 Paraguay produjo 686,87 millones de litros de etanol (220 millones exportados) y comercializó 110,49 millones de litros de biodiésel, 21,7 % más que un año antes; las exportaciones de biodiésel subieron 46,8 %. Desde el 1 de enero de 2027 la mezcla obligatoria de biodiésel en el diésel común pasa de 7 % a 8 %, y el acuerdo Mercosur-UE da a Paraguay un cupo de 50.000 toneladas al año de biodiésel sin arancel.",
-  "contexto": "Quemar diésel genera una externalidad negativa: contamina y emite gases de efecto invernadero, un costo que no paga quien lo usa. Una forma de corregirla es la regulación: obligar a mezclar el combustible fósil con biocombustibles. La Ley 7635/2026 permite una mezcla de entre 5 % y 20 %, y una resolución del MIC la fija en 8 % desde 2027; en las naftas de menos de 97 octanos la mezcla mínima de etanol es de 30 %. Biocap estima que el 8 % creará una demanda interna de 139 a 147 millones de litros por año, con una capacidad instalada de unos 293 millones en diez plantas. El sector también apuesta a vender biodiésel puro (B100) para barcos, ya reglamentado por el MIC.",
-  "datos": [
-   [
-    "7 % → 8 %",
-    "Mezcla obligatoria de biodiésel en el diésel común desde el 1 de enero de 2027"
-   ],
-   [
-    "686,87 M litros",
-    "Producción de etanol, enero-octubre 2026 (581,56 M de cereales y 105,31 M de caña)"
-   ],
-   [
-    "220 M litros",
-    "Exportaciones de etanol, enero-octubre"
-   ],
-   [
-    "110,49 M litros",
-    "Biodiésel comercializado, enero-octubre (+21,7 %)"
-   ],
-   [
-    "+46,8 %",
-    "Exportaciones de biodiésel (33,51 M litros)"
-   ],
-   [
-    "+13,3 %",
-    "Biodiésel vendido en el mercado interno (76,97 M litros)"
-   ],
-   [
-    "293 M litros",
-    "Capacidad instalada de biodiésel por año (10 plantas)"
-   ],
-   [
-    "139-147 M litros",
-    "Demanda interna anual estimada con la mezcla de 8 %"
-   ],
-   [
-    "50.000 t",
-    "Cupo anual de biodiésel sin arancel en la UE desde 2027 (≈ 57 M litros)"
-   ],
-   [
-    "30 %",
-    "Mezcla mínima de etanol en naftas de menos de 97 octanos"
-   ]
-  ],
-  "clave": [
-   "8 %",
-   "de biodiésel obligatorio en el diésel desde 2027"
-  ],
-  "fig": {
-   "k": "mercado",
-   "mueve": "D",
-   "dir": 1
-  },
-  "cap": "Mercado del biodiésel: la mezcla obligatoria más alta desplaza la demanda (D) a la derecha. Con capacidad ociosa, la oferta es bastante elástica y sube sobre todo la cantidad.",
-  "pasos": [
-   "El diésel fósil contamina: su costo social es mayor que su costo privado",
-   "El Estado obliga a mezclar más biodiésel (de 7 % a 8 %)",
-   "Sube la demanda de biodiésel y de soja y otras materias primas",
-   "Las plantas usan más de su capacidad ociosa y producen más",
-   "Se importa menos diésel fósil y bajan algo las emisiones"
-  ],
-  "conceptos": [
-   [
-    "Externalidad negativa",
-    "Costo que una actividad impone a terceros sin pagarlo."
-   ],
-   [
-    "Regulación",
-    "Norma que obliga o prohíbe algo para corregir una falla de mercado."
-   ],
-   [
-    "Contingente arancelario",
-    "Cantidad que puede entrar a un mercado con un arancel menor o cero."
-   ],
-   [
-    "Capacidad ociosa",
-    "Parte de la capacidad de producción que no se está usando."
-   ]
-  ],
-  "diagramas": [
-   "externalidad",
-   "oferta-demanda"
-  ],
-  "rel": [
-   "isc-diesel",
-   "cupos-ue-mercosur",
-   "mercosur-cumbre-montevideo"
-  ],
-  "pregunta": {
-   "q": "La mezcla obligatoria de biodiésel sube de 7 % a 8 % y las plantas usan solo la mitad de su capacidad. ¿Qué pasa en el mercado del biodiésel?",
-   "opts": [
-    "La demanda se desplaza a la derecha; como la oferta es elástica, sube sobre todo la cantidad y poco el precio",
-    "La oferta se desplaza a la izquierda y el precio sube mucho",
-    "La demanda se desplaza a la izquierda porque el diésel es más caro",
-    "No cambia nada, porque la mezcla es una norma y no un precio"
-   ],
-   "ok": 0,
-   "fb": "La norma obliga a comprar más biodiésel: la demanda se desplaza a la derecha. Con capacidad ociosa (293 M de litros frente a una demanda de 139-147 M), las plantas pueden producir más sin subir mucho sus costos: la oferta es elástica."
-  },
-  "evaluacion": {
-   "ganan": [
-    [
-     "Productores de biocombustibles",
-     "Tienen una demanda asegurada por ley y un cupo sin arancel en Europa."
-    ],
-    [
-     "Productores de soja, maíz y caña",
-     "Venden más materia prima a las plantas."
-    ],
-    [
-     "La sociedad",
-     "Se reduce algo la contaminación del diésel fósil."
-    ]
-   ],
-   "pierden": [
-    [
-     "Importadores de diésel",
-     "Venden un poco menos de combustible fósil."
-    ],
-    [
-     "Consumidores de diésel",
-     "Pagarían más si el biodiésel resulta más caro que el fósil; según Biocap, en 2026 a veces fue más barato."
-    ]
-   ],
-   "corto": "Desde enero sube la demanda interna de biodiésel y las plantas aprovechan su capacidad ociosa; las exportaciones a la UE empiezan con el cupo de 2027.",
-   "largo": "Si la mezcla sigue subiendo dentro del rango de 5 % a 20 %, el país depende menos del petróleo importado, pero más tierra se destina a cultivos para energía.",
-   "supuestos": [
-    "Que se cumplan los porcentajes de mezcla, algo que el propio gremio pide garantizar.",
-    "Que el precio del biodiésel siga cerca del precio del diésel fósil."
-   ],
-   "conclusion": "La mezcla obligatoria es una regulación sencilla para reducir una externalidad y sumar valor a la soja; su costo para el consumidor depende de los precios del petróleo, y su beneficio ambiental depende de cómo se producen las materias primas."
-  },
-  "sector": [
-   "energia",
-   "industria"
-  ],
-  "mundo": [
-   "petroleo"
-  ],
-  "foto": "nafta-3"
  },
  {
   "id": "dende-2027",
