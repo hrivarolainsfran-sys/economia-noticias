@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31",
+ "actualizado": "2027-01-01",
  "indicadores": [
   {
    "n": "Tasa del BCP",
@@ -507,6 +507,16 @@
     "31 dic",
     "1.139 ahorristas de Ueno cierran el año con saldo pendiente; la cuarta licitación se adjudicaría la próxima semana.",
     "ueno-devolucion"
+   ],
+   [
+    "31 dic",
+    "El dólar cierra 2026 en G. 6.250, lejos del pico de la crisis.",
+    "dolar-6600"
+   ],
+   [
+    "1 ene",
+    "El BCP extiende hasta el 29 de enero el uso del encaje para dar liquidez al mercado de valores.",
+    "encaje-ueno"
    ]
   ],
   "lentes": [
@@ -525,6 +535,752 @@
   ]
  },
  "noticias": [
+  {
+   "id": "gasto-rigido-mef-2026",
+   "fecha": "2026-12-31",
+   "medio": "ABC Color",
+   "url": "https://www.abc.com.py/economia/2026/12/31/balance-2026-del-mef-sepa-los-resultados-que-exhibe-y-las-cuentas-pendientes-que-deja-el-ano",
+   "mas": [
+    [
+     "MarketData",
+     "https://marketdata.com.py/noticias/catastrofe-climatica-amenaza-la-convergencia-fiscal-y-podria-elevar-el-deficit-al-5-del-pib-158112/",
+     "2026-12-31"
+    ]
+   ],
+   "titulo": "El gasto que no se puede postergar: el MEF admite que sus recursos no siguieron el ritmo de sueldos, jubilaciones y programas",
+   "unidad": "macro",
+   "tema": "3.6",
+   "kc": "eleccion",
+   "inst": [
+    "mef"
+   ],
+   "resumen": "En su rendición de cuentas de 2026, el Ministerio de Economía reconoce que los recursos del Tesoro crecieron menos que las obligaciones rígidas: sueldos, jubilaciones y programas sociales. Entre enero y noviembre, las transferencias del Tesoro sumaron G. 39,84 billones, 11,1 % más que un año antes. Para 2027, el economista Arnold Benítez estima que atender la catástrofe climática y reconstruir podría llevar el déficit a 5 % del PIB (MarketData).",
+   "contexto": "Un gasto es rígido cuando la ley o un contrato obligan a pagarlo: no se puede recortar de un mes a otro. Si los ingresos crecen poco, el ajuste cae sobre lo que sí se puede postergar, como obras, compras y mantenimiento. El MEF cuenta que fijó prioridades de pago y limitó algunos gastos, y admite compromisos sin partida presupuestaria, aunque ABC Color señala que no informa su monto ni el déficit final del año. La inundación agrega presión por los dos lados: más gasto de asistencia y reconstrucción, y menos recaudación si la economía crece menos. El 5 % es la estimación de un economista, no una proyección oficial; el Presupuesto 2027 prevé 3,9 %.",
+   "datos": [
+    [
+     "G. 39,84 bill.",
+     "Transferencias con recursos del Tesoro, ene-nov 2026 (≈ US$ 6.336 M)"
+    ],
+    [
+     "+11,1 %",
+     "Aumento frente al mismo periodo de 2025"
+    ],
+    [
+     "+93,4 %",
+     "Aumento de las transferencias que incluyen Hambre Cero y Tekoporã, hasta G. 3,63 billones"
+    ],
+    [
+     "+17,2 %",
+     "Aumento de jubilaciones y pensiones, con adultos mayores"
+    ],
+    [
+     "+52 %",
+     "Aumento de los desembolsos para medicamentos"
+    ],
+    [
+     "G. 1,78 bill.",
+     "Ajuste propuesto en el Presupuesto 2027 (≈ US$ 276 M)"
+    ],
+    [
+     "5 % del PIB",
+     "Déficit posible en 2027 según Arnold Benítez (MarketData)"
+    ],
+    [
+     "3 %-3,5 %",
+     "Crecimiento de 2027 en un escenario adverso, según Benítez"
+    ]
+   ],
+   "clave": [
+    "+11,1 %",
+    "subieron las transferencias del Tesoro entre enero y noviembre"
+   ],
+   "fig": {
+    "k": "barras",
+    "u": "% de aumento, ene-nov 2026",
+    "rows": [
+     [
+      "Hambre Cero, Tekoporã y otras",
+      93.4,
+      1
+     ],
+     [
+      "Medicamentos",
+      52
+     ],
+     [
+      "Jubilaciones y pensiones",
+      17.2
+     ],
+     [
+      "Total de transferencias",
+      11.1
+     ]
+    ]
+   },
+   "cap": "Cuánto crecieron algunos pagos del Tesoro entre enero y noviembre de 2026 frente a un año antes (MEF, vía ABC Color).",
+   "pasos": [
+    "Sueldos, jubilaciones y programas sociales crecen por ley o por compromiso",
+    "Los ingresos del Estado crecen más despacio",
+    "El Tesoro fija prioridades y posterga otros pagos",
+    "La inundación suma gastos de asistencia y reconstrucción",
+    "Para pagar todo hay que endeudarse más, recortar o recaudar más"
+   ],
+   "conceptos": [
+    [
+     "Gasto rígido",
+     "Gasto que el Estado está obligado a pagar y no puede recortar rápido."
+    ],
+    [
+     "Costo de oportunidad",
+     "Lo que se deja de hacer al elegir otra cosa: cada guaraní en un pago obligatorio no va a una obra."
+    ],
+    [
+     "Déficit fiscal",
+     "Lo que el Estado gasta por encima de lo que recauda."
+    ],
+    [
+     "Política fiscal expansiva",
+     "Más gasto público o menos impuestos para sostener la demanda agregada."
+    ]
+   ],
+   "diagramas": [
+    "politica-fiscal",
+    "da-oa-da"
+   ],
+   "rel": [
+    "deficit-2026-mef",
+    "pgn-suspendido",
+    "reforma-impuestos-10-10-10",
+    "vialeras-300m"
+   ],
+   "pregunta": {
+    "q": "Si la mayor parte del gasto público es rígida y los ingresos crecen poco, ¿qué suele recortarse primero?",
+    "opts": [
+     "Las obras y compras que se pueden postergar",
+     "Los sueldos de los funcionarios",
+     "Las jubilaciones ya otorgadas",
+     "Los intereses de la deuda"
+    ],
+    "ok": 0,
+    "fb": "Sueldos, jubilaciones e intereses son obligaciones. Lo que se puede postergar es la inversión, y ese es su costo de oportunidad: menos infraestructura en el futuro."
+   },
+   "evaluacion": {
+    "ganan": [
+     [
+      "Hogares que reciben programas sociales",
+      "Las transferencias que incluyen Hambre Cero y Tekoporã casi se duplicaron."
+     ],
+     [
+      "Jubilados y adultos mayores",
+      "Sus pagos tienen prioridad y crecieron 17,2 %."
+     ]
+    ],
+    "pierden": [
+     [
+      "Proveedores y contratistas del Estado",
+      "Cobran después cuando el dinero no alcanza."
+     ],
+     [
+      "Contribuyentes futuros",
+      "Si el déficit se cubre con deuda, pagarán los intereses."
+     ]
+    ],
+    "corto": "El gasto social sostiene el consumo de los hogares con menos ingresos, pero deja poco margen para responder a la inundación.",
+    "largo": "Si los gastos obligatorios siguen creciendo más que los ingresos, habrá menos inversión pública o más deuda.",
+    "supuestos": [
+     "Que la recaudación no se recupere con fuerza en 2027",
+     "Que la reconstrucción se pague sobre todo con fondos públicos"
+    ],
+    "conclusion": "Gastar más en una emergencia es razonable, y el gasto social protege a quienes menos tienen. El problema es de fondo: sin más ingresos o una revisión de los gastos fijos, cada emergencia se pagará con deuda."
+   },
+   "foto": "mayores-1"
+  },
+  {
+   "id": "turismo-importaciones-cde-2026",
+   "fecha": "2027-01-01",
+   "medio": "MarketData",
+   "url": "https://marketdata.com.py/noticias/nacionales/importaciones-bajo-el-regimen-de-turismo-crecen-313-pero-el-sector-apunta-a-impulsar-ventas-y-empleo-158114/",
+   "titulo": "Las importaciones del régimen de turismo crecen 31,3 %: entra más mercadería, pero ¿se vende más en Ciudad del Este?",
+   "unidad": "global",
+   "tema": "4.1",
+   "kc": "interdependencia",
+   "sector": [
+    "comercio"
+   ],
+   "mundo": [
+    "brasil",
+    "argentina"
+   ],
+   "resumen": "Entre enero y noviembre de 2026 entraron US$ 3.751,1 millones en productos bajo el régimen de turismo, 31,3 % más que un año antes, según datos del BCP que publica MarketData. Linda Taiyen, de la Cámara de Comercio y Servicios de Ciudad del Este, aclara que importar más no siempre significa vender más ni crear más empleo.",
+   "contexto": "El régimen de turismo es el sistema con el que entran productos como electrónica y celulares para el comercio de frontera, que vive sobre todo de compradores extranjeros. Por eso las ventas dependen de lo que pasa afuera: si el real o el peso argentino pierden valor, comprar en Paraguay deja de ser tan conveniente para brasileños y argentinos. Según Taiyen, las ventas de 2026 estuvieron condicionadas por los cambios económicos y cambiarios de esos dos países. El dato de importaciones mide lo que entra, no lo que se vende: una parte puede quedar como inventario. Para la cámara, el desafío es no depender solo de las ventajas cambiarias.",
+   "datos": [
+    [
+     "US$ 3.751,1 M",
+     "Importaciones bajo el régimen de turismo, ene-nov 2026"
+    ],
+    [
+     "US$ 2.857,9 M",
+     "Mismo periodo de 2025"
+    ],
+    [
+     "US$ 2.517 M",
+     "Bienes de capital (+30,5 %)"
+    ],
+    [
+     "US$ 1.219,9 M",
+     "Bienes de consumo (+33 %)"
+    ]
+   ],
+   "clave": [
+    "+31,3 %",
+    "crecieron las importaciones del régimen de turismo hasta noviembre"
+   ],
+   "fig": {
+    "k": "barras",
+    "u": "US$ millones, enero a noviembre",
+    "rows": [
+     [
+      "Total 2025",
+      2857.9
+     ],
+     [
+      "Total 2026",
+      3751.1,
+      1
+     ],
+     [
+      "Bienes de capital 2026",
+      2517
+     ],
+     [
+      "Bienes de consumo 2026",
+      1219.9
+     ]
+    ]
+   },
+   "cap": "Importaciones bajo el régimen de turismo: total de 2025 y 2026, y los dos grupos principales de 2026 (BCP, vía MarketData).",
+   "pasos": [
+    "Los comercios de frontera compran más electrónica y celulares afuera",
+    "Suben las importaciones registradas",
+    "Los compradores brasileños y argentinos deciden según su moneda y sus ingresos",
+    "Si su moneda se debilita, compran menos en Paraguay",
+    "La mercadería queda en depósito y no se crean más empleos"
+   ],
+   "conceptos": [
+    [
+     "Comercio de frontera",
+     "Ventas a compradores de países vecinos que cruzan por mejores precios."
+    ],
+    [
+     "Inventario",
+     "Mercadería comprada que todavía no se vendió."
+    ],
+    [
+     "Ventaja de precio",
+     "Diferencia que hace conveniente comprar en un país y no en otro; depende de impuestos y del tipo de cambio."
+    ],
+    [
+     "Demanda externa",
+     "Compras que hacen personas y empresas de otros países."
+    ]
+   ],
+   "diagramas": [
+    "oferta-demanda",
+    "tipo-cambio"
+   ],
+   "rel": [
+    "importaciones-origen-2026",
+    "black-friday-cde"
+   ],
+   "pregunta": {
+    "q": "Si el real brasileño se deprecia frente al guaraní, ¿qué se espera en los comercios de Ciudad del Este?",
+    "opts": [
+     "Menos ventas a brasileños, porque sus compras les salen más caras",
+     "Más ventas a brasileños, porque todo les resulta más barato",
+     "Ningún cambio, porque los precios están en dólares",
+     "Más importaciones desde Brasil a mayor precio"
+    ],
+    "ok": 0,
+    "fb": "Con un real más débil, el comprador brasileño necesita más reales para pagar lo mismo. La demanda externa baja, aunque los negocios ya hayan importado la mercadería."
+   },
+   "evaluacion": {
+    "ganan": [
+     [
+      "Importadores y mayoristas",
+      "Mueven más mercadería, sobre todo tecnología."
+     ],
+     [
+      "El Estado",
+      "Más importaciones registradas dejan más operaciones gravadas."
+     ]
+    ],
+    "pierden": [
+     [
+      "Comercios que no logran vender lo que importaron",
+      "Tienen dinero inmovilizado en inventario."
+     ],
+     [
+      "Trabajadores del comercio",
+      "El empleo no crece si no crecen las ventas."
+     ]
+    ],
+    "corto": "Hay más productos disponibles; el resultado depende de cuántos compradores crucen la frontera en el verano.",
+    "largo": "Una ventaja basada en impuestos y tipo de cambio puede desaparecer; mejorar infraestructura, seguridad y servicios la hace más duradera.",
+    "supuestos": [
+     "Que el guaraní no se aprecie mucho frente al real y al peso",
+     "Que Brasil y Argentina no cambien los límites de compra de sus turistas"
+    ],
+    "conclusion": "El aumento de importaciones muestra que los comercios apuestan a vender más, pero no prueba que lo hayan logrado. Para saberlo hacen falta datos de ventas y de empleo."
+   },
+   "foto": "celular-1"
+  },
+  {
+   "id": "exportaciones-cinco-mercados",
+   "fecha": "2026-12-31",
+   "medio": "InfoNegocios",
+   "url": "https://infonegocios.com.py/y-ademas/cinco-mercados-concentran-el-78-4-de-las-exportaciones-registradas-de-paraguay-donde-estan-las-oportunidades",
+   "titulo": "Cinco países compran el 78,4 % de lo que Paraguay exporta: el riesgo de depender de pocos clientes",
+   "unidad": "global",
+   "tema": "4.9",
+   "kc": "interdependencia",
+   "sector": [
+    "comercio",
+    "agro"
+   ],
+   "mundo": [
+    "argentina",
+    "brasil"
+   ],
+   "resumen": "Argentina, Brasil, Chile, Estados Unidos e Israel compraron el 78,4 % de las exportaciones registradas de Paraguay entre enero y noviembre de 2026: US$ 9.674,1 millones de US$ 12.347,1 millones, según datos del BCP que publica InfoNegocios. Solo Argentina se lleva el 35,2 %, y dos tercios de eso son semillas de soja. Un camión puede tardar más de una semana en cruzar la frontera con Brasil, según la Cámara de Comercio Paraguay Brasil.",
+   "contexto": "La concentración tiene dos caras. Vender a vecinos baja el costo de transporte y aprovecha la cercanía. Pero si uno de esos países entra en recesión, cambia una regla o cierra un paso, el golpe a los ingresos es grande. También hay concentración de productos: soja hacia Argentina, electricidad hacia Brasil, carne hacia Chile, Estados Unidos e Israel. Son en su mayoría bienes primarios, cuyos precios cambian mucho en el mercado mundial, y por eso la dependencia de ellos se estudia como un obstáculo para el desarrollo. La maquila muestra otra vía: exporta manufacturas a Brasil y fue de lo que más creció, según la cámara.",
+   "datos": [
+    [
+     "78,4 %",
+     "Parte de cinco países en las exportaciones registradas, ene-nov 2026"
+    ],
+    [
+     "US$ 4.339,9 M",
+     "Argentina (35,2 %); US$ 2.929,9 M son semillas de soja"
+    ],
+    [
+     "US$ 3.442,4 M",
+     "Brasil (27,9 %); US$ 772,9 M son energía eléctrica"
+    ],
+    [
+     "US$ 825,1 M",
+     "Chile (6,7 %); US$ 548,2 M son carne bovina"
+    ],
+    [
+     "US$ 717,5 M",
+     "Estados Unidos (5,8 %)"
+    ],
+    [
+     "US$ 349,2 M",
+     "Israel (2,8 %)"
+    ],
+    [
+     "> 1 semana",
+     "Lo que tarda un camión en cruzar entre Paraguay y Brasil, según Fabio Fustagno"
+    ]
+   ],
+   "clave": [
+    "78,4 %",
+    "de las exportaciones registradas va a cinco países"
+   ],
+   "fig": {
+    "k": "barras",
+    "u": "US$ millones, enero a noviembre de 2026",
+    "rows": [
+     [
+      "Argentina",
+      4339.9,
+      1
+     ],
+     [
+      "Brasil",
+      3442.4
+     ],
+     [
+      "Chile",
+      825.1
+     ],
+     [
+      "Estados Unidos",
+      717.5
+     ],
+     [
+      "Israel",
+      349.2
+     ]
+    ]
+   },
+   "cap": "Los cinco principales destinos de las exportaciones registradas de Paraguay (BCP, vía InfoNegocios).",
+   "pasos": [
+    "Paraguay vende sobre todo soja, energía y carne",
+    "Cinco países compran casi cuatro de cada cinco dólares exportados",
+    "Si baja la demanda o el precio en uno de ellos, caen los ingresos por exportación",
+    "Entran menos dólares y se resienten el empleo y la recaudación",
+    "Sumar mercados y productos con más industria reduce ese riesgo"
+   ],
+   "conceptos": [
+    [
+     "Concentración de exportaciones",
+     "Depender de pocos compradores o de pocos productos."
+    ],
+    [
+     "Diversificación",
+     "Repartir las ventas entre más países y productos para reducir el riesgo."
+    ],
+    [
+     "Bienes primarios",
+     "Productos del campo o de la naturaleza con poca transformación."
+    ],
+    [
+     "Términos de intercambio",
+     "Relación entre los precios de lo que se exporta y los de lo que se importa."
+    ]
+   ],
+   "diagramas": [
+    "exportaciones",
+    "da-oa-da"
+   ],
+   "rel": [
+    "importaciones-origen-2026",
+    "alimentos-bebidas-valor-agregado",
+    "nuevos-destinos-rediex",
+    "maquila-nov-2026"
+   ],
+   "pregunta": {
+    "q": "¿Por qué es un riesgo que cinco países compren casi el 80 % de las exportaciones?",
+    "opts": [
+     "Porque un problema en uno solo de ellos reduce mucho los ingresos del país",
+     "Porque impide que el país importe",
+     "Porque obliga a vender siempre más barato",
+     "Porque el comercio con vecinos no genera dólares"
+    ],
+    "ok": 0,
+    "fb": "Con pocos clientes, una recesión, un arancel o un cierre de frontera en uno de ellos pesa mucho sobre el total. Diversificar reparte ese riesgo."
+   },
+   "evaluacion": {
+    "ganan": [
+     [
+      "Exportadores de soja, energía y carne",
+      "Tienen compradores grandes y, en varios casos, cercanos."
+     ],
+     [
+      "Industrias de maquila",
+      "La cercanía con Brasil les permite sumarse a sus cadenas de producción."
+     ]
+    ],
+    "pierden": [
+     [
+      "Empresas que esperan en la frontera",
+      "Cada día de demora encarece el flete."
+     ],
+     [
+      "Productores pequeños de otros rubros",
+      "Les cuesta más llegar a mercados nuevos."
+     ]
+    ],
+    "corto": "Las ventas siguen dependiendo de la cosecha de soja y de que los pasos de frontera funcionen.",
+    "largo": "Más industria y más destinos harían más estables los ingresos; lograrlo lleva años de inversión y de acuerdos sanitarios y comerciales.",
+    "supuestos": [
+     "Que Argentina siga comprando soja paraguaya para industrializarla",
+     "Que los datos registrados reflejen bien el total: no incluyen todas las ventas de frontera"
+    ],
+    "conclusion": "Concentrarse en lo que se produce bien y venderlo cerca es eficiente, pero deja al país expuesto. No se trata de vender menos a los vecinos, sino de sumar otros compradores y productos con más valor."
+   },
+   "foto": "contenedores-2"
+  },
+  {
+   "id": "soja-cosecha-temprana-2027",
+   "fecha": "2027-01-01",
+   "medio": "Revista Plus",
+   "url": "https://revistaplus.com.py/2026/12/31/cosecha-temprana-de-soja-arranca-con-rendimientos-dispares-ante-el-exceso-de-lluvias/",
+   "mas": [
+    [
+     "ABC Color",
+     "https://www.abc.com.py/negocios/abc-campo/2027/01/01/soja-que-factores-amenazan-la-productividad-tras-los-buenos-resultados-de-la-campana-anterior",
+     "2027-01-01"
+    ]
+   ],
+   "titulo": "Empieza la cosecha de soja con resultados opuestos: lotes de 3.600 kilos por hectárea y otros con pérdida total",
+   "unidad": "micro",
+   "tema": "2.2",
+   "kc": "cambio",
+   "sector": [
+    "agro"
+   ],
+   "resumen": "Los primeros lotes de la cosecha 2026/27 muestran diferencias enormes: en Itapúa rinden entre 800 y 3.000 kilos por hectárea, y en Alto Paraná hay campos con hasta 3.600 kilos y otros con pérdidas totales, según la UGP (Revista Plus). El sector esperaba superar los 12 millones de toneladas, pero las lluvias y la siembra muy anticipada cambiaron las proyecciones, según la cámara exportadora Capeco (ABC Color).",
+   "contexto": "El clima es un determinante de la oferta que no depende del precio: con la misma tierra, semilla y trabajo se cosecha menos. Eso desplaza la oferta a la izquierda. Pero Paraguay es un productor chico en el mercado mundial: el precio de la soja se decide afuera, así que una mala cosecha local no lo hace subir de forma notable. El productor que pierde su lote vende menos sin que un precio más alto lo compense. También influyeron las decisiones: entre 10 % y 15 % del área se sembró en agosto, cuando todavía podía haber heladas. Son resultados de pequeñas parcelas, y aún no permiten calcular la cosecha del país.",
+   "datos": [
+    [
+     "800-3.000 kg/ha",
+     "Rendimiento de los primeros lotes en Itapúa (UGP)"
+    ],
+    [
+     "3.600 kg/ha",
+     "Máximo registrado en Alto Paraná, donde también hay lotes con pérdida total"
+    ],
+    [
+     "12 M t",
+     "Cosecha que el sector esperaba superar al inicio de la campaña (ABC Color)"
+    ],
+    [
+     "10 %-15 %",
+     "Área sembrada en agosto, según Martín Cubilla, de Capeco"
+    ],
+    [
+     "80 %-85 %",
+     "Área sembrada en septiembre, con suelos todavía fríos"
+    ],
+    [
+     "Fines de enero",
+     "Cuándo podría empezar el grueso de la cosecha, si el clima acompaña (Capeco)"
+    ]
+   ],
+   "clave": [
+    "800-3.000",
+    "kilos por hectárea rinden los primeros lotes de soja en Itapúa"
+   ],
+   "fig": {
+    "k": "mercado",
+    "mueve": "O",
+    "dir": -1
+   },
+   "cap": "El exceso de lluvia reduce lo que se cosecha a cada precio: la oferta se desplaza de O₁ a O₂. En la soja, el precio lo fija el mercado mundial, por lo que la menor cosecha se nota más en la cantidad que en el precio.",
+   "pasos": [
+    "Llueve demasiado y parte de la soja se sembró antes de tiempo",
+    "Aparecen enfermedades y baja el rendimiento por hectárea",
+    "La oferta de soja se desplaza a la izquierda",
+    "El precio mundial casi no cambia, porque Paraguay es un productor chico",
+    "Los productores afectados venden menos y entran menos dólares"
+   ],
+   "conceptos": [
+    [
+     "Determinantes de la oferta",
+     "Factores distintos del precio que cambian la cantidad ofrecida: clima, costos, tecnología."
+    ],
+    [
+     "Rendimiento",
+     "Kilos cosechados por hectárea; mide la productividad de la tierra."
+    ],
+    [
+     "Tomador de precios",
+     "Quien vende al precio del mercado porque es muy chico para cambiarlo."
+    ],
+    [
+     "Riesgo climático",
+     "Posibilidad de perder producción por el tiempo; se puede cubrir con seguros."
+    ]
+   ],
+   "diagramas": [
+    "oferta-demanda",
+    "exportaciones"
+   ],
+   "rel": [
+    "el-nino-cosecha",
+    "soja-inundacion-logistica",
+    "soja-record",
+    "agro-oferta"
+   ],
+   "pregunta": {
+    "q": "Una mala cosecha en Paraguay, ¿por qué no hace subir mucho el precio de la soja que cobra el productor?",
+    "opts": [
+     "Porque el precio se fija en el mercado mundial y Paraguay es un productor chico",
+     "Porque la demanda de soja es cero",
+     "Porque el Estado fija un precio máximo",
+     "Porque la oferta se desplaza a la derecha"
+    ],
+    "ok": 0,
+    "fb": "Paraguay es tomador de precios: su cosecha es una parte pequeña de la oferta mundial. Por eso una mala cosecha reduce los ingresos del productor en lugar de compensarse con un precio más alto."
+   },
+   "evaluacion": {
+    "ganan": [
+     [
+      "Productores con buenos lotes",
+      "Venden al mismo precio mundial con más kilos por hectárea."
+     ],
+     [
+      "Productores de otros países",
+      "Enfrentan un poco menos de competencia."
+     ]
+    ],
+    "pierden": [
+     [
+      "Productores con pérdidas",
+      "Ya pagaron semillas, fertilizantes y fungicidas, y tienen menos para vender."
+     ],
+     [
+      "Transportistas, silos e industria aceitera",
+      "Cobran por tonelada: con menos soja, menos trabajo."
+     ],
+     [
+      "El país",
+      "Con menos exportaciones entran menos dólares."
+     ]
+    ],
+    "corto": "Habrá que esperar el grueso de la cosecha; el clima de enero será decisivo.",
+    "largo": "Lluvias extremas más frecuentes empujan a invertir en conservación de suelos, seguros y otros cultivos.",
+    "supuestos": [
+     "Que los primeros lotes no representen todavía a todo el país",
+     "Que el precio mundial de la soja no cambie mucho"
+    ],
+    "conclusion": "Es una señal de alerta, no un balance: hay lotes excelentes y lotes perdidos. Si el promedio baja, el golpe llegará más allá del campo, porque la soja mueve exportaciones, fletes y dólares."
+   },
+   "foto": "soja-1"
+  },
+  {
+   "id": "reservas-intereses-2026",
+   "fecha": "2027-01-01",
+   "medio": "MarketData",
+   "url": "https://marketdata.com.py/noticias/reservas-internacionales-generan-usd-289-millones-en-intereses-y-se-acercan-al-record-de-2025-158117/",
+   "titulo": "Las reservas del BCP también rinden: US$ 289 millones en intereses en once meses",
+   "unidad": "global",
+   "tema": "4.6",
+   "kc": "interdependencia",
+   "inst": [
+    "bcp"
+   ],
+   "mundo": [
+    "eeuu"
+   ],
+   "resumen": "Las reservas internacionales de Paraguay generaron US$ 288,65 millones en intereses entre enero y noviembre de 2026, 1,4 % menos que un año antes, según datos del BCP que publica MarketData. Desde junio, sin embargo, cada mes rindió más que el mismo mes de 2025. En 2022 habían dejado US$ 71,15 millones en todo el año.",
+   "contexto": "El Banco Central no guarda los dólares en una caja: los coloca en activos del exterior que pagan intereses. Lo que rinden depende de cuántas reservas hay y de las tasas internacionales. Cuando los grandes bancos centrales subieron sus tasas a partir de 2022, el mismo tipo de colocación empezó a pagar mucho más. Ese cobro entra en la cuenta corriente de la balanza de pagos, en la parte de ingresos por inversiones. MarketData aclara dos límites: son intereses devengados, no todo el rendimiento del portafolio, y tampoco son la ganancia neta del BCP, que además paga por sus instrumentos en guaraníes.",
+   "datos": [
+    [
+     "US$ 288,65 M",
+     "Intereses de las reservas, ene-nov 2026 (−1,4 %)"
+    ],
+    [
+     "US$ 27,31 M",
+     "Intereses de noviembre (+9,2 % frente a noviembre de 2025)"
+    ],
+    [
+     "6 meses",
+     "Seguidos con más intereses que un año antes"
+    ],
+    [
+     "US$ 317,65 M",
+     "Récord anual, en 2025"
+    ],
+    [
+     "US$ 252,43 M",
+     "Intereses de 2024"
+    ],
+    [
+     "US$ 71,15 M",
+     "Intereses de 2022"
+    ],
+    [
+     "≈ US$ 316 M",
+     "Con cuánto cerraría 2026 si diciembre fuera igual a noviembre"
+    ]
+   ],
+   "clave": [
+    "US$ 289 M",
+    "en intereses dejaron las reservas entre enero y noviembre"
+   ],
+   "fig": {
+    "k": "barras",
+    "u": "US$ millones en intereses",
+    "rows": [
+     [
+      "2022",
+      71.15
+     ],
+     [
+      "2023",
+      187.49
+     ],
+     [
+      "2024",
+      252.43
+     ],
+     [
+      "2025",
+      317.65
+     ],
+     [
+      "2026 (ene-nov)",
+      288.65,
+      1
+     ]
+    ]
+   },
+   "cap": "Intereses de las reservas internacionales por año. La barra de 2026 llega hasta noviembre (BCP, vía MarketData).",
+   "pasos": [
+    "El BCP acumula dólares como reservas",
+    "Los coloca en activos seguros del exterior",
+    "Suben las tasas internacionales a partir de 2022",
+    "Las mismas colocaciones pagan más intereses",
+    "El cobro entra en la cuenta corriente de la balanza de pagos"
+   ],
+   "conceptos": [
+    [
+     "Reservas internacionales",
+     "Activos en moneda extranjera y oro que administra el Banco Central."
+    ],
+    [
+     "Cuenta corriente",
+     "Parte de la balanza de pagos con el comercio, los ingresos por inversiones y las transferencias."
+    ],
+    [
+     "Ingreso primario",
+     "Intereses, dividendos y salarios que se cobran del exterior o se pagan a él."
+    ],
+    [
+     "Interés devengado",
+     "Interés ya ganado por el paso del tiempo, aunque se cobre después."
+    ]
+   ],
+   "diagramas": [
+    "tipo-cambio",
+    "bonos"
+   ],
+   "rel": [
+    "reservas-diciembre-2026",
+    "remesas-2026",
+    "fpd-liquidez-noviembre"
+   ],
+   "pregunta": {
+    "q": "¿En qué parte de la balanza de pagos se registran los intereses que cobra el BCP por sus reservas?",
+    "opts": [
+     "En la cuenta corriente, como ingreso primario",
+     "En la cuenta corriente, como exportación de bienes",
+     "En la cuenta de capital",
+     "No se registran, porque el BCP es público"
+    ],
+    "ok": 0,
+    "fb": "Los intereses de activos en el exterior son ingreso primario, dentro de la cuenta corriente. La compra o venta de las reservas mismas va en la cuenta financiera."
+   },
+   "evaluacion": {
+    "ganan": [
+     [
+      "El BCP",
+      "Cobra intereses que ayudan a cubrir el costo de su política monetaria."
+     ],
+     [
+      "La balanza de pagos",
+      "Entran dólares por intereses, además de los que dejan las exportaciones."
+     ]
+    ],
+    "pierden": [
+     [
+      "El país, en parte",
+      "Ese dinero rinde poco frente a una inversión productiva: es el costo de oportunidad de tener un colchón."
+     ]
+    ],
+    "corto": "Con tasas internacionales altas, los ingresos siguen cerca del récord.",
+    "largo": "Si las tasas del mundo bajan o se usan reservas para frenar una crisis, los intereses caerán.",
+    "supuestos": [
+     "Que el monto de las reservas se mantenga cerca del nivel actual",
+     "Que las tasas internacionales no cambien de golpe"
+    ],
+    "conclusion": "Los intereses son un beneficio extra, no el motivo de tener reservas. Su función principal es dar seguridad: pagar obligaciones externas y amortiguar crisis como la de noviembre."
+   },
+   "foto": "boveda-1"
+  },
   {
    "id": "cateura-lixiviados",
    "fecha": "2026-12-31",
@@ -868,473 +1624,6 @@
    "foto": "super-2"
   },
   {
-   "id": "costo-vida-nueve-anos",
-   "fecha": "2026-12-30",
-   "medio": "Revista Plus",
-   "url": "https://revistaplus.com.py/2026/12/30/el-costo-de-vida-aumento-429-en-nueve-anos-y-los-alimentos-casi-60/",
-   "opinion": false,
-   "titulo": "Lo que en 2017 costaba un millón hoy cuesta G. 1.429.000: ¿por qué todo parece caro si la inflación es baja?",
-   "unidad": "macro",
-   "tema": "3.4",
-   "kc": "equidad",
-   "inst": [
-    "bcp"
-   ],
-   "resumen": "Entre diciembre de 2017 y diciembre de 2026 los precios subieron 42,9 % en el área metropolitana de Asunción, según un análisis de PLUS Research con datos del BCP. Los alimentos subieron más, 59,6 %, y la comunicación mucho menos, 14,6 %.",
-   "contexto": "Hay dos cosas que se confunden: el nivel de precios y la inflación. La inflación es la velocidad a la que suben los precios; que baje a 2,9 % significa que suben más despacio, no que vuelven atrás. Por eso la gente puede sentir que todo está caro en un año de inflación baja. Además, la canasta del IPC es un promedio y cada familia tiene la suya. Un hogar con pocos ingresos gasta una parte mayor en comida, justo el rubro que más subió. Para él, el costo de vida real aumentó más que 42,9 %. Lo que decide si alguien vive mejor o peor es si su ingreso creció más o menos que los precios que él paga.",
-   "datos": [
-    [
-     "+42,9 %",
-     "Nivel general de precios, dic 2017 a dic 2026"
-    ],
-    [
-     "+59,6 %",
-     "Alimentos y bebidas no alcohólicas"
-    ],
-    [
-     "+58,2 %",
-     "Restaurantes y hoteles"
-    ],
-    [
-     "+51,7 %",
-     "Transporte"
-    ],
-    [
-     "+49,1 %",
-     "Educación"
-    ],
-    [
-     "+14,6 %",
-     "Comunicación, el rubro que menos subió"
-    ],
-    [
-     "G. 1.429.000",
-     "Lo que cuesta hoy una canasta de G. 1.000.000 de 2017"
-    ]
-   ],
-   "clave": [
-    "+42,9 %",
-    "subió el costo de vida en nueve años"
-   ],
-   "fig": {
-    "k": "barras",
-    "u": "% de aumento, dic 2017 a dic 2026",
-    "rows": [
-     [
-      "Alimentos",
-      59.6,
-      1
-     ],
-     [
-      "Restaurantes y hoteles",
-      58.2
-     ],
-     [
-      "Transporte",
-      51.7
-     ],
-     [
-      "Educación",
-      49.1
-     ],
-     [
-      "Índice general",
-      42.9
-     ],
-     [
-      "Salud",
-      35.5
-     ],
-     [
-      "Comunicación",
-      14.6
-     ]
-    ]
-   },
-   "cap": "Aumento acumulado por rubro. Los que están por encima del índice general se encarecieron en términos relativos; los que están por debajo se abarataron frente al resto.",
-   "pasos": [
-    "Los precios suben un poco cada año",
-    "Las subas se acumulan: nueve años dan 42,9 %",
-    "Los alimentos suben más que el promedio",
-    "Los hogares pobres gastan más en alimentos, así que su costo de vida sube más",
-    "Si su ingreso no crece al mismo ritmo, pierden poder de compra y aumenta la desigualdad real"
-   ],
-   "conceptos": [
-    [
-     "Nivel de precios",
-     "Cuánto cuesta en promedio la canasta en un momento dado."
-    ],
-    [
-     "Desinflación",
-     "La inflación baja, pero los precios siguen subiendo, más despacio."
-    ],
-    [
-     "Ingreso real",
-     "Lo que se puede comprar con el ingreso después de descontar la suba de precios."
-    ],
-    [
-     "Precio relativo",
-     "Precio de un bien comparado con el de los demás."
-    ]
-   ],
-   "diagramas": [
-    "lorenz",
-    "da-oa-da"
-   ],
-   "rel": [
-    "inflacion-dic-2026",
-    "jubilados-ips-reajuste",
-    "inundacion-hogares-pobreza"
-   ],
-   "pregunta": {
-    "q": "La inflación bajó de 3,1 % a 2,9 %. ¿Qué pasó con los precios?",
-    "opts": [
-     "Siguieron subiendo, pero un poco más despacio",
-     "Bajaron 0,2 %",
-     "Volvieron al nivel del año anterior",
-     "Dejaron de subir"
-    ],
-    "ok": 0,
-    "fb": "Eso se llama desinflación. Para que los precios bajen en promedio tendría que haber deflación, es decir, una inflación negativa."
-   },
-   "evaluacion": {
-    "ganan": [
-     [
-      "Hogares cuyo ingreso creció más de 42,9 %",
-      "Pueden comprar más que en 2017."
-     ],
-     [
-      "Quienes tenían deudas a tasa fija",
-      "Devuelven guaraníes que valen menos."
-     ]
-    ],
-    "pierden": [
-     [
-      "Familias de bajos ingresos",
-      "La comida pesa más en su gasto y subió más que el promedio."
-     ],
-     [
-      "Personas con ingresos que casi no se ajustan",
-      "Cada año compran un poco menos con el mismo dinero."
-     ]
-    ],
-    "corto": "Con una inflación de 2,9 %, el poder de compra cambia poco en un año; el alivio depende sobre todo del precio de los alimentos.",
-    "largo": "Pequeñas subas anuales se acumulan. Sin aumentos del ingreso real, sobre todo por productividad y empleo formal, la diferencia se nota en una década.",
-    "supuestos": [
-     "Que la canasta del IPC represente lo que compran las familias, algo que cambia con los años",
-     "Que los datos del área metropolitana reflejen al resto del país"
-    ],
-    "conclusion": "Una inflación baja y estable protege, pero no devuelve lo perdido. Para juzgar si se vive mejor hay que comparar los precios con los ingresos de cada grupo, y este análisis solo muestra la mitad de la cuenta."
-   },
-   "foto": "mercado-3"
-  },
-  {
-   "id": "ande-solar-loma-plata",
-   "fecha": "2026-12-30",
-   "medio": "ABC Color",
-   "url": "https://www.abc.com.py/economia/2026/12/30/ande-publico-licitacion-para-comprar-energia-solar-de-una-central-privada-de-140-mw/",
-   "mas": [
-    [
-     "Última Hora",
-     "https://www.ultimahora.com/ande-lanza-licitacion-para-140-mw-de-generacion-solar-en-el-chaco",
-     "2026-12-30"
-    ],
-    [
-     "5Días",
-     "https://www.5dias.com.py/article/ande-lanza-licitacin-internacional-para-instalar-la-primera-gran-planta-solar-del-paraguay",
-     "2026-12-30"
-    ]
-   ],
-   "opinion": false,
-   "titulo": "La ANDE comprará energía solar por 26 años: ¿vale la pena pagar más por no depender solo del agua?",
-   "unidad": "global",
-   "tema": "4.7",
-   "kc": "sostenibilidad",
-   "sector": [
-    "energia"
-   ],
-   "resumen": "La ANDE llamó a licitación para comprar la energía de una planta solar de 140 MW en Loma Plata, en el Chaco, que construirá una empresa privada con una inversión de US$ 100 a 120 millones, según ABC Color. Pagará hasta US$ 53,20 por MWh y se compromete a comprar todo lo que la planta pueda producir. Las ofertas se reciben hasta el 10 de febrero de 2027.",
-   "contexto": "Paraguay cubre hoy el 100 % de su demanda eléctrica con agua. Es energía limpia, pero concentrar todo en una fuente es un riesgo: si hay sequía o si la demanda crece más rápido que las represas, no hay plan B. La planta solar diversifica esa apuesta. Para que un privado invierta, el Estado le quita casi todo el riesgo de vender: contrato de 28 años, compra asegurada y pagos en dólares por un fideicomiso. Eso atrae ofertas y puede bajar el precio, pero traslada el riesgo a la ANDE, que cobra en guaraníes. El punto por evaluar es el costo: según datos de octubre de MarketData, generar electricidad en el país cuesta en promedio unos US$ 29 por MWh, bastante menos que el tope fijado.",
-   "datos": [
-    [
-     "140 MW",
-     "Potencia de la planta en Loma Plata, Boquerón"
-    ],
-    [
-     "US$ 53,20",
-     "Precio máximo por MWh que pagaría la ANDE"
-    ],
-    [
-     "US$ 100-120 M",
-     "Inversión estimada, a cargo del privado"
-    ],
-    [
-     "28 años",
-     "Contrato: 2 de construcción y 26 de operación"
-    ],
-    [
-     "100 %",
-     "De la electricidad que usa el país es hidráulica, según el pliego"
-    ],
-    [
-     "10 feb 2027",
-     "Fecha límite para presentar ofertas"
-    ]
-   ],
-   "clave": [
-    "US$ 53,20",
-    "máximo por MWh que pagará la ANDE"
-   ],
-   "fig": {
-    "k": "oalp",
-    "s": 25
-   },
-   "cap": "Más capacidad para generar electricidad permite producir más en el futuro: la oferta agregada de largo plazo (OALP) se desplaza a la derecha si la planta se construye y la red lleva esa energía.",
-   "pasos": [
-    "La demanda eléctrica crece y toda la oferta depende del agua",
-    "El Estado ofrece comprar la energía a largo plazo",
-    "Con ingresos seguros, una empresa privada se anima a invertir",
-    "Se suma una fuente renovable distinta y aumenta la capacidad",
-    "El país puede crecer con menos riesgo de cortes, aunque paga ese seguro en la tarifa o en las cuentas de la ANDE"
-   ],
-   "conceptos": [
-    [
-     "Desarrollo sostenible",
-     "Cubrir las necesidades de hoy sin quitar opciones a las generaciones futuras."
-    ],
-    [
-     "Diversificación",
-     "Repartir el riesgo entre varias fuentes en vez de depender de una sola."
-    ],
-    [
-     "Asociación con el sector privado",
-     "El privado invierte y construye; el Estado compra el servicio."
-    ],
-    [
-     "Política de oferta",
-     "Medida que aumenta la capacidad de producir de la economía."
-    ]
-   ],
-   "diagramas": [
-    "politicas-oferta",
-    "externalidad",
-    "monopolio"
-   ],
-   "rel": [
-    "energia-29-mwh",
-    "ande-tarifa",
-    "monitor-electrico-datos"
-   ],
-   "pregunta": {
-    "q": "¿Por qué la ANDE se compromete a comprar toda la energía que la planta pueda producir?",
-    "opts": [
-     "Para reducir el riesgo del inversor privado y lograr que construya la planta",
-     "Para que la planta sea propiedad del Estado desde el primer día",
-     "Porque la energía solar no tiene costos fijos",
-     "Para bajar la demanda de electricidad"
-    ],
-    "ok": 0,
-    "fb": "Una planta exige mucho dinero al principio y se recupera en décadas. Sin una venta asegurada, pocas empresas invertirían o pedirían un precio más alto."
-   },
-   "evaluacion": {
-    "ganan": [
-     [
-      "Empresa que gane la licitación",
-      "Tiene un comprador seguro y pagos en dólares durante 26 años."
-     ],
-     [
-      "Usuarios del Chaco y del sistema",
-      "Hay más energía y menos dependencia del agua."
-     ],
-     [
-      "Generaciones futuras",
-      "Crece la capacidad sin quemar combustibles fósiles."
-     ]
-    ],
-    "pierden": [
-     [
-      "ANDE",
-      "Asume el riesgo del dólar y paga incluso energía que no pueda recibir por límites de la red."
-     ],
-     [
-      "Usuarios o contribuyentes",
-      "Si la energía sale más cara que la actual, alguien cubre la diferencia."
-     ]
-    ],
-    "corto": "Hasta 2029 casi no cambia nada: primero hay que recibir ofertas, adjudicar y construir durante dos años.",
-    "largo": "Puede ser el primer paso de una matriz más variada. Si la demanda crece menos de lo previsto, quedaría un contrato caro y difícil de cambiar.",
-    "supuestos": [
-     "Que haya varias ofertas y la competencia baje el precio por debajo del tope",
-     "Que la red pueda llevar la energía",
-     "Que la demanda siga creciendo"
-    ],
-    "conclusion": "Pagar algo más por seguridad puede ser razonable, como un seguro. Que valga la pena depende del precio final que salga de la licitación y de cuánto riesgo termine cargando la ANDE."
-   },
-   "foto": "torres-3"
-  },
-  {
-   "id": "importaciones-origen-2026",
-   "fecha": "2026-12-30",
-   "medio": "MarketData",
-   "url": "https://marketdata.com.py/noticias/china-brasil-y-ee-uu-concentran-casi-dos-tercios-de-las-importaciones-paraguayas-158097/",
-   "mas": [
-    [
-     "InfoNegocios",
-     "https://infonegocios.com.py/y-ademas/cinco-mercados-concentran-el-78-4-de-las-exportaciones-registradas-de-paraguay-donde-estan-las-oportunidades",
-     "2026-12-31"
-    ]
-   ],
-   "opinion": false,
-   "titulo": "Celulares de China, autos de Brasil y gasoil de EE.UU.: tres países venden el 64 % de lo que Paraguay importa",
-   "unidad": "global",
-   "tema": "4.1",
-   "kc": "interdependencia",
-   "sector": [
-    "comercio"
-   ],
-   "mundo": [
-    "china",
-    "brasil",
-    "eeuu"
-   ],
-   "resumen": "Paraguay importó US$ 18.922 millones entre enero y noviembre de 2026, 14,2 % más que un año antes, según datos del BCP que publica MarketData. China, Brasil y Estados Unidos concentran el 64,1 % de las importaciones registradas. Solo de China llegaron celulares por US$ 1.261 millones.",
-   "contexto": "Paraguay vende soja, carne y energía, y compra lo que otros países producen a menor costo de oportunidad. Eso es la ventaja comparativa en acción: fabricar aquí un celular exigiría dejar de producir muchas otras cosas. El comercio permite consumir más que en una economía cerrada, y este año las exportaciones incluso superaron a las importaciones. El otro lado es la dependencia. Si pocos proveedores concentran las compras, un problema en uno de ellos llega rápido a los precios locales. Pasó con el combustible: el gasoil comprado a Estados Unidos creció 54,4 % en valor. Además, parte de lo que entra no se queda: se vende de nuevo en las ciudades de frontera.",
-   "datos": [
-    [
-     "64,1 %",
-     "Parte de China, Brasil y EE.UU. en las importaciones registradas"
-    ],
-    [
-     "US$ 6.563,8 M",
-     "China (35,4 %; +17,7 %)"
-    ],
-    [
-     "US$ 4.023,6 M",
-     "Brasil (21,7 %; +6,5 %)"
-    ],
-    [
-     "US$ 1.293,9 M",
-     "Estados Unidos (7 %; +28 %)"
-    ],
-    [
-     "US$ 1.261,1 M",
-     "Celulares comprados a China"
-    ],
-    [
-     "US$ 567,3 M",
-     "Gasoil comprado a Estados Unidos (+54,4 %)"
-    ],
-    [
-     "78,4 %",
-     "De las exportaciones registradas va a cinco países (InfoNegocios)"
-    ]
-   ],
-   "clave": [
-    "64,1 %",
-    "de lo importado viene de tres países"
-   ],
-   "fig": {
-    "k": "barras",
-    "u": "% de las importaciones registradas",
-    "rows": [
-     [
-      "China",
-      35.4,
-      1
-     ],
-     [
-      "Brasil",
-      21.7
-     ],
-     [
-      "Estados Unidos",
-      7.0
-     ],
-     [
-      "Resto del mundo",
-      35.9
-     ]
-    ]
-   },
-   "cap": "Origen de las importaciones registradas, enero a noviembre de 2026. «Resto del mundo» es la diferencia hasta 100 %.",
-   "pasos": [
-    "Cada país se especializa en lo que produce con menor costo de oportunidad",
-    "Paraguay exporta soja, carne y energía",
-    "Con esos dólares compra celulares, autos y combustible",
-    "Los consumidores acceden a más variedad y mejores precios",
-    "A cambio, el país depende de pocos proveedores y de sus precios"
-   ],
-   "conceptos": [
-    [
-     "Ventaja comparativa",
-     "Producir un bien con menor costo de oportunidad que otro país."
-    ],
-    [
-     "Importaciones registradas",
-     "Las que pasan por aduana con su origen declarado."
-    ],
-    [
-     "Interdependencia",
-     "Los países se necesitan entre sí para producir y consumir."
-    ],
-    [
-     "Reexportación",
-     "Vender a otro país un producto que antes se importó."
-    ]
-   ],
-   "diagramas": [
-    "arancel",
-    "exportaciones",
-    "tipo-cambio"
-   ],
-   "rel": [
-    "comercio-octubre",
-    "maquinaria-agricola-27",
-    "fletes-inundacion-importaciones"
-   ],
-   "pregunta": {
-    "q": "¿Por qué le conviene a Paraguay importar celulares en vez de fabricarlos?",
-    "opts": [
-     "Porque su costo de oportunidad de producirlos es más alto que el de otros países",
-     "Porque importar siempre aumenta el PIB",
-     "Porque los celulares no tienen demanda local",
-     "Porque los aranceles hacen más barata la importación"
-    ],
-    "ok": 0,
-    "fb": "Los recursos que harían falta para fabricar celulares rinden más en otras actividades. Con lo que gana exportando, el país compra los celulares y le sobra."
-   },
-   "evaluacion": {
-    "ganan": [
-     [
-      "Consumidores",
-      "Acceden a más productos y a menor precio."
-     ],
-     [
-      "Comercios importadores",
-      "Venden dentro del país y a compradores de la frontera."
-     ]
-    ],
-    "pierden": [
-     [
-      "Industrias locales que compiten con lo importado",
-      "Tienen que bajar precios o perder ventas, sobre todo con un guaraní fuerte."
-     ],
-     [
-      "Usuarios de combustible",
-      "Pagan las subas del precio internacional sin poder evitarlas."
-     ]
-    ],
-    "corto": "Las inundaciones y los desvíos encarecen los fletes, y el dólar más alto de fin de año puede frenar algunas compras.",
-    "largo": "Diversificar proveedores y producir más energía propia, como el biodiésel, reduciría la dependencia; cerrarse al comercio la haría más cara.",
-    "supuestos": [
-     "Que las cifras registradas reflejen bien el origen de los productos",
-     "Que los beneficios del comercio lleguen también a quienes pierden ventas"
-    ],
-    "conclusion": "Comprar afuera lo que otros hacen mejor conviene al país en conjunto. El riesgo no es importar mucho, sino depender de pocos vendedores en bienes que no se pueden reemplazar, como el combustible."
-   },
-   "foto": "contenedores-3"
-  },
-  {
    "id": "tarjetas-noviembre-ueno",
    "fecha": "2026-12-30",
    "medio": "Última Hora",
@@ -1467,172 +1756,6 @@
     "conclusion": "Es probable que haya habido menos consumo, pero este dato exagera la caída. Antes de sacar conclusiones conviene preguntar siempre qué se está midiendo."
    },
    "foto": "tarjeta-1"
-  },
-  {
-   "id": "biocombustibles-mezcla",
-   "fecha": "2026-12-30",
-   "medio": "Revista Plus",
-   "url": "https://revistaplus.com.py/2026/12/30/gobierno-eleva-al-8-la-mezcla-obligatoria-de-biodiesel-en-el-gasoil-tipo-iii-desde-enero/",
-   "titulo": "Desde el 4 de enero, el diésel llevará 8 % de biodiésel: ¿quién gana con una compra obligatoria?",
-   "unidad": "micro",
-   "tema": "2.8",
-   "kc": "sostenibilidad",
-   "resumen": "El Ministerio de Industria y Comercio fijó en 8 % la mezcla obligatoria de biodiésel en el gasoil tipo III desde el 4 de enero de 2027, según Revista Plus. Son ocho litros de biocombustible por cada 100 de mezcla; hasta ahora eran siete. Según la cámara Biocap, entre enero y octubre de 2026 Paraguay produjo 686,87 millones de litros de etanol (220 millones exportados) y comercializó 110,49 millones de litros de biodiésel, 21,7 % más que un año antes; las exportaciones de biodiésel subieron 46,8 %. Además, el acuerdo Mercosur-UE da a Paraguay un cupo de 50.000 toneladas al año de biodiésel sin arancel.",
-   "contexto": "Quemar diésel genera una externalidad negativa: contamina y emite gases de efecto invernadero, un costo que no paga quien lo usa. Una forma de corregirla es la regulación: obligar a mezclar el combustible fósil con biocombustibles. La Ley 7635/2026 permite una mezcla de entre 5 % y 20 %, y una resolución del MIC la fija en 8 % desde 2027; en las naftas de menos de 97 octanos la mezcla mínima de etanol es de 30 %. Biocap estima que el 8 % creará una demanda interna de 139 a 147 millones de litros por año, con una capacidad instalada de unos 293 millones en diez plantas. El sector también apuesta a vender biodiésel puro (B100) para barcos, ya reglamentado por el MIC.",
-   "datos": [
-    [
-     "7 % → 8 %",
-     "Mezcla obligatoria de biodiésel en el gasoil tipo III desde el 4 de enero de 2027"
-    ],
-    [
-     "80.000 litros",
-     "Biodiésel que hará falta por cada millón de litros de gasoil tipo III (5Días)"
-    ],
-    [
-     "686,87 M litros",
-     "Producción de etanol, enero-octubre 2026 (581,56 M de cereales y 105,31 M de caña)"
-    ],
-    [
-     "220 M litros",
-     "Exportaciones de etanol, enero-octubre"
-    ],
-    [
-     "110,49 M litros",
-     "Biodiésel comercializado, enero-octubre (+21,7 %)"
-    ],
-    [
-     "+46,8 %",
-     "Exportaciones de biodiésel (33,51 M litros)"
-    ],
-    [
-     "+13,3 %",
-     "Biodiésel vendido en el mercado interno (76,97 M litros)"
-    ],
-    [
-     "293 M litros",
-     "Capacidad instalada de biodiésel por año (10 plantas)"
-    ],
-    [
-     "139-147 M litros",
-     "Demanda interna anual estimada con la mezcla de 8 %"
-    ],
-    [
-     "50.000 t",
-     "Cupo anual de biodiésel sin arancel en la UE desde 2027 (≈ 57 M litros)"
-    ],
-    [
-     "30 %",
-     "Mezcla mínima de etanol en naftas de menos de 97 octanos"
-    ]
-   ],
-   "clave": [
-    "8 %",
-    "de biodiésel obligatorio en el diésel desde 2027"
-   ],
-   "fig": {
-    "k": "mercado",
-    "mueve": "D",
-    "dir": 1
-   },
-   "cap": "Mercado del biodiésel: la mezcla obligatoria más alta desplaza la demanda (D) a la derecha. Con capacidad ociosa, la oferta es bastante elástica y sube sobre todo la cantidad.",
-   "pasos": [
-    "El diésel fósil contamina: su costo social es mayor que su costo privado",
-    "El Estado obliga a mezclar más biodiésel (de 7 % a 8 %)",
-    "Sube la demanda de biodiésel y de soja y otras materias primas",
-    "Las plantas usan más de su capacidad ociosa y producen más",
-    "Se importa menos diésel fósil y bajan algo las emisiones"
-   ],
-   "conceptos": [
-    [
-     "Externalidad negativa",
-     "Costo que una actividad impone a terceros sin pagarlo."
-    ],
-    [
-     "Regulación",
-     "Norma que obliga o prohíbe algo para corregir una falla de mercado."
-    ],
-    [
-     "Contingente arancelario",
-     "Cantidad que puede entrar a un mercado con un arancel menor o cero."
-    ],
-    [
-     "Capacidad ociosa",
-     "Parte de la capacidad de producción que no se está usando."
-    ]
-   ],
-   "diagramas": [
-    "externalidad",
-    "oferta-demanda"
-   ],
-   "rel": [
-    "isc-diesel",
-    "cupos-ue-mercosur",
-    "mercosur-cumbre-montevideo"
-   ],
-   "pregunta": {
-    "q": "La mezcla obligatoria de biodiésel sube de 7 % a 8 % y las plantas usan solo la mitad de su capacidad. ¿Qué pasa en el mercado del biodiésel?",
-    "opts": [
-     "La demanda se desplaza a la derecha; como la oferta es elástica, sube sobre todo la cantidad y poco el precio",
-     "La oferta se desplaza a la izquierda y el precio sube mucho",
-     "La demanda se desplaza a la izquierda porque el diésel es más caro",
-     "No cambia nada, porque la mezcla es una norma y no un precio"
-    ],
-    "ok": 0,
-    "fb": "La norma obliga a comprar más biodiésel: la demanda se desplaza a la derecha. Con capacidad ociosa (293 M de litros frente a una demanda de 139-147 M), las plantas pueden producir más sin subir mucho sus costos: la oferta es elástica."
-   },
-   "evaluacion": {
-    "ganan": [
-     [
-      "Productores de biocombustibles",
-      "Tienen una demanda asegurada por ley y un cupo sin arancel en Europa."
-     ],
-     [
-      "Productores de soja, maíz y caña",
-      "Venden más materia prima a las plantas."
-     ],
-     [
-      "La sociedad",
-      "Se reduce algo la contaminación del diésel fósil."
-     ]
-    ],
-    "pierden": [
-     [
-      "Importadores de diésel",
-      "Venden un poco menos de combustible fósil."
-     ],
-     [
-      "Consumidores de diésel",
-      "Pagarían más si el biodiésel resulta más caro que el fósil; según Biocap, en 2026 a veces fue más barato."
-     ]
-    ],
-    "corto": "Desde enero sube la demanda interna de biodiésel y las plantas aprovechan su capacidad ociosa; las exportaciones a la UE empiezan con el cupo de 2027.",
-    "largo": "Si la mezcla sigue subiendo dentro del rango de 5 % a 20 %, el país depende menos del petróleo importado, pero más tierra se destina a cultivos para energía.",
-    "supuestos": [
-     "Que se cumplan los porcentajes de mezcla, algo que el propio gremio pide garantizar.",
-     "Que el precio del biodiésel siga cerca del precio del diésel fósil."
-    ],
-    "conclusion": "La mezcla obligatoria es una regulación sencilla para reducir una externalidad y sumar valor a la soja; su costo para el consumidor depende de los precios del petróleo, y su beneficio ambiental depende de cómo se producen las materias primas."
-   },
-   "sector": [
-    "energia",
-    "industria"
-   ],
-   "mundo": [
-    "petroleo"
-   ],
-   "foto": "nafta-3",
-   "mas": [
-    [
-     "5Días",
-     "https://www.5dias.com.py/article/elevan-al-8-la-mezcla-obligatoria-de-biodisel-para-fortalecer-la-produccin-nacional",
-     "2026-12-30"
-    ],
-    [
-     "Última Hora",
-     "https://www.ultimahora.com/biocombustibles-apuntan-a-la-ue-y-al-transporte-fluvial-para-crecer-en-2027",
-     "2026-12-05"
-    ]
-   ]
   },
   {
    "id": "ganado-inundacion-chaco",
@@ -2109,176 +2232,6 @@
     "conclusion": "No hay una crisis de abastecimiento, pero sí un riesgo que depende del río y de una inspección en Argentina. Publicar un balance único de reservas ayudaría a evitar compras por pánico."
    },
    "foto": "barcaza-4"
-  },
-  {
-   "id": "inundacion-empleo-expuesto",
-   "fecha": "2026-12-30",
-   "medio": "La Tribuna",
-   "url": "https://www.latribuna.com.py/negocios/economia/2026/12/30/inundaciones-exponen-a-12182-trabajadores-en-todo-el-pais/",
-   "mas": [
-    [
-     "ABC Color",
-     "https://www.abc.com.py/economia/2026/12/29/inundaciones-ponen-en-alerta-al-mercado-laboral-cuantas-empresas-y-trabajadores-estan-expuestos",
-     "2026-12-29"
-    ],
-    [
-     "El Nacional",
-     "https://elnacional.com.py/economia/empresas-moderan-sus-planes-contratacion-2027-n117465",
-     "2026-12-30"
-    ]
-   ],
-   "opinion": false,
-   "titulo": "12.182 trabajadores en zona de inundación: estar expuesto no es lo mismo que estar desempleado",
-   "unidad": "macro",
-   "tema": "3.3",
-   "kc": "bienestar",
-   "sector": [
-    "industria",
-    "comercio"
-   ],
-   "resumen": "El Ministerio de Trabajo ubicó 665 empresas con 12.182 trabajadores en zonas expuestas a la crecida, y la cifra podría llegar a 15.240 (La Tribuna). La industria es el sector con más personas en riesgo: 3.302. Desde el 1 de diciembre hubo diez pedidos de suspensión de contratos, que alcanzan a 499 trabajadores.",
-   "contexto": "El ministerio aclara que exposición no significa despido: el dato cruza la ubicación de las empresas con el mapa del agua. La diferencia es clave para leer estadísticas. Una persona suspendida conserva su puesto y puede no figurar como desempleada, aunque no cobre. Los trabajadores informales quedan afuera, porque el registro es de empresas inscriptas. El golpe no cae parejo: fábricas de cemento, depósitos y transporte fluvial están junto al río porque lo usan. Mirando a 2027, el especialista Enrique López Arce estima entre 60.000 y 70.000 empleos nuevos, pero solo una de cada dos empresas que consultó piensa contratar (El Nacional).",
-   "datos": [
-    [
-     "12.182",
-     "Trabajadores en zonas de exposición estimada, al 29 de diciembre"
-    ],
-    [
-     "665",
-     "Empresas ubicadas en esas zonas"
-    ],
-    [
-     "15.240",
-     "Total posible si se suman empresas sin ubicación confirmada"
-    ],
-    [
-     "499",
-     "Trabajadores en pedidos de suspensión de contratos desde el 1 de diciembre"
-    ],
-    [
-     "+1.490",
-     "Trabajadores que se sumarían si el río sube 50 centímetros más"
-    ],
-    [
-     "67,5 %",
-     "De los expuestos trabaja en industria, otros servicios o transporte"
-    ],
-    [
-     "60.000-70.000",
-     "Empleos nuevos que estima Enrique López Arce para 2027 (El Nacional)"
-    ]
-   ],
-   "clave": [
-    "12.182",
-    "trabajadores en zonas expuestas a la crecida"
-   ],
-   "fig": {
-    "k": "barras",
-    "u": "trabajadores",
-    "rows": [
-     [
-      "Industria",
-      3302,
-      1
-     ],
-     [
-      "Otros servicios",
-      2764
-     ],
-     [
-      "Transporte y logística",
-      2156
-     ],
-     [
-      "Comercio",
-      1421
-     ],
-     [
-      "Construcción",
-      1084
-     ],
-     [
-      "Agropecuario",
-      1050
-     ]
-    ]
-   },
-   "cap": "Trabajadores de empresas ubicadas en zonas expuestas a la inundación, por sector (Ministerio de Trabajo, 29 de diciembre).",
-   "pasos": [
-    "El agua llega a fábricas, depósitos y accesos",
-    "Las empresas producen menos o paran",
-    "Piden suspender contratos en lugar de despedir",
-    "Los hogares cobran menos y reducen su consumo",
-    "Si la crecida dura, parte del empleo temporalmente parado puede perderse"
-   ],
-   "conceptos": [
-    [
-     "Desempleo",
-     "Personas sin trabajo que buscan uno y están disponibles para empezar."
-    ],
-    [
-     "Suspensión de contrato",
-     "Pausa del trabajo que conserva el puesto, aunque puede no haber salario."
-    ],
-    [
-     "Demanda derivada de trabajo",
-     "Las empresas contratan según lo que venden; si venden menos, necesitan menos personal."
-    ],
-    [
-     "Shock de oferta",
-     "Hecho inesperado que reduce la capacidad de producir."
-    ]
-   ],
-   "diagramas": [
-    "da-oa-oacp",
-    "da-oa-da"
-   ],
-   "rel": [
-    "suspension-laboral-inundacion",
-    "inundacion-hogares-pobreza",
-    "desempleo-41"
-   ],
-   "pregunta": {
-    "q": "Un trabajador tiene el contrato suspendido y no busca otro empleo. ¿Cómo suele aparecer en las estadísticas?",
-    "opts": [
-     "Puede no contarse como desempleado, porque no busca trabajo",
-     "Siempre como desempleado",
-     "Como inflación",
-     "Como nuevo empleo formal"
-    ],
-    "ok": 0,
-    "fb": "Para ser desempleado hay que no tener trabajo, buscarlo y estar disponible. Por eso la tasa puede no mostrar todo el problema."
-   },
-   "evaluacion": {
-    "ganan": [
-     [
-      "Trabajadores en zonas identificadas",
-      "El mapa permite anticipar medidas antes de que se pierda el empleo."
-     ],
-     [
-      "Empresas en tierra firme",
-      "Pueden recibir pedidos que otras no pueden cumplir."
-     ]
-    ],
-    "pierden": [
-     [
-      "Trabajadores suspendidos",
-      "Conservan el puesto, pero pueden quedarse sin ingreso."
-     ],
-     [
-      "Informales de la ribera",
-      "No están en el registro y es más difícil que les llegue la ayuda."
-     ]
-    ],
-    "corto": "Pueden subir las suspensiones si el río crece otro medio metro, con menos consumo en los barrios ribereños.",
-    "largo": "Mudar fábricas y depósitos reduce el riesgo, pero es caro; sin prevención, cada crecida repetirá el costo laboral.",
-    "supuestos": [
-     "Que el mapa de exposición sea preciso",
-     "Que las empresas vuelvan a operar cuando baje el agua"
-    ],
-    "conclusion": "El dato es una alerta, no un recuento de despidos. Sirve para actuar temprano, siempre que la ayuda incluya también a quienes trabajan sin registro."
-   },
-   "foto": "inundacion-1"
   },
   {
    "id": "tomate-precio-escasez",
@@ -4271,10 +4224,15 @@
   },
   {
    "id": "vialeras-300m",
-   "fecha": "2026-12-28",
+   "fecha": "2026-12-31",
    "medio": "La Nación",
    "url": "https://www.lanacion.com.py/negocios_edicion_impresa/2026/11/26/gobierno-desembolsara-usd-300-millones-al-sector-de-la-construccion/",
    "mas": [
+    [
+     "5Días",
+     "https://5dias.com.py/article/mopc-reduce-en-62-su-deuda-con-constructoras-y-buscar-evitar-que-vuelva-a-crecer-en-2027",
+     "2026-12-31"
+    ],
     [
      "La Nación",
      "https://www.lanacion.com.py/negocios/2026/11/26/capaco-destaca-decision-del-gobierno-que-prioriza-pagos-a-vialeras-y-garantiza-continuidad-de-las-obras/",
@@ -4308,9 +4266,13 @@
    "inst": [
     "mef"
    ],
-   "resumen": "El presidente Pedro Alliana confirmó el 25 de noviembre que el Gobierno pagará unos US$ 300 millones a las empresas viales antes de fin de año, el doble de lo previsto al principio, según La Nación. Habrá dos pagos de US$ 75 millones en noviembre y diciembre, y otros US$ 150 millones con un préstamo que necesita la autorización del Congreso. El ministro de Obras Públicas, Juan Carlos Baruja, dijo que con ese dinero se espera cancelar la deuda con el sector; los intereses por mora, de unos US$ 70 millones, se tratarán aparte. Hasta el 23 de diciembre se habían pagado US$ 46 millones de los US$ 300 millones y se esperaba otro desembolso de US$ 60 millones; quedarían pendientes US$ 194 millones, según Capaco (La Tribuna). El 26 de diciembre, el presidente de Cavialpa, Paul Sarubbi, dijo a La Nación que la deuda sigue por encima de US$ 200 millones, más cerca de US$ 80 millones de intereses, y que espera cobrar en la última semana del año. El 28 de diciembre, Cavialpa informó que en el mes solo se pagaron US$ 60 millones de los US$ 150 millones previstos, y que reanudar las obras el 4 de enero depende de cobrar el resto (MarketData).",
+   "resumen": "El presidente Pedro Alliana confirmó el 25 de noviembre que el Gobierno pagará unos US$ 300 millones a las empresas viales antes de fin de año, el doble de lo previsto al principio, según La Nación. Habrá dos pagos de US$ 75 millones en noviembre y diciembre, y otros US$ 150 millones con un préstamo que necesita la autorización del Congreso. El ministro de Obras Públicas, Juan Carlos Baruja, dijo que con ese dinero se espera cancelar la deuda con el sector; los intereses por mora, de unos US$ 70 millones, se tratarán aparte. Hasta el 23 de diciembre se habían pagado US$ 46 millones de los US$ 300 millones y se esperaba otro desembolso de US$ 60 millones; quedarían pendientes US$ 194 millones, según Capaco (La Tribuna). El 26 de diciembre, el presidente de Cavialpa, Paul Sarubbi, dijo a La Nación que la deuda sigue por encima de US$ 200 millones, más cerca de US$ 80 millones de intereses, y que espera cobrar en la última semana del año. El 28 de diciembre, Cavialpa informó que en el mes solo se pagaron US$ 60 millones de los US$ 150 millones previstos, y que reanudar las obras el 4 de enero depende de cobrar el resto (MarketData). Según el informe preliminar del Ministerio de Obras Públicas que publica 5Días (31 dic), el año cierra con US$ 83 millones pendientes, frente a US$ 220 millones al inicio de 2026: 62 % menos.",
    "contexto": "El Estado debía meses de certificados de obra a las constructoras, que a su vez atrasaban pagos a sus proveedores. Según la Cámara Vial (Cavialpa), en el sector trabajan unas 300.000 personas, y la Capaco, que habla de más de 300 contratos, dice que el pago es una «cadena transversal» que llega a otros sectores. Para la teoría, pagar deudas atrasadas inyecta liquidez en la economía cuando el consumo está golpeado por la crisis de Ueno: aumenta el ingreso de empresas y trabajadores y, por el efecto multiplicador, la demanda agregada. Pero la mitad del dinero sale de un préstamo, en un año en que el déficit ya supera los US$ 2.000 millones. Para 2027, el Ejecutivo prevé US$ 931 millones de inversión en obras públicas.",
    "datos": [
+    [
+     "US$ 220 M → 83 M",
+     "Deuda del MOPC con las constructoras al inicio y al cierre de 2026, según el ministerio (5Días, 31 dic)"
+    ],
     [
      "US$ 106 M",
      "Pagado entre noviembre (US$ 46 M) y diciembre (US$ 60 M), según Cavialpa"
@@ -4436,10 +4398,10 @@
   },
   {
    "id": "itaipu-tarifa-2027",
-   "fecha": "2026-12-29",
-   "medio": "Última Hora",
-   "url": "https://www.ultimahora.com/itaipu-inicia-la-cuenta-regresiva-para-negociar-la-tarifa",
-   "titulo": "Itaipú: Paraguay propone mantener en 2027 la tarifa de US$ 19,28 y el acuerdo operativo; Brasil aún no responde",
+   "fecha": "2027-01-01",
+   "medio": "ABC Color",
+   "url": "https://www.abc.com.py/economia/2027/01/01/itaipu-arranca-2027-sin-tarifa-brasil-no-respondio-y-se-pagara-de-forma-provisoria-lo-que-cada-pais-considere",
+   "titulo": "Itaipú empieza 2027 sin tarifa: Paraguay pide US$ 19,28, Brasil calcula US$ 12,76 y las cuentas quedan abiertas",
    "unidad": "micro",
    "tema": "2.11",
    "kc": "interdependencia",
@@ -4449,9 +4411,25 @@
    "mundo": [
     "brasil"
    ],
-   "resumen": "Félix Sosa, que volvió a presidir la ANDE el lunes 9, dijo a Última Hora que urge definir la tarifa de Itaipú y el acuerdo operativo antes de que venzan el 31 de diciembre de 2026. Según el entendimiento de mayo de 2024, desde 2027 la tarifa reflejaría solo el costo estricto de operación; con la fórmula del Cecuse quedaría entre US$ 8 y US$ 10 por kW al mes. El 16 de noviembre Última Hora informó que, tras la destitución de Santiago Peña, el Ejecutivo aún no dijo públicamente quién negociará por Paraguay. Según el ingeniero Guillermo López Flores, si no hay acuerdo antes del 31 de diciembre Brasil pagaría la tarifa técnica y Paraguay perdería unos US$ 650 millones anuales para obras; para la ANDE, en cambio, la tarifa de compra bajaría entre 38 % y 48 %. El 18 de noviembre, el presidente Alliana reemplazó a Justo Zacarías Irún por el ingeniero Hugo Zárate como director general paraguayo de Itaipú, tras conocerse que la binacional tenía US$ 163,8 millones y G. 115.200 millones depositados en Ueno, según Última Hora. El canciller Rubén Ramírez Lezcano dijo que la meta es definir la tarifa antes del 31 de diciembre y negociar el Anexo C durante 2027; el equipo técnico paraguayo lo encabeza el ministro de Industria y Comercio, Marco Riquelme, y Alliana aceptó reunirse con Lula en Brasilia. El 23 de noviembre asumieron en el Consejo de Administración de Itaipú, por el Decreto 7243/2026, el expresidente Nicanor Duarte Frutos y los ministros Marco Riquelme, Rolando de Barros Barreto y Rubén Ramírez Lezcano; cobrarán solo el sueldo de consejero, que según sus declaraciones juradas es de G. 124,6 millones, informó ABC Color. Ese mismo diario anunció que el canciller de Brasil, Mauro Vieira, llega a Asunción el martes 24 para tratar Itaipú con su par paraguayo. Hoy rige una tarifa de US$ 19,28 por kW-mes; del lado brasileño, el director Enio Verri apunta a US$ 10 a US$ 12 desde 2027. El 25 de noviembre, ABC Color publicó un comunicado de cinco organizaciones (entre ellas Itaipú Causa Nacional y el Movimiento Campesino Paraguayo) que sostiene que el costo del servicio de Itaipú no debería pasar de US$ 8,87 por kW-mes y que la tarifa de US$ 19,28 le cuesta a la ANDE US$ 389 millones solo en 2026. Piden bajar la tarifa al costo, ampliar la tarifa social y exportar a Brasil la energía sobrante a por lo menos US$ 100 por MWh; advierten que bajar la tarifa sin subir la compensación por cesión de energía reduciría el precio efectivo de exportación. Según el presidente de la ANDE, Félix Sosa, Alliana pretende viajar a Brasil este año para tratar el tema. Según 5Días (4 dic), Alliana y Lula acordaron en Montevideo que el 16 de diciembre, en Brasilia, se reunirán las Altas Partes Contratantes y los equipos técnicos para negociar la tarifa y la revisión del Anexo C. ABC Color (6 dic) informó que los gastos socioambientales de Itaipú, que forman parte del costo de la tarifa, subieron 44 % en el primer semestre, a US$ 684,4 millones. Según Última Hora (7 dic), el ingeniero Ricardo Canese pide que la tarifa sea al costo y critica la energía barata a industrias electrointensivas: la ANDE firmó en octubre un contrato a 15 años con Kuntur SA para un centro de datos en Yguazú, que pagará en promedio US$ 48,91 por MWh en 220 kV, frente a una tarifa técnica de la ANDE de US$ 44,33 por MWh. El 9 de diciembre el Senado dio acuerdo a Hugo Zárate como director general paraguayo de Itaipú (28 votos a favor, 4 en contra y 2 abstenciones) y a otros tres directores, con cuestionamientos por los fondos de la binacional en Ueno; según el senador Oscar Salomón, querían que el equipo paraguayo esté completo para la reunión bilateral del 16 de diciembre (ABC Color). El 13 de diciembre, Última Hora informó que el área técnica de la Aneel (regulador de Brasil) recomendó bajar 27,7 % la tarifa de transferencia (repasse) desde enero de 2027, de US$ 17,66 a US$ 12,76 por kW-mes, en forma provisional, por un menor costo unitario y porque Brasil ya no necesitaría comprar energía cedida por Paraguay. El ministro Marco Riquelme dijo que mientras duren las conversaciones «las condiciones quedarán iguales». El exconsejero Eduardo Viedma advirtió que un costo más bajo reduce los recursos de la binacional que financian royalties, compensaciones e inversión social (unos US$ 1.250 millones al año en el acuerdo 2024-2026). Tras la reunión del 16 de diciembre en Brasilia, Marco Riquelme, jefe del equipo negociador, informó que Paraguay propuso extender todo 2027 el entendimiento de 2024: tarifa (CUSE) de US$ 19,28 por kW-mes, contratación de potencia por la ANDE según sus necesidades y venta de energía en el mercado libre, según Última Hora (17 dic). Si se mantiene esa tarifa, Paraguay contaría con algo más de US$ 500 millones en fondos sociales; la ANEEL de Brasil, en cambio, estima que una tarifa al costo sería de US$ 12,76. Riquelme dijo que «no hay una tarifa aún» y espera un entendimiento antes de fin de año; la tarifa la aprueba el Consejo de Administración. El 18 de diciembre, el ministro Marco Riquelme, jefe del equipo negociador, dijo a Última Hora que la respuesta de Brasil llegaría «seguramente la semana que viene»; Paraguay pide mantener las condiciones de 2024 y comprar 5 % más de potencia, y advirtió que Itaipú podría empezar 2027 sin tarifa ni presupuesto. La ANEEL de Brasil estima que una tarifa al costo rondaría US$ 12. El 24 de diciembre, el ingeniero Nelson Cristaldo sostuvo en ABC Color que, si la tarifa baja a US$ 12,76, la ANDE podría cobrar 30 % menos a los hogares, porque el margen saldría sobre todo de los contratos con criptominería y centros de datos. El Gobierno mantiene su pedido de US$ 19,28 y la reunión de Brasilia terminó sin acuerdo. El 28 de diciembre, a tres días del vencimiento, no se conocía una respuesta formal de Brasil; el entendimiento de 2024 dice que desde 2027 la tarifa debe limitarse al costo de operación, y la ANEEL ya aprobó una tarifa provisional de US$ 12,76 para el mercado brasileño (Última Hora). El 29 de diciembre, a dos días del vencimiento, el ministro Marco Riquelme dijo que Paraguay seguía sin respuesta y que, si no llega, Itaipú empezará 2027 sin tarifa: cada país pagaría la que considera correcta y las diferencias se compensarían al llegar a un acuerdo. Espera las primeras reuniones en enero (Última Hora).",
-   "contexto": "Itaipú vende electricidad sin competencia: la tarifa no la fija el mercado sino un acuerdo entre Paraguay y Brasil, como en un monopolio regulado. Como la deuda de construcción se terminó de pagar en 2023, una tarifa basada solo en el costo sería mucho más baja y abarataría la energía para la ANDE, pero también reduciría los fondos que Itaipú dedica a gastos sociales. Según el artículo, la negociación la conduce el ministro Javier Giménez, y Sosa adelantó que la ANDE volverá a vender energía al mercado libre de Brasil.",
+   "resumen": "El acuerdo de 2024 sobre la tarifa de Itaipú venció el 31 de diciembre sin respuesta de Brasil al pedido paraguayo de prorrogarlo un año. Según el ministro Marco Riquelme, cada país pagará por ahora lo que considere correcto y las diferencias se compensarán cuando haya acuerdo; no espera una respuesta antes del 5 de enero, cuando asume el nuevo equipo de Lula (ABC Color). Brasil calcula una tarifa provisoria de US$ 12,76 por kW-mes, 33,8 % menos que los US$ 19,28 que pide Paraguay. La ANDE actuará como si la prórroga siguiera vigente y contratará 5 % más de potencia. Cómo se llegó hasta aquí: Félix Sosa, que volvió a presidir la ANDE el lunes 9, dijo a Última Hora que urge definir la tarifa de Itaipú y el acuerdo operativo antes de que venzan el 31 de diciembre de 2026. Según el entendimiento de mayo de 2024, desde 2027 la tarifa reflejaría solo el costo estricto de operación; con la fórmula del Cecuse quedaría entre US$ 8 y US$ 10 por kW al mes. El 16 de noviembre Última Hora informó que, tras la destitución de Santiago Peña, el Ejecutivo aún no dijo públicamente quién negociará por Paraguay. Según el ingeniero Guillermo López Flores, si no hay acuerdo antes del 31 de diciembre Brasil pagaría la tarifa técnica y Paraguay perdería unos US$ 650 millones anuales para obras; para la ANDE, en cambio, la tarifa de compra bajaría entre 38 % y 48 %. El 18 de noviembre, el presidente Alliana reemplazó a Justo Zacarías Irún por el ingeniero Hugo Zárate como director general paraguayo de Itaipú, tras conocerse que la binacional tenía US$ 163,8 millones y G. 115.200 millones depositados en Ueno, según Última Hora. El canciller Rubén Ramírez Lezcano dijo que la meta es definir la tarifa antes del 31 de diciembre y negociar el Anexo C durante 2027; el equipo técnico paraguayo lo encabeza el ministro de Industria y Comercio, Marco Riquelme, y Alliana aceptó reunirse con Lula en Brasilia. El 23 de noviembre asumieron en el Consejo de Administración de Itaipú, por el Decreto 7243/2026, el expresidente Nicanor Duarte Frutos y los ministros Marco Riquelme, Rolando de Barros Barreto y Rubén Ramírez Lezcano; cobrarán solo el sueldo de consejero, que según sus declaraciones juradas es de G. 124,6 millones, informó ABC Color. Ese mismo diario anunció que el canciller de Brasil, Mauro Vieira, llega a Asunción el martes 24 para tratar Itaipú con su par paraguayo. Hoy rige una tarifa de US$ 19,28 por kW-mes; del lado brasileño, el director Enio Verri apunta a US$ 10 a US$ 12 desde 2027. El 25 de noviembre, ABC Color publicó un comunicado de cinco organizaciones (entre ellas Itaipú Causa Nacional y el Movimiento Campesino Paraguayo) que sostiene que el costo del servicio de Itaipú no debería pasar de US$ 8,87 por kW-mes y que la tarifa de US$ 19,28 le cuesta a la ANDE US$ 389 millones solo en 2026. Piden bajar la tarifa al costo, ampliar la tarifa social y exportar a Brasil la energía sobrante a por lo menos US$ 100 por MWh; advierten que bajar la tarifa sin subir la compensación por cesión de energía reduciría el precio efectivo de exportación. Según el presidente de la ANDE, Félix Sosa, Alliana pretende viajar a Brasil este año para tratar el tema. Según 5Días (4 dic), Alliana y Lula acordaron en Montevideo que el 16 de diciembre, en Brasilia, se reunirán las Altas Partes Contratantes y los equipos técnicos para negociar la tarifa y la revisión del Anexo C. ABC Color (6 dic) informó que los gastos socioambientales de Itaipú, que forman parte del costo de la tarifa, subieron 44 % en el primer semestre, a US$ 684,4 millones. Según Última Hora (7 dic), el ingeniero Ricardo Canese pide que la tarifa sea al costo y critica la energía barata a industrias electrointensivas: la ANDE firmó en octubre un contrato a 15 años con Kuntur SA para un centro de datos en Yguazú, que pagará en promedio US$ 48,91 por MWh en 220 kV, frente a una tarifa técnica de la ANDE de US$ 44,33 por MWh. El 9 de diciembre el Senado dio acuerdo a Hugo Zárate como director general paraguayo de Itaipú (28 votos a favor, 4 en contra y 2 abstenciones) y a otros tres directores, con cuestionamientos por los fondos de la binacional en Ueno; según el senador Oscar Salomón, querían que el equipo paraguayo esté completo para la reunión bilateral del 16 de diciembre (ABC Color). El 13 de diciembre, Última Hora informó que el área técnica de la Aneel (regulador de Brasil) recomendó bajar 27,7 % la tarifa de transferencia (repasse) desde enero de 2027, de US$ 17,66 a US$ 12,76 por kW-mes, en forma provisional, por un menor costo unitario y porque Brasil ya no necesitaría comprar energía cedida por Paraguay. El ministro Marco Riquelme dijo que mientras duren las conversaciones «las condiciones quedarán iguales». El exconsejero Eduardo Viedma advirtió que un costo más bajo reduce los recursos de la binacional que financian royalties, compensaciones e inversión social (unos US$ 1.250 millones al año en el acuerdo 2024-2026). Tras la reunión del 16 de diciembre en Brasilia, Marco Riquelme, jefe del equipo negociador, informó que Paraguay propuso extender todo 2027 el entendimiento de 2024: tarifa (CUSE) de US$ 19,28 por kW-mes, contratación de potencia por la ANDE según sus necesidades y venta de energía en el mercado libre, según Última Hora (17 dic). Si se mantiene esa tarifa, Paraguay contaría con algo más de US$ 500 millones en fondos sociales; la ANEEL de Brasil, en cambio, estima que una tarifa al costo sería de US$ 12,76. Riquelme dijo que «no hay una tarifa aún» y espera un entendimiento antes de fin de año; la tarifa la aprueba el Consejo de Administración. El 18 de diciembre, el ministro Marco Riquelme, jefe del equipo negociador, dijo a Última Hora que la respuesta de Brasil llegaría «seguramente la semana que viene»; Paraguay pide mantener las condiciones de 2024 y comprar 5 % más de potencia, y advirtió que Itaipú podría empezar 2027 sin tarifa ni presupuesto. La ANEEL de Brasil estima que una tarifa al costo rondaría US$ 12. El 24 de diciembre, el ingeniero Nelson Cristaldo sostuvo en ABC Color que, si la tarifa baja a US$ 12,76, la ANDE podría cobrar 30 % menos a los hogares, porque el margen saldría sobre todo de los contratos con criptominería y centros de datos. El Gobierno mantiene su pedido de US$ 19,28 y la reunión de Brasilia terminó sin acuerdo. El 28 de diciembre, a tres días del vencimiento, no se conocía una respuesta formal de Brasil; el entendimiento de 2024 dice que desde 2027 la tarifa debe limitarse al costo de operación, y la ANEEL ya aprobó una tarifa provisional de US$ 12,76 para el mercado brasileño (Última Hora). El 29 de diciembre, a dos días del vencimiento, el ministro Marco Riquelme dijo que Paraguay seguía sin respuesta y que, si no llega, Itaipú empezará 2027 sin tarifa: cada país pagaría la que considera correcta y las diferencias se compensarían al llegar a un acuerdo. Espera las primeras reuniones en enero (Última Hora).",
+   "contexto": "Itaipú vende electricidad sin competencia: la tarifa no la fija el mercado sino un acuerdo entre Paraguay y Brasil, como en un monopolio regulado. Como la deuda de construcción se terminó de pagar en 2023, una tarifa basada solo en el costo sería más baja y abarataría la energía para la ANDE, pero también reduciría los fondos que Itaipú dedica a gastos sociales: con US$ 19,28, Paraguay dispondría de algo más de US$ 500 millones en 2027, según Riquelme; con esa misma tarifa, organizaciones civiles calculan que la ANDE pierde al menos US$ 389 millones al año. No es la primera vez que falta un acuerdo: según Última Hora, Itaipú también comenzó 2024 sin tarifa y tuvo que habilitar procedimientos provisorios para pagar los primeros meses.",
    "datos": [
+    [
+     "US$ 12,76 vs 19,28",
+     "Tarifa por kW-mes que calcula Brasil en forma provisoria y la que pide Paraguay (ABC Color, 1 ene)"
+    ],
+    [
+     "−33,8 %",
+     "Diferencia entre la tarifa provisoria de Brasil y la de 2024-2026"
+    ],
+    [
+     "+5 %",
+     "Potencia que contratará la ANDE en 2027 frente a 2026"
+    ],
+    [
+     "+90,2 %",
+     "Aumento de la potencia contratada por la ANDE que prevén los cálculos de la Aneel"
+    ],
     [
      "US$ 12,76",
      "Tarifa provisional por kW-mes que la ANEEL aprobó para el mercado brasileño en 2027 (Última Hora, 28 dic)"
@@ -4542,8 +4520,8 @@
     ]
    ],
    "clave": [
-    "31 dic",
-    "vence la tarifa de Itaipú"
+    "US$ 12,76",
+    "por kW-mes fija Brasil en forma provisoria; Paraguay pide US$ 19,28"
    ],
    "fig": {
     "k": "monopolio",
@@ -4551,11 +4529,11 @@
    },
    "cap": "Itaipú actúa como un monopolio: sin regulación cobraría el precio de monopolio; una tarifa fijada en el costo de servicio acerca el precio al costo y aumenta la cantidad.",
    "pasos": [
-    "La deuda de construcción de Itaipú se pagó en 2023",
-    "Paraguay y Brasil acordaron que desde 2027 la tarifa cubra solo el costo de operación",
-    "La tarifa podría bajar a US$ 8–10 por kW al mes",
-    "La ANDE compraría energía más barata",
-    "Pero habría menos fondos para gastos sociales de Itaipú"
+    "La deuda de construcción de Itaipú se terminó de pagar en 2023",
+    "El acuerdo de 2024 fija US$ 19,28 hasta 2026 y una tarifa al costo desde 2027",
+    "El acuerdo vence sin que Brasil responda al pedido de prórroga",
+    "Cada país paga lo que considera correcto y las diferencias quedan pendientes",
+    "Cuando haya acuerdo, se compensan créditos y débitos"
    ],
    "conceptos": [
     [
@@ -4598,33 +4576,38 @@
    "evaluacion": {
     "ganan": [
      [
-      "ANDE y usuarios de electricidad",
-      "Una tarifa más baja reduce el costo de comprar energía de Itaipú."
+      "Compradores brasileños de energía",
+      "Pueden pagar por ahora una tarifa provisoria más baja."
      ],
      [
-      "Industrias electrointensivas",
-      "La energía barata atrae inversiones como centros de datos."
+      "ANDE, si la tarifa final baja",
+      "Compraría más barata la mayor parte de su energía."
      ]
     ],
     "pierden": [
      [
       "Programas financiados con gastos sociales de Itaipú",
-      "Con una tarifa al costo, ese margen desaparece."
+      "Con una tarifa al costo, ese margen se achica o desaparece."
      ],
      [
-      "Planificación de la ANDE",
-      "Sin acuerdo antes del 31 de diciembre, no sabe a qué precio comprará en 2027."
+      "Quien tiene que planificar (ANDE e Itaipú)",
+      "Empiezan el año sin saber el precio definitivo ni tener presupuesto aprobado."
      ]
     ],
-    "corto": "Sin un acuerdo a tiempo habrá incertidumbre sobre el precio de la energía en 2027.",
-    "largo": "Una tarifa al costo puede abaratar la energía y atraer inversiones, sobre todo si Paraguay usa más energía propia en vez de cederla a Brasil.",
+    "corto": "La energía se sigue entregando, pero no se sabe cuánto terminará pagando cada parte.",
+    "largo": "Una tarifa al costo puede abaratar la electricidad y atraer industrias; una más alta financia obras y programas sociales. Lo que se decida marcará también la revisión del Anexo C.",
     "supuestos": [
-     "Que se respete el entendimiento de mayo de 2024",
-     "Que no haya demoras por el cambio de gobierno"
+     "Que las negociaciones empiecen en enero, como propuso Paraguay",
+     "Que las diferencias se compensen de verdad cuando haya acuerdo"
     ],
-    "conclusion": "Bajar la tarifa beneficia a la ANDE y a la industria, pero obliga a decidir cómo se financian los gastos sociales; la urgencia es cerrar el acuerdo antes del 31 de diciembre."
+    "conclusion": "El conflicto es de reparto: energía más barata o más fondos para gasto social. Empezar sin tarifa no corta la luz, pero traslada la incertidumbre a la ANDE y al Presupuesto."
    },
    "mas": [
+    [
+     "Última Hora",
+     "https://www.ultimahora.com/itaipu-vencio-el-plazo-de-negociacion-sin-acuerdo-y-ahora",
+     "2026-12-31"
+    ],
     [
      "Última Hora",
      "https://www.ultimahora.com/itaipu-paraguay-sigue-esperando-respuesta",
@@ -5789,10 +5772,15 @@
   },
   {
    "id": "dnit-ueno",
-   "fecha": "2026-12-25",
+   "fecha": "2027-01-01",
    "medio": "ABC Color",
    "url": "https://www.abc.com.py/economia/2026/11/09/dnit-reprogramara-vencimientos-y-preve-eliminar-multas-e-intereses-a-afectados-por-ueno/",
    "mas": [
+    [
+     "ABC Color",
+     "https://www.abc.com.py/economia/2027/01/01/ante-crisis-climatica-y-ueno-contadores-solicitan-a-dnit-medidas-excepcionales-para-que-contribuyentes-regularicen-deudas-impositivas",
+     "2027-01-01"
+    ],
     [
      "Revista Plus",
      "https://revistaplus.com.py/2026/11/09/dnit-prepara-exoneracion-de-multas-e-intereses-para-45-000-contribuyentes-afectados-por-ueno/",
@@ -5811,9 +5799,17 @@
    "inst": [
     "dnit"
    ],
-   "resumen": "Por instrucción del presidente Pedro Alliana, la DNIT reprogramará vencimientos y eliminará, a pedido de parte, las multas, la mora y los intereses de quienes no pudieron pagar impuestos porque su dinero quedó en Ueno. Según su director, Óscar Orué, citado por Revista Plus, la medida alcanzaría a unos 45.000 contribuyentes y se aplicará en noviembre, sobre todo al IVA. Según un informe de la Contraloría citado por La Tribuna (25 dic), Ueno tenía al 3 de noviembre G. 49.961 millones de impuestos cobrados que no había pasado al Tesoro, aunque el contrato le daba 24 horas para hacerlo.",
+   "resumen": "Por instrucción del presidente Pedro Alliana, la DNIT reprogramará vencimientos y eliminará, a pedido de parte, las multas, la mora y los intereses de quienes no pudieron pagar impuestos porque su dinero quedó en Ueno. Según su director, Óscar Orué, citado por Revista Plus, la medida alcanzaría a unos 45.000 contribuyentes y se aplicará en noviembre, sobre todo al IVA. Según un informe de la Contraloría citado por La Tribuna (25 dic), Ueno tenía al 3 de noviembre G. 49.961 millones de impuestos cobrados que no había pasado al Tesoro, aunque el contrato le daba 24 horas para hacerlo. El 1 de enero, dos gremios de contadores pidieron a la DNIT un régimen excepcional para afectados por Ueno y por las inundaciones: hasta 12 cuotas automáticas y vencimientos sin multas ni intereses hasta abril de 2027. Según ABC Color, ya hay 418.083 contribuyentes suspendidos.",
    "contexto": "Es una medida fiscal pequeña pero importante: no baja los impuestos, solo da más tiempo y evita castigos a quienes no podían pagar porque sus fondos estaban congelados. Así se protege la liquidez de empresas y familias y se evita que la crisis bancaria se convierta en una cadena de incumplimientos. El costo es que el Estado cobra más tarde, en un año en que la recaudación crece apenas cerca de 2 % y Orué admite que será difícil cumplir la meta. Todavía faltan las fechas nuevas y el procedimiento para pedir el beneficio.",
    "datos": [
+    [
+     "418.083",
+     "Contribuyentes con suspensión (ABC Color, 1 ene)"
+    ],
+    [
+     "5-6 → 12",
+     "Cuotas que permite hoy el sistema y las que piden los contadores"
+    ],
     [
      "G. 49.961 M",
      "Impuestos cobrados por Ueno sin transferir al Tesoro al 3 de noviembre (Contraloría, vía La Tribuna)"
@@ -6328,7 +6324,7 @@
    "inst": [
     "bolsa"
    ],
-   "resumen": "Según ABC Color, las empresas captaron apenas US$ 16 millones con títulos nuevos en noviembre, frente a US$ 104 millones en octubre, y los emisores pasaron de 17 a 3. La Caja de Valores (Cavapy) cerró noviembre con US$ 6.631 millones en custodia; la custodia física cayó 28,8 % (de unos US$ 1.300 a US$ 924 millones) porque se vendieron CDA para pagar rescates de fondos mutuos. Las liquidaciones bajaron 15,8 % frente a octubre: el mercado secundario se redujo 52,1 % y los repos subieron 5,2 %. Su gerente, Marcelo Prono, prevé que las emisiones primarias (US$ 1.100 millones en 2026) estarán «muy afectadas» en 2027: calcula una caída de 40 % a 50 % (Última Hora).",
+   "resumen": "Según ABC Color, las empresas captaron apenas US$ 16 millones con títulos nuevos en noviembre, frente a US$ 104 millones en octubre, y los emisores pasaron de 17 a 3. La Caja de Valores (Cavapy) cerró noviembre con US$ 6.631 millones en custodia; la custodia física cayó 28,8 % (de unos US$ 1.300 a US$ 924 millones) porque se vendieron CDA para pagar rescates de fondos mutuos. Las liquidaciones bajaron 15,8 % frente a octubre: el mercado secundario se redujo 52,1 % y los repos subieron 5,2 %. Su gerente, Marcelo Prono, prevé que las emisiones primarias (US$ 1.100 millones en 2026) estarán «muy afectadas» en 2027: calcula una caída de 40 % a 50 % (Última Hora). El 31 de diciembre, InfoNegocios informó que hasta noviembre se registraron operaciones por US$ 8.354 millones y que las emisiones primarias de 2026 se repartieron en 254 series; para Prono, el desafío de 2027 es recuperar la confianza de los inversionistas.",
    "contexto": "Tras la caída de Ueno, muchos ahorristas retiraron su dinero de los fondos mutuos y estos tuvieron que vender títulos para pagarles. Cuando todos quieren liquidez a la vez, «nadie compra, nadie vende», como dijo Prono: el mercado secundario se seca y crece el uso de repos, préstamos de corto plazo con títulos como garantía. Si los inversores exigen más rendimiento por el riesgo, las empresas que quieran emitir bonos tendrán que pagar tasas más altas o postergar sus emisiones, lo que frena la inversión. Aun así, la cantidad de titulares creció 22,7 % en el año, hasta 49.316.",
    "datos": [
     [
@@ -6362,6 +6358,14 @@
     [
      "49.316",
      "Titulares registrados (+22,7 % en el año)"
+    ],
+    [
+     "US$ 8.354 M",
+     "Operaciones registradas hasta noviembre de 2026 (InfoNegocios, 31 dic)"
+    ],
+    [
+     "254",
+     "Series de títulos emitidas en 2026"
     ]
    ],
    "clave": [
@@ -6447,6 +6451,11 @@
     "conclusion": "El golpe de Ueno se transmite del sistema bancario al mercado de capitales; es temporal si se recupera la confianza, pero puede encarecer la inversión de 2027."
    },
    "mas": [
+    [
+     "InfoNegocios",
+     "https://infonegocios.com.py/plus/con-una-caida-del-52-1-en-el-mercado-secundario-el-sector-bursatil-encara-un-desafiante-2027",
+     "2026-12-31"
+    ],
     [
      "Última Hora",
      "https://www.ultimahora.com/pese-a-la-caida-de-noviembre-la-custodia-de-titulos-se-ubico-en-usd-6-631-millones",
@@ -8007,16 +8016,24 @@
   },
   {
    "id": "isc-diesel",
-   "fecha": "2026-12-07",
+   "fecha": "2026-12-31",
    "medio": "Última Hora",
    "url": "https://www.ultimahora.com/experto-preve-mayores-bajas-en-el-precio-de-los-combustibles",
-   "titulo": "El diésel baja otra vez: ya cuesta G. 600 menos por litro que antes de noviembre",
+   "titulo": "Vence la rebaja del impuesto al diésel: Petropar no sube por ahora, los privados advierten que repondrían G. 600",
    "unidad": "micro",
    "tema": "2.8",
    "kc": "intervencion",
-   "resumen": "Un decreto del presidente Pedro Alliana redujo 50 % el impuesto selectivo al consumo (ISC) del diésel hasta el 31 de diciembre de 2026. Desde el 13 de noviembre Petropar bajó G. 300 por litro el diésel común y sus tres naftas, y los emblemas privados anunciaron que acompañarán la rebaja. Petropar dice que mantendrá los nuevos precios al menos hasta mediados o fines de enero de 2027. Los gremios de transporte consideran insuficiente la rebaja: reclaman G. 2.500 menos por litro y anunciaron una movilización por tiempo indefinido, según Última Hora. El 16 de noviembre seguía el paro con cierres intermitentes de rutas: más de 100 camioneros y volqueteros, según su vocero Miguel Sanabria, que calificó la rebaja de G. 300 como «una burla» y dio plazo al Gobierno hasta fin de semana. El 1 de diciembre, el presidente Alliana anunció una segunda rebaja de G. 300 por litro en los dos diésel de Petropar: el Mbareté pasa de G. 11.395 a G. 11.095 y el común queda en unos G. 8.685, según Última Hora. Con esto, el diésel acumula G. 600 menos por litro. Petropar dice que el diésel importado seguía por encima de US$ 1.100 por metro cúbico y que las rebajas se harán mientras lo permitan los precios internacionales y el dólar. El 3 de diciembre, Copetrol y Petrobras se sumaron a Shell y bajaron su diésel común a unos G. 8.690 por litro, según Última Hora, que recuerda que en 2026 hubo seis subas y que el gasoil llegó a encarecerse más de 40 % en algunos casos. La Federación de Camioneros del Interior atribuye la última rebaja a la menor base imponible del ISC (de G. 3.777 a G. 1.888, con una alícuota de 18 %) y estima que eliminar el ISC del diésel común costaría unos US$ 40 millones al año. Además, Petropar aplica un descuento temporal de G. 500 por litro en sus naftas del 4 al 6 de diciembre en estaciones adheridas, sin que se aclarara cómo se financia (ABC Color). El 4 y 5 de diciembre se sumaron los privados con promociones: Petrobras ofrece 40 % de descuento pagando con su aplicación (la nafta Super 97 pasa de G. 9.190 a G. 5.514), y Shell y Copetrol, reintegros de 25 % con tarjetas de un banco; según el gremio Apesa, las estaciones que no acompañan pierden ventas (Última Hora). Según ABC Color (7 dic), el Decreto 7298 del 1 de diciembre llevó a 0 % el ISC del diésel común hasta el 31 de diciembre; la primera medida había reducido a la mitad la base imponible (de G. 3.777,78 a G. 1.888,89 por litro, con una tasa de 18 %), y el impuesto había pasado de G. 680 a G. 340 por litro. El titular de la DNIT, Óscar Orué, estima que el Estado dejará de recaudar al menos US$ 7 millones por la nueva rebaja, que se suman a US$ 9 millones de la primera: unos US$ 16 millones en 2026, con el déficit por encima del tope legal. El diésel común de Petropar pasó de G. 8.985 a G. 8.695.",
+   "resumen": "La tasa de 0 % del impuesto selectivo (ISC) al diésel común regía hasta el 31 de diciembre y, al cierre de ese día, no se conocía una prórroga. Petropar dijo que no cambiará sus precios por ahora; desde los emblemas privados, el empresario Miguel Velázquez advirtió que, sin prórroga, tendrán que reponer los G. 600 por litro que habían bajado (ABC Color). Cómo fue la rebaja: Un decreto del presidente Pedro Alliana redujo 50 % el impuesto selectivo al consumo (ISC) del diésel hasta el 31 de diciembre de 2026. Desde el 13 de noviembre Petropar bajó G. 300 por litro el diésel común y sus tres naftas, y los emblemas privados anunciaron que acompañarán la rebaja. Petropar dice que mantendrá los nuevos precios al menos hasta mediados o fines de enero de 2027. Los gremios de transporte consideran insuficiente la rebaja: reclaman G. 2.500 menos por litro y anunciaron una movilización por tiempo indefinido, según Última Hora. El 16 de noviembre seguía el paro con cierres intermitentes de rutas: más de 100 camioneros y volqueteros, según su vocero Miguel Sanabria, que calificó la rebaja de G. 300 como «una burla» y dio plazo al Gobierno hasta fin de semana. El 1 de diciembre, el presidente Alliana anunció una segunda rebaja de G. 300 por litro en los dos diésel de Petropar: el Mbareté pasa de G. 11.395 a G. 11.095 y el común queda en unos G. 8.685, según Última Hora. Con esto, el diésel acumula G. 600 menos por litro. Petropar dice que el diésel importado seguía por encima de US$ 1.100 por metro cúbico y que las rebajas se harán mientras lo permitan los precios internacionales y el dólar. El 3 de diciembre, Copetrol y Petrobras se sumaron a Shell y bajaron su diésel común a unos G. 8.690 por litro, según Última Hora, que recuerda que en 2026 hubo seis subas y que el gasoil llegó a encarecerse más de 40 % en algunos casos. La Federación de Camioneros del Interior atribuye la última rebaja a la menor base imponible del ISC (de G. 3.777 a G. 1.888, con una alícuota de 18 %) y estima que eliminar el ISC del diésel común costaría unos US$ 40 millones al año. Además, Petropar aplica un descuento temporal de G. 500 por litro en sus naftas del 4 al 6 de diciembre en estaciones adheridas, sin que se aclarara cómo se financia (ABC Color). El 4 y 5 de diciembre se sumaron los privados con promociones: Petrobras ofrece 40 % de descuento pagando con su aplicación (la nafta Super 97 pasa de G. 9.190 a G. 5.514), y Shell y Copetrol, reintegros de 25 % con tarjetas de un banco; según el gremio Apesa, las estaciones que no acompañan pierden ventas (Última Hora). Según ABC Color (7 dic), el Decreto 7298 del 1 de diciembre llevó a 0 % el ISC del diésel común hasta el 31 de diciembre; la primera medida había reducido a la mitad la base imponible (de G. 3.777,78 a G. 1.888,89 por litro, con una tasa de 18 %), y el impuesto había pasado de G. 680 a G. 340 por litro. El titular de la DNIT, Óscar Orué, estima que el Estado dejará de recaudar al menos US$ 7 millones por la nueva rebaja, que se suman a US$ 9 millones de la primera: unos US$ 16 millones en 2026, con el déficit por encima del tope legal. El diésel común de Petropar pasó de G. 8.985 a G. 8.695.",
    "contexto": "Un impuesto indirecto como el ISC sube el costo de vender cada litro y desplaza la oferta hacia arriba; al reducirlo, la oferta baja y el precio cae. Según el especialista Victorio Oxilia Dávalos, la medida es una transferencia del bolsillo del MEF a los consumidores: el Estado recauda menos. En las naftas, la baja vino sobre todo del petróleo más barato; en el diésel, que volvió a subir en el mercado internacional, fue necesario recortar el impuesto. El experto advierte que, si los privados no trasladan la rebaja al precio, la transferencia iría a las empresas y no a los consumidores.",
    "datos": [
+    [
+     "G. 600",
+     "Por litro que repondrían los privados si no se prorroga la rebaja (ABC Color, 31 dic)"
+    ],
+    [
+     "G. 8.685",
+     "Diésel común de Petropar al cierre del año; en los privados, entre G. 8.680 y G. 8.690"
+    ],
     [
      "US$ 16 M",
      "Recaudación que el Estado dejará de percibir en 2026 por las dos rebajas del ISC (DNIT, vía ABC Color)"
@@ -8079,8 +8096,8 @@
     ]
    ],
    "clave": [
-    "US$ 16 M",
-    "menos de recaudación por bajar el impuesto al diésel"
+    "G. 300",
+    "por litro bajó Petropar tras el recorte del impuesto en noviembre"
    ],
    "fig": {
     "k": "mercado",
@@ -8153,12 +8170,12 @@
       "Un combustible más barato no ayuda a reducir el consumo y la contaminación (externalidad negativa)."
      ]
     ],
-    "corto": "Bajan los precios en surtidor hasta fin de año y se alivia la inflación por costos.",
-    "largo": "Si el ISC vuelve en enero sin que baje el petróleo, los precios subirán otra vez; si la rebaja se prorroga, el costo fiscal crece.",
+    "corto": "Petropar mantiene sus precios por ahora; en los privados el precio depende de que el Gobierno prorrogue la rebaja.",
+    "largo": "Si el impuesto vuelve, sube el costo por litro y parte de esa suba llega al surtidor; si la rebaja se prorroga, el costo fiscal crece.",
     "supuestos": [
-     "Que los emblemas privados trasladen la baja al precio",
-     "Que el petróleo no vuelva a subir",
-     "Que el ISC vuelva a su nivel el 1 de enero"
+     "Que los emblemas privados trasladen al precio tanto las bajas como las subas del impuesto",
+     "Que el petróleo y los fletes no cambien mucho",
+     "Que no se conozca una prórroga en los primeros días de enero"
     ],
     "conclusion": "Es un alivio rápido para los consumidores en plena crisis, pero tiene un costo fiscal y va en contra de corregir la externalidad de los combustibles; su efecto real depende del traslado a los precios."
    },
@@ -8207,6 +8224,11 @@
      "ABC Color",
      "https://www.abc.com.py/economia/2026/12/07/isc-al-0-para-el-diesel-cuanto-dejara-de-recaudar-el-estado/",
      "2026-12-07"
+    ],
+    [
+     "ABC Color",
+     "https://www.abc.com.py/economia/2026/12/31/hoy-vence-la-exoneracion-del-isc-al-gasoil-comun-subira-el-precio-del-combustible-que-mueve-la-economia",
+     "2026-12-31"
     ]
    ],
    "foto": "nafta-1"
@@ -9035,16 +9057,32 @@
   },
   {
    "id": "dolar-6600",
-   "fecha": "2026-12-30",
-   "medio": "La Nación",
-   "url": "https://lanacion.com.py/negocios_edicion_impresa/2026/12/30/clientes-podran-saber-detalles-de-deudas-via-sitio-de-consultas",
-   "titulo": "El dólar salta más de 140 guaraníes en un día, a horas de cerrar el año",
+   "fecha": "2026-12-31",
+   "medio": "Última Hora",
+   "url": "https://www.ultimahora.com/el-dolar-toco-fondo-en-octubre-reboto-con-el-shock-de-ueno-y-cierra-el-ano-en-g-6-250",
+   "titulo": "El dólar cierra 2026 en G. 6.250: tocó fondo en octubre y rebotó con la crisis de Ueno",
    "unidad": "global",
    "tema": "4.5",
    "kc": "cambio",
-   "resumen": "El martes 29 de diciembre el dólar interbancario abrió en G. 6.185 y cerró en G. 6.328, una suba de unos 143 guaraníes (2,3 %) tras varios días de calma; en las casas de cambio se vendía a G. 6.280, contra G. 6.150 el lunes (La Nación). Un día antes acumulaba una baja de 4,59 % desde el pico de noviembre (MarketData). Así llegó hasta aquí: el viernes 6 de noviembre la tabla de la DNIT registró el dólar a G. 6.507,73 y Bloomberg midió una suba semanal de 9,03 %. El lunes 9, según ABC Color, el promedio de las casas de cambio bajó de G. 6.600 a G. 6.300 y el interbancario del BCP cerró en G. 6.226; en lo que va de noviembre el dólar sube 5,8 %. En octubre, los analistas encuestados por el BCP esperaban G. 5.850 para noviembre. El martes 10, según RDN, la venta bajó a G. 6.200 en algunas casas de cambio; el sector lo atribuye al pago de depósitos de Ueno, aunque los importadores siguen comprando dólares para las ventas de fin de año. El viernes 13, según Última Hora, la mayoría de las casas de cambio de Asunción vendía a G. 6.150 y compraba a G. 5.900; en el mercado bancario el dólar oscilaba entre G. 6.200 y G. 6.250. Según Última Hora, el dólar cerró la semana en G. 6.150 en el mercado minorista, 450 puntos menos que el pico; antes de la crisis, el 2 de noviembre, estaba en G. 5.950. El presidente de la Asociación de Casas de Cambio, Emil Mendoza, prevé una leve suba hasta fin de año. El lunes 16, según ABC Color, el dólar repuntó levemente: G. 6.241 en el interbancario y por debajo de G. 6.200 en el mercado minorista; frente a hace un año (unos G. 7.060), el guaraní sigue 12 % más fuerte. El riesgo país se mantiene entre 131 y 134 puntos básicos. El viernes 20, según Última Hora, el dólar retomó la suba y cerró la semana entre G. 6.350 y G. 6.400 en algunas casas de cambio; antes de la crisis estaba por debajo de G. 5.800.",
-   "contexto": "La Nación no explica la causa del salto del 29 de diciembre, así que conviene ser prudente: en los últimos días del año hay menos operaciones y unas pocas compras grandes pueden mover mucho el precio, pero eso es una hipótesis. Lo que sí muestra es que el tipo de cambio flota y puede moverse rápido sin una crisis bancaria nueva. Sobre lo ocurrido en noviembre: las expectativas se forman con la información disponible; una crisis inesperada las deja atrás en días. El economista Aníbal Insfrán explicó a ABC Color que no faltan dólares: lo que subió fue la demanda, porque personas y empresas buscaron una moneda más segura. Según ABC, la calma del lunes llegó con el pago a los ahorristas y la resolución de la crisis política, aunque los importadores siguen comprando dólares para las ventas de fin de año. Un dólar más caro encarece las deudas en dólares y los productos importados; Insfrán sugiere además revisar el dólar de G. 6.458 que usa el Presupuesto 2027. Según La Nación (10 nov), la Cámara de Supermercados descartó subas inmediatas de precios porque gran parte de la mercadería para las fiestas se compró con un dólar más bajo. Emil Mendoza, presidente de la Asociación de Casas de Cambio, dijo a Última Hora que el ingreso de dólares del exterior a cada casa de cambio bajó de US$ 200.000-500.000 por día a US$ 20.000-30.000, porque inversores extranjeros retiran fondos de la bolsa: menos oferta de dólares sostiene su precio, y él prevé una leve suba hasta fin de año salvo que vuelva la confianza. Gustavo Cohener, gerente de Estadísticas Económicas del BCP, explicó a Última Hora que ante un choque la gente se refugia en el dólar; el BCP no busca fijar la cotización, pero sí evitar movimientos bruscos.",
+   "resumen": "El dólar retrocedió a G. 6.250 el 31 de diciembre, después de haber subido a G. 6.291 en la jornada anterior relevada por la firma Puente, según Última Hora. El máximo del año fue de G. 6.834 (16 de enero) y el mínimo, de unos G. 5.691 (octubre). Aun con el rebote que siguió a la caída de Ueno, el dólar vale 4,67 % menos que un año atrás. Cómo se movió en las últimas semanas: El martes 29 de diciembre el dólar interbancario abrió en G. 6.185 y cerró en G. 6.328, una suba de unos 143 guaraníes (2,3 %) tras varios días de calma; en las casas de cambio se vendía a G. 6.280, contra G. 6.150 el lunes (La Nación). Un día antes acumulaba una baja de 4,59 % desde el pico de noviembre (MarketData). Así llegó hasta aquí: el viernes 6 de noviembre la tabla de la DNIT registró el dólar a G. 6.507,73 y Bloomberg midió una suba semanal de 9,03 %. El lunes 9, según ABC Color, el promedio de las casas de cambio bajó de G. 6.600 a G. 6.300 y el interbancario del BCP cerró en G. 6.226; en lo que va de noviembre el dólar sube 5,8 %. En octubre, los analistas encuestados por el BCP esperaban G. 5.850 para noviembre. El martes 10, según RDN, la venta bajó a G. 6.200 en algunas casas de cambio; el sector lo atribuye al pago de depósitos de Ueno, aunque los importadores siguen comprando dólares para las ventas de fin de año. El viernes 13, según Última Hora, la mayoría de las casas de cambio de Asunción vendía a G. 6.150 y compraba a G. 5.900; en el mercado bancario el dólar oscilaba entre G. 6.200 y G. 6.250. Según Última Hora, el dólar cerró la semana en G. 6.150 en el mercado minorista, 450 puntos menos que el pico; antes de la crisis, el 2 de noviembre, estaba en G. 5.950. El presidente de la Asociación de Casas de Cambio, Emil Mendoza, prevé una leve suba hasta fin de año. El lunes 16, según ABC Color, el dólar repuntó levemente: G. 6.241 en el interbancario y por debajo de G. 6.200 en el mercado minorista; frente a hace un año (unos G. 7.060), el guaraní sigue 12 % más fuerte. El riesgo país se mantiene entre 131 y 134 puntos básicos. El viernes 20, según Última Hora, el dólar retomó la suba y cerró la semana entre G. 6.350 y G. 6.400 en algunas casas de cambio; antes de la crisis estaba por debajo de G. 5.800.",
+   "contexto": "Última Hora resume el año en dos etapas. Hasta octubre entraron muchos dólares (cosecha récord de soja, capitales que buscaban tasas de 10 % a 14 % en guaraníes) y el guaraní se apreció. En noviembre, la crisis de Ueno y la incertidumbre política dispararon la demanda de dólares. El guaraní fuerte tuvo costos: un análisis para el gremio exportador Capex calcula que entre agosto de 2025 y julio de 2026 el efecto cambiario restó G. 15,45 billones a los ingresos de exportación, y la aduana recaudó 9,8 % menos entre enero y noviembre. La Nación no explica la causa del salto del 29 de diciembre, así que conviene ser prudente: en los últimos días del año hay menos operaciones y unas pocas compras grandes pueden mover mucho el precio, pero eso es una hipótesis. Lo que sí muestra es que el tipo de cambio flota y puede moverse rápido sin una crisis bancaria nueva. Sobre lo ocurrido en noviembre: las expectativas se forman con la información disponible; una crisis inesperada las deja atrás en días. El economista Aníbal Insfrán explicó a ABC Color que no faltan dólares: lo que subió fue la demanda, porque personas y empresas buscaron una moneda más segura. Según ABC, la calma del lunes llegó con el pago a los ahorristas y la resolución de la crisis política, aunque los importadores siguen comprando dólares para las ventas de fin de año. Un dólar más caro encarece las deudas en dólares y los productos importados; Insfrán sugiere además revisar el dólar de G. 6.458 que usa el Presupuesto 2027. Según La Nación (10 nov), la Cámara de Supermercados descartó subas inmediatas de precios porque gran parte de la mercadería para las fiestas se compró con un dólar más bajo. Emil Mendoza, presidente de la Asociación de Casas de Cambio, dijo a Última Hora que el ingreso de dólares del exterior a cada casa de cambio bajó de US$ 200.000-500.000 por día a US$ 20.000-30.000, porque inversores extranjeros retiran fondos de la bolsa: menos oferta de dólares sostiene su precio, y él prevé una leve suba hasta fin de año salvo que vuelva la confianza. Gustavo Cohener, gerente de Estadísticas Económicas del BCP, explicó a Última Hora que ante un choque la gente se refugia en el dólar; el BCP no busca fijar la cotización, pero sí evitar movimientos bruscos.",
    "datos": [
+    [
+     "G. 6.250",
+     "Dólar al cierre de 2026 (Última Hora, 31 dic)"
+    ],
+    [
+     "G. 6.834 · G. 5.691",
+     "Máximo (16 de enero) y mínimo (octubre) del año"
+    ],
+    [
+     "−4,67 %",
+     "Variación del dólar frente a un año atrás (Puente)"
+    ],
+    [
+     "G. 15,45 bill.",
+     "Lo que el efecto cambiario restó a los ingresos de exportación, ago 2025-jul 2026 (análisis para Capex)"
+    ],
     [
      "G. 6.185 → 6.328",
      "Apertura y cierre del dólar interbancario el 29 de diciembre (La Nación)"
@@ -9135,39 +9173,43 @@
     ]
    ],
    "clave": [
-    "+143",
-    "guaraníes subió el dólar en la jornada del 29 de diciembre"
+    "G. 6.250",
+    "cerró el dólar el último día de 2026"
    ],
    "fig": {
     "k": "barras",
     "u": "G. por US$",
     "rows": [
      [
-      "9 oct (mínimo)",
-      5694
+      "16 ene (máximo)",
+      6834
      ],
      [
-      "6 nov (Ueno)",
-      6480
+      "Abril (promedio)",
+      5994
      ],
      [
-      "28 dic",
-      6183
+      "Octubre (mínimo)",
+      5691
      ],
      [
-      "29 dic (cierre)",
-      6328,
+      "20 nov (Ueno)",
+      6407
+     ],
+     [
+      "31 dic (cierre)",
+      6250,
       1
      ]
     ]
    },
-   "cap": "Dólar en el mercado interbancario: del mínimo de octubre al pico de la crisis de Ueno y al salto del 29 de diciembre (MarketData y La Nación).",
+   "cap": "El dólar en 2026: baja hasta octubre por la entrada de divisas, rebote tras la caída de Ueno y cierre en G. 6.250 (Última Hora).",
    "pasos": [
-    "En un mercado con pocas operaciones, alguien necesita muchos dólares",
-    "Se ofrecen más guaraníes para comprarlos",
-    "El guaraní se deprecia en pocas horas",
-    "Suben el costo de las importaciones y las cuotas en dólares",
-    "Si el movimiento es pasajero, la cotización vuelve; si no, llega a los precios"
+    "Entran muchos dólares por la soja y por capitales que buscan tasas altas en guaraníes",
+    "Sube la demanda de guaraníes y el dólar cae hasta octubre",
+    "Cae Ueno: personas y empresas buscan dólares como refugio",
+    "Se ofrecen más guaraníes y el guaraní se deprecia",
+    "Vuelve la calma y el dólar termina entre el piso de octubre y el pico de la crisis"
    ],
    "conceptos": [
     [
@@ -9213,36 +9255,41 @@
    "evaluacion": {
     "ganan": [
      [
-      "Exportadores",
-      "Reciben más guaraníes."
+      "Exportadores, desde noviembre",
+      "Reciben más guaraníes por cada dólar que en octubre."
      ],
      [
-      "Ahorristas en dólares",
-      "Sus ahorros valen más."
+      "Importadores y viajeros, en el conjunto del año",
+      "El dólar terminó 4,67 % más barato que un año antes."
      ]
     ],
     "pierden": [
      [
-      "Deudores en dólares",
-      "Sus cuotas cuestan más."
+      "Exportadores, en el conjunto del año",
+      "Vendieron más volumen, pero casi no ganaron más en guaraníes."
      ],
      [
-      "Importadores y consumidores",
-      "Los productos importados se encarecen."
+      "El Estado",
+      "La aduana cobra impuestos sobre importaciones que valen menos en guaraníes."
      ]
     ],
-    "corto": "Quien tiene que pagar importaciones o cuotas en dólares en estos días gasta más; un solo día no alcanza para hablar de una nueva tendencia.",
+    "corto": "El dólar se mueve cerca de G. 6.250; los saltos de fin de diciembre no alcanzan para hablar de una tendencia.",
     "largo": "El mercado espera un dólar de G. 6.500 para fines de 2027 (MarketData). Si la suba es gradual, las empresas pueden adaptarse; si es brusca, encarece deudas y precios.",
     "supuestos": [
-     "Que el salto no se deba a un hecho nuevo y todavía desconocido",
-     "Que el BCP siga interviniendo solo para suavizar movimientos bruscos"
+     "Que no aparezca otra crisis de confianza",
+     "Que la cosecha de soja vuelva a traer dólares pese a las lluvias"
     ],
-    "conclusion": "Un salto así beneficia a exportadores y perjudica a quien debe en dólares. Antes de hablar de tendencia hay que ver qué pasa en enero, cuando el mercado vuelva a su ritmo normal."
+    "conclusion": "Ni un guaraní fuerte ni uno débil conviene a todos: el primero abarata importaciones y golpea a exportadores y a la aduana; el segundo hace lo contrario. Lo más dañino es el cambio brusco, porque nadie alcanza a planificar."
    },
    "inst": [
     "bcp"
    ],
    "mas": [
+    [
+     "La Nación",
+     "https://lanacion.com.py/negocios_edicion_impresa/2026/12/30/clientes-podran-saber-detalles-de-deudas-via-sitio-de-consultas",
+     "2026-12-30"
+    ],
     [
      "MarketData",
      "https://marketdata.com.py/noticias/dolar-interbancario-retrocede-hasta-g-6-183-pero-el-mercado-proyecta-una-cotizacion-de-g-6-500-para-2027-158077/",
@@ -9789,10 +9836,15 @@
   },
   {
    "id": "encaje-ueno",
-   "fecha": "2026-11-13",
+   "fecha": "2027-01-01",
    "medio": "Última Hora",
    "url": "https://www.ultimahora.com/tras-pedido-de-asoban-bcp-concede-a-bancos-liberar-fondos-para-ayudar-a-liquidez",
    "mas": [
+    [
+     "5Días",
+     "https://5dias.com.py/article/bcp-extiende-liberacin-del-encaje-legal-ante-problemas-de-liquidez-en-el-mercado-de-valores",
+     "2027-01-01"
+    ],
     [
      "ABC Color",
      "https://www.abc.com.py/economia/2026/11/13/bcp-flexibiliza-temporalmente-encaje-legal-de-depositos-que-apunta-a-dotar-liquidez-al-mercado-de-valores/",
@@ -9803,9 +9855,13 @@
    "unidad": "macro",
    "tema": "3.5",
    "kc": "intervencion",
-   "resumen": "Desde el 13 de noviembre el BCP redujo de forma temporal, en hasta 5 puntos porcentuales, el encaje legal: en guaraníes pasa de 18 % a 13 % y en dólares a la vista y hasta 360 días, de 24 % a 20 %. Según Última Hora, el dinero liberado solo puede usarse para comprar CDA o bonos que tienen casas de bolsa y fondos de inversión, que enfrentan pedidos de rescate tras la caída de Ueno.",
+   "resumen": "Desde el 13 de noviembre el BCP redujo de forma temporal, en hasta 5 puntos porcentuales, el encaje legal: en guaraníes pasa de 18 % a 13 % y en dólares a la vista y hasta 360 días, de 24 % a 20 %. Según Última Hora, el dinero liberado solo puede usarse para comprar CDA o bonos que tienen casas de bolsa y fondos de inversión, que enfrentan pedidos de rescate tras la caída de Ueno. El 1 de enero, 5Días informó que el BCP extendió la medida hasta el 29 de enero de 2027, porque siguen las dificultades para convertir en efectivo algunos títulos del mercado de valores.",
    "contexto": "El encaje legal es la parte de los depósitos que los bancos deben guardar sin prestar; es una herramienta de política monetaria menos conocida que la tasa de interés. Al bajarlo, los bancos tienen más dinero disponible y aumenta la liquidez. Aquí el BCP lo usa con un fin preciso: que los bancos compren títulos a los fondos y casas de bolsa, que no tienen acceso directo a préstamos del Banco Central, para que puedan devolver el dinero a los inversores que quieren salir. La medida fue un pedido de la Asociación de Bancos (Asoban) y el BCP prevé que el encaje vuelva gradualmente a su nivel hacia mediados de 2027.",
    "datos": [
+    [
+     "29 ene 2027",
+     "Hasta cuándo los bancos podrán usar parte del encaje para comprar títulos (5Días)"
+    ],
     [
      "18 % → 13 %",
      "Encaje de depósitos en guaraníes (a la vista y hasta 360 días)"
@@ -11504,14 +11560,14 @@
    ]
   },
   "2026-12-28": {
-   "titulo": "El año cierra con 2,9 % de inflación y el agua metida en los costos",
-   "texto": "La inflación de 2026 fue de 2,9 %, la más baja desde 2020, aunque las hortalizas subieron 50,3 % y los combustibles 22,5 %. El río Paraguay siguió en niveles récord: hay siete puertos fuera de servicio, el cemento cuesta hasta 39 % más en los comercios, los fletes desviados suben entre 15 % y 20 % y un nuevo roce contra el puente de Corrientes frenó otra vez las barcazas con combustible. El dólar saltó más de 140 guaraníes el martes 29 y 1.139 ahorristas de Ueno terminan el año sin cobrar todo. Para 2027 quedan en marcha la primera compra de energía solar de la ANDE, un 8 % de biodiésel en el diésel e Itaipú, todavía sin tarifa acordada.",
+   "titulo": "El año cierra con 2,9 % de inflación, el agua en los costos e Itaipú sin tarifa",
+   "texto": "La inflación de 2026 fue de 2,9 %, la más baja desde 2020, aunque las hortalizas subieron 50,3 %. El río Paraguay siguió en niveles récord: encarece el cemento, los fletes y la llegada de combustible, y los primeros lotes de soja rinden muy distinto. El dólar saltó el martes 29 y terminó el año en G. 6.250. Itaipú empezó 2027 sin tarifa porque Brasil no respondió al pedido paraguayo, y venció la rebaja del impuesto al diésel sin que se conociera una prórroga.",
    "claves": [
     "inflacion-dic-2026",
-    "combustibles-inundacion-stock",
-    "cemento-inundacion",
+    "itaipu-tarifa-2027",
     "dolar-6600",
-    "fletes-inundacion-importaciones"
+    "combustibles-inundacion-stock",
+    "cemento-inundacion"
    ]
   }
  },
@@ -11636,16 +11692,20 @@
     [
      "G. 5,71 billones",
      "Promedio que los bancos dejaron en su Facilidad de Depósitos en noviembre (MarketData, 30 dic)"
+    ],
+    [
+     "US$ 288,65 M",
+     "Intereses que dejaron las reservas, enero-noviembre de 2026 (MarketData, 1 ene)"
     ]
    ],
    "agenda": [
     [
-     "2026-12-31",
-     "Feriado bancario: ventanillas de 8:45 a 10:45 solo para vencimientos del día."
-    ],
-    [
      "2027-01-22",
      "Próxima reunión del Comité de Política Monetaria (comunicado desde las 15:00)."
+    ],
+    [
+     "2027-01-29",
+     "Termina la extensión del uso del encaje legal para comprar títulos."
     ],
     [
      "2027-05-31",
@@ -11852,6 +11912,10 @@
     [
      "2026-12-31",
      "Un director informa que 1.139 ahorristas de Ueno siguen con saldo pendiente y que la cuarta licitación se adjudicaría la próxima semana (Diario Hoy)."
+    ],
+    [
+     "2027-01-01",
+     "Extiende hasta el 29 de enero de 2027 el uso de parte del encaje legal para comprar títulos del mercado de valores (5Días)."
     ]
    ],
    "enlaces": [
@@ -12144,6 +12208,10 @@
     [
      "2026-12-30",
      "El Gabinete de Impulso Económico se reúne con el sector privado para tratar las finanzas públicas y los efectos de El Niño (Última Hora)."
+    ],
+    [
+     "2026-12-31",
+     "Presenta su rendición de cuentas de 2026: las transferencias del Tesoro subieron 11,1 % hasta noviembre (ABC Color)."
     ]
    ],
    "enlaces": [
@@ -12243,10 +12311,6 @@
    ],
    "agenda": [
     [
-     "2027-01-01",
-     "Rigen los nuevos valores fiscales de los inmuebles (+1,7 %)."
-    ],
-    [
      "2027-01-04",
      "Se retoman los trámites catastrales con los nuevos valores fiscales de los inmuebles."
     ]
@@ -12303,6 +12367,10 @@
     [
      "2026-12-30",
      "Un decreto ajusta 1,7 % los valores fiscales de los inmuebles, base del impuesto inmobiliario de 2027 (Última Hora)."
+    ],
+    [
+     "2027-01-01",
+     "Gremios de contadores le piden un régimen excepcional de pago para afectados por Ueno y las inundaciones (ABC Color)."
     ]
    ],
    "enlaces": [
@@ -12534,7 +12602,7 @@
   "nombre": "Bolsa de Valores de Asunción",
   "sigla": "BVA",
   "web": "https://www.bolsadevalores.com.py/",
-  "actualizado": "2026-12-29",
+  "actualizado": "2027-01-01",
   "que": "Es el mercado organizado donde empresas, bancos, cooperativas y el Estado consiguen financiamiento vendiendo bonos o acciones, y donde los inversores compran y venden esos títulos. Fue fundada en 1977 por la Cámara Nacional de Comercio y Servicios del Paraguay con el nombre de Bolsa de Valores y Productos de Asunción (BVPASA).",
   "por_que": "La bolsa conecta el ahorro con la inversión: el dinero de los ahorristas llega a empresas que construyen, producen o se expanden. En el flujo circular del ingreso, el ahorro es una fuga y la inversión una inyección; un mercado de valores que funciona bien ayuda a que ese ahorro vuelva a la economía como inversión.",
   "cifras": [
@@ -12565,6 +12633,10 @@
    [
     "US$ 16 M",
     "Emisiones primarias de noviembre de 2026 (−84,7 % frente a octubre, Cavapy)"
+   ],
+   [
+    "US$ 8.354 M",
+    "Operaciones registradas hasta noviembre de 2026 (Cavapy, vía InfoNegocios, 31 dic)"
    ]
   ],
   "graficos": [
@@ -12828,6 +12900,14 @@
    [
     "2026-12-23",
     "Itaú coloca bonos por US$ 5,7 millones al 5,40 % y 18 meses: es la primera emisión en la bolsa tras 49 días sin operaciones en el mercado primario (Revista Plus)."
+   ],
+   [
+    "2026-12-31",
+    "Cavapy cierra su primer año con 49.316 titulares registrados y prevé emisiones primarias «muy afectadas» en 2027 (InfoNegocios)."
+   ],
+   [
+    "2027-01-01",
+    "El BCP extiende hasta el 29 de enero la medida que permite a los bancos usar parte del encaje para comprar títulos (5Días)."
    ]
   ],
   "ib": [
@@ -13179,20 +13259,20 @@
    {
     "f": "2026-12-31",
     "t": "Termina el periodo de la tarifa acordada de Itaipú",
-    "d": "La tarifa de US$ 19,28 por kW-mes se acordó para 2024-2026; lo que siga depende de la revisión del Anexo C con Brasil.",
+    "d": "Venció sin acuerdo: cada país paga por ahora lo que considera correcto y las diferencias se compensarán después.",
     "tipo": "Energía",
-    "tema": "2.7",
-    "url": "https://www.abc.com.py/edicion-impresa/suplementos/economico/2026/11/08/gastos-sociales-de-itaipu-43-de-la-tarifa-vs-sobrecosto-para-ande/",
-    "fuente": "ABC Color"
+    "tema": "2.11",
+    "url": "https://www.abc.com.py/economia/2027/01/01/itaipu-arranca-2027-sin-tarifa-brasil-no-respondio-y-se-pagara-de-forma-provisoria-lo-que-cada-pais-considere",
+    "fuente": "ABC Color (1 ene 2027)"
    },
    {
     "f": "2026-12-31",
-    "t": "Vence la rebaja del 50 % del ISC al diésel",
-    "d": "Si no se prorroga, el impuesto vuelve a su nivel y puede subir el precio del combustible.",
+    "t": "Vence la tasa de 0 % del ISC al diésel común",
+    "d": "Sin prórroga conocida al cierre del día: Petropar mantiene sus precios y los privados advierten que repondrían G. 600 por litro.",
     "tipo": "MEF",
     "tema": "2.8",
-    "url": "https://www.ultimahora.com/experto-preve-mayores-bajas-en-el-precio-de-los-combustibles",
-    "fuente": "Última Hora"
+    "url": "https://www.abc.com.py/economia/2026/12/31/hoy-vence-la-exoneracion-del-isc-al-gasoil-comun-subira-el-precio-del-combustible-que-mueve-la-economia",
+    "fuente": "ABC Color (31 dic 2026)"
    },
    {
     "f": "2026-12-31",
@@ -13240,6 +13320,15 @@
     "fuente": "Última Hora"
    },
    {
+    "f": "2027-01-05",
+    "t": "Asume el nuevo equipo de Lula en Brasil",
+    "d": "Paraguay no espera una respuesta sobre la tarifa de Itaipú antes de esta fecha.",
+    "tipo": "Región",
+    "tema": "2.11",
+    "url": "https://www.abc.com.py/economia/2027/01/01/itaipu-arranca-2027-sin-tarifa-brasil-no-respondio-y-se-pagara-de-forma-provisoria-lo-que-cada-pais-considere",
+    "fuente": "ABC Color"
+   },
+   {
     "f": "2027-01-06",
     "t": "Tercera subasta de Letras del Tesoro",
     "d": "Parte del plan de hasta G. 3,1 billones de la Ley 7754.",
@@ -13274,6 +13363,15 @@
     "tema": "4.5",
     "url": "https://es-us.finanzas.yahoo.com/noticias/fed-sube-tasas-cuarto-punto-191400568.html",
     "fuente": "Yahoo Finanzas"
+   },
+   {
+    "f": "2027-01-29",
+    "t": "Termina la extensión del encaje para comprar títulos",
+    "d": "Hasta esa fecha los bancos pueden usar parte del encaje legal para dar liquidez al mercado de valores.",
+    "tipo": "BCP",
+    "tema": "3.5",
+    "url": "https://5dias.com.py/article/bcp-extiende-liberacin-del-encaje-legal-ante-problemas-de-liquidez-en-el-mercado-de-valores",
+    "fuente": "5Días"
    },
    {
     "f": "2027-02-10",
@@ -13458,6 +13556,10 @@
     [
      "2,9 M",
      "Vacunos en riesgo por la inundación, además de 1,1 millones ya afectados (Senacsa, vía MarketData, 31 dic)"
+    ],
+    [
+     "800-3.000 kg/ha",
+     "Rendimiento de los primeros lotes de soja 2026/27 en Itapúa (UGP, vía Revista Plus, 31 dic)"
     ]
    ],
    "graficos": [
@@ -13882,8 +13984,8 @@
      "De cada US$ 100 nuevos exportados, los aportó la soja (a septiembre)"
     ],
     [
-     "63 %",
-     "De las exportaciones registradas van a Argentina y Brasil (ene-nov 2026; Prensa Mercosur, 27 dic)"
+     "78,4 %",
+     "De las exportaciones registradas va a Argentina, Brasil, Chile, EE.UU. e Israel (ene-nov 2026; InfoNegocios, 31 dic)"
     ],
     [
      "US$ 518 M",
@@ -13892,6 +13994,10 @@
     [
      "64,1 %",
      "De las importaciones registradas viene de China, Brasil y EE.UU. (ene-nov 2026; MarketData, 30 dic)"
+    ],
+    [
+     "US$ 3.751 M",
+     "Importaciones del régimen de turismo, ene-nov 2026 (+31,3 %; MarketData, 1 ene)"
     ]
    ],
    "graficos": [
@@ -14565,6 +14671,21 @@
      "2026-12-31",
      "Quedan 1.139 ahorristas con saldo pendiente; 304 entrarían en la cuarta licitación.",
      "ueno-devolucion"
+    ],
+    [
+     "2026-12-31",
+     "Cavapy informa US$ 8.354 millones en operaciones registradas hasta noviembre y un mercado secundario reducido a la mitad ese mes.",
+     "cavapy-custodia-nov"
+    ],
+    [
+     "2027-01-01",
+     "El BCP extiende hasta el 29 de enero el uso de parte del encaje para comprar títulos del mercado de valores.",
+     "encaje-ueno"
+    ],
+    [
+     "2027-01-01",
+     "Contadores piden a la DNIT hasta 12 cuotas y vencimientos sin multas para afectados por Ueno y las inundaciones.",
+     "dnit-ueno"
     ]
    ]
   },
@@ -14604,7 +14725,8 @@
     "reforma-impuestos-10-10-10",
     "recaudacion-cierre-2026",
     "deuda-45-borda",
-    "caja-fiscal-nov"
+    "caja-fiscal-nov",
+    "gasto-rigido-mef-2026"
    ],
    "hitos": [
     [
@@ -14851,6 +14973,11 @@
      "2026-12-30",
      "El Foro Multisectorial rechaza nuevos impuestos y pide revisar las prioridades del gasto.",
      "reforma-impuestos-10-10-10"
+    ],
+    [
+     "2026-12-31",
+     "El MEF admite que los recursos del Tesoro crecieron menos que los gastos rígidos; un economista estima un déficit de 5 % del PIB en 2027.",
+     "gasto-rigido-mef-2026"
     ]
    ]
   },
@@ -15006,6 +15133,11 @@
      "2026-12-29",
      "El dólar interbancario sube de G. 6.185 a G. 6.328 en una jornada, tras varios días de calma.",
      "dolar-6600"
+    ],
+    [
+     "2026-12-31",
+     "El dólar cierra el año en G. 6.250, 4,67 % por debajo de un año atrás.",
+     "dolar-6600"
     ]
    ]
   },
@@ -15047,7 +15179,9 @@
     "ganado-inundacion-chaco",
     "exportacion-forestal-industria",
     "alimentos-bebidas-valor-agregado",
-    "eudr-soja-trazabilidad"
+    "eudr-soja-trazabilidad",
+    "exportaciones-cinco-mercados",
+    "soja-cosecha-temprana-2027"
    ],
    "hitos": [
     [
@@ -15198,6 +15332,16 @@
      "2026-12-30",
      "Entra en vigor la norma europea que exige probar que la soja no viene de tierras deforestadas.",
      "eudr-soja-trazabilidad"
+    ],
+    [
+     "2026-12-31",
+     "Cinco países compran el 78,4 % de las exportaciones registradas hasta noviembre.",
+     "exportaciones-cinco-mercados"
+    ],
+    [
+     "2027-01-01",
+     "Los primeros lotes de soja rinden muy distinto: hasta 3.600 kilos por hectárea en unos y pérdida total en otros.",
+     "soja-cosecha-temprana-2027"
     ]
    ]
   },
@@ -15235,7 +15379,8 @@
     "monitor-electrico-datos",
     "tomate-precio-escasez",
     "inflacion-dic-2026",
-    "cateura-lixiviados"
+    "cateura-lixiviados",
+    "soja-cosecha-temprana-2027"
    ],
    "hitos": [
     [
@@ -15410,6 +15555,11 @@
      "2026-12-31",
      "El río llega a 9,39 m en Asunción mientras se refuerza el muro de la pileta de lixiviados de Cateura.",
      "cateura-lixiviados"
+    ],
+    [
+     "2027-01-01",
+     "Las lluvias dejan rendimientos muy desiguales en la cosecha temprana de soja.",
+     "soja-cosecha-temprana-2027"
     ]
    ]
   }
@@ -16558,6 +16708,11 @@
     "US$ 419 M",
     "Lo que Itaipú transfirió al Estado paraguayo de enero a noviembre de 2026",
     "Última Hora (3 dic 2026)"
+   ],
+   [
+    "Sin tarifa",
+    "Así empieza 2027: Paraguay pide US$ 19,28 y Brasil calcula US$ 12,76 por kW-mes",
+    "ABC Color (1 ene 2027)"
    ]
   ],
   "partes": [
@@ -16579,7 +16734,7 @@
    {
     "t": "La tarifa",
     "tema": "2.7",
-    "texto": "La tarifa es el precio en dólares por kW al mes que pagan la ANDE y la empresa brasileña ENBPar por la potencia que contratan. Bajó de US$ 22,60 a 20,75 en 2022, y el acuerdo de 2024 la fijó en US$ 19,28 hasta 2026. Brasil quiere bajarla a US$ 10-12 desde 2027, porque la deuda ya se pagó y el precio debería reflejar solo el costo de operar. Paraguay prefiere una tarifa que financie inversiones, como nuevas turbinas y la renovación de las existentes.",
+    "texto": "La tarifa es el precio en dólares por kW al mes que pagan la ANDE y la empresa brasileña ENBPar por la potencia que contratan. Bajó de US$ 22,60 a 20,75 en 2022, y el acuerdo de 2024 la fijó en US$ 19,28 hasta 2026. Brasil quiere bajarla a US$ 10-12 desde 2027, porque la deuda ya se pagó y el precio debería reflejar solo el costo de operar. Paraguay prefiere una tarifa que financie inversiones, como nuevas turbinas y la renovación de las existentes. El acuerdo venció el 31 de diciembre de 2026 sin que Brasil respondiera al pedido paraguayo de prorrogarlo: desde enero de 2027 cada país paga lo que considera correcto (Brasil fijó un valor provisorio de US$ 12,76) y las diferencias se compensarán cuando haya acuerdo.",
     "fuentes": [
      [
       "InfoNegocios (8 may 2024)",
@@ -16592,6 +16747,10 @@
      [
       "Última Hora (23 mar 2026)",
       "https://www.ultimahora.com/anexo-c-itaipu-priorizara-la-inversion-en-generacion-ante-fin-de-la-abundancia"
+     ],
+     [
+      "ABC Color (1 ene 2027)",
+      "https://www.abc.com.py/economia/2027/01/01/itaipu-arranca-2027-sin-tarifa-brasil-no-respondio-y-se-pagara-de-forma-provisoria-lo-que-cada-pais-considere"
      ]
     ]
    },
@@ -16691,7 +16850,7 @@
     "Mantener los gastos socioambientales de la binacional."
    ],
    "brasil": [
-    "Una tarifa más baja (US$ 10-12 por kW al mes) que refleje solo el costo de operar, porque la deuda ya se pagó.",
+    "Una tarifa más baja que refleje solo el costo de operar, porque la deuda ya se pagó: su regulador fijó un valor provisorio de US$ 12,76 por kW al mes para 2027.",
     "Hoy sus distribuidoras pagan US$ 16,71: el Gobierno brasileño cubre la diferencia con un subsidio de unos US$ 300 millones al año."
    ],
    "fuentes": [
@@ -16702,6 +16861,10 @@
     [
      "Agência iNFRA (14 abr 2026)",
      "https://agenciainfra.com/blog/itaipu-negociacao-com-paraguaios-avanca-e-tarifa-deve-ser-reduzida/"
+    ],
+    [
+     "ABC Color (1 ene 2027)",
+     "https://www.abc.com.py/economia/2027/01/01/itaipu-arranca-2027-sin-tarifa-brasil-no-respondio-y-se-pagara-de-forma-provisoria-lo-que-cada-pais-considere"
     ]
    ]
   },
@@ -17632,7 +17795,7 @@
      3.0
     ],
     "oficial": true,
-    "extra": "El ministro Lovera confirmó 3,6 % el 22 de diciembre (Última Hora). Proyección del MEF para el cierre de 2026: entre 3,5 % y 3,6 % (en agosto era 3,2 %). Ingresos +1,4 % y gasto +9,7 %; déficit anualizado de G. 12,3 billones (≈ US$ 1.960 M). Para 2027 se proyecta 3,9 %. A noviembre, el déficit acumulado era 2,4 % del PIB y el anualizado, 3,1 % (ABC Color, 30 dic).",
+    "extra": "El ministro Lovera confirmó 3,6 % el 22 de diciembre (Última Hora). Proyección del MEF para el cierre de 2026: entre 3,5 % y 3,6 % (en agosto era 3,2 %). Ingresos +1,4 % y gasto +9,7 %; déficit anualizado de G. 12,3 billones (≈ US$ 1.960 M). Para 2027 se proyecta 3,9 %. A noviembre, el déficit acumulado era 2,4 % del PIB y el anualizado, 3,1 % (ABC Color, 30 dic). El economista Arnold Benítez estima que la catástrofe climática podría llevar el déficit de 2027 a 5 % del PIB (MarketData, 31 dic).",
     "fuente": "MEF, vía ABC Color (17 dic 2026)",
     "tema": "3.6",
     "link": "#miradas",
@@ -17965,7 +18128,7 @@
   ]
  },
  "comercio": {
-  "actualizado": "2026-12-31",
+  "actualizado": "2027-01-01",
   "intro": "Paraguay vende sobre todo a sus vecinos y compra sobre todo a China y Brasil. Las flechas del mapa son proporcionales al monto. Los datos son del primer semestre de 2026, del Informe de Comercio Exterior del BCP.",
   "periodo": "Enero a junio de 2026",
   "paises": {
@@ -18064,14 +18227,14 @@
     "BCP, vía ABC Color"
    ],
    [
-    "63 %",
-    "Parte de las exportaciones registradas que compraron Argentina (35,1 %) y Brasil (27,9 %) entre enero y noviembre de 2026",
-    "BCP, vía Prensa Mercosur (27 dic 2026)"
-   ],
-   [
     "64,1 %",
     "Parte de las importaciones registradas que vino de China (35,4 %), Brasil (21,7 %) y Estados Unidos (7 %) entre enero y noviembre de 2026",
     "MarketData (30 dic 2026)"
+   ],
+   [
+    "78,4 %",
+    "Parte de las exportaciones registradas que compraron Argentina, Brasil, Chile, Estados Unidos e Israel entre enero y noviembre de 2026",
+    "BCP, vía InfoNegocios (31 dic 2026)"
    ]
   ],
   "lecturas": [
@@ -18119,6 +18282,10 @@
    [
     "MarketData (30 dic 2026)",
     "https://marketdata.com.py/noticias/china-brasil-y-ee-uu-concentran-casi-dos-tercios-de-las-importaciones-paraguayas-158097/"
+   ],
+   [
+    "InfoNegocios (31 dic 2026)",
+    "https://infonegocios.com.py/y-ademas/cinco-mercados-concentran-el-78-4-de-las-exportaciones-registradas-de-paraguay-donde-estan-las-oportunidades"
    ]
   ]
  },
@@ -19058,8 +19225,8 @@
   }
  },
  "cambios": {
-  "fecha": "2026-12-31",
-  "hora": "09:23",
+  "fecha": "2027-01-01",
+  "hora": "13:35",
   "fuente": "Maxicambios (Asunción)",
   "url": "https://www.maxicambios.com.py/",
   "nota": "Precios de referencia de Maxicambios en Asunción, en guaraníes por cada unidad de moneda extranjera. Pueden variar entre casas de cambio, sucursales y a lo largo del día.",
@@ -19310,6 +19477,11 @@
      "2026-12-31",
      6000,
      6300
+    ],
+    [
+     "2027-01-01",
+     6000,
+     6300
     ]
    ],
    "ARS": [
@@ -19530,6 +19702,11 @@
     ],
     [
      "2026-12-31",
+     3.0,
+     3.7
+    ],
+    [
+     "2027-01-01",
      3.0,
      3.7
     ]
@@ -19754,6 +19931,11 @@
      "2026-12-31",
      1080,
      1150
+    ],
+    [
+     "2027-01-01",
+     1080,
+     1150
     ]
    ],
    "EUR": [
@@ -19974,6 +20156,11 @@
     ],
     [
      "2026-12-31",
+     5800,
+     6600
+    ],
+    [
+     "2027-01-01",
      5800,
      6600
     ]
@@ -22361,7 +22548,7 @@
     }
    }
   ],
-  "enlaces": "2026-12-31",
+  "enlaces": "2027-01-01",
   "reservas": "https://script.google.com/macros/s/AKfycbzXOrEyQdhJYrYTNBw5-G-DvkYBoUF6obGpfHGQMsS06-GmLXMW5z4EjEbcPj_3LqSouw/exec"
  }
 }

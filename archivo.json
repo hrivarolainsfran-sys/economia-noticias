@@ -1,5 +1,808 @@
 [
  {
+  "id": "costo-vida-nueve-anos",
+  "fecha": "2026-12-30",
+  "medio": "Revista Plus",
+  "url": "https://revistaplus.com.py/2026/12/30/el-costo-de-vida-aumento-429-en-nueve-anos-y-los-alimentos-casi-60/",
+  "opinion": false,
+  "titulo": "Lo que en 2017 costaba un millón hoy cuesta G. 1.429.000: ¿por qué todo parece caro si la inflación es baja?",
+  "unidad": "macro",
+  "tema": "3.4",
+  "kc": "equidad",
+  "inst": [
+   "bcp"
+  ],
+  "resumen": "Entre diciembre de 2017 y diciembre de 2026 los precios subieron 42,9 % en el área metropolitana de Asunción, según un análisis de PLUS Research con datos del BCP. Los alimentos subieron más, 59,6 %, y la comunicación mucho menos, 14,6 %.",
+  "contexto": "Hay dos cosas que se confunden: el nivel de precios y la inflación. La inflación es la velocidad a la que suben los precios; que baje a 2,9 % significa que suben más despacio, no que vuelven atrás. Por eso la gente puede sentir que todo está caro en un año de inflación baja. Además, la canasta del IPC es un promedio y cada familia tiene la suya. Un hogar con pocos ingresos gasta una parte mayor en comida, justo el rubro que más subió. Para él, el costo de vida real aumentó más que 42,9 %. Lo que decide si alguien vive mejor o peor es si su ingreso creció más o menos que los precios que él paga.",
+  "datos": [
+   [
+    "+42,9 %",
+    "Nivel general de precios, dic 2017 a dic 2026"
+   ],
+   [
+    "+59,6 %",
+    "Alimentos y bebidas no alcohólicas"
+   ],
+   [
+    "+58,2 %",
+    "Restaurantes y hoteles"
+   ],
+   [
+    "+51,7 %",
+    "Transporte"
+   ],
+   [
+    "+49,1 %",
+    "Educación"
+   ],
+   [
+    "+14,6 %",
+    "Comunicación, el rubro que menos subió"
+   ],
+   [
+    "G. 1.429.000",
+    "Lo que cuesta hoy una canasta de G. 1.000.000 de 2017"
+   ]
+  ],
+  "clave": [
+   "+42,9 %",
+   "subió el costo de vida en nueve años"
+  ],
+  "fig": {
+   "k": "barras",
+   "u": "% de aumento, dic 2017 a dic 2026",
+   "rows": [
+    [
+     "Alimentos",
+     59.6,
+     1
+    ],
+    [
+     "Restaurantes y hoteles",
+     58.2
+    ],
+    [
+     "Transporte",
+     51.7
+    ],
+    [
+     "Educación",
+     49.1
+    ],
+    [
+     "Índice general",
+     42.9
+    ],
+    [
+     "Salud",
+     35.5
+    ],
+    [
+     "Comunicación",
+     14.6
+    ]
+   ]
+  },
+  "cap": "Aumento acumulado por rubro. Los que están por encima del índice general se encarecieron en términos relativos; los que están por debajo se abarataron frente al resto.",
+  "pasos": [
+   "Los precios suben un poco cada año",
+   "Las subas se acumulan: nueve años dan 42,9 %",
+   "Los alimentos suben más que el promedio",
+   "Los hogares pobres gastan más en alimentos, así que su costo de vida sube más",
+   "Si su ingreso no crece al mismo ritmo, pierden poder de compra y aumenta la desigualdad real"
+  ],
+  "conceptos": [
+   [
+    "Nivel de precios",
+    "Cuánto cuesta en promedio la canasta en un momento dado."
+   ],
+   [
+    "Desinflación",
+    "La inflación baja, pero los precios siguen subiendo, más despacio."
+   ],
+   [
+    "Ingreso real",
+    "Lo que se puede comprar con el ingreso después de descontar la suba de precios."
+   ],
+   [
+    "Precio relativo",
+    "Precio de un bien comparado con el de los demás."
+   ]
+  ],
+  "diagramas": [
+   "lorenz",
+   "da-oa-da"
+  ],
+  "rel": [
+   "inflacion-dic-2026",
+   "jubilados-ips-reajuste",
+   "inundacion-hogares-pobreza"
+  ],
+  "pregunta": {
+   "q": "La inflación bajó de 3,1 % a 2,9 %. ¿Qué pasó con los precios?",
+   "opts": [
+    "Siguieron subiendo, pero un poco más despacio",
+    "Bajaron 0,2 %",
+    "Volvieron al nivel del año anterior",
+    "Dejaron de subir"
+   ],
+   "ok": 0,
+   "fb": "Eso se llama desinflación. Para que los precios bajen en promedio tendría que haber deflación, es decir, una inflación negativa."
+  },
+  "evaluacion": {
+   "ganan": [
+    [
+     "Hogares cuyo ingreso creció más de 42,9 %",
+     "Pueden comprar más que en 2017."
+    ],
+    [
+     "Quienes tenían deudas a tasa fija",
+     "Devuelven guaraníes que valen menos."
+    ]
+   ],
+   "pierden": [
+    [
+     "Familias de bajos ingresos",
+     "La comida pesa más en su gasto y subió más que el promedio."
+    ],
+    [
+     "Personas con ingresos que casi no se ajustan",
+     "Cada año compran un poco menos con el mismo dinero."
+    ]
+   ],
+   "corto": "Con una inflación de 2,9 %, el poder de compra cambia poco en un año; el alivio depende sobre todo del precio de los alimentos.",
+   "largo": "Pequeñas subas anuales se acumulan. Sin aumentos del ingreso real, sobre todo por productividad y empleo formal, la diferencia se nota en una década.",
+   "supuestos": [
+    "Que la canasta del IPC represente lo que compran las familias, algo que cambia con los años",
+    "Que los datos del área metropolitana reflejen al resto del país"
+   ],
+   "conclusion": "Una inflación baja y estable protege, pero no devuelve lo perdido. Para juzgar si se vive mejor hay que comparar los precios con los ingresos de cada grupo, y este análisis solo muestra la mitad de la cuenta."
+  },
+  "foto": "mercado-3"
+ },
+ {
+  "id": "ande-solar-loma-plata",
+  "fecha": "2026-12-30",
+  "medio": "ABC Color",
+  "url": "https://www.abc.com.py/economia/2026/12/30/ande-publico-licitacion-para-comprar-energia-solar-de-una-central-privada-de-140-mw/",
+  "mas": [
+   [
+    "Última Hora",
+    "https://www.ultimahora.com/ande-lanza-licitacion-para-140-mw-de-generacion-solar-en-el-chaco",
+    "2026-12-30"
+   ],
+   [
+    "5Días",
+    "https://www.5dias.com.py/article/ande-lanza-licitacin-internacional-para-instalar-la-primera-gran-planta-solar-del-paraguay",
+    "2026-12-30"
+   ]
+  ],
+  "opinion": false,
+  "titulo": "La ANDE comprará energía solar por 26 años: ¿vale la pena pagar más por no depender solo del agua?",
+  "unidad": "global",
+  "tema": "4.7",
+  "kc": "sostenibilidad",
+  "sector": [
+   "energia"
+  ],
+  "resumen": "La ANDE llamó a licitación para comprar la energía de una planta solar de 140 MW en Loma Plata, en el Chaco, que construirá una empresa privada con una inversión de US$ 100 a 120 millones, según ABC Color. Pagará hasta US$ 53,20 por MWh y se compromete a comprar todo lo que la planta pueda producir. Las ofertas se reciben hasta el 10 de febrero de 2027.",
+  "contexto": "Paraguay cubre hoy el 100 % de su demanda eléctrica con agua. Es energía limpia, pero concentrar todo en una fuente es un riesgo: si hay sequía o si la demanda crece más rápido que las represas, no hay plan B. La planta solar diversifica esa apuesta. Para que un privado invierta, el Estado le quita casi todo el riesgo de vender: contrato de 28 años, compra asegurada y pagos en dólares por un fideicomiso. Eso atrae ofertas y puede bajar el precio, pero traslada el riesgo a la ANDE, que cobra en guaraníes. El punto por evaluar es el costo: según datos de octubre de MarketData, generar electricidad en el país cuesta en promedio unos US$ 29 por MWh, bastante menos que el tope fijado.",
+  "datos": [
+   [
+    "140 MW",
+    "Potencia de la planta en Loma Plata, Boquerón"
+   ],
+   [
+    "US$ 53,20",
+    "Precio máximo por MWh que pagaría la ANDE"
+   ],
+   [
+    "US$ 100-120 M",
+    "Inversión estimada, a cargo del privado"
+   ],
+   [
+    "28 años",
+    "Contrato: 2 de construcción y 26 de operación"
+   ],
+   [
+    "100 %",
+    "De la electricidad que usa el país es hidráulica, según el pliego"
+   ],
+   [
+    "10 feb 2027",
+    "Fecha límite para presentar ofertas"
+   ]
+  ],
+  "clave": [
+   "US$ 53,20",
+   "máximo por MWh que pagará la ANDE"
+  ],
+  "fig": {
+   "k": "oalp",
+   "s": 25
+  },
+  "cap": "Más capacidad para generar electricidad permite producir más en el futuro: la oferta agregada de largo plazo (OALP) se desplaza a la derecha si la planta se construye y la red lleva esa energía.",
+  "pasos": [
+   "La demanda eléctrica crece y toda la oferta depende del agua",
+   "El Estado ofrece comprar la energía a largo plazo",
+   "Con ingresos seguros, una empresa privada se anima a invertir",
+   "Se suma una fuente renovable distinta y aumenta la capacidad",
+   "El país puede crecer con menos riesgo de cortes, aunque paga ese seguro en la tarifa o en las cuentas de la ANDE"
+  ],
+  "conceptos": [
+   [
+    "Desarrollo sostenible",
+    "Cubrir las necesidades de hoy sin quitar opciones a las generaciones futuras."
+   ],
+   [
+    "Diversificación",
+    "Repartir el riesgo entre varias fuentes en vez de depender de una sola."
+   ],
+   [
+    "Asociación con el sector privado",
+    "El privado invierte y construye; el Estado compra el servicio."
+   ],
+   [
+    "Política de oferta",
+    "Medida que aumenta la capacidad de producir de la economía."
+   ]
+  ],
+  "diagramas": [
+   "politicas-oferta",
+   "externalidad",
+   "monopolio"
+  ],
+  "rel": [
+   "energia-29-mwh",
+   "ande-tarifa",
+   "monitor-electrico-datos"
+  ],
+  "pregunta": {
+   "q": "¿Por qué la ANDE se compromete a comprar toda la energía que la planta pueda producir?",
+   "opts": [
+    "Para reducir el riesgo del inversor privado y lograr que construya la planta",
+    "Para que la planta sea propiedad del Estado desde el primer día",
+    "Porque la energía solar no tiene costos fijos",
+    "Para bajar la demanda de electricidad"
+   ],
+   "ok": 0,
+   "fb": "Una planta exige mucho dinero al principio y se recupera en décadas. Sin una venta asegurada, pocas empresas invertirían o pedirían un precio más alto."
+  },
+  "evaluacion": {
+   "ganan": [
+    [
+     "Empresa que gane la licitación",
+     "Tiene un comprador seguro y pagos en dólares durante 26 años."
+    ],
+    [
+     "Usuarios del Chaco y del sistema",
+     "Hay más energía y menos dependencia del agua."
+    ],
+    [
+     "Generaciones futuras",
+     "Crece la capacidad sin quemar combustibles fósiles."
+    ]
+   ],
+   "pierden": [
+    [
+     "ANDE",
+     "Asume el riesgo del dólar y paga incluso energía que no pueda recibir por límites de la red."
+    ],
+    [
+     "Usuarios o contribuyentes",
+     "Si la energía sale más cara que la actual, alguien cubre la diferencia."
+    ]
+   ],
+   "corto": "Hasta 2029 casi no cambia nada: primero hay que recibir ofertas, adjudicar y construir durante dos años.",
+   "largo": "Puede ser el primer paso de una matriz más variada. Si la demanda crece menos de lo previsto, quedaría un contrato caro y difícil de cambiar.",
+   "supuestos": [
+    "Que haya varias ofertas y la competencia baje el precio por debajo del tope",
+    "Que la red pueda llevar la energía",
+    "Que la demanda siga creciendo"
+   ],
+   "conclusion": "Pagar algo más por seguridad puede ser razonable, como un seguro. Que valga la pena depende del precio final que salga de la licitación y de cuánto riesgo termine cargando la ANDE."
+  },
+  "foto": "torres-3"
+ },
+ {
+  "id": "importaciones-origen-2026",
+  "fecha": "2026-12-30",
+  "medio": "MarketData",
+  "url": "https://marketdata.com.py/noticias/china-brasil-y-ee-uu-concentran-casi-dos-tercios-de-las-importaciones-paraguayas-158097/",
+  "mas": [
+   [
+    "InfoNegocios",
+    "https://infonegocios.com.py/y-ademas/cinco-mercados-concentran-el-78-4-de-las-exportaciones-registradas-de-paraguay-donde-estan-las-oportunidades",
+    "2026-12-31"
+   ]
+  ],
+  "opinion": false,
+  "titulo": "Celulares de China, autos de Brasil y gasoil de EE.UU.: tres países venden el 64 % de lo que Paraguay importa",
+  "unidad": "global",
+  "tema": "4.1",
+  "kc": "interdependencia",
+  "sector": [
+   "comercio"
+  ],
+  "mundo": [
+   "china",
+   "brasil",
+   "eeuu"
+  ],
+  "resumen": "Paraguay importó US$ 18.922 millones entre enero y noviembre de 2026, 14,2 % más que un año antes, según datos del BCP que publica MarketData. China, Brasil y Estados Unidos concentran el 64,1 % de las importaciones registradas. Solo de China llegaron celulares por US$ 1.261 millones.",
+  "contexto": "Paraguay vende soja, carne y energía, y compra lo que otros países producen a menor costo de oportunidad. Eso es la ventaja comparativa en acción: fabricar aquí un celular exigiría dejar de producir muchas otras cosas. El comercio permite consumir más que en una economía cerrada, y este año las exportaciones incluso superaron a las importaciones. El otro lado es la dependencia. Si pocos proveedores concentran las compras, un problema en uno de ellos llega rápido a los precios locales. Pasó con el combustible: el gasoil comprado a Estados Unidos creció 54,4 % en valor. Además, parte de lo que entra no se queda: se vende de nuevo en las ciudades de frontera.",
+  "datos": [
+   [
+    "64,1 %",
+    "Parte de China, Brasil y EE.UU. en las importaciones registradas"
+   ],
+   [
+    "US$ 6.563,8 M",
+    "China (35,4 %; +17,7 %)"
+   ],
+   [
+    "US$ 4.023,6 M",
+    "Brasil (21,7 %; +6,5 %)"
+   ],
+   [
+    "US$ 1.293,9 M",
+    "Estados Unidos (7 %; +28 %)"
+   ],
+   [
+    "US$ 1.261,1 M",
+    "Celulares comprados a China"
+   ],
+   [
+    "US$ 567,3 M",
+    "Gasoil comprado a Estados Unidos (+54,4 %)"
+   ],
+   [
+    "78,4 %",
+    "De las exportaciones registradas va a cinco países (InfoNegocios)"
+   ]
+  ],
+  "clave": [
+   "64,1 %",
+   "de lo importado viene de tres países"
+  ],
+  "fig": {
+   "k": "barras",
+   "u": "% de las importaciones registradas",
+   "rows": [
+    [
+     "China",
+     35.4,
+     1
+    ],
+    [
+     "Brasil",
+     21.7
+    ],
+    [
+     "Estados Unidos",
+     7.0
+    ],
+    [
+     "Resto del mundo",
+     35.9
+    ]
+   ]
+  },
+  "cap": "Origen de las importaciones registradas, enero a noviembre de 2026. «Resto del mundo» es la diferencia hasta 100 %.",
+  "pasos": [
+   "Cada país se especializa en lo que produce con menor costo de oportunidad",
+   "Paraguay exporta soja, carne y energía",
+   "Con esos dólares compra celulares, autos y combustible",
+   "Los consumidores acceden a más variedad y mejores precios",
+   "A cambio, el país depende de pocos proveedores y de sus precios"
+  ],
+  "conceptos": [
+   [
+    "Ventaja comparativa",
+    "Producir un bien con menor costo de oportunidad que otro país."
+   ],
+   [
+    "Importaciones registradas",
+    "Las que pasan por aduana con su origen declarado."
+   ],
+   [
+    "Interdependencia",
+    "Los países se necesitan entre sí para producir y consumir."
+   ],
+   [
+    "Reexportación",
+    "Vender a otro país un producto que antes se importó."
+   ]
+  ],
+  "diagramas": [
+   "arancel",
+   "exportaciones",
+   "tipo-cambio"
+  ],
+  "rel": [
+   "comercio-octubre",
+   "maquinaria-agricola-27",
+   "fletes-inundacion-importaciones"
+  ],
+  "pregunta": {
+   "q": "¿Por qué le conviene a Paraguay importar celulares en vez de fabricarlos?",
+   "opts": [
+    "Porque su costo de oportunidad de producirlos es más alto que el de otros países",
+    "Porque importar siempre aumenta el PIB",
+    "Porque los celulares no tienen demanda local",
+    "Porque los aranceles hacen más barata la importación"
+   ],
+   "ok": 0,
+   "fb": "Los recursos que harían falta para fabricar celulares rinden más en otras actividades. Con lo que gana exportando, el país compra los celulares y le sobra."
+  },
+  "evaluacion": {
+   "ganan": [
+    [
+     "Consumidores",
+     "Acceden a más productos y a menor precio."
+    ],
+    [
+     "Comercios importadores",
+     "Venden dentro del país y a compradores de la frontera."
+    ]
+   ],
+   "pierden": [
+    [
+     "Industrias locales que compiten con lo importado",
+     "Tienen que bajar precios o perder ventas, sobre todo con un guaraní fuerte."
+    ],
+    [
+     "Usuarios de combustible",
+     "Pagan las subas del precio internacional sin poder evitarlas."
+    ]
+   ],
+   "corto": "Las inundaciones y los desvíos encarecen los fletes, y el dólar más alto de fin de año puede frenar algunas compras.",
+   "largo": "Diversificar proveedores y producir más energía propia, como el biodiésel, reduciría la dependencia; cerrarse al comercio la haría más cara.",
+   "supuestos": [
+    "Que las cifras registradas reflejen bien el origen de los productos",
+    "Que los beneficios del comercio lleguen también a quienes pierden ventas"
+   ],
+   "conclusion": "Comprar afuera lo que otros hacen mejor conviene al país en conjunto. El riesgo no es importar mucho, sino depender de pocos vendedores en bienes que no se pueden reemplazar, como el combustible."
+  },
+  "foto": "contenedores-3"
+ },
+ {
+  "id": "biocombustibles-mezcla",
+  "fecha": "2026-12-30",
+  "medio": "Revista Plus",
+  "url": "https://revistaplus.com.py/2026/12/30/gobierno-eleva-al-8-la-mezcla-obligatoria-de-biodiesel-en-el-gasoil-tipo-iii-desde-enero/",
+  "titulo": "Desde el 4 de enero, el diésel llevará 8 % de biodiésel: ¿quién gana con una compra obligatoria?",
+  "unidad": "micro",
+  "tema": "2.8",
+  "kc": "sostenibilidad",
+  "resumen": "El Ministerio de Industria y Comercio fijó en 8 % la mezcla obligatoria de biodiésel en el gasoil tipo III desde el 4 de enero de 2027, según Revista Plus. Son ocho litros de biocombustible por cada 100 de mezcla; hasta ahora eran siete. Según la cámara Biocap, entre enero y octubre de 2026 Paraguay produjo 686,87 millones de litros de etanol (220 millones exportados) y comercializó 110,49 millones de litros de biodiésel, 21,7 % más que un año antes; las exportaciones de biodiésel subieron 46,8 %. Además, el acuerdo Mercosur-UE da a Paraguay un cupo de 50.000 toneladas al año de biodiésel sin arancel.",
+  "contexto": "Quemar diésel genera una externalidad negativa: contamina y emite gases de efecto invernadero, un costo que no paga quien lo usa. Una forma de corregirla es la regulación: obligar a mezclar el combustible fósil con biocombustibles. La Ley 7635/2026 permite una mezcla de entre 5 % y 20 %, y una resolución del MIC la fija en 8 % desde 2027; en las naftas de menos de 97 octanos la mezcla mínima de etanol es de 30 %. Biocap estima que el 8 % creará una demanda interna de 139 a 147 millones de litros por año, con una capacidad instalada de unos 293 millones en diez plantas. El sector también apuesta a vender biodiésel puro (B100) para barcos, ya reglamentado por el MIC.",
+  "datos": [
+   [
+    "7 % → 8 %",
+    "Mezcla obligatoria de biodiésel en el gasoil tipo III desde el 4 de enero de 2027"
+   ],
+   [
+    "80.000 litros",
+    "Biodiésel que hará falta por cada millón de litros de gasoil tipo III (5Días)"
+   ],
+   [
+    "686,87 M litros",
+    "Producción de etanol, enero-octubre 2026 (581,56 M de cereales y 105,31 M de caña)"
+   ],
+   [
+    "220 M litros",
+    "Exportaciones de etanol, enero-octubre"
+   ],
+   [
+    "110,49 M litros",
+    "Biodiésel comercializado, enero-octubre (+21,7 %)"
+   ],
+   [
+    "+46,8 %",
+    "Exportaciones de biodiésel (33,51 M litros)"
+   ],
+   [
+    "+13,3 %",
+    "Biodiésel vendido en el mercado interno (76,97 M litros)"
+   ],
+   [
+    "293 M litros",
+    "Capacidad instalada de biodiésel por año (10 plantas)"
+   ],
+   [
+    "139-147 M litros",
+    "Demanda interna anual estimada con la mezcla de 8 %"
+   ],
+   [
+    "50.000 t",
+    "Cupo anual de biodiésel sin arancel en la UE desde 2027 (≈ 57 M litros)"
+   ],
+   [
+    "30 %",
+    "Mezcla mínima de etanol en naftas de menos de 97 octanos"
+   ]
+  ],
+  "clave": [
+   "8 %",
+   "de biodiésel obligatorio en el diésel desde 2027"
+  ],
+  "fig": {
+   "k": "mercado",
+   "mueve": "D",
+   "dir": 1
+  },
+  "cap": "Mercado del biodiésel: la mezcla obligatoria más alta desplaza la demanda (D) a la derecha. Con capacidad ociosa, la oferta es bastante elástica y sube sobre todo la cantidad.",
+  "pasos": [
+   "El diésel fósil contamina: su costo social es mayor que su costo privado",
+   "El Estado obliga a mezclar más biodiésel (de 7 % a 8 %)",
+   "Sube la demanda de biodiésel y de soja y otras materias primas",
+   "Las plantas usan más de su capacidad ociosa y producen más",
+   "Se importa menos diésel fósil y bajan algo las emisiones"
+  ],
+  "conceptos": [
+   [
+    "Externalidad negativa",
+    "Costo que una actividad impone a terceros sin pagarlo."
+   ],
+   [
+    "Regulación",
+    "Norma que obliga o prohíbe algo para corregir una falla de mercado."
+   ],
+   [
+    "Contingente arancelario",
+    "Cantidad que puede entrar a un mercado con un arancel menor o cero."
+   ],
+   [
+    "Capacidad ociosa",
+    "Parte de la capacidad de producción que no se está usando."
+   ]
+  ],
+  "diagramas": [
+   "externalidad",
+   "oferta-demanda"
+  ],
+  "rel": [
+   "isc-diesel",
+   "cupos-ue-mercosur",
+   "mercosur-cumbre-montevideo"
+  ],
+  "pregunta": {
+   "q": "La mezcla obligatoria de biodiésel sube de 7 % a 8 % y las plantas usan solo la mitad de su capacidad. ¿Qué pasa en el mercado del biodiésel?",
+   "opts": [
+    "La demanda se desplaza a la derecha; como la oferta es elástica, sube sobre todo la cantidad y poco el precio",
+    "La oferta se desplaza a la izquierda y el precio sube mucho",
+    "La demanda se desplaza a la izquierda porque el diésel es más caro",
+    "No cambia nada, porque la mezcla es una norma y no un precio"
+   ],
+   "ok": 0,
+   "fb": "La norma obliga a comprar más biodiésel: la demanda se desplaza a la derecha. Con capacidad ociosa (293 M de litros frente a una demanda de 139-147 M), las plantas pueden producir más sin subir mucho sus costos: la oferta es elástica."
+  },
+  "evaluacion": {
+   "ganan": [
+    [
+     "Productores de biocombustibles",
+     "Tienen una demanda asegurada por ley y un cupo sin arancel en Europa."
+    ],
+    [
+     "Productores de soja, maíz y caña",
+     "Venden más materia prima a las plantas."
+    ],
+    [
+     "La sociedad",
+     "Se reduce algo la contaminación del diésel fósil."
+    ]
+   ],
+   "pierden": [
+    [
+     "Importadores de diésel",
+     "Venden un poco menos de combustible fósil."
+    ],
+    [
+     "Consumidores de diésel",
+     "Pagarían más si el biodiésel resulta más caro que el fósil; según Biocap, en 2026 a veces fue más barato."
+    ]
+   ],
+   "corto": "Desde enero sube la demanda interna de biodiésel y las plantas aprovechan su capacidad ociosa; las exportaciones a la UE empiezan con el cupo de 2027.",
+   "largo": "Si la mezcla sigue subiendo dentro del rango de 5 % a 20 %, el país depende menos del petróleo importado, pero más tierra se destina a cultivos para energía.",
+   "supuestos": [
+    "Que se cumplan los porcentajes de mezcla, algo que el propio gremio pide garantizar.",
+    "Que el precio del biodiésel siga cerca del precio del diésel fósil."
+   ],
+   "conclusion": "La mezcla obligatoria es una regulación sencilla para reducir una externalidad y sumar valor a la soja; su costo para el consumidor depende de los precios del petróleo, y su beneficio ambiental depende de cómo se producen las materias primas."
+  },
+  "sector": [
+   "energia",
+   "industria"
+  ],
+  "mundo": [
+   "petroleo"
+  ],
+  "foto": "nafta-3",
+  "mas": [
+   [
+    "5Días",
+    "https://www.5dias.com.py/article/elevan-al-8-la-mezcla-obligatoria-de-biodisel-para-fortalecer-la-produccin-nacional",
+    "2026-12-30"
+   ],
+   [
+    "Última Hora",
+    "https://www.ultimahora.com/biocombustibles-apuntan-a-la-ue-y-al-transporte-fluvial-para-crecer-en-2027",
+    "2026-12-05"
+   ]
+  ]
+ },
+ {
+  "id": "inundacion-empleo-expuesto",
+  "fecha": "2026-12-30",
+  "medio": "La Tribuna",
+  "url": "https://www.latribuna.com.py/negocios/economia/2026/12/30/inundaciones-exponen-a-12182-trabajadores-en-todo-el-pais/",
+  "mas": [
+   [
+    "ABC Color",
+    "https://www.abc.com.py/economia/2026/12/29/inundaciones-ponen-en-alerta-al-mercado-laboral-cuantas-empresas-y-trabajadores-estan-expuestos",
+    "2026-12-29"
+   ],
+   [
+    "El Nacional",
+    "https://elnacional.com.py/economia/empresas-moderan-sus-planes-contratacion-2027-n117465",
+    "2026-12-30"
+   ]
+  ],
+  "opinion": false,
+  "titulo": "12.182 trabajadores en zona de inundación: estar expuesto no es lo mismo que estar desempleado",
+  "unidad": "macro",
+  "tema": "3.3",
+  "kc": "bienestar",
+  "sector": [
+   "industria",
+   "comercio"
+  ],
+  "resumen": "El Ministerio de Trabajo ubicó 665 empresas con 12.182 trabajadores en zonas expuestas a la crecida, y la cifra podría llegar a 15.240 (La Tribuna). La industria es el sector con más personas en riesgo: 3.302. Desde el 1 de diciembre hubo diez pedidos de suspensión de contratos, que alcanzan a 499 trabajadores.",
+  "contexto": "El ministerio aclara que exposición no significa despido: el dato cruza la ubicación de las empresas con el mapa del agua. La diferencia es clave para leer estadísticas. Una persona suspendida conserva su puesto y puede no figurar como desempleada, aunque no cobre. Los trabajadores informales quedan afuera, porque el registro es de empresas inscriptas. El golpe no cae parejo: fábricas de cemento, depósitos y transporte fluvial están junto al río porque lo usan. Mirando a 2027, el especialista Enrique López Arce estima entre 60.000 y 70.000 empleos nuevos, pero solo una de cada dos empresas que consultó piensa contratar (El Nacional).",
+  "datos": [
+   [
+    "12.182",
+    "Trabajadores en zonas de exposición estimada, al 29 de diciembre"
+   ],
+   [
+    "665",
+    "Empresas ubicadas en esas zonas"
+   ],
+   [
+    "15.240",
+    "Total posible si se suman empresas sin ubicación confirmada"
+   ],
+   [
+    "499",
+    "Trabajadores en pedidos de suspensión de contratos desde el 1 de diciembre"
+   ],
+   [
+    "+1.490",
+    "Trabajadores que se sumarían si el río sube 50 centímetros más"
+   ],
+   [
+    "67,5 %",
+    "De los expuestos trabaja en industria, otros servicios o transporte"
+   ],
+   [
+    "60.000-70.000",
+    "Empleos nuevos que estima Enrique López Arce para 2027 (El Nacional)"
+   ]
+  ],
+  "clave": [
+   "12.182",
+   "trabajadores en zonas expuestas a la crecida"
+  ],
+  "fig": {
+   "k": "barras",
+   "u": "trabajadores",
+   "rows": [
+    [
+     "Industria",
+     3302,
+     1
+    ],
+    [
+     "Otros servicios",
+     2764
+    ],
+    [
+     "Transporte y logística",
+     2156
+    ],
+    [
+     "Comercio",
+     1421
+    ],
+    [
+     "Construcción",
+     1084
+    ],
+    [
+     "Agropecuario",
+     1050
+    ]
+   ]
+  },
+  "cap": "Trabajadores de empresas ubicadas en zonas expuestas a la inundación, por sector (Ministerio de Trabajo, 29 de diciembre).",
+  "pasos": [
+   "El agua llega a fábricas, depósitos y accesos",
+   "Las empresas producen menos o paran",
+   "Piden suspender contratos en lugar de despedir",
+   "Los hogares cobran menos y reducen su consumo",
+   "Si la crecida dura, parte del empleo temporalmente parado puede perderse"
+  ],
+  "conceptos": [
+   [
+    "Desempleo",
+    "Personas sin trabajo que buscan uno y están disponibles para empezar."
+   ],
+   [
+    "Suspensión de contrato",
+    "Pausa del trabajo que conserva el puesto, aunque puede no haber salario."
+   ],
+   [
+    "Demanda derivada de trabajo",
+    "Las empresas contratan según lo que venden; si venden menos, necesitan menos personal."
+   ],
+   [
+    "Shock de oferta",
+    "Hecho inesperado que reduce la capacidad de producir."
+   ]
+  ],
+  "diagramas": [
+   "da-oa-oacp",
+   "da-oa-da"
+  ],
+  "rel": [
+   "suspension-laboral-inundacion",
+   "inundacion-hogares-pobreza",
+   "desempleo-41"
+  ],
+  "pregunta": {
+   "q": "Un trabajador tiene el contrato suspendido y no busca otro empleo. ¿Cómo suele aparecer en las estadísticas?",
+   "opts": [
+    "Puede no contarse como desempleado, porque no busca trabajo",
+    "Siempre como desempleado",
+    "Como inflación",
+    "Como nuevo empleo formal"
+   ],
+   "ok": 0,
+   "fb": "Para ser desempleado hay que no tener trabajo, buscarlo y estar disponible. Por eso la tasa puede no mostrar todo el problema."
+  },
+  "evaluacion": {
+   "ganan": [
+    [
+     "Trabajadores en zonas identificadas",
+     "El mapa permite anticipar medidas antes de que se pierda el empleo."
+    ],
+    [
+     "Empresas en tierra firme",
+     "Pueden recibir pedidos que otras no pueden cumplir."
+    ]
+   ],
+   "pierden": [
+    [
+     "Trabajadores suspendidos",
+     "Conservan el puesto, pero pueden quedarse sin ingreso."
+    ],
+    [
+     "Informales de la ribera",
+     "No están en el registro y es más difícil que les llegue la ayuda."
+    ]
+   ],
+   "corto": "Pueden subir las suspensiones si el río crece otro medio metro, con menos consumo en los barrios ribereños.",
+   "largo": "Mudar fábricas y depósitos reduce el riesgo, pero es caro; sin prevención, cada crecida repetirá el costo laboral.",
+   "supuestos": [
+    "Que el mapa de exposición sea preciso",
+    "Que las empresas vuelvan a operar cuando baje el agua"
+   ],
+   "conclusion": "El dato es una alerta, no un recuento de despidos. Sirve para actuar temprano, siempre que la ayuda incluya también a quienes trabajan sin registro."
+  },
+  "foto": "inundacion-1"
+ },
+ {
   "id": "eudr-soja-trazabilidad",
   "fecha": "2026-12-30",
   "medio": "ABC Color",
