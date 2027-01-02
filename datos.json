@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01",
+ "actualizado": "2027-01-02",
  "indicadores": [
   {
    "n": "Tasa del BCP",
@@ -517,6 +517,11 @@
     "1 ene",
     "El BCP extiende hasta el 29 de enero el uso del encaje para dar liquidez al mercado de valores.",
     "encaje-ueno"
+   ],
+   [
+    "2 ene",
+    "Los fondos mutuos podrán restringir hasta 90 días el retiro de la parte con activos difíciles de vender.",
+    "encaje-ueno"
    ]
   ],
   "lentes": [
@@ -536,164 +541,558 @@
  },
  "noticias": [
   {
-   "id": "gasto-rigido-mef-2026",
-   "fecha": "2026-12-31",
-   "medio": "ABC Color",
-   "url": "https://www.abc.com.py/economia/2026/12/31/balance-2026-del-mef-sepa-los-resultados-que-exhibe-y-las-cuentas-pendientes-que-deja-el-ano",
-   "mas": [
-    [
-     "MarketData",
-     "https://marketdata.com.py/noticias/catastrofe-climatica-amenaza-la-convergencia-fiscal-y-podria-elevar-el-deficit-al-5-del-pib-158112/",
-     "2026-12-31"
-    ]
+   "id": "envios-argentina-billetera",
+   "fecha": "2027-01-01",
+   "medio": "Última Hora",
+   "url": "https://www.ultimahora.com/nueva-billetera-busca-facilitar-envios-de-paraguayos-que-viven-en-argentina",
+   "opinion": false,
+   "titulo": "Mandar pesos y que lleguen guaraníes: una billetera entra al mercado de los envíos desde Argentina",
+   "unidad": "global",
+   "tema": "4.6",
+   "kc": "interdependencia",
+   "mundo": [
+    "argentina"
    ],
-   "titulo": "El gasto que no se puede postergar: el MEF admite que sus recursos no siguieron el ritmo de sueldos, jubilaciones y programas",
-   "unidad": "macro",
-   "tema": "3.6",
-   "kc": "eleccion",
-   "inst": [
-    "mef"
-   ],
-   "resumen": "En su rendición de cuentas de 2026, el Ministerio de Economía reconoce que los recursos del Tesoro crecieron menos que las obligaciones rígidas: sueldos, jubilaciones y programas sociales. Entre enero y noviembre, las transferencias del Tesoro sumaron G. 39,84 billones, 11,1 % más que un año antes. Para 2027, el economista Arnold Benítez estima que atender la catástrofe climática y reconstruir podría llevar el déficit a 5 % del PIB (MarketData).",
-   "contexto": "Un gasto es rígido cuando la ley o un contrato obligan a pagarlo: no se puede recortar de un mes a otro. Si los ingresos crecen poco, el ajuste cae sobre lo que sí se puede postergar, como obras, compras y mantenimiento. El MEF cuenta que fijó prioridades de pago y limitó algunos gastos, y admite compromisos sin partida presupuestaria, aunque ABC Color señala que no informa su monto ni el déficit final del año. La inundación agrega presión por los dos lados: más gasto de asistencia y reconstrucción, y menos recaudación si la economía crece menos. El 5 % es la estimación de un economista, no una proyección oficial; el Presupuesto 2027 prevé 3,9 %.",
+   "resumen": "La plataforma financiera Takenos empezó a operar en Paraguay con envíos de dinero entre Argentina y Paraguay, en los dos sentidos: quien envía carga pesos y quien recibe cobra en guaraníes. La empresa quiere llegar a 100.000 usuarios en su primer año, según Última Hora. Por dentro usa stablecoins, monedas digitales diseñadas para valer un dólar.",
+   "contexto": "El dinero que un trabajador manda a su familia desde otro país es una remesa y se anota en la cuenta corriente de la balanza de pagos, dentro del ingreso secundario. Como la familia gasta en guaraníes, alguien tiene que cambiar los pesos: eso suma demanda de guaraníes en el mercado de divisas. El costo del envío importa mucho, porque cada comisión es dinero que no llega al hogar. Una empresa más puede aumentar la competencia, pero la propia firma aclara que su costo no es una cifra única: depende de cómo se carga, se convierte y se retira el dinero. Por eso conviene comparar cuánto recibe la otra persona, no solo la comisión anunciada.",
    "datos": [
     [
-     "G. 39,84 bill.",
-     "Transferencias con recursos del Tesoro, ene-nov 2026 (≈ US$ 6.336 M)"
+     "100.000",
+     "Usuarios que la empresa quiere alcanzar en Paraguay en el primer año"
     ],
     [
-     "+11,1 %",
-     "Aumento frente al mismo periodo de 2025"
+     "1,5 millones",
+     "Usuarios que dice tener en la región"
     ],
     [
-     "+93,4 %",
-     "Aumento de las transferencias que incluyen Hambre Cero y Tekoporã, hasta G. 3,63 billones"
+     "350.000",
+     "Usuarios que superó en Bolivia en su primer año, según la empresa"
     ],
     [
-     "+17,2 %",
-     "Aumento de jubilaciones y pensiones, con adultos mayores"
+     "US$ 12 M",
+     "Capital que reunió la compañía hasta ahora"
     ],
     [
-     "+52 %",
-     "Aumento de los desembolsos para medicamentos"
-    ],
-    [
-     "G. 1,78 bill.",
-     "Ajuste propuesto en el Presupuesto 2027 (≈ US$ 276 M)"
-    ],
-    [
-     "5 % del PIB",
-     "Déficit posible en 2027 según Arnold Benítez (MarketData)"
-    ],
-    [
-     "3 %-3,5 %",
-     "Crecimiento de 2027 en un escenario adverso, según Benítez"
+     "> US$ 5.000 M",
+     "Volumen anualizado de su operación regional, según la empresa"
     ]
    ],
    "clave": [
-    "+11,1 %",
-    "subieron las transferencias del Tesoro entre enero y noviembre"
+    "100.000",
+    "usuarios busca en su primer año la nueva billetera de envíos"
    ],
    "fig": {
-    "k": "barras",
-    "u": "% de aumento, ene-nov 2026",
-    "rows": [
-     [
-      "Hambre Cero, Tekoporã y otras",
-      93.4,
-      1
-     ],
-     [
-      "Medicamentos",
-      52
-     ],
-     [
-      "Jubilaciones y pensiones",
-      17.2
-     ],
-     [
-      "Total de transferencias",
-      11.1
-     ]
-    ]
+    "k": "divisas",
+    "mueve": "D",
+    "dir": 1
    },
-   "cap": "Cuánto crecieron algunos pagos del Tesoro entre enero y noviembre de 2026 frente a un año antes (MEF, vía ABC Color).",
+   "cap": "Las remesas se cambian a guaraníes para gastarse en Paraguay: la demanda de guaraníes se desplaza a la derecha y, si lo demás no cambia, el guaraní tiende a apreciarse. El efecto de una sola empresa sería pequeño.",
    "pasos": [
-    "Sueldos, jubilaciones y programas sociales crecen por ley o por compromiso",
-    "Los ingresos del Estado crecen más despacio",
-    "El Tesoro fija prioridades y posterga otros pagos",
-    "La inundación suma gastos de asistencia y reconstrucción",
-    "Para pagar todo hay que endeudarse más, recortar o recaudar más"
+    "Un paraguayo que trabaja en Argentina gana en pesos",
+    "Envía una parte y el dinero se convierte a guaraníes",
+    "La familia recibe más si el envío cuesta menos",
+    "Entra ingreso secundario a la cuenta corriente",
+    "Sube el consumo del hogar y la demanda de guaraníes"
    ],
    "conceptos": [
     [
-     "Gasto rígido",
-     "Gasto que el Estado está obligado a pagar y no puede recortar rápido."
+     "Remesas",
+     "Dinero que los trabajadores en el exterior envían a sus familias."
     ],
     [
-     "Costo de oportunidad",
-     "Lo que se deja de hacer al elegir otra cosa: cada guaraní en un pago obligatorio no va a una obra."
+     "Cuenta corriente",
+     "Parte de la balanza de pagos que registra bienes, servicios, ingresos y transferencias."
     ],
     [
-     "Déficit fiscal",
-     "Lo que el Estado gasta por encima de lo que recauda."
+     "Ingreso secundario",
+     "Transferencias sin nada a cambio entre países, como las remesas o las donaciones."
     ],
     [
-     "Política fiscal expansiva",
-     "Más gasto público o menos impuestos para sostener la demanda agregada."
+     "Costo de transacción",
+     "Lo que se paga, además del monto, para completar una operación."
     ]
    ],
    "diagramas": [
-    "politica-fiscal",
+    "tipo-cambio",
     "da-oa-da"
    ],
    "rel": [
-    "deficit-2026-mef",
-    "pgn-suspendido",
-    "reforma-impuestos-10-10-10",
-    "vialeras-300m"
+    "remesas-2026",
+    "empleo-circular-espana"
    ],
    "pregunta": {
-    "q": "Si la mayor parte del gasto público es rígida y los ingresos crecen poco, ¿qué suele recortarse primero?",
+    "q": "¿Dónde se anota en la balanza de pagos de Paraguay el dinero que un trabajador envía a su familia desde Argentina?",
     "opts": [
-     "Las obras y compras que se pueden postergar",
-     "Los sueldos de los funcionarios",
-     "Las jubilaciones ya otorgadas",
-     "Los intereses de la deuda"
+     "En la cuenta corriente, como ingreso secundario",
+     "En la cuenta financiera, como inversión directa",
+     "En la cuenta corriente, como exportación de bienes",
+     "No se anota, porque es dinero privado"
     ],
     "ok": 0,
-    "fb": "Sueldos, jubilaciones e intereses son obligaciones. Lo que se puede postergar es la inversión, y ese es su costo de oportunidad: menos infraestructura en el futuro."
+    "fb": "Es una transferencia: no se vende un bien ni se compra un activo. Por eso va al ingreso secundario, dentro de la cuenta corriente."
    },
    "evaluacion": {
     "ganan": [
      [
-      "Hogares que reciben programas sociales",
-      "Las transferencias que incluyen Hambre Cero y Tekoporã casi se duplicaron."
+      "Familias que reciben envíos",
+      "Si el costo baja, les llega una parte mayor de lo que se envió."
      ],
      [
-      "Jubilados y adultos mayores",
-      "Sus pagos tienen prioridad y crecieron 17,2 %."
+      "Trabajadores paraguayos en Argentina",
+      "Tienen una opción más para comparar cotización y cargos."
      ]
     ],
     "pierden": [
      [
-      "Proveedores y contratistas del Estado",
-      "Cobran después cuando el dinero no alcanza."
+      "Remesadoras y casas de cambio",
+      "Enfrentan un competidor nuevo y pueden tener que bajar sus márgenes."
      ],
      [
-      "Contribuyentes futuros",
-      "Si el déficit se cubre con deuda, pagarán los intereses."
+      "Personas sin celular o sin experiencia digital",
+      "No aprovechan la opción nueva y pueden seguir pagando más."
      ]
     ],
-    "corto": "El gasto social sostiene el consumo de los hogares con menos ingresos, pero deja poco margen para responder a la inundación.",
-    "largo": "Si los gastos obligatorios siguen creciendo más que los ingresos, habrá menos inversión pública o más deuda.",
+    "corto": "El cambio será chico mientras la aplicación tenga pocos usuarios; las familias ganan sobre todo la posibilidad de comparar.",
+    "largo": "Más competencia podría abaratar los envíos de forma duradera. También crece la necesidad de reglas claras, porque el sistema depende de empresas privadas y de monedas digitales.",
     "supuestos": [
-     "Que la recaudación no se recupere con fuerza en 2027",
-     "Que la reconstrucción se pague sobre todo con fondos públicos"
+     "Que el costo total sea de verdad menor que el de otras opciones; el artículo no da una cifra",
+     "Que las monedas digitales usadas mantengan su valor de un dólar",
+     "Que el empleo y los salarios de los paraguayos en Argentina no caigan"
     ],
-    "conclusion": "Gastar más en una emergencia es razonable, y el gasto social protege a quienes menos tienen. El problema es de fondo: sin más ingresos o una revisión de los gastos fijos, cada emergencia se pagará con deuda."
+    "conclusion": "Un envío más barato mejora el ingreso de las familias sin gasto público. Pero el total de remesas depende más del trabajo y del tipo de cambio en Argentina que de la aplicación que se use."
    },
-   "foto": "mayores-1"
+   "foto": "celular-1"
+  },
+  {
+   "id": "servicios-precios-2026",
+   "fecha": "2027-01-01",
+   "medio": "Última Hora",
+   "url": "https://www.ultimahora.com/servicios-de-educacion-transporte-y-peluqueria-registraron-las-mayores-subas-de-precios-en-2026",
+   "opinion": false,
+   "titulo": "Cortarse el pelo subió 11,3 % y la inflación fue de 2,9 %: los servicios que más se encarecieron en 2026",
+   "unidad": "macro",
+   "tema": "3.3",
+   "kc": "cambio",
+   "inst": [
+    "bcp"
+   ],
+   "resumen": "La peluquería para caballeros subió 11,3 % en 2026, la educación primaria 8,9 % y el transporte interurbano 8,6 %, según el informe del BCP que cita Última Hora. La inflación general fue de 2,9 % y el conjunto de los servicios subió 3,2 %.",
+   "contexto": "La inflación es un promedio: dentro de ella cada precio se mueve a su ritmo. Cuando un servicio sube más que el promedio, aumenta su precio relativo, es decir, se encarece frente a lo demás. En servicios como la peluquería o la enseñanza, buena parte del costo es el tiempo de las personas, y tampoco se pueden importar cuando el dólar está barato. El artículo no explica la causa de cada suba, así que esas son explicaciones posibles de la teoría, no datos. Para el BCP la señal general es tranquila: la inflación subyacente cerró el año en 2,4 % y la núcleo en 1,4 %.",
+   "datos": [
+    [
+     "+11,3 %",
+     "Peluquería para caballeros en 2026"
+    ],
+    [
+     "+8,9 %",
+     "Educación primaria"
+    ],
+    [
+     "+8,6 %",
+     "Transporte interurbano de pasajeros"
+    ],
+    [
+     "+6,7 %",
+     "Comida fuera del hogar y mantenimiento de vehículos"
+    ],
+    [
+     "+4,1 %",
+     "Educación universitaria de pregrado"
+    ],
+    [
+     "3,2 %",
+     "Suba del conjunto de los servicios"
+    ],
+    [
+     "2,9 %",
+     "Inflación general de 2026"
+    ]
+   ],
+   "clave": [
+    "+11,3 %",
+    "subió la peluquería para caballeros en 2026"
+   ],
+   "fig": {
+    "k": "barras",
+    "u": "%",
+    "rows": [
+     [
+      "Peluquería (caballeros)",
+      11.3,
+      1
+     ],
+     [
+      "Educación primaria",
+      8.9
+     ],
+     [
+      "Transporte interurbano",
+      8.6
+     ],
+     [
+      "Comida fuera del hogar",
+      6.7
+     ],
+     [
+      "Universidad (pregrado)",
+      4.1
+     ],
+     [
+      "Inflación general",
+      2.9
+     ]
+    ]
+   },
+   "cap": "Variación de precios en 2026 según el informe del BCP (Última Hora). Todos estos servicios subieron más que el promedio.",
+   "pasos": [
+    "Cada rubro de la canasta cambia de precio a su propio ritmo",
+    "Algunos servicios suben mucho más que el promedio",
+    "Otros precios bajan o casi no cambian y compensan",
+    "El índice general queda en 2,9 %",
+    "Las familias que usan más esos servicios sienten una inflación mayor"
+   ],
+   "conceptos": [
+    [
+     "Precio relativo",
+     "Precio de un bien comparado con el de los demás."
+    ],
+    [
+     "Bienes no transables",
+     "Bienes y servicios que no se pueden importar ni exportar con facilidad, como un corte de pelo."
+    ],
+    [
+     "Canasta del IPC",
+     "Conjunto de bienes y servicios con el que se mide la inflación, ponderado según el gasto de los hogares."
+    ],
+    [
+     "Inflación subyacente",
+     "Medida que deja fuera algunos precios muy variables para ver la tendencia."
+    ]
+   ],
+   "diagramas": [
+    "da-oa-oacp",
+    "oferta-demanda"
+   ],
+   "rel": [
+    "inflacion-dic-2026",
+    "costo-vida-nueve-anos",
+    "tpm-diciembre"
+   ],
+   "pregunta": {
+    "q": "Una familia gasta mucho en colegio y transporte interurbano. ¿Cómo es probable que haya sido su inflación en 2026?",
+    "opts": [
+     "Mayor que 2,9 %, porque esos rubros subieron más que el promedio",
+     "Exactamente 2,9 %, porque la inflación es igual para todos",
+     "Menor que 2,9 %, porque los servicios no cuentan",
+     "Cero, porque los servicios no se importan"
+    ],
+    "ok": 0,
+    "fb": "El IPC usa una canasta promedio. Si tu familia gasta más en rubros que subieron 8 % o 9 %, su costo de vida subió más que el índice."
+   },
+   "evaluacion": {
+    "ganan": [
+     [
+      "Prestadores de esos servicios",
+      "Cobran más en relación con otros precios, si sus costos no subieron lo mismo."
+     ]
+    ],
+    "pierden": [
+     [
+      "Familias con hijos en edad escolar",
+      "La educación primaria subió 8,9 %, unas tres veces lo que subió la inflación general."
+     ],
+     [
+      "Pasajeros del interior",
+      "Pagan 8,6 % más por el transporte interurbano."
+     ]
+    ],
+    "corto": "Con una inflación de 2,9 %, dentro del rango del BCP, estas subas no exigen cambiar la tasa de interés.",
+    "largo": "Si los servicios suben todos los años más que los salarios, las familias tendrán que recortar otros gastos o usar menos esos servicios.",
+    "supuestos": [
+     "Que el peso de esos servicios en el gasto de cada familia no cambie",
+     "Que las subas no se trasladen a otros precios y salarios"
+    ],
+    "conclusion": "El promedio es bajo y eso es una buena noticia, pero no describe a todos los hogares. Para saber a quién afecta la inflación hay que mirar qué compra cada uno."
+   },
+   "foto": "billetera-2"
+  },
+  {
+   "id": "pasajeros-aereos-2026",
+   "fecha": "2027-01-01",
+   "medio": "Diario Hoy",
+   "url": "https://www.hoy.com.py/nacionales/2027/01/01/paraguay-supero-los-14-millones-de-pasajeros-aereos-y-alcanzo-record-en-2026",
+   "mas": [
+    [
+     "5Días",
+     "https://www.5dias.com.py/article/paraguay-cierra-el-2026-con-un-rcord-histrico-de-14-millones-de-pasajeros-areos",
+     "2027-01-01"
+    ]
+   ],
+   "opinion": false,
+   "titulo": "Récord de 1,43 millones de pasajeros aéreos en 2026: más vuelos y más viajeros al mismo tiempo",
+   "unidad": "micro",
+   "tema": "2.3",
+   "kc": "cambio",
+   "sector": [
+    "comercio"
+   ],
+   "resumen": "Los aeropuertos del país movieron 1.434.051 pasajeros en 2026, 8,04 % más que en 2025 y un máximo histórico, según datos de la Dinac que publicó Diario Hoy. Desde 2023 el movimiento acumula una suba de 38 %, señaló 5Días, que menciona más vuelos, nuevas aerolíneas y más demanda de viajes de turismo y de negocios.",
+   "contexto": "En este mercado se movieron las dos curvas. Cuando llegan aerolíneas y se suman vuelos, la oferta se desplaza a la derecha; cuando más personas quieren viajar, también lo hace la demanda. Si las dos aumentan, la cantidad sube con seguridad, pero el precio puede subir, bajar o quedar igual: depende de cuál se movió más. Los artículos no informan cuánto costaron los pasajes, así que no se puede saber. Las cifras también muestran que el crecimiento sigue, pero más lento: los pasajeros aumentaron cerca de 13 % en 2024 y en 2025, y 8 % en 2026.",
+   "datos": [
+    [
+     "1.434.051",
+     "Pasajeros en 2026 (Dinac)"
+    ],
+    [
+     "1.327.387",
+     "Pasajeros en 2025"
+    ],
+    [
+     "+8,04 %",
+     "Crecimiento de 2026"
+    ],
+    [
+     "106.664",
+     "Pasajeros más que el año anterior"
+    ],
+    [
+     "+38 %",
+     "Crecimiento acumulado desde 2023 (5Días)"
+    ]
+   ],
+   "clave": [
+    "1.434.051",
+    "pasajeros aéreos en 2026, un récord"
+   ],
+   "fig": {
+    "k": "barras",
+    "u": "miles de pasajeros",
+    "rows": [
+     [
+      "2023",
+      1039.3
+     ],
+     [
+      "2024",
+      1175.2
+     ],
+     [
+      "2025",
+      1327.4
+     ],
+     [
+      "2026",
+      1434.1,
+      1
+     ]
+    ]
+   },
+   "cap": "Pasajeros en los aeropuertos de Paraguay por año, en miles, según la Dinac (Diario Hoy).",
+   "pasos": [
+    "Nuevas aerolíneas y más vuelos aumentan la oferta",
+    "Más turismo y negocios aumentan la demanda",
+    "Las dos curvas se desplazan a la derecha",
+    "La cantidad de pasajeros llega a un récord",
+    "El efecto sobre el precio de los pasajes queda indeterminado"
+   ],
+   "conceptos": [
+    [
+     "Equilibrio de mercado",
+     "Punto en el que la cantidad ofrecida es igual a la demandada."
+    ],
+    [
+     "Desplazamiento de la oferta",
+     "Cambio en la cantidad que las empresas ofrecen a cada precio, por ejemplo, porque entran empresas nuevas."
+    ],
+    [
+     "Desplazamiento de la demanda",
+     "Cambio en la cantidad que se quiere comprar a cada precio, por ejemplo, por más ingreso."
+    ]
+   ],
+   "diagramas": [
+    "oferta-demanda",
+    "ped-ingreso"
+   ],
+   "rel": [
+    "turismo-importaciones-cde-2026"
+   ],
+   "pregunta": {
+    "q": "Si aumentan a la vez la oferta y la demanda de vuelos, ¿qué se puede afirmar con seguridad?",
+    "opts": [
+     "Que sube la cantidad; el precio puede subir o bajar",
+     "Que sube el precio; la cantidad puede subir o bajar",
+     "Que bajan el precio y la cantidad",
+     "Que no cambia nada, porque los efectos se anulan"
+    ],
+    "ok": 0,
+    "fb": "Los dos desplazamientos empujan la cantidad hacia arriba. Sobre el precio tiran en sentidos opuestos, así que depende de cuál sea mayor."
+   },
+   "evaluacion": {
+    "ganan": [
+     [
+      "Viajeros",
+      "Tienen más vuelos y más aerolíneas para elegir."
+     ],
+     [
+      "Turismo, hoteles y comercio",
+      "Cada visitante que llega gasta en el país."
+     ]
+    ],
+    "pierden": [
+     [
+      "Aerolíneas ya instaladas",
+      "Compiten con empresas nuevas por los mismos pasajeros."
+     ],
+     [
+      "Vecinos de los aeropuertos y ambiente",
+      "Más vuelos traen más ruido y más emisiones, un costo que el pasaje no siempre incluye."
+     ]
+    ],
+    "corto": "Más conexiones facilitan el turismo y los negocios, aunque una parte de los pasajeros son paraguayos que gastan en el exterior.",
+    "largo": "Si el tráfico sigue creciendo, harán falta inversiones en aeropuertos; si se frena, algunas rutas podrían dejar de ser rentables.",
+    "supuestos": [
+     "Que las aerolíneas nuevas mantengan sus vuelos",
+     "Que los ingresos de los viajeros no caigan",
+     "Que el combustible de aviación no se encarezca mucho"
+    ],
+    "conclusion": "El récord muestra un mercado que se amplía y con más opciones. Para saber si los consumidores están mejor falta un dato clave que no se publicó: el precio de los pasajes."
+   },
+   "foto": "asuncion-1"
+  },
+  {
+   "id": "construccion-recuperacion-2027",
+   "fecha": "2027-01-01",
+   "medio": "ABC Color",
+   "url": "https://www.abc.com.py/economia/2027/01/01/empresarios-esperan-recuperar-dinamismo-de-la-construccion-e-inversiones-para-nuevos-proyectos-en-este-2027/",
+   "opinion": false,
+   "titulo": "La construcción cayó 0,6 % en el tercer trimestre y apuesta a 2027: por qué su ritmo mueve a toda la economía",
+   "unidad": "macro",
+   "tema": "3.2",
+   "kc": "interdependencia",
+   "sector": [
+    "industria"
+   ],
+   "inst": [
+    "bcp"
+   ],
+   "resumen": "La construcción creció 3,1 % en lo que iba de 2026 hasta el tercer trimestre, pero entre julio y setiembre cayó 0,6 % frente a un año antes, según datos del BCP que cita ABC Color. El sector aporta 6,3 % del PIB y da trabajo a más de 270.000 personas. Los empresarios esperan recuperar el ritmo en 2027.",
+   "contexto": "Construir una casa, una fábrica o una ruta es inversión, uno de los componentes de la demanda agregada. Ese gasto se multiplica: la obra paga salarios y compra cemento, hierro y transporte, y quienes reciben ese dinero vuelven a gastar. Por eso un sector que pesa 6,3 % del PIB influye más de lo que dice su tamaño. Las principales preocupaciones del año fueron los atrasos del Estado en los pagos a contratistas, la incertidumbre financiera y las variaciones del dólar. Las tres afectan a las expectativas, y sin confianza las empresas postergan proyectos aunque el crédito exista.",
+   "datos": [
+    [
+     "6,3 %",
+     "Parte del PIB que aporta la construcción (tercer trimestre de 2026)"
+    ],
+    [
+     "−0,6 %",
+     "Variación interanual entre julio y setiembre"
+    ],
+    [
+     "+3,1 %",
+     "Crecimiento acumulado al tercer trimestre"
+    ],
+    [
+     "> 270.000",
+     "Personas ocupadas en el sector (primer trimestre, INE)"
+    ],
+    [
+     "8,7 %",
+     "Parte de la población ocupada del país"
+    ],
+    [
+     "3,5 %",
+     "Crecimiento de la economía que proyecta el BCP para 2027"
+    ],
+    [
+     "4 %",
+     "Crecimiento de 2027 que esperan los agentes consultados por el BCP en diciembre"
+    ]
+   ],
+   "clave": [
+    "6,3 %",
+    "del PIB viene de la construcción"
+   ],
+   "fig": {
+    "k": "macro",
+    "mueve": "D",
+    "dir": 1
+   },
+   "cap": "Si se recuperan las obras, sube la inversión y la DA se desplaza a la derecha: más producción y empleo, con alguna presión sobre los precios.",
+   "pasos": [
+    "Mejoran las expectativas y el Estado paga sus deudas",
+    "Las empresas retoman y empiezan obras: sube la inversión",
+    "Contratan trabajadores y compran cemento, hierro y transporte",
+    "Esos ingresos se gastan en otros sectores",
+    "La demanda agregada aumenta más que el gasto inicial"
+   ],
+   "conceptos": [
+    [
+     "Inversión",
+     "Gasto en bienes de capital, como edificios, máquinas e infraestructura."
+    ],
+    [
+     "Demanda agregada",
+     "Gasto total en la economía: consumo, inversión, gasto público y exportaciones netas."
+    ],
+    [
+     "Efecto multiplicador",
+     "Un gasto inicial genera nuevos ingresos y más gasto en otros sectores."
+    ],
+    [
+     "Expectativas empresariales",
+     "Lo que las empresas creen que pasará; influye en cuánto invierten hoy."
+    ]
+   ],
+   "diagramas": [
+    "da-oa-da",
+    "politica-fiscal"
+   ],
+   "rel": [
+    "cemento-inundacion",
+    "vialeras-300m",
+    "pib-3t-2026"
+   ],
+   "pregunta": {
+    "q": "¿Por qué un atraso del Estado en pagar a las constructoras puede reducir la demanda agregada?",
+    "opts": [
+     "Porque las empresas frenan obras, contratan menos y compran menos materiales",
+     "Porque aumenta las exportaciones netas",
+     "Porque baja los impuestos de los hogares",
+     "Porque desplaza la oferta de largo plazo a la derecha"
+    ],
+    "ok": 0,
+    "fb": "Sin cobrar, la empresa no puede seguir la obra. Cae la inversión y también el consumo de quienes trabajaban en ella."
+   },
+   "evaluacion": {
+    "ganan": [
+     [
+      "Trabajadores de la construcción",
+      "Una recuperación crea empleo en un sector que ocupa a 8,7 % de los trabajadores."
+     ],
+     [
+      "Proveedores de materiales y transporte",
+      "Venden más cuando hay más obras."
+     ]
+    ],
+    "pierden": [
+     [
+      "Compradores de materiales y viviendas",
+      "Si la demanda sube mientras falta cemento, los precios pueden aumentar."
+     ],
+     [
+      "Estado",
+      "Ponerse al día con los contratistas y reparar daños exige más gasto, con un déficit ya alto."
+     ]
+    ],
+    "corto": "Las inundaciones y la falta de cemento frenan obras a comienzos de año, así que la recuperación puede demorarse.",
+    "largo": "Más rutas, puentes y viviendas amplían la capacidad productiva, siempre que los proyectos sean útiles y estén bien hechos.",
+    "supuestos": [
+     "Que el Estado regularice los pagos a las empresas",
+     "Que baje el agua y vuelva el abastecimiento de materiales",
+     "Que no empeoren el crédito ni el tipo de cambio"
+    ],
+    "conclusion": "La construcción puede ser un motor en 2027, pero la expectativa de los empresarios no es un resultado: depende de pagos al día, del clima y de la confianza."
+   },
+   "foto": "obra-2"
   },
   {
    "id": "turismo-importaciones-cde-2026",
@@ -790,7 +1189,8 @@
    ],
    "rel": [
     "importaciones-origen-2026",
-    "black-friday-cde"
+    "black-friday-cde",
+    "pasajeros-aereos-2026"
    ],
    "pregunta": {
     "q": "Si el real brasileño se deprecia frente al guaraní, ¿qué se espera en los comercios de Ciudad del Este?",
@@ -833,164 +1233,6 @@
     "conclusion": "El aumento de importaciones muestra que los comercios apuestan a vender más, pero no prueba que lo hayan logrado. Para saberlo hacen falta datos de ventas y de empleo."
    },
    "foto": "celular-1"
-  },
-  {
-   "id": "exportaciones-cinco-mercados",
-   "fecha": "2026-12-31",
-   "medio": "InfoNegocios",
-   "url": "https://infonegocios.com.py/y-ademas/cinco-mercados-concentran-el-78-4-de-las-exportaciones-registradas-de-paraguay-donde-estan-las-oportunidades",
-   "titulo": "Cinco países compran el 78,4 % de lo que Paraguay exporta: el riesgo de depender de pocos clientes",
-   "unidad": "global",
-   "tema": "4.9",
-   "kc": "interdependencia",
-   "sector": [
-    "comercio",
-    "agro"
-   ],
-   "mundo": [
-    "argentina",
-    "brasil"
-   ],
-   "resumen": "Argentina, Brasil, Chile, Estados Unidos e Israel compraron el 78,4 % de las exportaciones registradas de Paraguay entre enero y noviembre de 2026: US$ 9.674,1 millones de US$ 12.347,1 millones, según datos del BCP que publica InfoNegocios. Solo Argentina se lleva el 35,2 %, y dos tercios de eso son semillas de soja. Un camión puede tardar más de una semana en cruzar la frontera con Brasil, según la Cámara de Comercio Paraguay Brasil.",
-   "contexto": "La concentración tiene dos caras. Vender a vecinos baja el costo de transporte y aprovecha la cercanía. Pero si uno de esos países entra en recesión, cambia una regla o cierra un paso, el golpe a los ingresos es grande. También hay concentración de productos: soja hacia Argentina, electricidad hacia Brasil, carne hacia Chile, Estados Unidos e Israel. Son en su mayoría bienes primarios, cuyos precios cambian mucho en el mercado mundial, y por eso la dependencia de ellos se estudia como un obstáculo para el desarrollo. La maquila muestra otra vía: exporta manufacturas a Brasil y fue de lo que más creció, según la cámara.",
-   "datos": [
-    [
-     "78,4 %",
-     "Parte de cinco países en las exportaciones registradas, ene-nov 2026"
-    ],
-    [
-     "US$ 4.339,9 M",
-     "Argentina (35,2 %); US$ 2.929,9 M son semillas de soja"
-    ],
-    [
-     "US$ 3.442,4 M",
-     "Brasil (27,9 %); US$ 772,9 M son energía eléctrica"
-    ],
-    [
-     "US$ 825,1 M",
-     "Chile (6,7 %); US$ 548,2 M son carne bovina"
-    ],
-    [
-     "US$ 717,5 M",
-     "Estados Unidos (5,8 %)"
-    ],
-    [
-     "US$ 349,2 M",
-     "Israel (2,8 %)"
-    ],
-    [
-     "> 1 semana",
-     "Lo que tarda un camión en cruzar entre Paraguay y Brasil, según Fabio Fustagno"
-    ]
-   ],
-   "clave": [
-    "78,4 %",
-    "de las exportaciones registradas va a cinco países"
-   ],
-   "fig": {
-    "k": "barras",
-    "u": "US$ millones, enero a noviembre de 2026",
-    "rows": [
-     [
-      "Argentina",
-      4339.9,
-      1
-     ],
-     [
-      "Brasil",
-      3442.4
-     ],
-     [
-      "Chile",
-      825.1
-     ],
-     [
-      "Estados Unidos",
-      717.5
-     ],
-     [
-      "Israel",
-      349.2
-     ]
-    ]
-   },
-   "cap": "Los cinco principales destinos de las exportaciones registradas de Paraguay (BCP, vía InfoNegocios).",
-   "pasos": [
-    "Paraguay vende sobre todo soja, energía y carne",
-    "Cinco países compran casi cuatro de cada cinco dólares exportados",
-    "Si baja la demanda o el precio en uno de ellos, caen los ingresos por exportación",
-    "Entran menos dólares y se resienten el empleo y la recaudación",
-    "Sumar mercados y productos con más industria reduce ese riesgo"
-   ],
-   "conceptos": [
-    [
-     "Concentración de exportaciones",
-     "Depender de pocos compradores o de pocos productos."
-    ],
-    [
-     "Diversificación",
-     "Repartir las ventas entre más países y productos para reducir el riesgo."
-    ],
-    [
-     "Bienes primarios",
-     "Productos del campo o de la naturaleza con poca transformación."
-    ],
-    [
-     "Términos de intercambio",
-     "Relación entre los precios de lo que se exporta y los de lo que se importa."
-    ]
-   ],
-   "diagramas": [
-    "exportaciones",
-    "da-oa-da"
-   ],
-   "rel": [
-    "importaciones-origen-2026",
-    "alimentos-bebidas-valor-agregado",
-    "nuevos-destinos-rediex",
-    "maquila-nov-2026"
-   ],
-   "pregunta": {
-    "q": "¿Por qué es un riesgo que cinco países compren casi el 80 % de las exportaciones?",
-    "opts": [
-     "Porque un problema en uno solo de ellos reduce mucho los ingresos del país",
-     "Porque impide que el país importe",
-     "Porque obliga a vender siempre más barato",
-     "Porque el comercio con vecinos no genera dólares"
-    ],
-    "ok": 0,
-    "fb": "Con pocos clientes, una recesión, un arancel o un cierre de frontera en uno de ellos pesa mucho sobre el total. Diversificar reparte ese riesgo."
-   },
-   "evaluacion": {
-    "ganan": [
-     [
-      "Exportadores de soja, energía y carne",
-      "Tienen compradores grandes y, en varios casos, cercanos."
-     ],
-     [
-      "Industrias de maquila",
-      "La cercanía con Brasil les permite sumarse a sus cadenas de producción."
-     ]
-    ],
-    "pierden": [
-     [
-      "Empresas que esperan en la frontera",
-      "Cada día de demora encarece el flete."
-     ],
-     [
-      "Productores pequeños de otros rubros",
-      "Les cuesta más llegar a mercados nuevos."
-     ]
-    ],
-    "corto": "Las ventas siguen dependiendo de la cosecha de soja y de que los pasos de frontera funcionen.",
-    "largo": "Más industria y más destinos harían más estables los ingresos; lograrlo lleva años de inversión y de acuerdos sanitarios y comerciales.",
-    "supuestos": [
-     "Que Argentina siga comprando soja paraguaya para industrializarla",
-     "Que los datos registrados reflejen bien el total: no incluyen todas las ventas de frontera"
-    ],
-    "conclusion": "Concentrarse en lo que se produce bien y venderlo cerca es eficiente, pero deja al país expuesto. No se trata de vender menos a los vecinos, sino de sumar otros compradores y productos con más valor."
-   },
-   "foto": "contenedores-2"
   },
   {
    "id": "soja-cosecha-temprana-2027",
@@ -1579,7 +1821,8 @@
     "inflacion-nov",
     "tpm-diciembre",
     "tomate-precio-escasez",
-    "costo-vida-nueve-anos"
+    "costo-vida-nueve-anos",
+    "servicios-precios-2026"
    ],
    "pregunta": {
     "q": "Las hortalizas subieron 50,3 % en 2026, pero la inflación fue de 2,9 %. ¿Cómo es posible?",
@@ -2596,145 +2839,6 @@
    ]
   },
   {
-   "id": "impuesto-inmobiliario-2027",
-   "fecha": "2026-12-31",
-   "medio": "Última Hora",
-   "url": "https://www.ultimahora.com/alliana-decreta-reajuste-del-1-7-en-impuesto-inmobiliario-para-el-2027",
-   "mas": [
-    [
-     "ABC Color",
-     "https://www.abc.com.py/economia/2026/12/28/impuesto-inmobiliario-2027-preparan-nuevos-valores-fiscales-y-suspenden-tramites-catastrales/",
-     "2026-12-28"
-    ],
-    [
-     "Revista Plus",
-     "https://revistaplus.com.py/2026/12/29/impuesto-inmobiliario-2027-run-y-dnit-avanzan-en-la-actualizacion-de-los-valores-fiscales/",
-     "2026-12-29"
-    ]
-   ],
-   "opinion": false,
-   "titulo": "El impuesto inmobiliario sube 1,7 % en 2027: ¿es justo cobrar por lo que tienes?",
-   "unidad": "macro",
-   "tema": "3.4",
-   "kc": "equidad",
-   "inst": [
-    "dnit"
-   ],
-   "resumen": "El presidente Pedro Alliana decretó un ajuste de 1,7 % en los valores fiscales de los inmuebles para 2027, según Última Hora. Es la base con la que se calcula el impuesto inmobiliario y sigue a la inflación interanual previa al 1 de noviembre. En 2026 el ajuste había sido de 4,1 %. Los trámites que cambian el valor fiscal se retoman el 4 de enero (ABC Color).",
-   "contexto": "La mayoría de los impuestos cobra por lo que ganas o por lo que compras. El inmobiliario cobra por lo que tienes. Es un impuesto directo sobre la riqueza: quien tiene más propiedades, o más valiosas, paga más. Además es difícil de esquivar, porque una casa o un campo no se puede esconder ni mudar. Todo depende del valor fiscal: si está muy por debajo del precio de mercado, el impuesto recauda poco y los dueños de propiedades caras pagan menos de lo que les tocaría. El dinero lo cobran las municipalidades, que este año enfrentan además los costos de la inundación. Como el ajuste solo copia la inflación pasada, el valor fiscal casi no cambia en términos reales: no se acerca al precio de mercado. El punto débil es que hay personas con casa propia y poco ingreso, como muchos jubilados.",
-   "datos": [
-    [
-     "1,7 %",
-     "Ajuste de los valores fiscales para 2027"
-    ],
-    [
-     "4,1 %",
-     "Ajuste que se aplicó en 2026"
-    ],
-    [
-     "G. 409.391",
-     "Valor fiscal por m² de terreno en una de las zonas más caras de Asunción (antes G. 402.547)"
-    ],
-    [
-     "G. 1.690.536",
-     "Valor fiscal por m² de construcción nueva (antes G. 1.662.277)"
-    ],
-    [
-     "1 ene",
-     "Desde cuándo rigen los nuevos valores"
-    ],
-    [
-     "4 ene",
-     "Día en que se retoman los servicios catastrales (ABC Color)"
-    ]
-   ],
-   "clave": [
-    "1,7 %",
-    "suben los valores fiscales en 2027"
-   ],
-   "fig": {
-    "k": "lorenz"
-   },
-   "cap": "La riqueza suele estar más concentrada que el ingreso. Un impuesto sobre la propiedad bien calculado puede acercar la curva de Lorenz a la línea de igualdad si lo recaudado mejora servicios para todos.",
-   "pasos": [
-    "El Gobierno ajusta 1,7 % el valor fiscal de cada inmueble, según la inflación",
-    "Ese valor es la base para calcular el impuesto",
-    "Si la base sube, los dueños pagan más",
-    "Las municipalidades recaudan más para obras y servicios",
-    "La distribución mejora si el gasto llega a los barrios que más lo necesitan"
-   ],
-   "conceptos": [
-    [
-     "Impuesto directo",
-     "Se cobra sobre el ingreso o la riqueza de una persona o empresa."
-    ],
-    [
-     "Base imponible",
-     "Valor sobre el que se calcula un impuesto."
-    ],
-    [
-     "Impuesto progresivo",
-     "Quien tiene más paga un porcentaje mayor."
-    ],
-    [
-     "Riqueza",
-     "Lo que una persona posee, como casas, tierras o ahorros; no es lo mismo que el ingreso."
-    ]
-   ],
-   "diagramas": [
-    "lorenz",
-    "politica-fiscal"
-   ],
-   "rel": [
-    "reforma-impuestos-10-10-10",
-    "recaudacion-cierre-2026",
-    "inundacion-hogares-pobreza",
-    "inflacion-dic-2026"
-   ],
-   "pregunta": {
-    "q": "¿Qué diferencia al impuesto inmobiliario del IVA?",
-    "opts": [
-     "Se cobra sobre la riqueza, no sobre el consumo",
-     "Lo pagan solo las empresas exportadoras",
-     "Es un impuesto indirecto",
-     "Se cobra solo cuando compras alimentos"
-    ],
-    "ok": 0,
-    "fb": "El IVA es indirecto: lo pagas al comprar. El inmobiliario es directo y depende del valor de la propiedad que tienes."
-   },
-   "evaluacion": {
-    "ganan": [
-     [
-      "Municipalidades",
-      "Mantienen el valor real de su recaudación, aunque no la aumentan mucho."
-     ],
-     [
-      "Vecinos de barrios con pocos servicios",
-      "Se benefician si ese dinero se gasta en obras y drenajes."
-     ]
-    ],
-    "pierden": [
-     [
-      "Dueños de muchas propiedades",
-      "Pagan algo más, en proporción al valor fiscal de lo que tienen."
-     ],
-     [
-      "Propietarios con poco ingreso",
-      "Pueden tener una casa valiosa y no tener efectivo para pagar."
-     ]
-    ],
-    "corto": "La boleta sube poco en guaraníes y casi nada en términos reales, porque el ajuste solo sigue a la inflación.",
-    "largo": "Con valores cercanos a los del mercado, el impuesto desalienta tener tierra ociosa a la espera de que suba de precio y financia servicios locales.",
-    "supuestos": [
-     "Que los valores fiscales estén por debajo de los del mercado, algo que los artículos no miden",
-     "Que las municipalidades cobren y gasten bien",
-     "Que haya alivios para quienes tienen poco ingreso"
-    ],
-    "conclusion": "Es uno de los impuestos con mejor argumento de equidad y difícil de evadir, pero solo funciona si el valor fiscal es realista, se protege a los propietarios de bajos ingresos y los vecinos ven en qué se gasta."
-   },
-   "foto": "casa-2"
-  },
-  {
    "id": "inundacion-hogares-pobreza",
    "fecha": "2026-12-29",
    "medio": "Última Hora",
@@ -2899,183 +3003,6 @@
     ]
    ],
    "foto": "inundacion-2"
-  },
-  {
-   "id": "fletes-inundacion-importaciones",
-   "fecha": "2026-12-30",
-   "medio": "ABC Color",
-   "url": "https://www.abc.com.py/economia/2026/12/28/inundaciones-encarecen-hasta-20-los-fletes-y-complican-el-ingreso-de-importaciones/",
-   "mas": [
-    [
-     "InfoNegocios",
-     "https://infonegocios.com.py/nota-principal/el-rio-pone-en-jaque-al-comercio-exterior-siete-puertos-inoperativos-y-riesgo-de-sobrecostos-de-hasta-20",
-     "2026-12-30"
-    ],
-    [
-     "ABC Color",
-     "https://www.abc.com.py/economia/2026/12/29/paraguay-y-argentina-acuerdan-medidas-para-aumentar-30-el-despacho-de-camiones-en-encarnacion",
-     "2026-12-29"
-    ],
-    [
-     "Revista Plus",
-     "https://revistaplus.com.py/2026/12/28/inundaciones-encarecen-hasta-20-los-fletes-de-importacion/",
-     "2026-12-28"
-    ],
-    [
-     "ABC Color",
-     "https://www.abc.com.py/economia/2026/12/27/asicofru-advierte-perdidas-superiores-a-g-10000-millones-por-trabas-en-paso-posadas-encarnacion/",
-     "2026-12-27"
-    ],
-    [
-     "La Tribuna",
-     "https://www.latribuna.com.py/negocios/economia/2026/12/28/trabas-en-frontera-amenazan-el-precio-de-los-alimentos/",
-     "2026-12-28"
-    ]
-   ],
-   "opinion": false,
-   "titulo": "Traer mercadería cuesta hasta 20 % más en flete: ¿quién paga el desvío, el importador o el consumidor?",
-   "unidad": "micro",
-   "tema": "2.3",
-   "kc": "escasez",
-   "inst": [
-    "dnit"
-   ],
-   "sector": [
-    "comercio"
-   ],
-   "mundo": [
-    "argentina"
-   ],
-   "resumen": "El cierre del paso Falcón–Clorinda obliga a desviar las cargas a Encarnación–Posadas: el flete sube entre 15 % y 20 % y la mercadería tarda casi ocho días más, según Iván Dumot, presidente del Centro de Importadores (ABC Color). El gremio dice que no piensa pasar ese costo a los precios. Los importadores de frutas y verduras, en cambio, ya calculan pérdidas de más de G. 10.000 millones en la frontera y advierten posibles nuevos aumentos. El 29 de diciembre, Paraguay y Argentina acordaron medidas para despachar cerca de 30 % más de camiones por día en Encarnación, donde la demanda de cruce se quintuplicó (ABC Color). Además, siete puertos están fuera de servicio y Pilar podría quedar como el último en operar sobre el río Paraguay (InfoNegocios).",
-   "contexto": "El flete es un costo de producción: si sube, la oferta se desplaza a la izquierda y el precio de equilibrio tiende a subir. Cuánto llega al consumidor depende del tiempo y del producto. Quien tiene depósitos llenos por las compras de fin de año puede esperar y achicar su ganancia. Quien vende tomate o pescado fresco no puede: la carga se pudre en la fila, que el domingo superaba los cinco kilómetros. Por eso el mismo desvío casi no se nota en unos productos y amenaza con faltantes en otros. Las promesas de no subir precios también tienen un límite: si el problema dura, cada empresa decide según sus costos y su competencia.",
-   "datos": [
-    [
-     "7",
-     "Puertos fuera de servicio por la crecida (InfoNegocios, 30 dic)"
-    ],
-    [
-     "+30 %",
-     "Aumento buscado en los camiones despachados por día en Encarnación (ABC Color, 29 dic)"
-    ],
-    [
-     "450 y 40",
-     "Lugares para camiones en la aduana paraguaya y en la argentina"
-    ],
-    [
-     "15 %-20 %",
-     "Aumento estimado del flete por el desvío (Centro de Importadores)"
-    ],
-    [
-     "≈ 8 días",
-     "Demora adicional de las cargas desviadas"
-    ],
-    [
-     "G. 10.000 M+",
-     "Pérdidas que estima Asicofru en el paso Posadas–Encarnación"
-    ],
-    [
-     "Más de 5 km",
-     "Fila de camiones en los accesos al puente (DNIT)"
-    ],
-    [
-     "G. 200.000",
-     "Precio desde el que se vende la caja de tomate en el Abasto, según Asicofru"
-    ],
-    [
-     "45 días",
-     "Inventario promedio de combustibles"
-    ],
-    [
-     "2.ª quincena de enero",
-     "Cuándo podrían volver a operar los puertos, según el gremio"
-    ]
-   ],
-   "clave": [
-    "15-20 %",
-    "más caro el flete de las cargas desviadas"
-   ],
-   "fig": {
-    "k": "mercado",
-    "mueve": "O",
-    "dir": -1
-   },
-   "cap": "El flete más caro sube el costo de cada unidad y desplaza la oferta (O) de productos importados a la izquierda: el precio de equilibrio tiende a subir y la cantidad, a bajar.",
-   "pasos": [
-    "La crecida cierra el paso Falcón–Clorinda",
-    "Los camiones se desvían a Encarnación–Posadas",
-    "Sube el flete y se pierden días de viaje",
-    "La oferta de productos importados se desplaza a la izquierda",
-    "Los perecederos escasean primero; el resto usa sus inventarios"
-   ],
-   "conceptos": [
-    [
-     "Costos de producción",
-     "Lo que cuesta producir o traer un bien; si suben, baja la oferta."
-    ],
-    [
-     "Traslado de costos",
-     "Parte de un aumento de costos que la empresa pasa al precio final."
-    ],
-    [
-     "Inventario",
-     "Mercadería guardada que permite seguir vendiendo cuando se corta el suministro."
-    ],
-    [
-     "Bien perecedero",
-     "Producto que se echa a perder rápido, por lo que casi no se puede almacenar."
-    ]
-   ],
-   "diagramas": [
-    "oferta-demanda",
-    "da-oa-oacp"
-   ],
-   "rel": [
-    "frutihorticolas-inundacion-importacion",
-    "soja-inundacion-logistica",
-    "cemento-inundacion"
-   ],
-   "pregunta": {
-    "q": "¿Por qué el desvío amenaza más al tomate que a los electrodomésticos?",
-    "opts": [
-     "Porque el tomate casi no se puede almacenar y los otros productos tienen inventarios altos",
-     "Porque los electrodomésticos no pagan flete",
-     "Porque la demanda de tomate se desplaza a la izquierda",
-     "Porque el Estado fija el precio de los electrodomésticos"
-    ],
-    "ok": 0,
-    "fb": "Con inventarios se puede cubrir la demanda durante semanas. Un producto perecedero depende de que lleguen cargas nuevas todo el tiempo."
-   },
-   "evaluacion": {
-    "ganan": [
-     [
-      "Productores nacionales con cosecha disponible",
-      "Compiten con menos producto importado y pueden vender a mejor precio, si logran llegar al mercado."
-     ],
-     [
-      "Transportistas que cubren la ruta larga",
-      "Los viajes son más largos y el flete se paga más caro."
-     ]
-    ],
-    "pierden": [
-     [
-      "Importadores",
-      "Pagan más flete, esperan más días y pierden mercadería en la frontera y en los puertos inundados."
-     ],
-     [
-      "Consumidores de frutas, verduras y pescado",
-      "Encuentran menos variedad y pueden pagar más."
-     ]
-    ],
-    "corto": "Los inventarios de fin de año amortiguan el golpe en la mayoría de los productos; en los perecederos la oferta cae enseguida.",
-    "largo": "Si los pasos y los puertos reabren en enero, el efecto será pasajero. Si estos cortes se repiten, convendrá tener más de una ruta y depósitos lejos de la ribera, aunque eso también cuesta.",
-    "supuestos": [
-     "Que los pasos reabran hacia fines de enero, como espera el gremio",
-     "Que los inventarios alcancen hasta entonces",
-     "Las cifras son estimaciones de los gremios, no una medición oficial"
-    ],
-    "conclusion": "Que el consumidor no pague depende menos de la voluntad de los importadores que de cuánto dure el cierre: con pocas semanas alcanza con los inventarios, pero en los alimentos frescos el ajuste ya empezó."
-   },
-   "foto": "contenedores-2"
   },
   {
    "id": "pib-3t-2026",
@@ -3277,10 +3204,15 @@
   },
   {
    "id": "reforma-impuestos-10-10-10",
-   "fecha": "2026-12-30",
+   "fecha": "2027-01-01",
    "medio": "Última Hora",
    "url": "https://www.ultimahora.com/para-baruja-paraguay-es-casi-un-paraiso-fiscal-y-apunta-a-subir-impuestos",
    "mas": [
+    [
+     "Última Hora",
+     "https://www.ultimahora.com/alliana-recibe-a-sojeros-en-la-casa-de-cartes-y-les-promete-no-aumentar-impuestos",
+     "2027-01-01"
+    ],
     [
      "La Nación",
      "https://www.lanacion.com.py/negocios/2026/12/30/foro-multisectorial-exige-justicia-rechaza-nuevos-impuestos-y-ratifica-espiritu-solidario",
@@ -3325,7 +3257,7 @@
     "mef",
     "dnit"
    ],
-   "resumen": "El ministro de Obras Públicas, Juan Carlos Baruja, dijo que Paraguay es casi un «paraíso fiscal» y que el esquema 10-10-10 (10 % de IVA, de impuesto a las empresas y de impuesto personal) está agotado, según Última Hora. Propone un sistema más progresivo y llevar la presión tributaria de cerca de 11 % a 15 % del PIB, pero en el próximo gobierno. El senador Gustavo Leite respondió que hay que recaudar más sin subir impuestos: reducir instituciones, comprar mejor y eliminar la corrupción. El 25 de diciembre, Héctor Cristaldo, presidente de la UGP, rechazó cualquier suba mientras no se racionalice el gasto público y la llamó una «línea roja» (Última Hora). El 27, el economista Rodrigo Ibarrola, del Cadep, respondió que gastar mejor es necesario pero no alcanza: el Presupuesto 2026 preveía recaudar 9,2 % más y el aumento es de apenas 0,03 %. El 28, la Cámara Nacional de Comercio y Servicios rechazó cualquier suba y el endeudamiento para gastos corrientes, y pidió reformar antes la Caja Fiscal (Última Hora). El 30, el Foro Multisectorial, con más de 60 organizaciones empresariales y productivas, rechazó crear o aumentar impuestos y pidió concentrar el gasto en salud, educación, infraestructura y seguridad (La Nación).",
+   "resumen": "El ministro de Obras Públicas, Juan Carlos Baruja, dijo que Paraguay es casi un «paraíso fiscal» y que el esquema 10-10-10 (10 % de IVA, de impuesto a las empresas y de impuesto personal) está agotado, según Última Hora. Propone un sistema más progresivo y llevar la presión tributaria de cerca de 11 % a 15 % del PIB, pero en el próximo gobierno. El senador Gustavo Leite respondió que hay que recaudar más sin subir impuestos: reducir instituciones, comprar mejor y eliminar la corrupción. El 25 de diciembre, Héctor Cristaldo, presidente de la UGP, rechazó cualquier suba mientras no se racionalice el gasto público y la llamó una «línea roja» (Última Hora). El 27, el economista Rodrigo Ibarrola, del Cadep, respondió que gastar mejor es necesario pero no alcanza: el Presupuesto 2026 preveía recaudar 9,2 % más y el aumento es de apenas 0,03 %. El 28, la Cámara Nacional de Comercio y Servicios rechazó cualquier suba y el endeudamiento para gastos corrientes, y pidió reformar antes la Caja Fiscal (Última Hora). El 30, el Foro Multisectorial, con más de 60 organizaciones empresariales y productivas, rechazó crear o aumentar impuestos y pidió concentrar el gasto en salud, educación, infraestructura y seguridad (La Nación). El 1 de enero, el mismo diario informó que la Asociación de Productores de Soja (APS) se reunió con Alliana el 29 de diciembre para pedirle que no suba los impuestos; según el gremio, el presidente ratificó que no lo hará.",
    "contexto": "Un impuesto es progresivo cuando quien gana más paga un porcentaje mayor de su ingreso. Una tasa única de 10 % sobre los ingresos es proporcional, y el IVA suele ser regresivo, porque los hogares pobres gastan casi todo lo que ganan. Por eso cambiar los impuestos puede modificar la curva de Lorenz, no solo la recaudación. Los que se oponen temen que Paraguay pierda atractivo para invertir; Baruja sostiene que con 15 % seguiría siendo competitivo. Los economistas Sergio Sapena y Hugo Royg señalan que las ventajas fiscales ya no bastan, por la calidad de los servicios públicos, la infraestructura y la seguridad jurídica. El presidente Pedro Alliana descartó subir impuestos.",
    "datos": [
     [
@@ -3429,7 +3361,7 @@
       "Baruja pide revisar beneficios que considera agotados."
      ]
     ],
-    "corto": "No habrá cambios: el presidente descartó subir impuestos y el propio ministro piensa en el próximo gobierno.",
+    "corto": "No habrá cambios: el presidente descartó subir impuestos y, según los productores de soja, lo ratificó el 29 de diciembre.",
     "largo": "Una reforma progresiva puede reducir la desigualdad y financiar educación e infraestructura, pero si las tasas suben mucho pueden desalentar la inversión o aumentar la evasión.",
     "supuestos": [
      "Que el Estado gaste mejor los recursos nuevos",
@@ -4398,7 +4330,7 @@
   },
   {
    "id": "itaipu-tarifa-2027",
-   "fecha": "2027-01-01",
+   "fecha": "2027-01-02",
    "medio": "ABC Color",
    "url": "https://www.abc.com.py/economia/2027/01/01/itaipu-arranca-2027-sin-tarifa-brasil-no-respondio-y-se-pagara-de-forma-provisoria-lo-que-cada-pais-considere",
    "titulo": "Itaipú empieza 2027 sin tarifa: Paraguay pide US$ 19,28, Brasil calcula US$ 12,76 y las cuentas quedan abiertas",
@@ -4411,7 +4343,7 @@
    "mundo": [
     "brasil"
    ],
-   "resumen": "El acuerdo de 2024 sobre la tarifa de Itaipú venció el 31 de diciembre sin respuesta de Brasil al pedido paraguayo de prorrogarlo un año. Según el ministro Marco Riquelme, cada país pagará por ahora lo que considere correcto y las diferencias se compensarán cuando haya acuerdo; no espera una respuesta antes del 5 de enero, cuando asume el nuevo equipo de Lula (ABC Color). Brasil calcula una tarifa provisoria de US$ 12,76 por kW-mes, 33,8 % menos que los US$ 19,28 que pide Paraguay. La ANDE actuará como si la prórroga siguiera vigente y contratará 5 % más de potencia. Cómo se llegó hasta aquí: Félix Sosa, que volvió a presidir la ANDE el lunes 9, dijo a Última Hora que urge definir la tarifa de Itaipú y el acuerdo operativo antes de que venzan el 31 de diciembre de 2026. Según el entendimiento de mayo de 2024, desde 2027 la tarifa reflejaría solo el costo estricto de operación; con la fórmula del Cecuse quedaría entre US$ 8 y US$ 10 por kW al mes. El 16 de noviembre Última Hora informó que, tras la destitución de Santiago Peña, el Ejecutivo aún no dijo públicamente quién negociará por Paraguay. Según el ingeniero Guillermo López Flores, si no hay acuerdo antes del 31 de diciembre Brasil pagaría la tarifa técnica y Paraguay perdería unos US$ 650 millones anuales para obras; para la ANDE, en cambio, la tarifa de compra bajaría entre 38 % y 48 %. El 18 de noviembre, el presidente Alliana reemplazó a Justo Zacarías Irún por el ingeniero Hugo Zárate como director general paraguayo de Itaipú, tras conocerse que la binacional tenía US$ 163,8 millones y G. 115.200 millones depositados en Ueno, según Última Hora. El canciller Rubén Ramírez Lezcano dijo que la meta es definir la tarifa antes del 31 de diciembre y negociar el Anexo C durante 2027; el equipo técnico paraguayo lo encabeza el ministro de Industria y Comercio, Marco Riquelme, y Alliana aceptó reunirse con Lula en Brasilia. El 23 de noviembre asumieron en el Consejo de Administración de Itaipú, por el Decreto 7243/2026, el expresidente Nicanor Duarte Frutos y los ministros Marco Riquelme, Rolando de Barros Barreto y Rubén Ramírez Lezcano; cobrarán solo el sueldo de consejero, que según sus declaraciones juradas es de G. 124,6 millones, informó ABC Color. Ese mismo diario anunció que el canciller de Brasil, Mauro Vieira, llega a Asunción el martes 24 para tratar Itaipú con su par paraguayo. Hoy rige una tarifa de US$ 19,28 por kW-mes; del lado brasileño, el director Enio Verri apunta a US$ 10 a US$ 12 desde 2027. El 25 de noviembre, ABC Color publicó un comunicado de cinco organizaciones (entre ellas Itaipú Causa Nacional y el Movimiento Campesino Paraguayo) que sostiene que el costo del servicio de Itaipú no debería pasar de US$ 8,87 por kW-mes y que la tarifa de US$ 19,28 le cuesta a la ANDE US$ 389 millones solo en 2026. Piden bajar la tarifa al costo, ampliar la tarifa social y exportar a Brasil la energía sobrante a por lo menos US$ 100 por MWh; advierten que bajar la tarifa sin subir la compensación por cesión de energía reduciría el precio efectivo de exportación. Según el presidente de la ANDE, Félix Sosa, Alliana pretende viajar a Brasil este año para tratar el tema. Según 5Días (4 dic), Alliana y Lula acordaron en Montevideo que el 16 de diciembre, en Brasilia, se reunirán las Altas Partes Contratantes y los equipos técnicos para negociar la tarifa y la revisión del Anexo C. ABC Color (6 dic) informó que los gastos socioambientales de Itaipú, que forman parte del costo de la tarifa, subieron 44 % en el primer semestre, a US$ 684,4 millones. Según Última Hora (7 dic), el ingeniero Ricardo Canese pide que la tarifa sea al costo y critica la energía barata a industrias electrointensivas: la ANDE firmó en octubre un contrato a 15 años con Kuntur SA para un centro de datos en Yguazú, que pagará en promedio US$ 48,91 por MWh en 220 kV, frente a una tarifa técnica de la ANDE de US$ 44,33 por MWh. El 9 de diciembre el Senado dio acuerdo a Hugo Zárate como director general paraguayo de Itaipú (28 votos a favor, 4 en contra y 2 abstenciones) y a otros tres directores, con cuestionamientos por los fondos de la binacional en Ueno; según el senador Oscar Salomón, querían que el equipo paraguayo esté completo para la reunión bilateral del 16 de diciembre (ABC Color). El 13 de diciembre, Última Hora informó que el área técnica de la Aneel (regulador de Brasil) recomendó bajar 27,7 % la tarifa de transferencia (repasse) desde enero de 2027, de US$ 17,66 a US$ 12,76 por kW-mes, en forma provisional, por un menor costo unitario y porque Brasil ya no necesitaría comprar energía cedida por Paraguay. El ministro Marco Riquelme dijo que mientras duren las conversaciones «las condiciones quedarán iguales». El exconsejero Eduardo Viedma advirtió que un costo más bajo reduce los recursos de la binacional que financian royalties, compensaciones e inversión social (unos US$ 1.250 millones al año en el acuerdo 2024-2026). Tras la reunión del 16 de diciembre en Brasilia, Marco Riquelme, jefe del equipo negociador, informó que Paraguay propuso extender todo 2027 el entendimiento de 2024: tarifa (CUSE) de US$ 19,28 por kW-mes, contratación de potencia por la ANDE según sus necesidades y venta de energía en el mercado libre, según Última Hora (17 dic). Si se mantiene esa tarifa, Paraguay contaría con algo más de US$ 500 millones en fondos sociales; la ANEEL de Brasil, en cambio, estima que una tarifa al costo sería de US$ 12,76. Riquelme dijo que «no hay una tarifa aún» y espera un entendimiento antes de fin de año; la tarifa la aprueba el Consejo de Administración. El 18 de diciembre, el ministro Marco Riquelme, jefe del equipo negociador, dijo a Última Hora que la respuesta de Brasil llegaría «seguramente la semana que viene»; Paraguay pide mantener las condiciones de 2024 y comprar 5 % más de potencia, y advirtió que Itaipú podría empezar 2027 sin tarifa ni presupuesto. La ANEEL de Brasil estima que una tarifa al costo rondaría US$ 12. El 24 de diciembre, el ingeniero Nelson Cristaldo sostuvo en ABC Color que, si la tarifa baja a US$ 12,76, la ANDE podría cobrar 30 % menos a los hogares, porque el margen saldría sobre todo de los contratos con criptominería y centros de datos. El Gobierno mantiene su pedido de US$ 19,28 y la reunión de Brasilia terminó sin acuerdo. El 28 de diciembre, a tres días del vencimiento, no se conocía una respuesta formal de Brasil; el entendimiento de 2024 dice que desde 2027 la tarifa debe limitarse al costo de operación, y la ANEEL ya aprobó una tarifa provisional de US$ 12,76 para el mercado brasileño (Última Hora). El 29 de diciembre, a dos días del vencimiento, el ministro Marco Riquelme dijo que Paraguay seguía sin respuesta y que, si no llega, Itaipú empezará 2027 sin tarifa: cada país pagaría la que considera correcta y las diferencias se compensarían al llegar a un acuerdo. Espera las primeras reuniones en enero (Última Hora).",
+   "resumen": "El acuerdo de 2024 sobre la tarifa de Itaipú venció el 31 de diciembre sin respuesta de Brasil al pedido paraguayo de prorrogarlo un año. Según el ministro Marco Riquelme, cada país pagará por ahora lo que considere correcto y las diferencias se compensarán cuando haya acuerdo; no espera una respuesta antes del 5 de enero, cuando asume el nuevo equipo de Lula (ABC Color). Brasil calcula una tarifa provisoria de US$ 12,76 por kW-mes, 33,8 % menos que los US$ 19,28 que pide Paraguay. La ANDE actuará como si la prórroga siguiera vigente y contratará 5 % más de potencia. El presidente Alliana prevé viajar el 5 de enero a Brasilia para la asunción de Lula, una ocasión para retomar el tema (La Tribuna, 2 ene). Cómo se llegó hasta aquí: Félix Sosa, que volvió a presidir la ANDE el lunes 9, dijo a Última Hora que urge definir la tarifa de Itaipú y el acuerdo operativo antes de que venzan el 31 de diciembre de 2026. Según el entendimiento de mayo de 2024, desde 2027 la tarifa reflejaría solo el costo estricto de operación; con la fórmula del Cecuse quedaría entre US$ 8 y US$ 10 por kW al mes. El 16 de noviembre Última Hora informó que, tras la destitución de Santiago Peña, el Ejecutivo aún no dijo públicamente quién negociará por Paraguay. Según el ingeniero Guillermo López Flores, si no hay acuerdo antes del 31 de diciembre Brasil pagaría la tarifa técnica y Paraguay perdería unos US$ 650 millones anuales para obras; para la ANDE, en cambio, la tarifa de compra bajaría entre 38 % y 48 %. El 18 de noviembre, el presidente Alliana reemplazó a Justo Zacarías Irún por el ingeniero Hugo Zárate como director general paraguayo de Itaipú, tras conocerse que la binacional tenía US$ 163,8 millones y G. 115.200 millones depositados en Ueno, según Última Hora. El canciller Rubén Ramírez Lezcano dijo que la meta es definir la tarifa antes del 31 de diciembre y negociar el Anexo C durante 2027; el equipo técnico paraguayo lo encabeza el ministro de Industria y Comercio, Marco Riquelme, y Alliana aceptó reunirse con Lula en Brasilia. El 23 de noviembre asumieron en el Consejo de Administración de Itaipú, por el Decreto 7243/2026, el expresidente Nicanor Duarte Frutos y los ministros Marco Riquelme, Rolando de Barros Barreto y Rubén Ramírez Lezcano; cobrarán solo el sueldo de consejero, que según sus declaraciones juradas es de G. 124,6 millones, informó ABC Color. Ese mismo diario anunció que el canciller de Brasil, Mauro Vieira, llega a Asunción el martes 24 para tratar Itaipú con su par paraguayo. Hoy rige una tarifa de US$ 19,28 por kW-mes; del lado brasileño, el director Enio Verri apunta a US$ 10 a US$ 12 desde 2027. El 25 de noviembre, ABC Color publicó un comunicado de cinco organizaciones (entre ellas Itaipú Causa Nacional y el Movimiento Campesino Paraguayo) que sostiene que el costo del servicio de Itaipú no debería pasar de US$ 8,87 por kW-mes y que la tarifa de US$ 19,28 le cuesta a la ANDE US$ 389 millones solo en 2026. Piden bajar la tarifa al costo, ampliar la tarifa social y exportar a Brasil la energía sobrante a por lo menos US$ 100 por MWh; advierten que bajar la tarifa sin subir la compensación por cesión de energía reduciría el precio efectivo de exportación. Según el presidente de la ANDE, Félix Sosa, Alliana pretende viajar a Brasil este año para tratar el tema. Según 5Días (4 dic), Alliana y Lula acordaron en Montevideo que el 16 de diciembre, en Brasilia, se reunirán las Altas Partes Contratantes y los equipos técnicos para negociar la tarifa y la revisión del Anexo C. ABC Color (6 dic) informó que los gastos socioambientales de Itaipú, que forman parte del costo de la tarifa, subieron 44 % en el primer semestre, a US$ 684,4 millones. Según Última Hora (7 dic), el ingeniero Ricardo Canese pide que la tarifa sea al costo y critica la energía barata a industrias electrointensivas: la ANDE firmó en octubre un contrato a 15 años con Kuntur SA para un centro de datos en Yguazú, que pagará en promedio US$ 48,91 por MWh en 220 kV, frente a una tarifa técnica de la ANDE de US$ 44,33 por MWh. El 9 de diciembre el Senado dio acuerdo a Hugo Zárate como director general paraguayo de Itaipú (28 votos a favor, 4 en contra y 2 abstenciones) y a otros tres directores, con cuestionamientos por los fondos de la binacional en Ueno; según el senador Oscar Salomón, querían que el equipo paraguayo esté completo para la reunión bilateral del 16 de diciembre (ABC Color). El 13 de diciembre, Última Hora informó que el área técnica de la Aneel (regulador de Brasil) recomendó bajar 27,7 % la tarifa de transferencia (repasse) desde enero de 2027, de US$ 17,66 a US$ 12,76 por kW-mes, en forma provisional, por un menor costo unitario y porque Brasil ya no necesitaría comprar energía cedida por Paraguay. El ministro Marco Riquelme dijo que mientras duren las conversaciones «las condiciones quedarán iguales». El exconsejero Eduardo Viedma advirtió que un costo más bajo reduce los recursos de la binacional que financian royalties, compensaciones e inversión social (unos US$ 1.250 millones al año en el acuerdo 2024-2026). Tras la reunión del 16 de diciembre en Brasilia, Marco Riquelme, jefe del equipo negociador, informó que Paraguay propuso extender todo 2027 el entendimiento de 2024: tarifa (CUSE) de US$ 19,28 por kW-mes, contratación de potencia por la ANDE según sus necesidades y venta de energía en el mercado libre, según Última Hora (17 dic). Si se mantiene esa tarifa, Paraguay contaría con algo más de US$ 500 millones en fondos sociales; la ANEEL de Brasil, en cambio, estima que una tarifa al costo sería de US$ 12,76. Riquelme dijo que «no hay una tarifa aún» y espera un entendimiento antes de fin de año; la tarifa la aprueba el Consejo de Administración. El 18 de diciembre, el ministro Marco Riquelme, jefe del equipo negociador, dijo a Última Hora que la respuesta de Brasil llegaría «seguramente la semana que viene»; Paraguay pide mantener las condiciones de 2024 y comprar 5 % más de potencia, y advirtió que Itaipú podría empezar 2027 sin tarifa ni presupuesto. La ANEEL de Brasil estima que una tarifa al costo rondaría US$ 12. El 24 de diciembre, el ingeniero Nelson Cristaldo sostuvo en ABC Color que, si la tarifa baja a US$ 12,76, la ANDE podría cobrar 30 % menos a los hogares, porque el margen saldría sobre todo de los contratos con criptominería y centros de datos. El Gobierno mantiene su pedido de US$ 19,28 y la reunión de Brasilia terminó sin acuerdo. El 28 de diciembre, a tres días del vencimiento, no se conocía una respuesta formal de Brasil; el entendimiento de 2024 dice que desde 2027 la tarifa debe limitarse al costo de operación, y la ANEEL ya aprobó una tarifa provisional de US$ 12,76 para el mercado brasileño (Última Hora). El 29 de diciembre, a dos días del vencimiento, el ministro Marco Riquelme dijo que Paraguay seguía sin respuesta y que, si no llega, Itaipú empezará 2027 sin tarifa: cada país pagaría la que considera correcta y las diferencias se compensarían al llegar a un acuerdo. Espera las primeras reuniones en enero (Última Hora).",
    "contexto": "Itaipú vende electricidad sin competencia: la tarifa no la fija el mercado sino un acuerdo entre Paraguay y Brasil, como en un monopolio regulado. Como la deuda de construcción se terminó de pagar en 2023, una tarifa basada solo en el costo sería más baja y abarataría la energía para la ANDE, pero también reduciría los fondos que Itaipú dedica a gastos sociales: con US$ 19,28, Paraguay dispondría de algo más de US$ 500 millones en 2027, según Riquelme; con esa misma tarifa, organizaciones civiles calculan que la ANDE pierde al menos US$ 389 millones al año. No es la primera vez que falta un acuerdo: según Última Hora, Itaipú también comenzó 2024 sin tarifa y tuvo que habilitar procedimientos provisorios para pagar los primeros meses.",
    "datos": [
     [
@@ -4603,6 +4535,11 @@
     "conclusion": "El conflicto es de reparto: energía más barata o más fondos para gasto social. Empezar sin tarifa no corta la luz, pero traslada la incertidumbre a la ANDE y al Presupuesto."
    },
    "mas": [
+    [
+     "La Tribuna",
+     "https://www.latribuna.com.py/politica/2027/01/02/itaipu-inicia-el-2027-sin-acuerdo-sobre-la-tarifa/",
+     "2027-01-02"
+    ],
     [
      "Última Hora",
      "https://www.ultimahora.com/itaipu-vencio-el-plazo-de-negociacion-sin-acuerdo-y-ahora",
@@ -5591,10 +5528,15 @@
   },
   {
    "id": "soja-inundacion-logistica",
-   "fecha": "2026-12-30",
+   "fecha": "2027-01-01",
    "medio": "Revista Plus",
    "url": "https://revistaplus.com.py/2026/12/23/cosecha-de-soja-bajo-presion-lluvias-y-crecida-de-los-rios-amenazan-la-logistica/",
    "mas": [
+    [
+     "Última Hora",
+     "https://www.ultimahora.com/crecida-de-rios-paraliza-el-43-de-los-puertos-y-complica-el-comercio-exterior",
+     "2027-01-01"
+    ],
     [
      "La Nación",
      "https://www.lanacion.com.py/negocios/2026/12/30/comenzo-la-cosecha-temprana-de-soja-con-rendimientos-dispares/",
@@ -5638,9 +5580,17 @@
     "brasil",
     "argentina"
    ],
-   "resumen": "Los exportadores de granos (Capeco) advirtieron el 22 de diciembre que los daños en rutas, puentes, silos y puertos pueden trabar la salida de la nueva cosecha de soja, según Revista Plus. La cámara de industrias aceiteras (Cappro) dijo a ABC Color que hay silos aislados y puertos comprometidos, y que el peor escenario sería un bloqueo de la navegación. Los gremios piden habilitar el Puente de la Integración para camiones de carga. El 23, el Gobierno declaró la catástrofe climática por 120 días. El sector naviero advierte que la crecida podría dejar fuera de operación, total o parcialmente, a cerca del 75 % de los puertos; por ahora la navegación no tiene restricciones, según 5Días. El productor Roberto Lang explicó a ABC Rural que el cultivo está en buenas condiciones, pero el barro impide aplicar fungicidas contra la roya; entre el 80 % y el 85 % del área se cosecharía en febrero. La cosecha temprana ya empezó con resultados muy distintos: en Alto Paraná hay lotes de 3.500 kilos por hectárea y otros perdidos por completo por las enfermedades que trae la humedad (La Nación, 30 dic).",
+   "resumen": "Los exportadores de granos (Capeco) advirtieron el 22 de diciembre que los daños en rutas, puentes, silos y puertos pueden trabar la salida de la nueva cosecha de soja, según Revista Plus. La cámara de industrias aceiteras (Cappro) dijo a ABC Color que hay silos aislados y puertos comprometidos, y que el peor escenario sería un bloqueo de la navegación. Los gremios piden habilitar el Puente de la Integración para camiones de carga. El 23, el Gobierno declaró la catástrofe climática por 120 días. El sector naviero advierte que la crecida podría dejar fuera de operación, total o parcialmente, a cerca del 75 % de los puertos; por ahora la navegación no tiene restricciones, según 5Días. El productor Roberto Lang explicó a ABC Rural que el cultivo está en buenas condiciones, pero el barro impide aplicar fungicidas contra la roya; entre el 80 % y el 85 % del área se cosecharía en febrero. La cosecha temprana ya empezó con resultados muy distintos: en Alto Paraná hay lotes de 3.500 kilos por hectárea y otros perdidos por completo por las enfermedades que trae la humedad (La Nación, 30 dic). El 1 de enero, Última Hora informó, con datos de la cámara de puertos privados (Caterppa) que publicó PFL Media, que 15 de 35 terminales están paradas y otras tres operan en forma parcial; entre los puertos de granos, 11 de 18 no funcionan.",
    "contexto": "Paraguay no tiene costa marítima: gran parte de su comercio exterior sale en barcazas por los ríos Paraguay y Paraná. Cuando esa única vía falla, el costo de llevar un producto al mundo sube aunque el precio internacional no cambie. Según Cappro, la soja y sus derivados generan más del 40 % de las divisas del país, así que una demora golpea también al ingreso de dólares y a la recaudación. Además, por los mismos puertos entran combustibles e insumos para la industria. El caso muestra dos barreras al crecimiento que estudia el programa: la geografía y la infraestructura insuficiente, sumadas a la dependencia de pocos productos.",
    "datos": [
+    [
+     "15 de 35",
+     "Terminales privadas paralizadas: 43 % del total (Caterppa, Última Hora, 1 ene)"
+    ],
+    [
+     "11 de 18",
+     "Puertos de granos sin operar; sobre el río Paraguay, 10 de 12"
+    ],
     [
      "≈ 75 %",
      "Puertos que podrían quedar inoperativos, total o parcialmente (5Días)"
@@ -5743,6 +5693,10 @@
      [
       "Transportistas con rutas habilitadas",
       "Sube la demanda de fletes por los caminos y puentes que siguen abiertos."
+     ],
+     [
+      "Terminales que siguen operando",
+      "Las del río Paraná, casi todas activas, pueden recibir la carga desviada."
      ]
     ],
     "pierden": [
@@ -5759,7 +5713,7 @@
       "Menos exportaciones significan menos actividad y menos recaudación."
      ]
     ],
-    "corto": "Si la crecida coincide con la cosecha, habrá demoras y fletes más caros; la capacidad de almacenamiento amortigua parte del golpe.",
+    "corto": "Con 11 de 18 puertos de granos parados, la carga se concentra en los que siguen abiertos, sobre todo en el río Paraná: habrá demoras y fletes más caros si la crecida coincide con el grueso de la cosecha.",
     "largo": "Invertir en puentes, caminos y puertos más resistentes bajaría el costo de comerciar, pero compite por recursos con un déficit fiscal alto.",
     "supuestos": [
      "Que el río siga alto cuando empiece la cosecha",
@@ -9836,10 +9790,15 @@
   },
   {
    "id": "encaje-ueno",
-   "fecha": "2027-01-01",
+   "fecha": "2027-01-02",
    "medio": "Última Hora",
    "url": "https://www.ultimahora.com/tras-pedido-de-asoban-bcp-concede-a-bancos-liberar-fondos-para-ayudar-a-liquidez",
    "mas": [
+    [
+     "La Tribuna",
+     "https://www.latribuna.com.py/negocios/economia/2027/01/02/bcp-extiende-hasta-el-29-de-enero-medidas-de-liquidez/",
+     "2027-01-02"
+    ],
     [
      "5Días",
      "https://5dias.com.py/article/bcp-extiende-liberacin-del-encaje-legal-ante-problemas-de-liquidez-en-el-mercado-de-valores",
@@ -9855,12 +9814,16 @@
    "unidad": "macro",
    "tema": "3.5",
    "kc": "intervencion",
-   "resumen": "Desde el 13 de noviembre el BCP redujo de forma temporal, en hasta 5 puntos porcentuales, el encaje legal: en guaraníes pasa de 18 % a 13 % y en dólares a la vista y hasta 360 días, de 24 % a 20 %. Según Última Hora, el dinero liberado solo puede usarse para comprar CDA o bonos que tienen casas de bolsa y fondos de inversión, que enfrentan pedidos de rescate tras la caída de Ueno. El 1 de enero, 5Días informó que el BCP extendió la medida hasta el 29 de enero de 2027, porque siguen las dificultades para convertir en efectivo algunos títulos del mercado de valores.",
+   "resumen": "Desde el 13 de noviembre el BCP redujo de forma temporal, en hasta 5 puntos porcentuales, el encaje legal: en guaraníes pasa de 18 % a 13 % y en dólares a la vista y hasta 360 días, de 24 % a 20 %. Según Última Hora, el dinero liberado solo puede usarse para comprar CDA o bonos que tienen casas de bolsa y fondos de inversión, que enfrentan pedidos de rescate tras la caída de Ueno. El 1 de enero, 5Días informó que el BCP extendió la medida hasta el 29 de enero de 2027, porque siguen las dificultades para convertir en efectivo algunos títulos del mercado de valores. La Tribuna agregó el 2 de enero que se reglamentó cómo separar, dentro de los fondos mutuos, los activos difíciles de vender: el retiro de esa parte podrá restringirse hasta 90 días corridos, con posible prórroga.",
    "contexto": "El encaje legal es la parte de los depósitos que los bancos deben guardar sin prestar; es una herramienta de política monetaria menos conocida que la tasa de interés. Al bajarlo, los bancos tienen más dinero disponible y aumenta la liquidez. Aquí el BCP lo usa con un fin preciso: que los bancos compren títulos a los fondos y casas de bolsa, que no tienen acceso directo a préstamos del Banco Central, para que puedan devolver el dinero a los inversores que quieren salir. La medida fue un pedido de la Asociación de Bancos (Asoban) y el BCP prevé que el encaje vuelva gradualmente a su nivel hacia mediados de 2027.",
    "datos": [
     [
      "29 ene 2027",
      "Hasta cuándo los bancos podrán usar parte del encaje para comprar títulos (5Días)"
+    ],
+    [
+     "90 días",
+     "Plazo máximo inicial para restringir el retiro de la parte de un fondo con activos difíciles de vender; se puede prorrogar (La Tribuna)"
     ],
     [
      "18 % → 13 %",
@@ -9978,9 +9941,13 @@
      [
       "El BCP",
       "Si la liquidez sobra, podría presionar sobre el dólar o la inflación y luego deberá retirarla."
+     ],
+     [
+      "Inversores de fondos con activos difíciles de vender",
+      "Conservan su derecho sobre esa parte, pero pueden esperar 90 días o más para retirarla."
      ]
     ],
-    "corto": "Se alivian los pedidos de rescate en la bolsa y baja el riesgo de que los fondos vendan títulos a pérdida.",
+    "corto": "Se alivian los pedidos de rescate y baja el riesgo de que los fondos vendan títulos a pérdida, aunque una parte del dinero puede quedar trabada por hasta 90 días, con posible prórroga.",
     "largo": "Si la confianza vuelve, el encaje se restablece hacia mediados de 2027 sin efectos duraderos; si no, la medida puede necesitar prórrogas.",
     "supuestos": [
      "Que los bancos efectivamente usen el dinero para comprar títulos",
@@ -11561,7 +11528,7 @@
   },
   "2026-12-28": {
    "titulo": "El año cierra con 2,9 % de inflación, el agua en los costos e Itaipú sin tarifa",
-   "texto": "La inflación de 2026 fue de 2,9 %, la más baja desde 2020, aunque las hortalizas subieron 50,3 %. El río Paraguay siguió en niveles récord: encarece el cemento, los fletes y la llegada de combustible, y los primeros lotes de soja rinden muy distinto. El dólar saltó el martes 29 y terminó el año en G. 6.250. Itaipú empezó 2027 sin tarifa porque Brasil no respondió al pedido paraguayo, y venció la rebaja del impuesto al diésel sin que se conociera una prórroga.",
+   "texto": "La inflación de 2026 fue de 2,9 %, la más baja desde 2020, aunque las hortalizas subieron 50,3 %. El río Paraguay sigue en niveles récord: 15 de 35 terminales privadas están paradas, y eso encarece el cemento, los fletes y el combustible justo cuando empieza la cosecha de soja. El dólar saltó el martes 29 y terminó el año en G. 6.250. Itaipú empezó 2027 sin tarifa porque Brasil no respondió al pedido paraguayo, y venció la rebaja del impuesto al diésel sin que se conociera una prórroga.",
    "claves": [
     "inflacion-dic-2026",
     "itaipu-tarifa-2027",
@@ -11916,6 +11883,10 @@
     [
      "2027-01-01",
      "Extiende hasta el 29 de enero de 2027 el uso de parte del encaje legal para comprar títulos del mercado de valores (5Días)."
+    ],
+    [
+     "2027-01-02",
+     "Se conoce la regla que permite restringir hasta 90 días, con prórroga, el retiro de la parte de los fondos mutuos con activos difíciles de vender (La Tribuna)."
     ]
    ],
    "enlaces": [
@@ -12602,7 +12573,7 @@
   "nombre": "Bolsa de Valores de Asunción",
   "sigla": "BVA",
   "web": "https://www.bolsadevalores.com.py/",
-  "actualizado": "2027-01-01",
+  "actualizado": "2027-01-02",
   "que": "Es el mercado organizado donde empresas, bancos, cooperativas y el Estado consiguen financiamiento vendiendo bonos o acciones, y donde los inversores compran y venden esos títulos. Fue fundada en 1977 por la Cámara Nacional de Comercio y Servicios del Paraguay con el nombre de Bolsa de Valores y Productos de Asunción (BVPASA).",
   "por_que": "La bolsa conecta el ahorro con la inversión: el dinero de los ahorristas llega a empresas que construyen, producen o se expanden. En el flujo circular del ingreso, el ahorro es una fuga y la inversión una inyección; un mercado de valores que funciona bien ayuda a que ese ahorro vuelva a la economía como inversión.",
   "cifras": [
@@ -12908,6 +12879,10 @@
    [
     "2027-01-01",
     "El BCP extiende hasta el 29 de enero la medida que permite a los bancos usar parte del encaje para comprar títulos (5Días)."
+   ],
+   [
+    "2027-01-02",
+    "La Superintendencia de Valores reglamenta cómo separar los activos difíciles de vender dentro de los fondos mutuos; el retiro de esa parte puede restringirse hasta 90 días (La Tribuna)."
    ]
   ],
   "ib": [
@@ -13322,7 +13297,7 @@
    {
     "f": "2027-01-05",
     "t": "Asume el nuevo equipo de Lula en Brasil",
-    "d": "Paraguay no espera una respuesta sobre la tarifa de Itaipú antes de esta fecha.",
+    "d": "Alliana prevé viajar a Brasilia para la ceremonia (La Tribuna, 2 ene). Paraguay no espera una respuesta sobre la tarifa de Itaipú antes de esta fecha.",
     "tipo": "Región",
     "tema": "2.11",
     "url": "https://www.abc.com.py/economia/2027/01/01/itaipu-arranca-2027-sin-tarifa-brasil-no-respondio-y-se-pagara-de-forma-provisoria-lo-que-cada-pais-considere",
@@ -14686,6 +14661,11 @@
      "2027-01-01",
      "Contadores piden a la DNIT hasta 12 cuotas y vencimientos sin multas para afectados por Ueno y las inundaciones.",
      "dnit-ueno"
+    ],
+    [
+     "2027-01-02",
+     "Nueva regla para fondos mutuos: se podrá restringir hasta 90 días el retiro de la parte con activos difíciles de vender.",
+     "encaje-ueno"
     ]
    ]
   },
@@ -14978,6 +14958,11 @@
      "2026-12-31",
      "El MEF admite que los recursos del Tesoro crecieron menos que los gastos rígidos; un economista estima un déficit de 5 % del PIB en 2027.",
      "gasto-rigido-mef-2026"
+    ],
+    [
+     "2027-01-01",
+     "El gremio sojero informa que Alliana le ratificó que no subirá los impuestos.",
+     "reforma-impuestos-10-10-10"
     ]
    ]
   },
@@ -15342,6 +15327,11 @@
      "2027-01-01",
      "Los primeros lotes de soja rinden muy distinto: hasta 3.600 kilos por hectárea en unos y pérdida total en otros.",
      "soja-cosecha-temprana-2027"
+    ],
+    [
+     "2027-01-01",
+     "La crecida deja sin operar 11 de los 18 puertos privados de granos.",
+     "soja-inundacion-logistica"
     ]
    ]
   },
@@ -15560,6 +15550,11 @@
      "2027-01-01",
      "Las lluvias dejan rendimientos muy desiguales en la cosecha temprana de soja.",
      "soja-cosecha-temprana-2027"
+    ],
+    [
+     "2027-01-01",
+     "15 de las 35 terminales privadas de Caterppa están paradas; entre los puertos de granos, 11 de 18.",
+     "soja-inundacion-logistica"
     ]
    ]
   }
@@ -17285,11 +17280,18 @@
        "Última Hora",
        "https://www.ultimahora.com/empresarios-piden-frenar-endeudamiento-irresponsable-y-reforma-de-la-caja-fiscal",
        "2026-12-28"
+      ],
+      [
+       "Lindemar Cesca, presidente de la Asociación de Productores de Soja (APS)",
+       "Para que el Estado tenga más recursos hay que aumentar la producción y la productividad, no crear impuestos que afecten a quienes producen.",
+       "Última Hora",
+       "https://www.ultimahora.com/alliana-recibe-a-sojeros-en-la-casa-de-cartes-y-les-promete-no-aumentar-impuestos",
+       "2027-01-01"
       ]
      ]
     }
    ],
-   "decision": "El presidente Pedro Alliana descartó subir impuestos; Baruja plantea discutirlo en los primeros meses del próximo gobierno (Última Hora, 24 dic 2026).",
+   "decision": "El presidente Pedro Alliana descartó subir impuestos y, según la APS, lo ratificó ante los productores de soja el 29 de diciembre (Última Hora, 1 ene 2027); Baruja plantea discutirlo en los primeros meses del próximo gobierno.",
    "evaluar": [
     "¿Qué es más equitativo: una tasa única o tasas que suben con el ingreso?",
     "Usa la curva de Lorenz: ¿qué cambia si los impuestos son más progresivos y el gasto llega a los hogares pobres?",
@@ -17338,7 +17340,7 @@
      ]
     }
    ],
-   "decision": "Sin acuerdo: al 28 de diciembre no se conocía una respuesta formal de Brasil al pedido de mantener US$ 19,28 un año más (Última Hora).",
+   "decision": "Sin acuerdo: el entendimiento de 2024 venció el 31 de diciembre sin respuesta favorable de Brasil y cada país hará pagos provisorios según su criterio (La Tribuna, 2 ene 2027).",
    "evaluar": [
     "¿Quién paga y quién recibe con una tarifa alta? Compara a los usuarios de la ANDE con los beneficiarios del gasto social.",
     "¿Es más eficiente que el precio cubra solo el costo del servicio?",
@@ -18717,6 +18719,15 @@
     "link": "#mirada-deficit",
     "fuente": "ABC Color",
     "url": "https://www.abc.com.py/economia/2026/12/26/inundaciones-en-paraguay-colman-propone-creditos-multilaterales-y-recortes-de-gastos-por-us-300-millones/"
+   },
+   {
+    "n": "Lindemar Cesca",
+    "cargo": "Presidente de la Asociación de Productores de Soja (APS)",
+    "tipo": "Gremio empresarial",
+    "que": "Representa a productores de soja; pide que no suban los impuestos y que se invierta en infraestructura.",
+    "link": "#mirada-impuestos",
+    "fuente": "Última Hora (1 ene 2027)",
+    "url": "https://www.ultimahora.com/alliana-recibe-a-sojeros-en-la-casa-de-cartes-y-les-promete-no-aumentar-impuestos"
    }
   ],
   "instituciones": [
@@ -19225,8 +19236,8 @@
   }
  },
  "cambios": {
-  "fecha": "2027-01-01",
-  "hora": "13:35",
+  "fecha": "2027-01-02",
+  "hora": "09:41",
   "fuente": "Maxicambios (Asunción)",
   "url": "https://www.maxicambios.com.py/",
   "nota": "Precios de referencia de Maxicambios en Asunción, en guaraníes por cada unidad de moneda extranjera. Pueden variar entre casas de cambio, sucursales y a lo largo del día.",
@@ -19482,6 +19493,11 @@
      "2027-01-01",
      6000,
      6300
+    ],
+    [
+     "2027-01-02",
+     6000,
+     6300
     ]
    ],
    "ARS": [
@@ -19707,6 +19723,11 @@
     ],
     [
      "2027-01-01",
+     3.0,
+     3.7
+    ],
+    [
+     "2027-01-02",
      3.0,
      3.7
     ]
@@ -19936,6 +19957,11 @@
      "2027-01-01",
      1080,
      1150
+    ],
+    [
+     "2027-01-02",
+     1080,
+     1150
     ]
    ],
    "EUR": [
@@ -20161,6 +20187,11 @@
     ],
     [
      "2027-01-01",
+     5800,
+     6600
+    ],
+    [
+     "2027-01-02",
      5800,
      6600
     ]
@@ -22548,7 +22579,7 @@
     }
    }
   ],
-  "enlaces": "2027-01-01",
+  "enlaces": "2027-01-02",
   "reservas": "https://script.google.com/macros/s/AKfycbzXOrEyQdhJYrYTNBw5-G-DvkYBoUF6obGpfHGQMsS06-GmLXMW5z4EjEbcPj_3LqSouw/exec"
  }
 }

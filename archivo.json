@@ -1,5 +1,639 @@
 [
  {
+  "id": "fletes-inundacion-importaciones",
+  "fecha": "2026-12-30",
+  "medio": "ABC Color",
+  "url": "https://www.abc.com.py/economia/2026/12/28/inundaciones-encarecen-hasta-20-los-fletes-y-complican-el-ingreso-de-importaciones/",
+  "mas": [
+   [
+    "InfoNegocios",
+    "https://infonegocios.com.py/nota-principal/el-rio-pone-en-jaque-al-comercio-exterior-siete-puertos-inoperativos-y-riesgo-de-sobrecostos-de-hasta-20",
+    "2026-12-30"
+   ],
+   [
+    "ABC Color",
+    "https://www.abc.com.py/economia/2026/12/29/paraguay-y-argentina-acuerdan-medidas-para-aumentar-30-el-despacho-de-camiones-en-encarnacion",
+    "2026-12-29"
+   ],
+   [
+    "Revista Plus",
+    "https://revistaplus.com.py/2026/12/28/inundaciones-encarecen-hasta-20-los-fletes-de-importacion/",
+    "2026-12-28"
+   ],
+   [
+    "ABC Color",
+    "https://www.abc.com.py/economia/2026/12/27/asicofru-advierte-perdidas-superiores-a-g-10000-millones-por-trabas-en-paso-posadas-encarnacion/",
+    "2026-12-27"
+   ],
+   [
+    "La Tribuna",
+    "https://www.latribuna.com.py/negocios/economia/2026/12/28/trabas-en-frontera-amenazan-el-precio-de-los-alimentos/",
+    "2026-12-28"
+   ]
+  ],
+  "opinion": false,
+  "titulo": "Traer mercadería cuesta hasta 20 % más en flete: ¿quién paga el desvío, el importador o el consumidor?",
+  "unidad": "micro",
+  "tema": "2.3",
+  "kc": "escasez",
+  "inst": [
+   "dnit"
+  ],
+  "sector": [
+   "comercio"
+  ],
+  "mundo": [
+   "argentina"
+  ],
+  "resumen": "El cierre del paso Falcón–Clorinda obliga a desviar las cargas a Encarnación–Posadas: el flete sube entre 15 % y 20 % y la mercadería tarda casi ocho días más, según Iván Dumot, presidente del Centro de Importadores (ABC Color). El gremio dice que no piensa pasar ese costo a los precios. Los importadores de frutas y verduras, en cambio, ya calculan pérdidas de más de G. 10.000 millones en la frontera y advierten posibles nuevos aumentos. El 29 de diciembre, Paraguay y Argentina acordaron medidas para despachar cerca de 30 % más de camiones por día en Encarnación, donde la demanda de cruce se quintuplicó (ABC Color). Además, siete puertos están fuera de servicio y Pilar podría quedar como el último en operar sobre el río Paraguay (InfoNegocios).",
+  "contexto": "El flete es un costo de producción: si sube, la oferta se desplaza a la izquierda y el precio de equilibrio tiende a subir. Cuánto llega al consumidor depende del tiempo y del producto. Quien tiene depósitos llenos por las compras de fin de año puede esperar y achicar su ganancia. Quien vende tomate o pescado fresco no puede: la carga se pudre en la fila, que el domingo superaba los cinco kilómetros. Por eso el mismo desvío casi no se nota en unos productos y amenaza con faltantes en otros. Las promesas de no subir precios también tienen un límite: si el problema dura, cada empresa decide según sus costos y su competencia.",
+  "datos": [
+   [
+    "7",
+    "Puertos fuera de servicio por la crecida (InfoNegocios, 30 dic)"
+   ],
+   [
+    "+30 %",
+    "Aumento buscado en los camiones despachados por día en Encarnación (ABC Color, 29 dic)"
+   ],
+   [
+    "450 y 40",
+    "Lugares para camiones en la aduana paraguaya y en la argentina"
+   ],
+   [
+    "15 %-20 %",
+    "Aumento estimado del flete por el desvío (Centro de Importadores)"
+   ],
+   [
+    "≈ 8 días",
+    "Demora adicional de las cargas desviadas"
+   ],
+   [
+    "G. 10.000 M+",
+    "Pérdidas que estima Asicofru en el paso Posadas–Encarnación"
+   ],
+   [
+    "Más de 5 km",
+    "Fila de camiones en los accesos al puente (DNIT)"
+   ],
+   [
+    "G. 200.000",
+    "Precio desde el que se vende la caja de tomate en el Abasto, según Asicofru"
+   ],
+   [
+    "45 días",
+    "Inventario promedio de combustibles"
+   ],
+   [
+    "2.ª quincena de enero",
+    "Cuándo podrían volver a operar los puertos, según el gremio"
+   ]
+  ],
+  "clave": [
+   "15-20 %",
+   "más caro el flete de las cargas desviadas"
+  ],
+  "fig": {
+   "k": "mercado",
+   "mueve": "O",
+   "dir": -1
+  },
+  "cap": "El flete más caro sube el costo de cada unidad y desplaza la oferta (O) de productos importados a la izquierda: el precio de equilibrio tiende a subir y la cantidad, a bajar.",
+  "pasos": [
+   "La crecida cierra el paso Falcón–Clorinda",
+   "Los camiones se desvían a Encarnación–Posadas",
+   "Sube el flete y se pierden días de viaje",
+   "La oferta de productos importados se desplaza a la izquierda",
+   "Los perecederos escasean primero; el resto usa sus inventarios"
+  ],
+  "conceptos": [
+   [
+    "Costos de producción",
+    "Lo que cuesta producir o traer un bien; si suben, baja la oferta."
+   ],
+   [
+    "Traslado de costos",
+    "Parte de un aumento de costos que la empresa pasa al precio final."
+   ],
+   [
+    "Inventario",
+    "Mercadería guardada que permite seguir vendiendo cuando se corta el suministro."
+   ],
+   [
+    "Bien perecedero",
+    "Producto que se echa a perder rápido, por lo que casi no se puede almacenar."
+   ]
+  ],
+  "diagramas": [
+   "oferta-demanda",
+   "da-oa-oacp"
+  ],
+  "rel": [
+   "frutihorticolas-inundacion-importacion",
+   "soja-inundacion-logistica",
+   "cemento-inundacion"
+  ],
+  "pregunta": {
+   "q": "¿Por qué el desvío amenaza más al tomate que a los electrodomésticos?",
+   "opts": [
+    "Porque el tomate casi no se puede almacenar y los otros productos tienen inventarios altos",
+    "Porque los electrodomésticos no pagan flete",
+    "Porque la demanda de tomate se desplaza a la izquierda",
+    "Porque el Estado fija el precio de los electrodomésticos"
+   ],
+   "ok": 0,
+   "fb": "Con inventarios se puede cubrir la demanda durante semanas. Un producto perecedero depende de que lleguen cargas nuevas todo el tiempo."
+  },
+  "evaluacion": {
+   "ganan": [
+    [
+     "Productores nacionales con cosecha disponible",
+     "Compiten con menos producto importado y pueden vender a mejor precio, si logran llegar al mercado."
+    ],
+    [
+     "Transportistas que cubren la ruta larga",
+     "Los viajes son más largos y el flete se paga más caro."
+    ]
+   ],
+   "pierden": [
+    [
+     "Importadores",
+     "Pagan más flete, esperan más días y pierden mercadería en la frontera y en los puertos inundados."
+    ],
+    [
+     "Consumidores de frutas, verduras y pescado",
+     "Encuentran menos variedad y pueden pagar más."
+    ]
+   ],
+   "corto": "Los inventarios de fin de año amortiguan el golpe en la mayoría de los productos; en los perecederos la oferta cae enseguida.",
+   "largo": "Si los pasos y los puertos reabren en enero, el efecto será pasajero. Si estos cortes se repiten, convendrá tener más de una ruta y depósitos lejos de la ribera, aunque eso también cuesta.",
+   "supuestos": [
+    "Que los pasos reabran hacia fines de enero, como espera el gremio",
+    "Que los inventarios alcancen hasta entonces",
+    "Las cifras son estimaciones de los gremios, no una medición oficial"
+   ],
+   "conclusion": "Que el consumidor no pague depende menos de la voluntad de los importadores que de cuánto dure el cierre: con pocas semanas alcanza con los inventarios, pero en los alimentos frescos el ajuste ya empezó."
+  },
+  "foto": "contenedores-2"
+ },
+ {
+  "id": "gasto-rigido-mef-2026",
+  "fecha": "2026-12-31",
+  "medio": "ABC Color",
+  "url": "https://www.abc.com.py/economia/2026/12/31/balance-2026-del-mef-sepa-los-resultados-que-exhibe-y-las-cuentas-pendientes-que-deja-el-ano",
+  "mas": [
+   [
+    "MarketData",
+    "https://marketdata.com.py/noticias/catastrofe-climatica-amenaza-la-convergencia-fiscal-y-podria-elevar-el-deficit-al-5-del-pib-158112/",
+    "2026-12-31"
+   ]
+  ],
+  "titulo": "El gasto que no se puede postergar: el MEF admite que sus recursos no siguieron el ritmo de sueldos, jubilaciones y programas",
+  "unidad": "macro",
+  "tema": "3.6",
+  "kc": "eleccion",
+  "inst": [
+   "mef"
+  ],
+  "resumen": "En su rendición de cuentas de 2026, el Ministerio de Economía reconoce que los recursos del Tesoro crecieron menos que las obligaciones rígidas: sueldos, jubilaciones y programas sociales. Entre enero y noviembre, las transferencias del Tesoro sumaron G. 39,84 billones, 11,1 % más que un año antes. Para 2027, el economista Arnold Benítez estima que atender la catástrofe climática y reconstruir podría llevar el déficit a 5 % del PIB (MarketData).",
+  "contexto": "Un gasto es rígido cuando la ley o un contrato obligan a pagarlo: no se puede recortar de un mes a otro. Si los ingresos crecen poco, el ajuste cae sobre lo que sí se puede postergar, como obras, compras y mantenimiento. El MEF cuenta que fijó prioridades de pago y limitó algunos gastos, y admite compromisos sin partida presupuestaria, aunque ABC Color señala que no informa su monto ni el déficit final del año. La inundación agrega presión por los dos lados: más gasto de asistencia y reconstrucción, y menos recaudación si la economía crece menos. El 5 % es la estimación de un economista, no una proyección oficial; el Presupuesto 2027 prevé 3,9 %.",
+  "datos": [
+   [
+    "G. 39,84 bill.",
+    "Transferencias con recursos del Tesoro, ene-nov 2026 (≈ US$ 6.336 M)"
+   ],
+   [
+    "+11,1 %",
+    "Aumento frente al mismo periodo de 2025"
+   ],
+   [
+    "+93,4 %",
+    "Aumento de las transferencias que incluyen Hambre Cero y Tekoporã, hasta G. 3,63 billones"
+   ],
+   [
+    "+17,2 %",
+    "Aumento de jubilaciones y pensiones, con adultos mayores"
+   ],
+   [
+    "+52 %",
+    "Aumento de los desembolsos para medicamentos"
+   ],
+   [
+    "G. 1,78 bill.",
+    "Ajuste propuesto en el Presupuesto 2027 (≈ US$ 276 M)"
+   ],
+   [
+    "5 % del PIB",
+    "Déficit posible en 2027 según Arnold Benítez (MarketData)"
+   ],
+   [
+    "3 %-3,5 %",
+    "Crecimiento de 2027 en un escenario adverso, según Benítez"
+   ]
+  ],
+  "clave": [
+   "+11,1 %",
+   "subieron las transferencias del Tesoro entre enero y noviembre"
+  ],
+  "fig": {
+   "k": "barras",
+   "u": "% de aumento, ene-nov 2026",
+   "rows": [
+    [
+     "Hambre Cero, Tekoporã y otras",
+     93.4,
+     1
+    ],
+    [
+     "Medicamentos",
+     52
+    ],
+    [
+     "Jubilaciones y pensiones",
+     17.2
+    ],
+    [
+     "Total de transferencias",
+     11.1
+    ]
+   ]
+  },
+  "cap": "Cuánto crecieron algunos pagos del Tesoro entre enero y noviembre de 2026 frente a un año antes (MEF, vía ABC Color).",
+  "pasos": [
+   "Sueldos, jubilaciones y programas sociales crecen por ley o por compromiso",
+   "Los ingresos del Estado crecen más despacio",
+   "El Tesoro fija prioridades y posterga otros pagos",
+   "La inundación suma gastos de asistencia y reconstrucción",
+   "Para pagar todo hay que endeudarse más, recortar o recaudar más"
+  ],
+  "conceptos": [
+   [
+    "Gasto rígido",
+    "Gasto que el Estado está obligado a pagar y no puede recortar rápido."
+   ],
+   [
+    "Costo de oportunidad",
+    "Lo que se deja de hacer al elegir otra cosa: cada guaraní en un pago obligatorio no va a una obra."
+   ],
+   [
+    "Déficit fiscal",
+    "Lo que el Estado gasta por encima de lo que recauda."
+   ],
+   [
+    "Política fiscal expansiva",
+    "Más gasto público o menos impuestos para sostener la demanda agregada."
+   ]
+  ],
+  "diagramas": [
+   "politica-fiscal",
+   "da-oa-da"
+  ],
+  "rel": [
+   "deficit-2026-mef",
+   "pgn-suspendido",
+   "reforma-impuestos-10-10-10",
+   "vialeras-300m"
+  ],
+  "pregunta": {
+   "q": "Si la mayor parte del gasto público es rígida y los ingresos crecen poco, ¿qué suele recortarse primero?",
+   "opts": [
+    "Las obras y compras que se pueden postergar",
+    "Los sueldos de los funcionarios",
+    "Las jubilaciones ya otorgadas",
+    "Los intereses de la deuda"
+   ],
+   "ok": 0,
+   "fb": "Sueldos, jubilaciones e intereses son obligaciones. Lo que se puede postergar es la inversión, y ese es su costo de oportunidad: menos infraestructura en el futuro."
+  },
+  "evaluacion": {
+   "ganan": [
+    [
+     "Hogares que reciben programas sociales",
+     "Las transferencias que incluyen Hambre Cero y Tekoporã casi se duplicaron."
+    ],
+    [
+     "Jubilados y adultos mayores",
+     "Sus pagos tienen prioridad y crecieron 17,2 %."
+    ]
+   ],
+   "pierden": [
+    [
+     "Proveedores y contratistas del Estado",
+     "Cobran después cuando el dinero no alcanza."
+    ],
+    [
+     "Contribuyentes futuros",
+     "Si el déficit se cubre con deuda, pagarán los intereses."
+    ]
+   ],
+   "corto": "El gasto social sostiene el consumo de los hogares con menos ingresos, pero deja poco margen para responder a la inundación.",
+   "largo": "Si los gastos obligatorios siguen creciendo más que los ingresos, habrá menos inversión pública o más deuda.",
+   "supuestos": [
+    "Que la recaudación no se recupere con fuerza en 2027",
+    "Que la reconstrucción se pague sobre todo con fondos públicos"
+   ],
+   "conclusion": "Gastar más en una emergencia es razonable, y el gasto social protege a quienes menos tienen. El problema es de fondo: sin más ingresos o una revisión de los gastos fijos, cada emergencia se pagará con deuda."
+  },
+  "foto": "mayores-1"
+ },
+ {
+  "id": "impuesto-inmobiliario-2027",
+  "fecha": "2026-12-31",
+  "medio": "Última Hora",
+  "url": "https://www.ultimahora.com/alliana-decreta-reajuste-del-1-7-en-impuesto-inmobiliario-para-el-2027",
+  "mas": [
+   [
+    "ABC Color",
+    "https://www.abc.com.py/economia/2026/12/28/impuesto-inmobiliario-2027-preparan-nuevos-valores-fiscales-y-suspenden-tramites-catastrales/",
+    "2026-12-28"
+   ],
+   [
+    "Revista Plus",
+    "https://revistaplus.com.py/2026/12/29/impuesto-inmobiliario-2027-run-y-dnit-avanzan-en-la-actualizacion-de-los-valores-fiscales/",
+    "2026-12-29"
+   ]
+  ],
+  "opinion": false,
+  "titulo": "El impuesto inmobiliario sube 1,7 % en 2027: ¿es justo cobrar por lo que tienes?",
+  "unidad": "macro",
+  "tema": "3.4",
+  "kc": "equidad",
+  "inst": [
+   "dnit"
+  ],
+  "resumen": "El presidente Pedro Alliana decretó un ajuste de 1,7 % en los valores fiscales de los inmuebles para 2027, según Última Hora. Es la base con la que se calcula el impuesto inmobiliario y sigue a la inflación interanual previa al 1 de noviembre. En 2026 el ajuste había sido de 4,1 %. Los trámites que cambian el valor fiscal se retoman el 4 de enero (ABC Color).",
+  "contexto": "La mayoría de los impuestos cobra por lo que ganas o por lo que compras. El inmobiliario cobra por lo que tienes. Es un impuesto directo sobre la riqueza: quien tiene más propiedades, o más valiosas, paga más. Además es difícil de esquivar, porque una casa o un campo no se puede esconder ni mudar. Todo depende del valor fiscal: si está muy por debajo del precio de mercado, el impuesto recauda poco y los dueños de propiedades caras pagan menos de lo que les tocaría. El dinero lo cobran las municipalidades, que este año enfrentan además los costos de la inundación. Como el ajuste solo copia la inflación pasada, el valor fiscal casi no cambia en términos reales: no se acerca al precio de mercado. El punto débil es que hay personas con casa propia y poco ingreso, como muchos jubilados.",
+  "datos": [
+   [
+    "1,7 %",
+    "Ajuste de los valores fiscales para 2027"
+   ],
+   [
+    "4,1 %",
+    "Ajuste que se aplicó en 2026"
+   ],
+   [
+    "G. 409.391",
+    "Valor fiscal por m² de terreno en una de las zonas más caras de Asunción (antes G. 402.547)"
+   ],
+   [
+    "G. 1.690.536",
+    "Valor fiscal por m² de construcción nueva (antes G. 1.662.277)"
+   ],
+   [
+    "1 ene",
+    "Desde cuándo rigen los nuevos valores"
+   ],
+   [
+    "4 ene",
+    "Día en que se retoman los servicios catastrales (ABC Color)"
+   ]
+  ],
+  "clave": [
+   "1,7 %",
+   "suben los valores fiscales en 2027"
+  ],
+  "fig": {
+   "k": "lorenz"
+  },
+  "cap": "La riqueza suele estar más concentrada que el ingreso. Un impuesto sobre la propiedad bien calculado puede acercar la curva de Lorenz a la línea de igualdad si lo recaudado mejora servicios para todos.",
+  "pasos": [
+   "El Gobierno ajusta 1,7 % el valor fiscal de cada inmueble, según la inflación",
+   "Ese valor es la base para calcular el impuesto",
+   "Si la base sube, los dueños pagan más",
+   "Las municipalidades recaudan más para obras y servicios",
+   "La distribución mejora si el gasto llega a los barrios que más lo necesitan"
+  ],
+  "conceptos": [
+   [
+    "Impuesto directo",
+    "Se cobra sobre el ingreso o la riqueza de una persona o empresa."
+   ],
+   [
+    "Base imponible",
+    "Valor sobre el que se calcula un impuesto."
+   ],
+   [
+    "Impuesto progresivo",
+    "Quien tiene más paga un porcentaje mayor."
+   ],
+   [
+    "Riqueza",
+    "Lo que una persona posee, como casas, tierras o ahorros; no es lo mismo que el ingreso."
+   ]
+  ],
+  "diagramas": [
+   "lorenz",
+   "politica-fiscal"
+  ],
+  "rel": [
+   "reforma-impuestos-10-10-10",
+   "recaudacion-cierre-2026",
+   "inundacion-hogares-pobreza",
+   "inflacion-dic-2026"
+  ],
+  "pregunta": {
+   "q": "¿Qué diferencia al impuesto inmobiliario del IVA?",
+   "opts": [
+    "Se cobra sobre la riqueza, no sobre el consumo",
+    "Lo pagan solo las empresas exportadoras",
+    "Es un impuesto indirecto",
+    "Se cobra solo cuando compras alimentos"
+   ],
+   "ok": 0,
+   "fb": "El IVA es indirecto: lo pagas al comprar. El inmobiliario es directo y depende del valor de la propiedad que tienes."
+  },
+  "evaluacion": {
+   "ganan": [
+    [
+     "Municipalidades",
+     "Mantienen el valor real de su recaudación, aunque no la aumentan mucho."
+    ],
+    [
+     "Vecinos de barrios con pocos servicios",
+     "Se benefician si ese dinero se gasta en obras y drenajes."
+    ]
+   ],
+   "pierden": [
+    [
+     "Dueños de muchas propiedades",
+     "Pagan algo más, en proporción al valor fiscal de lo que tienen."
+    ],
+    [
+     "Propietarios con poco ingreso",
+     "Pueden tener una casa valiosa y no tener efectivo para pagar."
+    ]
+   ],
+   "corto": "La boleta sube poco en guaraníes y casi nada en términos reales, porque el ajuste solo sigue a la inflación.",
+   "largo": "Con valores cercanos a los del mercado, el impuesto desalienta tener tierra ociosa a la espera de que suba de precio y financia servicios locales.",
+   "supuestos": [
+    "Que los valores fiscales estén por debajo de los del mercado, algo que los artículos no miden",
+    "Que las municipalidades cobren y gasten bien",
+    "Que haya alivios para quienes tienen poco ingreso"
+   ],
+   "conclusion": "Es uno de los impuestos con mejor argumento de equidad y difícil de evadir, pero solo funciona si el valor fiscal es realista, se protege a los propietarios de bajos ingresos y los vecinos ven en qué se gasta."
+  },
+  "foto": "casa-2"
+ },
+ {
+  "id": "exportaciones-cinco-mercados",
+  "fecha": "2026-12-31",
+  "medio": "InfoNegocios",
+  "url": "https://infonegocios.com.py/y-ademas/cinco-mercados-concentran-el-78-4-de-las-exportaciones-registradas-de-paraguay-donde-estan-las-oportunidades",
+  "titulo": "Cinco países compran el 78,4 % de lo que Paraguay exporta: el riesgo de depender de pocos clientes",
+  "unidad": "global",
+  "tema": "4.9",
+  "kc": "interdependencia",
+  "sector": [
+   "comercio",
+   "agro"
+  ],
+  "mundo": [
+   "argentina",
+   "brasil"
+  ],
+  "resumen": "Argentina, Brasil, Chile, Estados Unidos e Israel compraron el 78,4 % de las exportaciones registradas de Paraguay entre enero y noviembre de 2026: US$ 9.674,1 millones de US$ 12.347,1 millones, según datos del BCP que publica InfoNegocios. Solo Argentina se lleva el 35,2 %, y dos tercios de eso son semillas de soja. Un camión puede tardar más de una semana en cruzar la frontera con Brasil, según la Cámara de Comercio Paraguay Brasil.",
+  "contexto": "La concentración tiene dos caras. Vender a vecinos baja el costo de transporte y aprovecha la cercanía. Pero si uno de esos países entra en recesión, cambia una regla o cierra un paso, el golpe a los ingresos es grande. También hay concentración de productos: soja hacia Argentina, electricidad hacia Brasil, carne hacia Chile, Estados Unidos e Israel. Son en su mayoría bienes primarios, cuyos precios cambian mucho en el mercado mundial, y por eso la dependencia de ellos se estudia como un obstáculo para el desarrollo. La maquila muestra otra vía: exporta manufacturas a Brasil y fue de lo que más creció, según la cámara.",
+  "datos": [
+   [
+    "78,4 %",
+    "Parte de cinco países en las exportaciones registradas, ene-nov 2026"
+   ],
+   [
+    "US$ 4.339,9 M",
+    "Argentina (35,2 %); US$ 2.929,9 M son semillas de soja"
+   ],
+   [
+    "US$ 3.442,4 M",
+    "Brasil (27,9 %); US$ 772,9 M son energía eléctrica"
+   ],
+   [
+    "US$ 825,1 M",
+    "Chile (6,7 %); US$ 548,2 M son carne bovina"
+   ],
+   [
+    "US$ 717,5 M",
+    "Estados Unidos (5,8 %)"
+   ],
+   [
+    "US$ 349,2 M",
+    "Israel (2,8 %)"
+   ],
+   [
+    "> 1 semana",
+    "Lo que tarda un camión en cruzar entre Paraguay y Brasil, según Fabio Fustagno"
+   ]
+  ],
+  "clave": [
+   "78,4 %",
+   "de las exportaciones registradas va a cinco países"
+  ],
+  "fig": {
+   "k": "barras",
+   "u": "US$ millones, enero a noviembre de 2026",
+   "rows": [
+    [
+     "Argentina",
+     4339.9,
+     1
+    ],
+    [
+     "Brasil",
+     3442.4
+    ],
+    [
+     "Chile",
+     825.1
+    ],
+    [
+     "Estados Unidos",
+     717.5
+    ],
+    [
+     "Israel",
+     349.2
+    ]
+   ]
+  },
+  "cap": "Los cinco principales destinos de las exportaciones registradas de Paraguay (BCP, vía InfoNegocios).",
+  "pasos": [
+   "Paraguay vende sobre todo soja, energía y carne",
+   "Cinco países compran casi cuatro de cada cinco dólares exportados",
+   "Si baja la demanda o el precio en uno de ellos, caen los ingresos por exportación",
+   "Entran menos dólares y se resienten el empleo y la recaudación",
+   "Sumar mercados y productos con más industria reduce ese riesgo"
+  ],
+  "conceptos": [
+   [
+    "Concentración de exportaciones",
+    "Depender de pocos compradores o de pocos productos."
+   ],
+   [
+    "Diversificación",
+    "Repartir las ventas entre más países y productos para reducir el riesgo."
+   ],
+   [
+    "Bienes primarios",
+    "Productos del campo o de la naturaleza con poca transformación."
+   ],
+   [
+    "Términos de intercambio",
+    "Relación entre los precios de lo que se exporta y los de lo que se importa."
+   ]
+  ],
+  "diagramas": [
+   "exportaciones",
+   "da-oa-da"
+  ],
+  "rel": [
+   "importaciones-origen-2026",
+   "alimentos-bebidas-valor-agregado",
+   "nuevos-destinos-rediex",
+   "maquila-nov-2026"
+  ],
+  "pregunta": {
+   "q": "¿Por qué es un riesgo que cinco países compren casi el 80 % de las exportaciones?",
+   "opts": [
+    "Porque un problema en uno solo de ellos reduce mucho los ingresos del país",
+    "Porque impide que el país importe",
+    "Porque obliga a vender siempre más barato",
+    "Porque el comercio con vecinos no genera dólares"
+   ],
+   "ok": 0,
+   "fb": "Con pocos clientes, una recesión, un arancel o un cierre de frontera en uno de ellos pesa mucho sobre el total. Diversificar reparte ese riesgo."
+  },
+  "evaluacion": {
+   "ganan": [
+    [
+     "Exportadores de soja, energía y carne",
+     "Tienen compradores grandes y, en varios casos, cercanos."
+    ],
+    [
+     "Industrias de maquila",
+     "La cercanía con Brasil les permite sumarse a sus cadenas de producción."
+    ]
+   ],
+   "pierden": [
+    [
+     "Empresas que esperan en la frontera",
+     "Cada día de demora encarece el flete."
+    ],
+    [
+     "Productores pequeños de otros rubros",
+     "Les cuesta más llegar a mercados nuevos."
+    ]
+   ],
+   "corto": "Las ventas siguen dependiendo de la cosecha de soja y de que los pasos de frontera funcionen.",
+   "largo": "Más industria y más destinos harían más estables los ingresos; lograrlo lleva años de inversión y de acuerdos sanitarios y comerciales.",
+   "supuestos": [
+    "Que Argentina siga comprando soja paraguaya para industrializarla",
+    "Que los datos registrados reflejen bien el total: no incluyen todas las ventas de frontera"
+   ],
+   "conclusion": "Concentrarse en lo que se produce bien y venderlo cerca es eficiente, pero deja al país expuesto. No se trata de vender menos a los vecinos, sino de sumar otros compradores y productos con más valor."
+  },
+  "foto": "contenedores-2"
+ },
+ {
   "id": "costo-vida-nueve-anos",
   "fecha": "2026-12-30",
   "medio": "Revista Plus",
