@@ -1524,165 +1524,6 @@
    "foto": "boveda-1"
   },
   {
-   "id": "cateura-lixiviados",
-   "fecha": "2026-12-31",
-   "medio": "ABC Color",
-   "url": "https://www.abc.com.py/nacionales/2026/12/30/cateura-una-gestion-ambiental-iniciada-en-2022-sigue-sin-concretarse/",
-   "mas": [
-    [
-     "ABC Color",
-     "https://www.abc.com.py/nacionales/2026/12/31/el-rio-paraguay-llega-a-939-metros-en-asuncion-en-el-amanecer-del-ultimo-dia-del-2026/",
-     "2026-12-31"
-    ],
-    [
-     "ABC Color",
-     "https://www.abc.com.py/nacionales/2026/12/30/junta-de-asuncion-urge-ayuda-internacional-ante-inminente-catastrofe-ambiental-en-cateura/",
-     "2026-12-30"
-    ],
-    [
-     "ABC Color",
-     "https://www.abc.com.py/nacionales/2026/12/30/cierre-temporal-de-cateura-deja-sin-trabajo-a-450-gancheros-municipalidad-ya-trabaja-en-plan-de-salvataje/",
-     "2026-12-30"
-    ],
-    [
-     "Última Hora",
-     "https://www.ultimahora.com/cateura-bajo-la-lupa-por-la-crecida-por-que-es-peligrosa-su-pileta-de-lixiviados",
-     "2026-12-30"
-    ],
-    [
-     "El Nacional",
-     "https://elnacional.com.py/nacionales/cateura-metro-desastre-n117458",
-     "2026-12-29"
-    ]
-   ],
-   "opinion": false,
-   "titulo": "Cateura y el líquido de la basura: ¿quién paga si el río llega a la pileta?",
-   "unidad": "micro",
-   "tema": "2.8",
-   "kc": "sostenibilidad",
-   "resumen": "El río Paraguay llegó a 9,39 metros en Asunción y la Municipalidad eleva el muro que protege la pileta de lixiviados de Cateura, el líquido contaminante que suelta la basura al descomponerse. Las notas consultadas, hasta el 31 de diciembre, no informan un derrame confirmado de esa pileta; un concejal sostiene que otra vecina, con aguas cloacales y de lluvia, ya está bajo agua. La consultoría ambiental para cerrar el vertedero, de G. 290 millones, se tramita desde 2022 y volvió a quedar pendiente por falta de quórum en la Junta Municipal, según ABC Color.",
-   "contexto": "Quien saca su basura paga, como mucho, la recolección. El riesgo de contaminar el río no aparece en esa cuenta: lo cargan los vecinos de la costa, los peces y las ciudades que están aguas abajo. Eso es una externalidad negativa, y aquí tiene además un problema de tiempo: la basura se acumuló durante décadas y el costo puede llegar ahora. Prevenir es poco visible y por eso se posterga, aunque una emergencia suele salir más cara. También hay dudas sobre cuánto daño haría un derrame: especialistas de la UNA dijeron a Última Hora que no hay análisis recientes de ese líquido. Mientras tanto, unos 450 gancheros, que viven de reciclar, se quedaron sin trabajo por la inundación de la planta.",
-   "datos": [
-    [
-     "G. 290.416.667",
-     "Consultoría ambiental adjudicada para el cierre de Cateura, sin aprobar"
-    ],
-    [
-     "16 de 24",
-     "Votos que hacían falta en la Junta Municipal para aprobarla"
-    ],
-    [
-     "9,39 m",
-     "Río Paraguay en Asunción el 31 de diciembre (9,01 m fue el máximo de 1983)"
-    ],
-    [
-     "65,5",
-     "Cota, en metros, a la que se eleva el muro de la pileta"
-    ],
-    [
-     "≈ 1,5 m",
-     "Margen que quedaría si el río llegara a 9,95 m, según la Municipalidad"
-    ],
-    [
-     "450",
-     "Gancheros sin trabajo, según la Municipalidad"
-    ],
-    [
-     "20 ene",
-     "Fecha en que la Junta retoma sus sesiones y podría tratar el tema"
-    ]
-   ],
-   "clave": [
-    "G. 290 M",
-    "cuesta el estudio ambiental que Cateura espera desde 2022"
-   ],
-   "fig": {
-    "k": "externalidad",
-    "t": 0
-   },
-   "cap": "El costo social (CMS) está por encima del costo privado (CMP): quien genera basura no paga el riesgo que deja en el río. Por eso se genera más basura, y se la trata menos, de lo que conviene a la sociedad.",
-   "pasos": [
-    "La ciudad acumula basura durante décadas y no paga todo su costo",
-    "Al descomponerse, la basura suelta un líquido contaminante que se guarda en una pileta",
-    "El estudio para cerrar y tratar el sitio se demora desde 2022",
-    "La crecida récord obliga a reforzar el muro de urgencia",
-    "Si el líquido llega al río, el daño lo pagan terceros; si no llega, el riesgo sigue hasta la próxima crecida"
-   ],
-   "conceptos": [
-    [
-     "Externalidad negativa",
-     "Costo que una actividad deja a personas que no participan en ella."
-    ],
-    [
-     "Lixiviado",
-     "Líquido contaminante que se forma cuando el agua atraviesa la basura."
-    ],
-    [
-     "Costo marginal social",
-     "El costo privado más el costo que recae en terceros."
-    ],
-    [
-     "Pasivo ambiental",
-     "Daño o riesgo acumulado que alguien tendrá que pagar en el futuro."
-    ]
-   ],
-   "diagramas": [
-    "externalidad",
-    "oferta-demanda"
-   ],
-   "rel": [
-    "derrame-rio-astillero",
-    "inundacion-hogares-pobreza",
-    "inundacion-empleo-expuesto"
-   ],
-   "pregunta": {
-    "q": "¿Por qué el riesgo de la pileta de Cateura es una externalidad negativa?",
-    "opts": [
-     "Porque el posible daño recae en personas que no están incluidas en el precio de tirar la basura",
-     "Porque la Municipalidad gasta dinero en arena y maquinaria",
-     "Porque el río Paraguay subió más que en 1983",
-     "Porque reciclar basura no genera ingresos"
-    ],
-    "ok": 0,
-    "fb": "La clave es quién paga: el costo de contaminar el río recae en los vecinos, la pesca y las ciudades aguas abajo, y no en quienes generaron la basura."
-   },
-   "evaluacion": {
-    "ganan": [
-     [
-      "Vecinos de la costa y usuarios del río",
-      "Si el muro resiste y el cierre avanza, bajan el riesgo de contaminación y sus costos de salud."
-     ],
-     [
-      "Generaciones futuras",
-      "Tratar el lixiviado evita heredarles un riesgo que se repite en cada crecida."
-     ]
-    ],
-    "pierden": [
-     [
-      "Gancheros",
-      "Unos 450 perdieron su ingreso y, según la Municipalidad, viven en albergues."
-     ],
-     [
-      "Contribuyentes de Asunción",
-      "Pagan la emergencia y pagarán el cierre, aunque parte de la basura sea de hace décadas."
-     ],
-     [
-      "Poblaciones aguas abajo",
-      "Cargarían con parte del daño de un derrame sin haber decidido nada."
-     ]
-    ],
-    "corto": "Lo urgente es el muro, bajar el nivel de la pileta y ayudar a las familias. El refuerzo reduce el riesgo, pero no elimina el líquido.",
-    "largo": "Hace falta el cierre definitivo y una planta que trate el lixiviado. Un especialista advierte que trasladarlo costaría millones de dólares. Cobrar según la basura que genera cada uno reduciría el problema, aunque puede pesar más en los hogares pobres y fomentar vertederos clandestinos.",
-    "supuestos": [
-     "Que el muro resista mientras el río siga alto",
-     "Que se analice el líquido para saber cuánto daño haría",
-     "Que la consultoría se apruebe y se cumpla"
-    ],
-    "conclusion": "Reforzar el muro era necesario, pero solo compra tiempo. La solución de fondo es tratar el líquido y cerrar bien el sitio; lo difícil es repartir el costo entre los vecinos de hoy, el Estado y quienes generaron la basura durante años."
-   },
-   "foto": "inundacion-2"
-  },
-  {
    "id": "inflacion-dic-2026",
    "fecha": "2026-12-30",
    "medio": "Última Hora",
@@ -7970,23 +7811,27 @@
   },
   {
    "id": "isc-diesel",
-   "fecha": "2026-12-31",
+   "fecha": "2027-01-02",
    "medio": "Última Hora",
    "url": "https://www.ultimahora.com/experto-preve-mayores-bajas-en-el-precio-de-los-combustibles",
-   "titulo": "Vence la rebaja del impuesto al diésel: Petropar no sube por ahora, los privados advierten que repondrían G. 600",
+   "titulo": "El Gobierno prorroga hasta el 15 de enero la rebaja del impuesto al diésel y busca evitar una suba de G. 600",
    "unidad": "micro",
    "tema": "2.8",
    "kc": "intervencion",
-   "resumen": "La tasa de 0 % del impuesto selectivo (ISC) al diésel común regía hasta el 31 de diciembre y, al cierre de ese día, no se conocía una prórroga. Petropar dijo que no cambiará sus precios por ahora; desde los emblemas privados, el empresario Miguel Velázquez advirtió que, sin prórroga, tendrán que reponer los G. 600 por litro que habían bajado (ABC Color). Cómo fue la rebaja: Un decreto del presidente Pedro Alliana redujo 50 % el impuesto selectivo al consumo (ISC) del diésel hasta el 31 de diciembre de 2026. Desde el 13 de noviembre Petropar bajó G. 300 por litro el diésel común y sus tres naftas, y los emblemas privados anunciaron que acompañarán la rebaja. Petropar dice que mantendrá los nuevos precios al menos hasta mediados o fines de enero de 2027. Los gremios de transporte consideran insuficiente la rebaja: reclaman G. 2.500 menos por litro y anunciaron una movilización por tiempo indefinido, según Última Hora. El 16 de noviembre seguía el paro con cierres intermitentes de rutas: más de 100 camioneros y volqueteros, según su vocero Miguel Sanabria, que calificó la rebaja de G. 300 como «una burla» y dio plazo al Gobierno hasta fin de semana. El 1 de diciembre, el presidente Alliana anunció una segunda rebaja de G. 300 por litro en los dos diésel de Petropar: el Mbareté pasa de G. 11.395 a G. 11.095 y el común queda en unos G. 8.685, según Última Hora. Con esto, el diésel acumula G. 600 menos por litro. Petropar dice que el diésel importado seguía por encima de US$ 1.100 por metro cúbico y que las rebajas se harán mientras lo permitan los precios internacionales y el dólar. El 3 de diciembre, Copetrol y Petrobras se sumaron a Shell y bajaron su diésel común a unos G. 8.690 por litro, según Última Hora, que recuerda que en 2026 hubo seis subas y que el gasoil llegó a encarecerse más de 40 % en algunos casos. La Federación de Camioneros del Interior atribuye la última rebaja a la menor base imponible del ISC (de G. 3.777 a G. 1.888, con una alícuota de 18 %) y estima que eliminar el ISC del diésel común costaría unos US$ 40 millones al año. Además, Petropar aplica un descuento temporal de G. 500 por litro en sus naftas del 4 al 6 de diciembre en estaciones adheridas, sin que se aclarara cómo se financia (ABC Color). El 4 y 5 de diciembre se sumaron los privados con promociones: Petrobras ofrece 40 % de descuento pagando con su aplicación (la nafta Super 97 pasa de G. 9.190 a G. 5.514), y Shell y Copetrol, reintegros de 25 % con tarjetas de un banco; según el gremio Apesa, las estaciones que no acompañan pierden ventas (Última Hora). Según ABC Color (7 dic), el Decreto 7298 del 1 de diciembre llevó a 0 % el ISC del diésel común hasta el 31 de diciembre; la primera medida había reducido a la mitad la base imponible (de G. 3.777,78 a G. 1.888,89 por litro, con una tasa de 18 %), y el impuesto había pasado de G. 680 a G. 340 por litro. El titular de la DNIT, Óscar Orué, estima que el Estado dejará de recaudar al menos US$ 7 millones por la nueva rebaja, que se suman a US$ 9 millones de la primera: unos US$ 16 millones en 2026, con el déficit por encima del tope legal. El diésel común de Petropar pasó de G. 8.985 a G. 8.695.",
+   "resumen": "El Gobierno prorrogó hasta el 15 de enero de 2027 la tasa de 0 % del impuesto selectivo (ISC) al diésel común, que había vencido el 31 de diciembre. El decreto lleva fecha del 30 de diciembre, pero se conoció después. Los emblemas privados habían advertido que, sin prórroga, repondrían los G. 600 por litro que habían bajado (ABC Color). Cómo fue la rebaja: Un decreto del presidente Pedro Alliana redujo 50 % el impuesto selectivo al consumo (ISC) del diésel hasta el 31 de diciembre de 2026. Desde el 13 de noviembre Petropar bajó G. 300 por litro el diésel común y sus tres naftas, y los emblemas privados anunciaron que acompañarán la rebaja. Petropar dice que mantendrá los nuevos precios al menos hasta mediados o fines de enero de 2027. Los gremios de transporte consideran insuficiente la rebaja: reclaman G. 2.500 menos por litro y anunciaron una movilización por tiempo indefinido, según Última Hora. El 16 de noviembre seguía el paro con cierres intermitentes de rutas: más de 100 camioneros y volqueteros, según su vocero Miguel Sanabria, que calificó la rebaja de G. 300 como «una burla» y dio plazo al Gobierno hasta fin de semana. El 1 de diciembre, el presidente Alliana anunció una segunda rebaja de G. 300 por litro en los dos diésel de Petropar: el Mbareté pasa de G. 11.395 a G. 11.095 y el común queda en unos G. 8.685, según Última Hora. Con esto, el diésel acumula G. 600 menos por litro. Petropar dice que el diésel importado seguía por encima de US$ 1.100 por metro cúbico y que las rebajas se harán mientras lo permitan los precios internacionales y el dólar. El 3 de diciembre, Copetrol y Petrobras se sumaron a Shell y bajaron su diésel común a unos G. 8.690 por litro, según Última Hora, que recuerda que en 2026 hubo seis subas y que el gasoil llegó a encarecerse más de 40 % en algunos casos. La Federación de Camioneros del Interior atribuye la última rebaja a la menor base imponible del ISC (de G. 3.777 a G. 1.888, con una alícuota de 18 %) y estima que eliminar el ISC del diésel común costaría unos US$ 40 millones al año. Además, Petropar aplica un descuento temporal de G. 500 por litro en sus naftas del 4 al 6 de diciembre en estaciones adheridas, sin que se aclarara cómo se financia (ABC Color). El 4 y 5 de diciembre se sumaron los privados con promociones: Petrobras ofrece 40 % de descuento pagando con su aplicación (la nafta Super 97 pasa de G. 9.190 a G. 5.514), y Shell y Copetrol, reintegros de 25 % con tarjetas de un banco; según el gremio Apesa, las estaciones que no acompañan pierden ventas (Última Hora). Según ABC Color (7 dic), el Decreto 7298 del 1 de diciembre llevó a 0 % el ISC del diésel común hasta el 31 de diciembre; la primera medida había reducido a la mitad la base imponible (de G. 3.777,78 a G. 1.888,89 por litro, con una tasa de 18 %), y el impuesto había pasado de G. 680 a G. 340 por litro. El titular de la DNIT, Óscar Orué, estima que el Estado dejará de recaudar al menos US$ 7 millones por la nueva rebaja, que se suman a US$ 9 millones de la primera: unos US$ 16 millones en 2026, con el déficit por encima del tope legal. El diésel común de Petropar pasó de G. 8.985 a G. 8.695.",
    "contexto": "Un impuesto indirecto como el ISC sube el costo de vender cada litro y desplaza la oferta hacia arriba; al reducirlo, la oferta baja y el precio cae. Según el especialista Victorio Oxilia Dávalos, la medida es una transferencia del bolsillo del MEF a los consumidores: el Estado recauda menos. En las naftas, la baja vino sobre todo del petróleo más barato; en el diésel, que volvió a subir en el mercado internacional, fue necesario recortar el impuesto. El experto advierte que, si los privados no trasladan la rebaja al precio, la transferencia iría a las empresas y no a los consumidores.",
    "datos": [
     [
+     "15 ene 2027",
+     "Hasta cuándo rige ahora la tasa de 0 % del ISC al diésel común (ABC Color, 2 ene)"
+    ],
+    [
      "G. 600",
-     "Por litro que repondrían los privados si no se prorroga la rebaja (ABC Color, 31 dic)"
+     "Por litro que los privados advertían que repondrían si no había prórroga"
     ],
     [
      "G. 8.685",
-     "Diésel común de Petropar al cierre del año; en los privados, entre G. 8.680 y G. 8.690"
+     "Diésel común de Petropar al 1 de enero (La Nación)"
     ],
     [
      "US$ 16 M",
@@ -8124,12 +7969,12 @@
       "Un combustible más barato no ayuda a reducir el consumo y la contaminación (externalidad negativa)."
      ]
     ],
-    "corto": "Petropar mantiene sus precios por ahora; en los privados el precio depende de que el Gobierno prorrogue la rebaja.",
-    "largo": "Si el impuesto vuelve, sube el costo por litro y parte de esa suba llega al surtidor; si la rebaja se prorroga, el costo fiscal crece.",
+    "corto": "Con la prórroga, el impuesto sigue en 0 % hasta el 15 de enero y se aleja, por ahora, una suba en los surtidores.",
+    "largo": "Si el impuesto vuelve después del 15 de enero, sube el costo por litro y parte de esa suba llega al surtidor; si la rebaja se prorroga otra vez, el costo fiscal crece.",
     "supuestos": [
      "Que los emblemas privados trasladen al precio tanto las bajas como las subas del impuesto",
      "Que el petróleo y los fletes no cambien mucho",
-     "Que no se conozca una prórroga en los primeros días de enero"
+     "Que no se conozca otra prórroga antes del 15 de enero"
     ],
     "conclusion": "Es un alivio rápido para los consumidores en plena crisis, pero tiene un costo fiscal y va en contra de corregir la externalidad de los combustibles; su efecto real depende del traslado a los precios."
    },
@@ -8183,6 +8028,16 @@
      "ABC Color",
      "https://www.abc.com.py/economia/2026/12/31/hoy-vence-la-exoneracion-del-isc-al-gasoil-comun-subira-el-precio-del-combustible-que-mueve-la-economia",
      "2026-12-31"
+    ],
+    [
+     "ABC Color",
+     "https://www.abc.com.py/economia/2027/01/02/combustibles-gobierno-prorroga-la-exoneracion-del-isc-al-gasoil-hasta-cuando-regira/",
+     "2027-01-02"
+    ],
+    [
+     "La Nación",
+     "https://www.lanacion.com.py/negocios/2027/01/01/alliana-extiende-el-plazo-de-recorte-en-el-isc-para-mantener-el-precio-del-gasoil/",
+     "2027-01-01"
     ]
    ],
    "foto": "nafta-1"
@@ -9964,6 +9819,179 @@
     "comercio"
    ],
    "foto": "bolsa-1"
+  },
+  {
+   "id": "cateura-lixiviados",
+   "fecha": "2027-01-02",
+   "medio": "ABC Color",
+   "url": "https://www.abc.com.py/nacionales/2026/12/30/cateura-una-gestion-ambiental-iniciada-en-2022-sigue-sin-concretarse/",
+   "mas": [
+    [
+     "ABC Color",
+     "https://www.abc.com.py/nacionales/2026/12/31/el-rio-paraguay-llega-a-939-metros-en-asuncion-en-el-amanecer-del-ultimo-dia-del-2026/",
+     "2026-12-31"
+    ],
+    [
+     "ABC Color",
+     "https://www.abc.com.py/nacionales/2026/12/30/junta-de-asuncion-urge-ayuda-internacional-ante-inminente-catastrofe-ambiental-en-cateura/",
+     "2026-12-30"
+    ],
+    [
+     "ABC Color",
+     "https://www.abc.com.py/nacionales/2026/12/30/cierre-temporal-de-cateura-deja-sin-trabajo-a-450-gancheros-municipalidad-ya-trabaja-en-plan-de-salvataje/",
+     "2026-12-30"
+    ],
+    [
+     "Última Hora",
+     "https://www.ultimahora.com/cateura-bajo-la-lupa-por-la-crecida-por-que-es-peligrosa-su-pileta-de-lixiviados",
+     "2026-12-30"
+    ],
+    [
+     "El Nacional",
+     "https://elnacional.com.py/nacionales/cateura-metro-desastre-n117458",
+     "2026-12-29"
+    ],
+    [
+     "ABC Color",
+     "https://www.abc.com.py/nacionales/2027/01/02/rio-paraguay-amanecio-con-944-metros-en-asuncion-y-sigue-marcando-nuevos-records/",
+     "2027-01-02"
+    ],
+    [
+     "Última Hora",
+     "https://www.ultimahora.com/cateura-comuna-solicita-analisis-de-lixiviados-para-saber-si-puede-tratarse-y-liberarse-al-rio",
+     "2026-12-31"
+    ]
+   ],
+   "opinion": false,
+   "titulo": "Cateura y el líquido de la basura: ¿quién paga si el río llega a la pileta?",
+   "unidad": "micro",
+   "tema": "2.8",
+   "kc": "sostenibilidad",
+   "resumen": "El río Paraguay llegó a 9,44 metros en Asunción el 2 de enero y la Municipalidad eleva el muro que protege la pileta de lixiviados de Cateura, el líquido contaminante que suelta la basura al descomponerse. El 31 de diciembre la Municipalidad dijo que el agua seguía a unos 2 metros del borde de la pileta (Última Hora), y las notas consultadas no informan un derrame confirmado; un concejal sostiene que otra vecina, con aguas cloacales y de lluvia, ya está bajo agua. La consultoría ambiental para cerrar el vertedero, de G. 290 millones, se tramita desde 2022 y volvió a quedar pendiente por falta de quórum en la Junta Municipal, según ABC Color.",
+   "contexto": "Quien saca su basura paga, como mucho, la recolección. El riesgo de contaminar el río no aparece en esa cuenta: lo cargan los vecinos de la costa, los peces y las ciudades que están aguas abajo. Eso es una externalidad negativa, y aquí tiene además un problema de tiempo: la basura se acumuló durante décadas y el costo puede llegar ahora. Prevenir es poco visible y por eso se posterga, aunque una emergencia suele salir más cara. También hay dudas sobre cuánto daño haría un derrame: especialistas de la UNA dijeron a Última Hora que no hay análisis recientes de ese líquido. Mientras tanto, unos 450 gancheros, que viven de reciclar, se quedaron sin trabajo por la inundación de la planta.",
+   "datos": [
+    [
+     "G. 290.416.667",
+     "Consultoría ambiental adjudicada para el cierre de Cateura, sin aprobar"
+    ],
+    [
+     "16 de 24",
+     "Votos que hacían falta en la Junta Municipal para aprobarla"
+    ],
+    [
+     "9,44 m",
+     "Río Paraguay en Asunción el 2 de enero (9,01 m fue el máximo de 1983)"
+    ],
+    [
+     "2 a 2,20 m",
+     "Distancia entre el río y el borde de la pileta, según la Municipalidad (Última Hora, 31 dic)"
+    ],
+    [
+     "65,5",
+     "Cota, en metros, a la que se eleva el muro de la pileta"
+    ],
+    [
+     "≈ 1,5 m",
+     "Margen que quedaría si el río llegara a 9,95 m, según la Municipalidad"
+    ],
+    [
+     "450",
+     "Gancheros sin trabajo, según la Municipalidad"
+    ],
+    [
+     "20 ene",
+     "Fecha en que la Junta retoma sus sesiones y podría tratar el tema"
+    ]
+   ],
+   "clave": [
+    "G. 290 M",
+    "cuesta el estudio ambiental que Cateura espera desde 2022"
+   ],
+   "fig": {
+    "k": "externalidad",
+    "t": 0
+   },
+   "cap": "El costo social (CMS) está por encima del costo privado (CMP): quien genera basura no paga el riesgo que deja en el río. Por eso se genera más basura, y se la trata menos, de lo que conviene a la sociedad.",
+   "pasos": [
+    "La ciudad acumula basura durante décadas y no paga todo su costo",
+    "Al descomponerse, la basura suelta un líquido contaminante que se guarda en una pileta",
+    "El estudio para cerrar y tratar el sitio se demora desde 2022",
+    "La crecida récord obliga a reforzar el muro de urgencia",
+    "Si el líquido llega al río, el daño lo pagan terceros; si no llega, el riesgo sigue hasta la próxima crecida"
+   ],
+   "conceptos": [
+    [
+     "Externalidad negativa",
+     "Costo que una actividad deja a personas que no participan en ella."
+    ],
+    [
+     "Lixiviado",
+     "Líquido contaminante que se forma cuando el agua atraviesa la basura."
+    ],
+    [
+     "Costo marginal social",
+     "El costo privado más el costo que recae en terceros."
+    ],
+    [
+     "Pasivo ambiental",
+     "Daño o riesgo acumulado que alguien tendrá que pagar en el futuro."
+    ]
+   ],
+   "diagramas": [
+    "externalidad",
+    "oferta-demanda"
+   ],
+   "rel": [
+    "derrame-rio-astillero",
+    "inundacion-hogares-pobreza",
+    "inundacion-empleo-expuesto"
+   ],
+   "pregunta": {
+    "q": "¿Por qué el riesgo de la pileta de Cateura es una externalidad negativa?",
+    "opts": [
+     "Porque el posible daño recae en personas que no están incluidas en el precio de tirar la basura",
+     "Porque la Municipalidad gasta dinero en arena y maquinaria",
+     "Porque el río Paraguay subió más que en 1983",
+     "Porque reciclar basura no genera ingresos"
+    ],
+    "ok": 0,
+    "fb": "La clave es quién paga: el costo de contaminar el río recae en los vecinos, la pesca y las ciudades aguas abajo, y no en quienes generaron la basura."
+   },
+   "evaluacion": {
+    "ganan": [
+     [
+      "Vecinos de la costa y usuarios del río",
+      "Si el muro resiste y el cierre avanza, bajan el riesgo de contaminación y sus costos de salud."
+     ],
+     [
+      "Generaciones futuras",
+      "Tratar el lixiviado evita heredarles un riesgo que se repite en cada crecida."
+     ]
+    ],
+    "pierden": [
+     [
+      "Gancheros",
+      "Unos 450 perdieron su ingreso y, según la Municipalidad, viven en albergues."
+     ],
+     [
+      "Contribuyentes de Asunción",
+      "Pagan la emergencia y pagarán el cierre, aunque parte de la basura sea de hace décadas."
+     ],
+     [
+      "Poblaciones aguas abajo",
+      "Cargarían con parte del daño de un derrame sin haber decidido nada."
+     ]
+    ],
+    "corto": "Lo urgente es el muro, bajar el nivel de la pileta y ayudar a las familias. El refuerzo reduce el riesgo, pero no elimina el líquido.",
+    "largo": "Hace falta el cierre definitivo y una planta que trate el lixiviado. Un especialista advierte que trasladarlo costaría millones de dólares. Cobrar según la basura que genera cada uno reduciría el problema, aunque puede pesar más en los hogares pobres y fomentar vertederos clandestinos.",
+    "supuestos": [
+     "Que el muro resista mientras el río siga alto",
+     "Que se analice el líquido para saber cuánto daño haría",
+     "Que la consultoría se apruebe y se cumpla"
+    ],
+    "conclusion": "Reforzar el muro era necesario, pero solo compra tiempo. La solución de fondo es tratar el líquido y cerrar bien el sitio; lo difícil es repartir el costo entre los vecinos de hoy, el Estado y quienes generaron la basura durante años."
+   },
+   "foto": "inundacion-2"
   },
   {
    "id": "ueno-lotes",
@@ -13243,7 +13271,7 @@
    {
     "f": "2026-12-31",
     "t": "Vence la tasa de 0 % del ISC al diésel común",
-    "d": "Sin prórroga conocida al cierre del día: Petropar mantiene sus precios y los privados advierten que repondrían G. 600 por litro.",
+    "d": "El Gobierno la prorrogó hasta el 15 de enero de 2027 (ABC Color, 2 ene).",
     "tipo": "MEF",
     "tema": "2.8",
     "url": "https://www.abc.com.py/economia/2026/12/31/hoy-vence-la-exoneracion-del-isc-al-gasoil-comun-subira-el-precio-del-combustible-que-mueve-la-economia",
@@ -13320,6 +13348,15 @@
     "tema": "3.6",
     "url": "https://www.ultimahora.com/gobierno-apura-emision-de-letras-del-tesoro-entre-diciembre-y-enero",
     "fuente": "Última Hora"
+   },
+   {
+    "f": "2027-01-15",
+    "t": "Vence la prórroga de la tasa de 0 % del ISC al diésel común",
+    "d": "Si no hay otra prórroga, el impuesto vuelve y los emblemas privados podrían subir el precio.",
+    "tipo": "MEF",
+    "tema": "2.8",
+    "url": "https://www.abc.com.py/economia/2027/01/02/combustibles-gobierno-prorroga-la-exoneracion-del-isc-al-gasoil-hasta-cuando-regira/",
+    "fuente": "ABC Color (2 ene 2027)"
    },
    {
     "f": "2027-01-22",
