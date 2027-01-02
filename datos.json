@@ -1842,172 +1842,6 @@
    "foto": "tarjeta-1"
   },
   {
-   "id": "ganado-inundacion-chaco",
-   "fecha": "2026-12-31",
-   "medio": "MarketData",
-   "url": "https://marketdata.com.py/noticias/inundaciones-afectan-a-mas-de-11-millones-de-bovinos-y-mantienen-a-otros-29-millones-en-riesgo-158148/",
-   "mas": [
-    [
-     "El Nacional",
-     "https://elnacional.com.py/economia/ganaderia-agua-pedido-bcp-evitar-una-crisis-financiera-n117521",
-     "2026-12-31"
-    ],
-    [
-     "La Tribuna",
-     "https://www.latribuna.com.py/nacionales/locales/2026/12/31/senacsa-evalua-postergar-vacunacion-contra-la-aftosa/",
-     "2026-12-31"
-    ],
-    [
-     "Última Hora",
-     "https://www.ultimahora.com/inundaciones-causan-mortandad-de-terneros-y-afectan-la-produccion-ganadera-en-el-chaco",
-     "2026-12-25"
-    ],
-    [
-     "La Nación",
-     "https://www.lanacion.com.py/negocios/2026/12/24/industria-carnica-enfrenta-un-cierre-de-ano-desafiante-por-el-fenomeno-climatico-el-nino/",
-     "2026-12-24"
-    ],
-    [
-     "La Tribuna",
-     "https://www.latribuna.com.py/negocios/economia/2026/12/26/mueren-terneros-y-las-lluvias-complican-los-cultivos-de-soja/",
-     "2026-12-26"
-    ]
-   ],
-   "titulo": "1,1 millones de vacunos afectados por el agua: por qué la oferta de carne no se recupera de un mes para otro",
-   "unidad": "micro",
-   "tema": "2.6",
-   "kc": "escasez",
-   "sector": [
-    "agro"
-   ],
-   "resumen": "Las inundaciones afectan a 1.173.276 animales y ponen en riesgo a casi 4,4 millones, según el informe del Senacsa citado por Última Hora. En el Chaco mueren terneros recién nacidos y el ganado casi no se puede mover. Los frigoríficos ya hablan de cierta escasez, aunque el gremio exportador Appec dijo a La Nación que por ahora el golpe está en las entregas y no en los precios. De los animales afectados, 1.116.193 son vacunos, casi todos en Alto Paraguay, y otros 2,9 millones están en riesgo (MarketData, 31 dic). La Asociación Rural pidió al BCP refinanciar deudas porque es difícil vender hacienda (El Nacional), y el Senacsa evalúa postergar la vacunación contra la aftosa prevista para el 15 de febrero (La Tribuna).",
-   "contexto": "La elasticidad precio de la oferta (PES) mide cuánto pueden responder los productores cuando sube el precio. En la ganadería es baja: un ternero tarda años en llegar al frigorífico, así que perder crías hoy reduce la oferta futura aunque el precio suba. Además, los caminos y puentes cortados impiden vender hoy animales que sí existen. Las cifras del Senacsa cuentan animales afectados o en riesgo, no muertos: las muertes registradas eran 76 bovinos y 10 búfalos al 22 de diciembre. Los supermercados esperan alguna suba del precio de la carne en enero, según Última Hora.",
-   "datos": [
-    [
-     "1.116.193",
-     "Vacunos afectados (Senacsa, vía MarketData)"
-    ],
-    [
-     "1.100.520",
-     "De ellos están en Alto Paraguay"
-    ],
-    [
-     "2.934.559",
-     "Vacunos en riesgo"
-    ],
-    [
-     "1.173.276",
-     "Animales de todas las especies afectados"
-    ],
-    [
-     "4.385.985",
-     "Animales en situación de riesgo"
-    ],
-    [
-     "76",
-     "Bovinos muertos registrados en el país; 38 en Presidente Hayes"
-    ],
-    [
-     "≈ 600 mm",
-     "Lluvia en cuatro días en una zona del Chaco, según un productor"
-    ],
-    [
-     "≈ 400.000",
-     "Cabezas menos que se faenarían en 2026 frente a 2025 (Appec, vía La Nación)"
-    ]
-   ],
-   "clave": [
-    "1,1 M",
-    "de vacunos afectados por la inundación"
-   ],
-   "fig": {
-    "k": "mercado",
-    "mueve": "O",
-    "dir": -1
-   },
-   "cap": "Menos ganado disponible y caminos cortados desplazan la oferta (O) a la izquierda. Con una oferta poco elástica, el ajuste se nota sobre todo en el precio.",
-   "pasos": [
-    "Llueve mucho y se inundan los campos en época de parición",
-    "Mueren terneros y no se puede trasladar el ganado",
-    "Llegan menos animales a los frigoríficos",
-    "La oferta se desplaza a la izquierda y el precio tiende a subir",
-    "Los productores no pueden responder rápido: criar ganado lleva años"
-   ],
-   "conceptos": [
-    [
-     "Elasticidad precio de la oferta (PES)",
-     "Cuánto cambia la cantidad ofrecida cuando cambia el precio."
-    ],
-    [
-     "Oferta inelástica",
-     "La cantidad ofrecida responde poco al precio (PES menor que 1)."
-    ],
-    [
-     "Tiempo y oferta",
-     "Con más tiempo, los productores pueden ajustarse mejor y la PES sube."
-    ],
-    [
-     "Shock climático",
-     "Hecho del clima que cambia la producción sin que cambie el precio."
-    ]
-   ],
-   "diagramas": [
-    "oferta-demanda",
-    "da-oa-oacp"
-   ],
-   "rel": [
-    "ganado-oferta",
-    "carne-exporta-menos",
-    "carne-usda-2027",
-    "suspension-laboral-inundacion"
-   ],
-   "pregunta": {
-    "q": "¿Por qué la oferta de ganado es inelástica en el corto plazo?",
-    "opts": [
-     "Porque criar un animal hasta la faena lleva años",
-     "Porque la carne no tiene sustitutos",
-     "Porque el Estado fija el precio",
-     "Porque los consumidores no miran el precio"
-    ],
-    "ok": 0,
-    "fb": "La PES depende del tiempo que se necesita para producir. Aunque el precio suba, no se pueden criar más animales en pocos meses."
-   },
-   "evaluacion": {
-    "ganan": [
-     [
-      "Productores en zonas altas",
-      "Venden su ganado con menos competencia y quizás a mejor precio."
-     ],
-     [
-      "Vendedores de pollo y cerdo",
-      "Pueden ganar clientes si la carne vacuna sube."
-     ]
-    ],
-    "pierden": [
-     [
-      "Ganaderos del Chaco inundado",
-      "Pierden terneros, pasturas y ventas."
-     ],
-     [
-      "Frigoríficos y sus trabajadores",
-      "Reciben menos animales y gastan más en transporte."
-     ],
-     [
-      "Consumidores",
-      "Podrían pagar más por la carne desde enero."
-     ]
-    ],
-    "corto": "Dependen de los caminos: si se reabren, parte del ganado retenido llegará al mercado.",
-    "largo": "Menos terneros y menos preñez en 2026-2027 significan menos carne en los años siguientes.",
-    "supuestos": [
-     "Que los animales en riesgo no terminen muriendo en gran número",
-     "Que la demanda de carne no caiga tanto como la oferta"
-    ],
-    "conclusion": "El dato de animales en riesgo asusta más que las muertes registradas, pero el daño que importa es el que tarda: las crías perdidas reducen la oferta de los próximos años."
-   },
-   "foto": "ganado-2"
-  },
-  {
    "id": "fpd-liquidez-noviembre",
    "fecha": "2026-12-30",
    "medio": "MarketData",
@@ -9994,6 +9828,164 @@
    "foto": "inundacion-2"
   },
   {
+   "id": "cadiem-fondos",
+   "fecha": "2027-01-02",
+   "medio": "ABC Color",
+   "url": "https://www.abc.com.py/economia/2026/12/29/caso-ueno-bcp-se-compromete-a-responder-recien-en-enero-a-afectados-de-cadiem/",
+   "opinion": false,
+   "titulo": "Fondos de Cadiem: unos 900 inversionistas esperan su dinero y el BCP promete responder antes del 8 de enero",
+   "unidad": "micro",
+   "tema": "2.10",
+   "kc": "interdependencia",
+   "inst": [
+    "bolsa"
+   ],
+   "resumen": "Los inversionistas de los fondos mutuos de Cadiem no pueden retirar su dinero con normalidad desde la caída de Ueno Bank, en noviembre. El 29 de diciembre protestaron frente al Banco Central y fueron recibidos por sus autoridades, que se comprometieron a informar antes del 5 de enero cuánto dinero de los fondos está en Ueno y a responder por escrito, antes del 8, a sus cuatro reclamos, según ABC Color. La Superintendencia de Valores aclaró que nunca autorizó a reemplazar por completo el efectivo por títulos: quien no los acepta conserva el derecho a cobrar en efectivo. También pidió a Cadiem un programa para volver a los pagos normales, que debe presentar antes del 8 de enero. Cadiem había informado en noviembre que los pedidos de retiro equivalían a cerca del 40 % de lo que administra.",
+   "contexto": "Un fondo mutuo junta el dinero de muchos ahorristas y lo invierte en bonos y otros títulos; promete devolverlo rápido, pero sus inversiones no siempre se pueden vender rápido. Cuando muchos piden su dinero a la vez, el fondo tiene que vender títulos en un mercado con pocos compradores, y eso empuja su precio hacia abajo. Por eso el regulador no aceptó fijar el valor de las cuotas en la fecha del pedido: lo que cobre cada uno depende de cuánto valgan los títulos el día del pago y puede ser más o menos. Una regla nueva permite separar los activos difíciles de vender y restringir el retiro de esa parte hasta 90 días corridos, con posible prórroga (La Tribuna). Según el representante de los afectados, parte de los inversores no sabía bien cómo funcionaban estos productos, un ejemplo de información asimétrica.",
+   "datos": [
+    [
+     "≈ 900",
+     "Inversionistas que reúne el grupo de afectados al 20 de diciembre, según su vocero (ABC Color)"
+    ],
+    [
+     "5 % a 15 %",
+     "Parte del saldo que se podía cobrar en pagos parciales (ABC Color, 12 dic)"
+    ],
+    [
+     "≈ US$ 160 M",
+     "Pedidos de retiro a principios de noviembre: cerca del 40 % de los US$ 400 millones que administra Cadiem (Revista Plus)"
+    ],
+    [
+     "5 ene",
+     "Antes de esta fecha el BCP debe informar cuánto dinero de los fondos está en Ueno"
+    ],
+    [
+     "8 ene",
+     "Plazo para la respuesta escrita del BCP y para el programa de normalización de Cadiem"
+    ],
+    [
+     "+0,24 % a +0,81 %",
+     "Variación del valor de las cuotas de seis fondos entre el 3 de noviembre y el 15 de diciembre, con datos de la administradora"
+    ],
+    [
+     "90 días",
+     "Plazo inicial máximo para restringir el retiro de los activos difíciles de vender; se puede prorrogar (La Tribuna, 2 ene)"
+    ]
+   ],
+   "clave": [
+    "≈ 900",
+    "inversionistas reclaman su dinero en los fondos de Cadiem"
+   ],
+   "fig": {
+    "k": "mercado",
+    "mueve": "O",
+    "dir": 1
+   },
+   "cap": "Mercado de los títulos de los fondos: muchos rescates obligan a vender (la oferta se desplaza a la derecha) y, con pocos compradores, el precio de los títulos baja.",
+   "pasos": [
+    "Cae Ueno y los inversores temen por sus fondos",
+    "Muchos piden retirar su dinero al mismo tiempo",
+    "El fondo debe vender títulos, pero hay pocos compradores",
+    "La oferta de títulos sube y su precio cae",
+    "Los rescates se limitan y se demoran"
+   ],
+   "conceptos": [
+    [
+     "Fondo mutuo",
+     "Fondo que reúne el dinero de muchos inversores y lo invierte en títulos."
+    ],
+    [
+     "Rescate",
+     "Retiro del dinero invertido en un fondo."
+    ],
+    [
+     "Liquidez",
+     "Facilidad para convertir un activo en dinero sin perder valor."
+    ]
+   ],
+   "diagramas": [
+    "oferta-demanda",
+    "bonos"
+   ],
+   "rel": [
+    "ueno-deficit",
+    "encaje-ueno"
+   ],
+   "pregunta": {
+    "q": "Si muchos inversores rescatan a la vez y el fondo debe vender títulos con pocos compradores, ¿qué pasa con el precio de esos títulos?",
+    "opts": [
+     "Baja, porque aumenta la oferta",
+     "Sube, porque aumenta la demanda",
+     "No cambia",
+     "Sube, porque baja la oferta"
+    ],
+    "ok": 0,
+    "fb": "La venta forzada desplaza la oferta a la derecha; con una demanda débil, el precio de equilibrio cae."
+   },
+   "evaluacion": {
+    "ganan": [
+     [
+      "Compradores de títulos",
+      "Pueden comprar bonos más baratos a fondos que necesitan vender."
+     ],
+     [
+      "Inversores que esperan",
+      "Si el diálogo funciona, evitan vender con pérdida en el peor momento."
+     ]
+    ],
+    "pierden": [
+     [
+      "Ahorristas de los fondos",
+      "No pueden usar su dinero y quizá reciban menos si los títulos se venden barato."
+     ],
+     [
+      "Cadiem",
+      "Pierde ingresos por comisiones más bajas y su reputación sufre."
+     ],
+     [
+      "Mercado de valores",
+      "La desconfianza puede alejar a nuevos inversores pequeños."
+     ]
+    ],
+    "corto": "Los retiros siguen limitados; lo próximo son las respuestas del BCP y el programa que debe presentar Cadiem antes del 8 de enero.",
+    "largo": "Puede llevar a reglas más estrictas de liquidez para los fondos y a más educación financiera para los inversores.",
+    "supuestos": [
+     "Que los títulos de los fondos conserven su valor",
+     "Que aparezcan compradores para esos títulos",
+     "Que el BCP y Cadiem cumplan los plazos de enero"
+    ],
+    "conclusion": "El caso muestra que un fondo puede ser seguro en papel pero poco líquido en una crisis; la salida depende de encontrar compradores y de informar mejor a los inversores."
+   },
+   "foto": "bolsa-2",
+   "mas": [
+    [
+     "ABC Color",
+     "https://www.abc.com.py/economia/2026/11/22/ueno-bank-afectados-por-rescates-de-fondos-mutuos-en-cadiem-informan-avances-tras-reunion/",
+     "2026-11-22"
+    ],
+    [
+     "La Tribuna",
+     "https://www.latribuna.com.py/negocios/economia/2027/01/02/bcp-extiende-hasta-el-29-de-enero-medidas-de-liquidez/",
+     "2027-01-02"
+    ],
+    [
+     "ABC Color",
+     "https://www.abc.com.py/economia/2026/12/20/bcp-confirma-que-nunca-autorizo-el-pago-exclusivo-en-titulos-y-exige-plan-de-normalizacion-para-afectados-de-cadiem/",
+     "2026-12-20"
+    ],
+    [
+     "ABC Color",
+     "https://www.abc.com.py/economia/2026/12/12/caso-ueno-inversionistas-de-cadiem-denuncian-incumplimientos-y-piden-intervencion-al-bcp/",
+     "2026-12-12"
+    ],
+    [
+     "Revista Plus",
+     "https://revistaplus.com.py/2026/11/06/cadiem-enfrenta-pedidos-de-rescate-por-us-160-millones-tras-la-crisis-de-ueno/",
+     "2026-11-06"
+    ]
+   ]
+  },
+  {
    "id": "ueno-lotes",
    "fecha": "2026-11-12",
    "medio": "La Nación",
@@ -13341,6 +13333,15 @@
     "fuente": "Última Hora"
    },
    {
+    "f": "2027-01-08",
+    "t": "Plazo para las respuestas sobre los fondos de Cadiem",
+    "d": "Antes de esta fecha el BCP debe responder por escrito a los afectados y Cadiem, presentar su programa de normalización.",
+    "tipo": "BCP",
+    "tema": "2.10",
+    "url": "https://www.abc.com.py/economia/2026/12/29/caso-ueno-bcp-se-compromete-a-responder-recien-en-enero-a-afectados-de-cadiem/",
+    "fuente": "ABC Color (29 dic 2026)"
+   },
+   {
     "f": "2027-01-13",
     "t": "Cuarta subasta de Letras del Tesoro",
     "d": "Última subasta prevista del calendario del MEF.",
@@ -14703,6 +14704,11 @@
      "2027-01-02",
      "Nueva regla para fondos mutuos: se podrá restringir hasta 90 días el retiro de la parte con activos difíciles de vender.",
      "encaje-ueno"
+    ],
+    [
+     "2026-12-29",
+     "Afectados de Cadiem protestan frente al BCP, que promete responder por escrito antes del 8 de enero.",
+     "cadiem-fondos"
     ]
    ]
   },
